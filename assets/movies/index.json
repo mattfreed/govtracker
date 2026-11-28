@@ -837,7 +837,9 @@
  },
  "nuru-public-works-web": {
   "seconds": 130.3,
-  "passages": 33
+  "passages": 34,
+  "audioStatus": "mixed-narration",
+  "narrator": "Phil and temporary local narration"
  },
  "oakes-closed-debts-to-the-city-address": {
   "seconds": 135.1,
@@ -2531,6 +2533,36 @@
  "pilot-commission-parking-gifts": {
   "seconds": 47.1,
   "passages": 13,
+  "audioStatus": "temporary-local"
+ },
+ "bart-subconsultant-additions-and-manager-requests": {
+  "seconds": 41.5,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "ggtarp-pension-payment-diversion-attempt": {
+  "seconds": 47.7,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "golden-gate-transit-dormant-trust-transfer": {
+  "seconds": 46.4,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "pilot-board-training-and-clinic-contracts": {
+  "seconds": 52.0,
+  "passages": 13,
+  "audioStatus": "temporary-local"
+ },
+ "presidio-graduate-student-aid-refunds": {
+  "seconds": 41.9,
+  "passages": 10,
+  "audioStatus": "temporary-local"
+ },
+ "sfpuc-capital-scheduling-consultants": {
+  "seconds": 42.5,
+  "passages": 12,
   "audioStatus": "temporary-local"
  }
 }
