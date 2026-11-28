@@ -660,8 +660,10 @@
   "passages": 13
  },
  "kelly-wong-puc": {
-  "seconds": 130.5,
-  "passages": 34
+  "seconds": 130.4,
+  "passages": 35,
+  "audioStatus": "mixed-narration",
+  "narrator": "Phil and temporary local narration"
  },
  "kezar-architect-state-contracting-ban": {
   "seconds": 57.6,
@@ -2623,8 +2625,8 @@
   "audioStatus": "temporary-local"
  },
  "sfusd-therapy-agreements-listed-twice": {
-  "seconds": 45.1,
-  "passages": 11,
+  "seconds": 53.1,
+  "passages": 13,
   "audioStatus": "temporary-local"
  },
  "city-employee-grievance-settlement-times": {
@@ -2715,6 +2717,36 @@
  "ucsf-science-grant-cost-disposition": {
   "seconds": 51.3,
   "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "general-hospital-foundation-federal-grant-omission": {
+  "seconds": 41.2,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "mission-housing-affiliate-expense-recovery": {
+  "seconds": 45.0,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "mission-prep-unclaimed-bank-account": {
+  "seconds": 41.5,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "stationary-engineers-apprenticeship-contribution-settlement": {
+  "seconds": 47.6,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "sunnydale-school-office-bid-tabulation": {
+  "seconds": 60.9,
+  "passages": 13,
+  "audioStatus": "temporary-local"
+ },
+ "wu-yee-state-award-repayment-obligation": {
+  "seconds": 43.0,
+  "passages": 11,
   "audioStatus": "temporary-local"
  }
 }

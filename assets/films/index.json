@@ -931,6 +931,10 @@
   "seconds": 42.0,
   "poster": "general-hospital-architect-fee-settlement.jpg"
  },
+ "general-hospital-foundation-federal-grant-omission": {
+  "seconds": 41.2,
+  "poster": "general-hospital-foundation-federal-grant-omission.jpg"
+ },
  "ggtarp-pension-payment-diversion-attempt": {
   "seconds": 47.7,
   "poster": "ggtarp-pension-payment-diversion-attempt.jpg"
@@ -1200,7 +1204,7 @@
   "poster": "juvenile-probation-foster-care-underclaim.jpg"
  },
  "kelly-wong-puc": {
-  "seconds": 130.5,
+  "seconds": 130.4,
   "poster": "kelly-wong-puc.jpg"
  },
  "kelsey-civic-center-financing-and-completion": {
@@ -1367,6 +1371,10 @@
   "seconds": 52.4,
   "poster": "mission-flood-settlement-authorizations.jpg"
  },
+ "mission-housing-affiliate-expense-recovery": {
+  "seconds": 45.0,
+  "poster": "mission-housing-affiliate-expense-recovery.jpg"
+ },
  "mission-housing-senior-reserve-arrears": {
   "seconds": 44.9,
   "poster": "mission-housing-senior-reserve-arrears.jpg"
@@ -1374,6 +1382,10 @@
  "mission-housing-tax-appeal-deadlines": {
   "seconds": 53.4,
   "poster": "mission-housing-tax-appeal-deadlines.jpg"
+ },
+ "mission-prep-unclaimed-bank-account": {
+  "seconds": 41.5,
+  "poster": "mission-prep-unclaimed-bank-account.jpg"
  },
  "mission-rock-infrastructure-budget-and-delay": {
   "seconds": 48.7,
@@ -2164,7 +2176,7 @@
   "poster": "sfusd-series-c-school-bond-premium.jpg"
  },
  "sfusd-therapy-agreements-listed-twice": {
-  "seconds": 45.1,
+  "seconds": 53.1,
   "poster": "sfusd-therapy-agreements-listed-twice.jpg"
  },
  "sfusd-title-i-overpayment-offset": {
@@ -2239,6 +2251,10 @@
   "seconds": 40.7,
   "poster": "stanford-hotel-program-monitoring.jpg"
  },
+ "stationary-engineers-apprenticeship-contribution-settlement": {
+  "seconds": 47.6,
+  "poster": "stationary-engineers-apprenticeship-contribution-settlement.jpg"
+ },
  "street-artist-certificate-fees": {
   "seconds": 40.1,
   "poster": "street-artist-certificate-fees.jpg"
@@ -2258,6 +2274,10 @@
  "successor-contracts-restart-under-the-line": {
   "seconds": 142.2,
   "poster": "successor-contracts-restart-under-the-line.jpg"
+ },
+ "sunnydale-school-office-bid-tabulation": {
+  "seconds": 60.9,
+  "poster": "sunnydale-school-office-bid-tabulation.jpg"
  },
  "sunol-electricity-tax-remitted-to-wrong-county": {
   "seconds": 50.7,
@@ -2490,6 +2510,10 @@
  "working-solutions-development-grant-timekeeping": {
   "seconds": 42.0,
   "poster": "working-solutions-development-grant-timekeeping.jpg"
+ },
+ "wu-yee-state-award-repayment-obligation": {
+  "seconds": 43.0,
+  "poster": "wu-yee-state-award-repayment-obligation.jpg"
  },
  "yank-sing-wage-and-tip-recovery": {
   "seconds": 57.6,
