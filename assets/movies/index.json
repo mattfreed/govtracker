@@ -2813,5 +2813,35 @@
   "seconds": 48.6,
   "passages": 11,
   "audioStatus": "temporary-local"
+ },
+ "housing-rights-grant-payroll-and-late-audit": {
+  "seconds": 43.4,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "lincoln-school-generator-schedule-changes": {
+  "seconds": 64.1,
+  "passages": 14,
+  "audioStatus": "temporary-local"
+ },
+ "maxine-hall-clinic-construction-settlement": {
+  "seconds": 48.0,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "open-hand-grant-classification-and-expenses": {
+  "seconds": 52.9,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "sf-community-health-center-billing-delays": {
+  "seconds": 42.3,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "townsend-office-legalization-and-lobbying": {
+  "seconds": 46.7,
+  "passages": 11,
+  "audioStatus": "temporary-local"
  }
 }

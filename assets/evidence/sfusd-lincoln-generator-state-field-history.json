@@ -1,0 +1,60 @@
+{
+  "title": "State Architect construction notices and certification fields for the Lincoln High generator project",
+  "reviewed": "2026-11-28",
+  "issuer": "California Division of the State Architect",
+  "application": "01-121941",
+  "officialProject": "https://www.apps2.dgs.ca.gov/dsa/tracker/ApplicationSummary.aspx?OriginId=01&AppId=121941",
+  "access": "Open the official application first. In the tracker navigation select Field Review Status or Project Certification. The state requires a project-selection session to display those tabs; visiting their addresses first may instead open the search page. This downloadable extract supplies the field values from those tabs and hashes the captured state pages.",
+  "notes": "The two periods between suspension and restart were 15 and 21 elapsed calendar days. A blank certification field is an observation about the register. A restart establishes construction activity after September 30, 2026. It does not determine the final completion date, cause of either suspension, payment or damages.",
+  "records": [
+    {
+      "title": "State application identification and plan review",
+      "statePage": "https://www.apps2.dgs.ca.gov/dsa/tracker/ApplicationSummary.aspx?OriginId=01&AppId=121941",
+      "originalSha256": "d266f64df35be2fc7d0dc469cba591b17c5e08888afafa7179f1ae4fc6ddd8c6",
+      "reportedFields": {
+        "application": "01-121941",
+        "districtFile": "38-H1",
+        "school": "Abraham Lincoln High School",
+        "project": "Generator and IT Upgrade",
+        "received": "2024-09-19",
+        "approved": "2024-12-05"
+      }
+    },
+    {
+      "title": "Submitted state field notices",
+      "statePage": "https://www.apps2.dgs.ca.gov/dsa/tracker/FieldReviewStatus.aspx?OriginId=01&AppId=121941",
+      "originalSha256": "58643bc61adeb9bf67f76c1c8fb39b9bdb4dece347b108d7fb1cbbe379bb1436",
+      "reportedFields": [
+        {
+          "event": "Start",
+          "effective": "2025-04-04"
+        },
+        {
+          "event": "Suspend",
+          "effective": "2026-06-01"
+        },
+        {
+          "event": "Restart",
+          "effective": "2026-06-16"
+        },
+        {
+          "event": "Suspend",
+          "effective": "2026-10-20"
+        },
+        {
+          "event": "Restart",
+          "effective": "2026-11-10"
+        }
+      ]
+    },
+    {
+      "title": "State certification register as displayed on 2026-11-28",
+      "statePage": "https://www.apps2.dgs.ca.gov/dsa/tracker/ProjectCloseout.aspx?OriginId=01&AppId=121941",
+      "originalSha256": "5cd50fc8d85c0d59bfe357d1c4e172679c2c59c3d0bac71af0ecc873b1d18714",
+      "reportedFields": {
+        "lastCertificationDate": null,
+        "lastCertificationLetterType": null
+      }
+    }
+  ]
+}
