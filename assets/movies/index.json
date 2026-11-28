@@ -2626,5 +2626,60 @@
   "seconds": 45.1,
   "passages": 11,
   "audioStatus": "temporary-local"
+ },
+ "city-employee-grievance-settlement-times": {
+  "seconds": 52.0,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "city-wireless-plan-settlement": {
+  "seconds": 41.2,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "denman-school-modernization-withdrawn-bid": {
+  "seconds": 48.9,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "felton-child-care-recertification": {
+  "seconds": 40.1,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "huckleberry-youth-grant-reporting": {
+  "seconds": 42.5,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "international-hotel-community-space-fees": {
+  "seconds": 42.5,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "mtc-core-capacity-grant-reports": {
+  "seconds": 40.6,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "sfusd-bond-project-labor-bid-terms": {
+  "seconds": 48.6,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "walgreens-opioid-settlement-recipients": {
+  "seconds": 51.7,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "west-portal-school-modernization-bid-protest": {
+  "seconds": 46.5,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "yick-wo-ymca-service-to-vote": {
+  "seconds": 45.5,
+  "passages": 11,
+  "audioStatus": "temporary-local"
  }
 }
