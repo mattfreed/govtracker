@@ -332,7 +332,7 @@
   "poster": "bundox-restaurant-tax-discharge-and-rent.jpg"
  },
  "bvhpf-tier3-still-funded": {
-  "seconds": 130.0,
+  "seconds": 130.4,
   "poster": "bvhpf-tier3-still-funded.jpg"
  },
  "caap-income-forms-and-budgeting": {
@@ -655,6 +655,10 @@
   "seconds": 41.2,
   "poster": "doherty-painting-public-payroll-and-debarments.jpg"
  },
+ "dolores-street-shelter-grant-omissions": {
+  "seconds": 40.3,
+  "poster": "dolores-street-shelter-grant-omissions.jpg"
+ },
  "downtown-park-fee-project-attribution": {
   "seconds": 48.1,
   "poster": "downtown-park-fee-project-attribution.jpg"
@@ -702,6 +706,10 @@
  "environmental-health-inspection-fees": {
   "seconds": 68.0,
   "poster": "environmental-health-inspection-fees.jpg"
+ },
+ "equity-health-patient-discount-records": {
+  "seconds": 41.6,
+  "poster": "equity-health-patient-discount-records.jpg"
  },
  "ethics-legal-defense-fund-penalty-payments": {
   "seconds": 40.7,
@@ -803,6 +811,10 @@
   "seconds": 130.2,
   "poster": "glide-board-donor-prop-e.jpg"
  },
+ "glide-federal-contract-and-billing-review": {
+  "seconds": 40.9,
+  "poster": "glide-federal-contract-and-billing-review.jpg"
+ },
  "gmg-janitors-health-benefit-judgment": {
   "seconds": 60.8,
   "poster": "gmg-janitors-health-benefit-judgment.jpg"
@@ -852,7 +864,7 @@
   "poster": "homelessness-money-and-results.jpg"
  },
  "homerise-wind-down": {
-  "seconds": 147.8,
+  "seconds": 146.1,
   "poster": "homerise-wind-down.jpg"
  },
  "hornblower-port-rent-credits": {
@@ -943,6 +955,10 @@
   "seconds": 173.8,
   "poster": "in-the-job-before-the-exam.jpg"
  },
+ "institute-on-aging-medicaid-grant-restatements": {
+  "seconds": 41.7,
+  "poster": "institute-on-aging-medicaid-grant-restatements.jpg"
+ },
  "integral-studies-late-federal-aid-returns": {
   "seconds": 45.3,
   "poster": "integral-studies-late-federal-aid-returns.jpg"
@@ -986,6 +1002,10 @@
  "janitorial-workers-compensation-premium-fraud": {
   "seconds": 62.2,
   "poster": "janitorial-workers-compensation-premium-fraud.jpg"
+ },
+ "jcyc-preschool-private-tuition-timing": {
+  "seconds": 43.5,
+  "poster": "jcyc-preschool-private-tuition-timing.jpg"
  },
  "jin-electric-public-works-wage-withholdings": {
   "seconds": 44.9,
@@ -1143,9 +1163,21 @@
   "seconds": 130.3,
   "poster": "mid-market-urban-alchemy.jpg"
  },
+ "mission-action-city-improvements-restatement": {
+  "seconds": 41.8,
+  "poster": "mission-action-city-improvements-restatement.jpg"
+ },
+ "mission-action-contribution-cutoff": {
+  "seconds": 44.4,
+  "poster": "mission-action-contribution-cutoff.jpg"
+ },
  "mission-flood-settlement-authorizations": {
   "seconds": 52.4,
   "poster": "mission-flood-settlement-authorizations.jpg"
+ },
+ "mission-housing-senior-reserve-arrears": {
+  "seconds": 44.9,
+  "poster": "mission-housing-senior-reserve-arrears.jpg"
  },
  "mission-housing-tax-appeal-deadlines": {
   "seconds": 53.4,
@@ -1371,6 +1403,10 @@
   "seconds": 56.2,
   "poster": "portsmouth-garage-renovation-overrun.jpg"
  },
+ "potrero-yard-housing-schedule-and-first-milestone": {
+  "seconds": 52.5,
+  "poster": "potrero-yard-housing-schedule-and-first-milestone.jpg"
+ },
  "power-scheduling-transmission-cost-forecast": {
   "seconds": 48.8,
   "poster": "power-scheduling-transmission-cost-forecast.jpg"
@@ -1398,6 +1434,10 @@
  "produce-market-director-tenant-rents": {
   "seconds": 49.6,
   "poster": "produce-market-director-tenant-rents.jpg"
+ },
+ "progress-foundation-project-reserve-restorations": {
+  "seconds": 41.5,
+  "poster": "progress-foundation-project-reserve-restorations.jpg"
  },
  "progress-sf-state-and-city-contribution-reports": {
   "seconds": 46.9,
@@ -1516,7 +1556,7 @@
   "poster": "school-bond-committee-empty-audits-late.jpg"
  },
  "school-contracts-signed-before-the-vote": {
-  "seconds": 161.3,
+  "seconds": 159.3,
   "poster": "school-contracts-signed-before-the-vote.jpg"
  },
  "school-district-high-risk-three-times": {
@@ -1551,9 +1591,21 @@
   "seconds": 41.3,
   "poster": "sf-assessor-smart-system-delay.jpg"
  },
+ "sf-campus-patient-credit-investigation": {
+  "seconds": 42.7,
+  "poster": "sf-campus-patient-credit-investigation.jpg"
+ },
+ "sf-campus-unauthorized-wires-and-loss": {
+  "seconds": 42.3,
+  "poster": "sf-campus-unauthorized-wires-and-loss.jpg"
+ },
  "sf-cathedral-impact-fee-missed-at-issuance": {
   "seconds": 55.4,
   "poster": "sf-cathedral-impact-fee-missed-at-issuance.jpg"
+ },
+ "sf-community-health-center-patient-discounts": {
+  "seconds": 43.7,
+  "poster": "sf-community-health-center-patient-discounts.jpg"
  },
  "sf-forged-permit-and-inspection-records": {
   "seconds": 71.7,

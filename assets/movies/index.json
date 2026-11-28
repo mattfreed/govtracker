@@ -2250,5 +2250,70 @@
   "seconds": 42.3,
   "passages": 12,
   "audioStatus": "temporary-local"
+ },
+ "dolores-street-shelter-grant-omissions": {
+  "seconds": 40.3,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "equity-health-patient-discount-records": {
+  "seconds": 41.6,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "glide-federal-contract-and-billing-review": {
+  "seconds": 40.9,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "institute-on-aging-medicaid-grant-restatements": {
+  "seconds": 41.7,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "jcyc-preschool-private-tuition-timing": {
+  "seconds": 43.5,
+  "passages": 13,
+  "audioStatus": "temporary-local"
+ },
+ "mission-action-city-improvements-restatement": {
+  "seconds": 41.8,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "mission-action-contribution-cutoff": {
+  "seconds": 44.4,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "mission-housing-senior-reserve-arrears": {
+  "seconds": 44.9,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "potrero-yard-housing-schedule-and-first-milestone": {
+  "seconds": 52.5,
+  "passages": 13,
+  "audioStatus": "temporary-local"
+ },
+ "progress-foundation-project-reserve-restorations": {
+  "seconds": 41.5,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "sf-campus-patient-credit-investigation": {
+  "seconds": 42.7,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "sf-campus-unauthorized-wires-and-loss": {
+  "seconds": 42.3,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "sf-community-health-center-patient-discounts": {
+  "seconds": 43.7,
+  "passages": 11,
+  "audioStatus": "temporary-local"
  }
 }
