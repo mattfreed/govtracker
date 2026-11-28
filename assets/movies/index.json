@@ -3123,5 +3123,20 @@
   "seconds": 43.5,
   "passages": 12,
   "audioStatus": "temporary-local"
+ },
+ "bart-sales-tax-recovery-remittances": {
+  "seconds": 58.4,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "campaign-vendor-invoices-before-formation": {
+  "seconds": 51.3,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "district-five-campaign-contractor-affiliate-dates": {
+  "seconds": 42.0,
+  "passages": 11,
+  "audioStatus": "temporary-local"
  }
 }
