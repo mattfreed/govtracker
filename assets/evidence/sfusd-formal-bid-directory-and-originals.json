@@ -1,0 +1,4389 @@
+{
+ "title": "San Francisco Unified School District formal bidding evidence index",
+ "reviewed": "2026-11-28",
+ "issuer": "https://www.sfusd.edu/business-with-sfusd/current-invitations-bids",
+ "sourceSha256": "1b4541370276e121010498a24eaec4e10131704500b6af6e19476fec2f44294f",
+ "scope": "All 184 rows of the SFUSD formal bidding register. Acquisitions were selected from linked bid results, intent-to-award notices, withdrawals and rejections, plus original invitations for explicit rebids, linked rejections and the five concurrent elevator projects. Printable bid tabs and original signed bid forms can differ. Missing award links and a notice of intent alone do not establish what a project cost, whether an award was finally signed, or a failure to award. General construction and technology commodity solicitations both appear in the register.",
+ "directoryRows": 184,
+ "explicitRebidRows": 16,
+ "rowsWithRejectionLabel": 23,
+ "selectedAttachments": 224,
+ "distinctRowsWithAttachments": 175,
+ "publicAccess": {
+  "Original PDF retrieved and decoded": 193,
+  "Public request returned a sign-in screen": 3,
+  "Public request returned a missing file": 27,
+  "Original Word file retrieved and decoded": 1
+ },
+ "rows": [
+  {
+   "directoryRow": 1,
+   "title": "Hilltop High School - Window Replacements, Project No. 12527",
+   "projectNumbers": [
+    "12527"
+   ],
+   "postedAsPrinted": "11/17/2026",
+   "openingAsPrinted": "12/23/2026",
+   "explicitRebid": false,
+   "status": "Opening fell after the November 28 review",
+   "outcomeLinksAsLabelled": [],
+   "documents": []
+  },
+  {
+   "directoryRow": 2,
+   "title": "A.P. Giannini Middle School - Boiler Replacement, Project No. 12518",
+   "projectNumbers": [
+    "12518"
+   ],
+   "postedAsPrinted": "11/16/2026",
+   "openingAsPrinted": "12/21/2026",
+   "explicitRebid": false,
+   "status": "Opening fell after the November 28 review",
+   "outcomeLinksAsLabelled": [],
+   "documents": []
+  },
+  {
+   "directoryRow": 3,
+   "title": "Thurgood Marshall High School - Security Fence and Solar Light Pole, Project No. 12594",
+   "projectNumbers": [
+    "12594"
+   ],
+   "postedAsPrinted": "11/16/2026",
+   "openingAsPrinted": "12/17/2026",
+   "explicitRebid": false,
+   "status": "Opening fell after the November 28 review",
+   "outcomeLinksAsLabelled": [],
+   "documents": []
+  },
+  {
+   "directoryRow": 4,
+   "title": "(REBID) Guadalupe Elementary School - Boiler Replacement, Project No. 12523",
+   "projectNumbers": [
+    "12523"
+   ],
+   "postedAsPrinted": "08/31/2026",
+   "openingAsPrinted": "10/07/2026",
+   "explicitRebid": true,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Notice",
+     "download": "https://drive.usercontent.google.com/download?id=1Jbdvfc8oX5yn98e40umrhlPbcWryTbAM&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "aa49e0a87646fed7e4cf4032939a6192c4963bcd5ac68dbb3ed952aad5128673",
+     "pages": 4
+    },
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1giVW1w8uhvzQO96wFCZAxQtys78P49lv&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "7e04f50a6d9bdcafb9176723064d31d2a1d709510242fe8a7b2c29dcc3715503",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 5,
+   "title": "Everett Middle School - Entry Portico Restoration, Project No. 12296",
+   "projectNumbers": [
+    "12296"
+   ],
+   "postedAsPrinted": "08/18/2026",
+   "openingAsPrinted": "09/23/2026",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=14lroOJbyEAqm4cx6jbshseKnlE3PSVvf&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "2c7d2335a71ad6477a8a401f9f5d1b4baff904a7b65cdf2967616a984d159e4c",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 6,
+   "title": "George Washington High School - Gym Skylight Replacement, Project No. 12502",
+   "projectNumbers": [
+    "12502"
+   ],
+   "postedAsPrinted": "08/11/2026",
+   "openingAsPrinted": "09/22/2026",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1l3bF3uBcNwNOhg8u8qsrngDnK2162X81&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "29a612b3bda0636dc734b66b2b09b25c5e0d2a86c0afcaca48bb0af5a6344620",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 7,
+   "title": "Guadalupe Elementary School - Boiler Replacement, Project No. 12523",
+   "projectNumbers": [
+    "12523"
+   ],
+   "postedAsPrinted": "07/13/2026",
+   "openingAsPrinted": "08/19/2026",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Notice of Intent to Reject All Bids"
+   ],
+   "documents": [
+    {
+     "label": "Notice",
+     "download": "https://drive.usercontent.google.com/download?id=1Idd84iDJtIWvNO_6JZELDg7a_mMZkUG_&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "0ad3455fdd86da3cf34b96ad9dbabe3ddb94e4afd314fcaf7707d28018ed50b3",
+     "pages": 4
+    },
+    {
+     "label": "Reject All Bids",
+     "download": "https://drive.usercontent.google.com/download?id=1tQdL_Pm2Bu-9Ik0LVr0T44p93yuXzZuq&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "eaabe9e69cfc9d134e9f0af10c3bed229441c9d95388fddfd2b08801040d7d4d",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 8,
+   "title": "Bret Harte Elementary School - Elevator Replacement, Project No. 12588",
+   "projectNumbers": [
+    "12588"
+   ],
+   "postedAsPrinted": "06/08/2026",
+   "openingAsPrinted": "08/11/2026 4:00 P.M.",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Notice",
+     "download": "https://drive.usercontent.google.com/download?id=1jsfANQ86w7OgR-NGch8BIt10vImUX_43&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "93378f6eaf4f2d0f0d63ba458c8ad64cb31d407b4b11b0cd627aabfdcd82b946",
+     "pages": 4
+    },
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1bPbZHn1s2pjtI3ItLGMthwkNs3vVQor5&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "49350964ad71c29c2bc4b7e950f276a47d0b76169162aa8a5fc041a9087f082f",
+     "pages": 4
+    }
+   ]
+  },
+  {
+   "directoryRow": 9,
+   "title": "SFUSD Administration Building - Elevator Replacement, Project No. 12587",
+   "projectNumbers": [
+    "12587"
+   ],
+   "postedAsPrinted": "06/08/2026",
+   "openingAsPrinted": "08/11/2026 3:00 P.M.",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Notice",
+     "download": "https://drive.usercontent.google.com/download?id=1Xu6W7y-7Q93Y9W3xw0SaqQfMkkbqk-WV&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "fad7e70f08be102ed7d0a3e21f60706bf8aeb03475b30ed7be5df086261bed0c",
+     "pages": 4
+    },
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1h59uLLM2I-1F3A_u5DugKKlMkQezW_Hm&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "2e12452d7bb935e05d759054a60e0d3fe97a08d76862b0c58ec96cc21f80818f",
+     "pages": 4
+    }
+   ]
+  },
+  {
+   "directoryRow": 10,
+   "title": "Galileo Academy of Science and Technology, Polk Street - Elevator Replacement, Project No. 12589",
+   "projectNumbers": [
+    "12589"
+   ],
+   "postedAsPrinted": "06/08/2026",
+   "openingAsPrinted": "08/11/2026 2:00 P.M.",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Notice",
+     "download": "https://drive.usercontent.google.com/download?id=1O83WuawFYTuAJTzMH_sLlwlu3bIT704w&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "586164b99ab846a3585cf50144d4d50778a4f2c3bfe88ce34777e572a148d8c3",
+     "pages": 4
+    },
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1k8t0XQiEDytfaF1Uvf-h6I75R2I9vXq2&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "f65ad463dd7e84b9ed521279d15c4a95d0942cbfb6e17661bdf438262ef777ca",
+     "pages": 4
+    }
+   ]
+  },
+  {
+   "directoryRow": 11,
+   "title": "Galileo Academy of Science and Technology, Bay Street - Elevator Replacement, Project No. 12586",
+   "projectNumbers": [
+    "12586"
+   ],
+   "postedAsPrinted": "06/08/2026",
+   "openingAsPrinted": "08/11/2026 1:00 P.M.",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Notice",
+     "download": "https://drive.usercontent.google.com/download?id=1me0H98oP6e5SU7S03VoDH46gHlze3eaI&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "13c877994508fa109ab00a6ff40ea31052320ffd164a6a94844b7027a28e7219",
+     "pages": 4
+    },
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1RKugk2dXoKL3gnaGB78rdzyehLfQh_a8&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "76dad75048f7ee88ff9bcfdef3c3342416d775ac9ffb43513d7dbd4a6ad8f5d1",
+     "pages": 4
+    }
+   ]
+  },
+  {
+   "directoryRow": 12,
+   "title": "Garfield Elementary School - Elevator Replacement, Project No. 12585",
+   "projectNumbers": [
+    "12585"
+   ],
+   "postedAsPrinted": "06/08/2026",
+   "openingAsPrinted": "08/11/2026 12:00 P.M.",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Notice",
+     "download": "https://drive.usercontent.google.com/download?id=1rF0SWVt8aajw3JBKjRXU7Ap90B_z5Vum&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "701d474cb609351a919a31c74dd6d469e4047ac461121db68f7f176ab1f57757",
+     "pages": 4
+    },
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1C3mv_TwkAUqTyDcNBydDvXQBKoSWOFn2&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "9527ac091870af9904e4478c586760bc46dffb3a6da7221d9417fb0204d77b7d",
+     "pages": 4
+    }
+   ]
+  },
+  {
+   "directoryRow": 13,
+   "title": "San Francisco International High School - Mitigation of Water Intrusion, Project No. 12563",
+   "projectNumbers": [
+    "12563"
+   ],
+   "postedAsPrinted": "04/28/2026",
+   "openingAsPrinted": "05/20/2026",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Notice of Intent to Reject all Bids"
+   ],
+   "documents": [
+    {
+     "label": "Notice of Intent to Reject all Bids",
+     "download": "https://drive.usercontent.google.com/download?id=1tUucDa9gmFh7WGVNQ5AokB4YPCI_fs6P&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "51a2643f14790f4a65979bdbbb4332a01bc296bf22b5dbccda52a94546bd6369",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 14,
+   "title": "Sutro Elementary School - Rooftop Air Handling/Heating Units Replacement, Project No. 12572",
+   "projectNumbers": [
+    "12572"
+   ],
+   "postedAsPrinted": "04/27/2026",
+   "openingAsPrinted": "06/01/2026",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1ShxIPooh2CE1YgJ88UMlPvur_SFZQBky&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "baf7c3f66bc7dd5f2c50297a15a53203d68c7100c13dad53023335847083d03a",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 15,
+   "title": "Leonard Flynn Elementary School - Play Yard Improvements, Project No. 12406",
+   "projectNumbers": [
+    "12406"
+   ],
+   "postedAsPrinted": "04/19/2026",
+   "openingAsPrinted": "05/15/2026",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1tDYRPNy3jz_26HtlElyl6wJGarqVKj8t&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "81b71d5412a08a8b7fd91b9909d34445068cab75ce2c3669ec1464ddc9465ee7",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 16,
+   "title": "West Portal Elementary School Modernization Project, Project No. 12345",
+   "projectNumbers": [
+    "12345"
+   ],
+   "postedAsPrinted": "4/6/2026",
+   "openingAsPrinted": "5/5/2026 Before 2:00 P.M.",
+   "explicitRebid": false,
+   "status": "Referenced documents were inaccessible",
+   "outcomeLinksAsLabelled": [
+    "Final Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Final Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1XQvqB_6kZwXldBfd9qwUdFJ68fjrUJs0&export=download&confirm=t",
+     "status": "Public request returned a sign-in screen"
+    }
+   ]
+  },
+  {
+   "directoryRow": 17,
+   "title": "Thurgood Marshall Academic High School - Gym & Auditorium Project, Project No. 12380",
+   "projectNumbers": [
+    "12380"
+   ],
+   "postedAsPrinted": "3/27/2026",
+   "openingAsPrinted": "4/27/2026 2:00 P.M.",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Final Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Final Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1gBACmrms6Z-79sdcqFp3PBW4iFI3MFzi&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "5f1e2b3e20078096b252e186e4eecd068bcc071c5e56a3f70de9b7513d8a5d4e",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 18,
+   "title": "Guadalupe Elementary School - Play Structure, Project No. 12509",
+   "projectNumbers": [
+    "12509"
+   ],
+   "postedAsPrinted": "04/01/2026",
+   "openingAsPrinted": "04/23/2026",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1Tqz-fBHKac263KtF4TSoDvSqkkpD3GcK&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "d323de7a9148bc3d1d3bbe7f13ed9964c0f84ccd2e1a5d7335c3d45c1422ae5a",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 19,
+   "title": "Yick Wo Alternative Elementary School - Play Yard Improvements, Project No. 12554",
+   "projectNumbers": [
+    "12554"
+   ],
+   "postedAsPrinted": "",
+   "openingAsPrinted": "04/17/2026",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1HEczAjrWzQCqdCIp1ztmbKf-F0CdCDcb&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "93bdf3f68a02080ce773c29cbd07b2a26f93b2f9392942794d59d9b372d3d61a",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 20,
+   "title": "Presidio Middle School - Building Envelope Restoration, Project No. 12324-2",
+   "projectNumbers": [
+    "12324-2"
+   ],
+   "postedAsPrinted": "03/18/2026",
+   "openingAsPrinted": "04/15/2026",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1jtEoA-JpmkDr0fr3ZDudF9pmzTAq3p_r&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "a01b5a75c4701eb648cdc0f3be6f7fb8672af7ad45fba153a1832e5af15c811e",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 21,
+   "title": "Dolores Huerta Elementary School - Roof Replacement of Administration/Library Building, Project No. 12322",
+   "projectNumbers": [
+    "12322"
+   ],
+   "postedAsPrinted": "03/03/2026",
+   "openingAsPrinted": "03/26/2026",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1GQgZ7rewXYXHIu0GCDZJDunemJAymhZ4&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "e8247d7987341aa780f2e0a5813d4f3637c9c1341b55d5874265dafadae3fdce",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 22,
+   "title": "Guadalupe Elementary School - Main and Auditorium Building Reroofing, Project No. 12549",
+   "projectNumbers": [
+    "12549"
+   ],
+   "postedAsPrinted": "03/03/2026",
+   "openingAsPrinted": "03/25/2026",
+   "explicitRebid": false,
+   "status": "No separately identified result or award attachment on this directory row",
+   "outcomeLinksAsLabelled": [],
+   "documents": []
+  },
+  {
+   "directoryRow": 23,
+   "title": "Marshall Elementary School - Flooring Replacement, Walkway Deck Resurfacing and Repainting of Courtyard Metal Railing, Project No. 12508",
+   "projectNumbers": [
+    "12508"
+   ],
+   "postedAsPrinted": "02/18/2026",
+   "openingAsPrinted": "03/20/2026",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1W7YFynuAa4Jt2nXKTkhFc1l60oRBCmaO&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "0d798680736083ac10b89ad26adcb3bd8529f514e946154eb91aeb6396923ac5",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 24,
+   "title": "Ruth Asawa School of the Arts - Administration & Academic Building Reroofing, Project No. 12515",
+   "projectNumbers": [
+    "12515"
+   ],
+   "postedAsPrinted": "02/18/2026",
+   "openingAsPrinted": "03/18/2026",
+   "explicitRebid": false,
+   "status": "No separately identified result or award attachment on this directory row",
+   "outcomeLinksAsLabelled": [],
+   "documents": []
+  },
+  {
+   "directoryRow": 25,
+   "title": "Thurgood Marshall High School - Auditorium Upgrade, Project No. 12380",
+   "projectNumbers": [
+    "12380"
+   ],
+   "postedAsPrinted": "02/06/2026",
+   "openingAsPrinted": "03/09/2026 2:00 P.M.",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=15ynXyiveMkjlfogHfN2APvz7X546SbsJ&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "8704008374bf7a401dfaa88ef101e474e4bf9fb8f0301784f13055fb9490cb50",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 26,
+   "title": "Chinese Immersion School at De Avila - Mitigation of Water Intrusion, Project No. 12367",
+   "projectNumbers": [
+    "12367"
+   ],
+   "postedAsPrinted": "02/04/2026",
+   "openingAsPrinted": "03/11/2026 02/26/2026",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=11bWx9p6-122Q1x7F_oEQaaL8NBM21tWg&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "0eaf0b7b276a2b75a0f07afc600507b80025aeaede3d725296229c9b522b819d",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 27,
+   "title": "Visitacion Valley Elementary School - Play Yard Greening, Project No. 12511",
+   "projectNumbers": [
+    "12511"
+   ],
+   "postedAsPrinted": "01/15/2026",
+   "openingAsPrinted": "02/12/2026",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1T5r6JFlbPQVpe69-zoLm2uXCrO-c18-A&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "4ecaad4b12bdc0f1e31319cdbcc43e4d03df8d706e4616159ec50e08f490bfbc",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 28,
+   "title": "(REBID) El Dorado Elementary School Green Infrastructure Project, Project No. 11989",
+   "projectNumbers": [
+    "11989"
+   ],
+   "postedAsPrinted": "1/5/2026",
+   "openingAsPrinted": "2/5/2026 Before 2:00 P.M.",
+   "explicitRebid": true,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Provisional Bid Results",
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Notice",
+     "download": "https://drive.usercontent.google.com/download?id=1WrrW-l7V-UphpMe9zlxxSqULol2Gokk1&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "0fb1d128480e52bee8486af03a1813ed33674018223a7c921fb16e1900456123",
+     "pages": 1
+    },
+    {
+     "label": "Provisional Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1X9DzPyorMyCaOBYfBSgj9EHzI4q87Aq9&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "652363caa5490fb9f2f5efb2c5c602905b3fd34c8e46cbb6a16945b0828f9bab",
+     "pages": 1
+    },
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1bR58gnqZ_rzzY8VApZuMmdRMDSLWXpQQ&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "bfedcce68248070125bd1a70cb72a0f1ab160f728b072ba8bf53a0cee87754bd",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 29,
+   "title": "Abraham Lincoln High School - Field Replacement Project, Project No. 12371",
+   "projectNumbers": [
+    "12371"
+   ],
+   "postedAsPrinted": "12/11/2025",
+   "openingAsPrinted": "1/22/2026 Before 2:00 P.M.",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1PgUF_my6wAQ3iWc_i0dE8EvHLcnHRUKU&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "518e34c0cd77dfa87830b0cad597286aeab080cd19f90308034672cd5ac47aed",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 30,
+   "title": "Alamo Elementary School - Roofing Project, Project No. 11961",
+   "projectNumbers": [
+    "11961"
+   ],
+   "postedAsPrinted": "11/24/2025",
+   "openingAsPrinted": "1/8/2026 Before 2:00 P.M.",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Provisional Bid Results",
+    "Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Provisional Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1fx_VLyUPp4HdgfLwHZtY9yi-NfeZKXA5&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "ef3b0405208ab6b215effc0fc354cac8b3c9107b8f6dd46d3143e05e015d66f0",
+     "pages": 1
+    },
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1QEnGxjuizdreU_BAf-J2_zeC6GgwdqH6&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "2e246c3d2820dc58c4a7ee4e87d0a7a313f474d7ad3debceb6a1a1376ac21344",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 31,
+   "title": "PA System Upgrades Package 6 - Argonne, Jefferson, Commodore Stockton, John McLaren, Noriega, San Miguel, Tule Elk, Theresa Mahler, & Zaida Rodriguez Early Elementary Schools - Project: 12450",
+   "projectNumbers": [
+    "12450"
+   ],
+   "postedAsPrinted": "11/14/2025",
+   "openingAsPrinted": "12/18/2025 Before 2:00 P.M.",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1kbXR0HDH7DLpsxOXD-zW4rii0dVNOFPA&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "1f5672d0893c4a8f2eb99d4700ac3e26e776aac0b51d8543ae644f83b7872387",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 32,
+   "title": "Bryant Elementary School - PA Upgrades Phase 2, Project No. 12424",
+   "projectNumbers": [
+    "12424"
+   ],
+   "postedAsPrinted": "11/10/2025",
+   "openingAsPrinted": "12/9/2025 Before 2:00 P.M.",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Provisional Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Provisional Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1xSxCkxnM74CybYvEe2y_EYarGsG1sw_D&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "8bf1480258249a9dcb538b592364796dd745fb7870cbb5e2c210ba107a83cd4c",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 33,
+   "title": "El Dorado Elementary School Green Infrastructure Project, Project No. 11989",
+   "projectNumbers": [
+    "11989"
+   ],
+   "postedAsPrinted": "11/05/2025",
+   "openingAsPrinted": "12/16/2025",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Provisional Bid Results",
+    "Final Bid Results (All Bids Rejected)"
+   ],
+   "documents": [
+    {
+     "label": "Notice",
+     "download": "https://drive.usercontent.google.com/download?id=1a3KlwnmC-v7qnG1bSeA_NbQTzzpwL8kc&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "eeeababb986db05f6315e476714df9a01b4c7b3027feb1f8da802c9cea8fe660",
+     "pages": 1
+    },
+    {
+     "label": "Provisional Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1lbX1GIj9Ftz10sTGmgNj3Xg0lRNHME0a&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "c8821cf04f144acae425a19c96779d4b561c6ff2953d7c3ccfdda8479c9d1dd4",
+     "pages": 1
+    },
+    {
+     "label": "Final Bid Results (All Bids Rejected)",
+     "download": "https://drive.usercontent.google.com/download?id=1wC7Ox8R1j9DOHaXGSUdOUu__CMixuVGe&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "b423a117d47f757da69e9636d0cdea8314bbe041a33080976699f8f242cd95be",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 34,
+   "title": "(Re-bid) Alamo Elementary School - Play Yard Improvements, Project No. 12466",
+   "projectNumbers": [
+    "12466"
+   ],
+   "postedAsPrinted": "09/17/2025",
+   "openingAsPrinted": "10/22/2025",
+   "explicitRebid": true,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Notice",
+     "download": "https://drive.usercontent.google.com/download?id=1yYXP_2fvbul9n3bH7WiKeFW0lbgfQlxD&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "4b70a099c98ff888be66fa0847aa1037442dc16264b173355e27a8061aced6e8",
+     "pages": 4
+    },
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1myMamGOWrF4mIpoxo134t7yuaMM76Ekh&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "1aecb958dc5fe202ecf285af2c5aa33ff6d1a2c4560b9d38802e7b5b8e95de9f",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 35,
+   "title": "SFUSD Administrative Offices (2055 Sunnydale Avenue) - Building Repairs and Maintenance, Project No. 12463",
+   "projectNumbers": [
+    "12463"
+   ],
+   "postedAsPrinted": "08/27/2025",
+   "openingAsPrinted": "09/24/2025",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1pjDilikiB7q594ADZttqYRfezlxw2qKX&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "99888d8d192a3928b2ecc5ea7cd28aae13a76bd036924f25bce53605a14d1624",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 36,
+   "title": "San Miguel Early Education School - Boiler Replacement, Project No. 12464",
+   "projectNumbers": [
+    "12464"
+   ],
+   "postedAsPrinted": "07/07/2025",
+   "openingAsPrinted": "08/05/2025 2:00 P.M.",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1LsoDn7UpG5TOjgLnICIU6w5_FpO-tHUV&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "f685e1b766130158698e3f58e045ca0ee796a9d49e3fdd58a488222c28ef0503",
+     "pages": 6
+    }
+   ]
+  },
+  {
+   "directoryRow": 37,
+   "title": "REBID - Thurgood Marshall Academic High School - Schoolyard Outdoor Learning Project, Project No. 11972",
+   "projectNumbers": [
+    "11972"
+   ],
+   "postedAsPrinted": "05/06/2025",
+   "openingAsPrinted": "05/29/2025 2:00 P.M.",
+   "explicitRebid": true,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Noticeto Contractors Calling for Bids",
+     "download": "https://drive.usercontent.google.com/download?id=1mEu-JrQatW1u3fk58LqbntdpgovAKgv3&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "ca1b0b751d74cf52125d9f4a2a0f54b5965180d3338f045612edb0dfca8816b0",
+     "pages": 1
+    },
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=111o15n4n5B9e_0yTaMKWllO18Z5hk463&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "907a405a1cf0aa9c55316f695d6cb69f7c9cd2402a063494b94d154807d00ecd",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 38,
+   "title": "Rebid-Alamo Elementary School - Play Yard Improvements, Project No. 12466",
+   "projectNumbers": [
+    "12466"
+   ],
+   "postedAsPrinted": "04/29/2025",
+   "openingAsPrinted": "05/29/2025 11:00 A.M.",
+   "explicitRebid": true,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Notice of Intent to Reject All Bids"
+   ],
+   "documents": [
+    {
+     "label": "Notice",
+     "download": "https://drive.usercontent.google.com/download?id=1FZftLc19oy3jKO0ahQu_GcBVjwoV5RGH&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "42767125457408ccc0c6e449398896fd034c8d88a3c030d97f3a6f336960bf62",
+     "pages": 4
+    },
+    {
+     "label": "Reject All Bids",
+     "download": "https://drive.usercontent.google.com/download?id=17QqQzoN53mH4GmLDLbJtwhVHEvva6YRc&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "2ba6f4801cbdae871facc0009389fd59205d7093b2b26dce04cde86af3490d95",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 39,
+   "title": "Harvey Milk Civil Rights Academy - Play Yard Wooden Fence Replacement, Project No. 12465",
+   "projectNumbers": [
+    "12465"
+   ],
+   "postedAsPrinted": "04/09/2025",
+   "openingAsPrinted": "05/19/2025",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=12H5CGZFejU8JJuU_SXbNtaCdeFxQoId6&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "aca51d1fc0a0637cd19873ce5e05140ff5eb2f881a71f361c41b7fbc6c148e44",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 40,
+   "title": "Bryant Elementary School - Technology Upgrade, Project No. 12418 & 12424",
+   "projectNumbers": [
+    "12418"
+   ],
+   "postedAsPrinted": "04/04/2025",
+   "openingAsPrinted": "04/30/2025 02:00 P.M.",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Provisional Bid Result(s)"
+   ],
+   "documents": [
+    {
+     "label": "Provisional Bid Result(s)",
+     "download": "https://drive.usercontent.google.com/download?id=1NaFWMkTlcYJ-i06mRCVY8HIcU-OMMCpg&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "cc56ab47ffec1ff9a840f9e7c2363b2715a81cf66b59eeac7bc3443b2eff74c5",
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "directoryRow": 41,
+   "title": "Luther Burbank School - Interim Housing Package 2 Project, Project No. 12338",
+   "projectNumbers": [
+    "12338"
+   ],
+   "postedAsPrinted": "04/04/2025",
+   "openingAsPrinted": "05/06/2025 02:00 P.M.",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1T-__X_7HIxmKHGwYA0xzj265OfO1dkW1&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "d0031c0d35c099864c73e81dfea087c92ca484c0a98097428e3ad6fd9ad5680f",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 42,
+   "title": "Thurgood Marshall Academic High School - Schoolyard Outdoor Learning Project, Project No. 11972",
+   "projectNumbers": [
+    "11972"
+   ],
+   "postedAsPrinted": "03/31/2025",
+   "openingAsPrinted": "04/29/2025 02:00 P.M.",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Provisional Bid Results",
+    "Rejection Of All Bids"
+   ],
+   "documents": [
+    {
+     "label": "Notice",
+     "download": "https://drive.usercontent.google.com/download?id=1Zv4oTcknL-kASgZ9H-lwNF5xoyJczkfr&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "786d0a91fe4e9b3807737fb2a2d91389eba8fbc9d23e7dbaeb468a93bb8afe6c",
+     "pages": 1
+    },
+    {
+     "label": "Provisional Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1evUZ4GNvTzAufh9QZ7PjRuZUTu0IXTTf&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "bec505cf4dae267d23f255eca5cb83ba327d7f1867add85fe0cf370166e82bba",
+     "pages": 1
+    },
+    {
+     "label": "Rejection Of All Bids",
+     "download": "https://drive.usercontent.google.com/download?id=1pUM3Tx2-pd1zlDUjyt8y5_4I_SIiW4gf&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "2c66f95673748376901592974b1f6e8125ca9db7e873c4c395d050acb6ce37fa",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 43,
+   "title": "Sherman Elementary School - Selective Window Replacement, Project No. 12439",
+   "projectNumbers": [
+    "12439"
+   ],
+   "postedAsPrinted": "03/24/2025",
+   "openingAsPrinted": "04/23/2025 11:00 A.M.",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1G1kiU9rR_9RR7Y9JPZl6ZX5uETZtMxwU&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "f5448cdc3d00bb57a7054e253a185e690ab722200102bd431c0e1a4564e7ebd9",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 44,
+   "title": "Leonard Flynn Elementary School - Play Yard Improvements, Project No. 12406",
+   "projectNumbers": [
+    "12406"
+   ],
+   "postedAsPrinted": "03/20/2025",
+   "openingAsPrinted": "04/22/2025 11:00 A.M.",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1zmBiXz7XU8Q60n1C2YLhd6qAIbwNrj1R&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "7f430063fe61c8af901d262d1809ff43e1d9d16897ee9e0725180e32d2760e0e",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 45,
+   "title": "Rebid-Bret Harte Elementary School - Outdoor Learning Green Schoolyard Project, Project No. 12388",
+   "projectNumbers": [
+    "12388"
+   ],
+   "postedAsPrinted": "03/20/2025",
+   "openingAsPrinted": "04/22/2025 10:00 A.M.",
+   "explicitRebid": true,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Notice",
+     "download": "https://drive.usercontent.google.com/download?id=1vTFMkg4LrMOAZB1OOytx4gvzI7dzzneh&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "d72c6b1c5a69c433edb06103a7807b77dd55b2acf6026e3eb57c6c6fa4045376",
+     "pages": 4
+    },
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1F3JMg8xhK1P02C0wAhQfJUCXe9Kh6GL6&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "acbb0596ab31769a4dce5953761963abb6f85e3e79154bef6552999098268f01",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 46,
+   "title": "Lawton Alternative School - Construction of Emergency Egress, Project No. 12366",
+   "projectNumbers": [
+    "12366"
+   ],
+   "postedAsPrinted": "03/12/2025",
+   "openingAsPrinted": "04/16/2025",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1nswuBdrueaqR-nsvlO2Uu9_LvNzUM7Gq&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "7e6e0bffa4f3acf9512c8bc2fb7acca710f1e7acd40bc891ccd709674617d9f4",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 47,
+   "title": "Phillip and Sala Burton Academic High School - Outdoor Learning Green Schoolyard, Project No. 12389",
+   "projectNumbers": [
+    "12389"
+   ],
+   "postedAsPrinted": "03/14/2025",
+   "openingAsPrinted": "04/15/2025 11:00 A.M.",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1mQX05K_MgkptNljZuVgRPNUFzxhVgYTC&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "a8ad013c57ba41b59cca6954ef23101b8f96a07cf4f1a674a0d8d5f8f0d60e67",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 48,
+   "title": "Alamo Elementary School - Play Yard Improvements, Project No. 12466",
+   "projectNumbers": [
+    "12466"
+   ],
+   "postedAsPrinted": "03/20/2025",
+   "openingAsPrinted": "04/10/2025 11:00AM",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Notice of Intent to Reject All Bids"
+   ],
+   "documents": [
+    {
+     "label": "Notice",
+     "download": "https://drive.usercontent.google.com/download?id=1mKQnhscc6-ihIQJ8-AL4nM9maA75Z9aA&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "398f82cc6ffa218b551e74141ddb9d599a901ad28f40902feba3e7360adb3b9a",
+     "pages": 1
+    },
+    {
+     "label": "Notice to Contractors",
+     "download": "https://drive.usercontent.google.com/download?id=1BtXioa1K-sGThtH39yGwGxRnD4qValNw&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "bf055281224f71536505a42ad4fcf09b41db325f5b3828c94a4d2a014e8f12e5",
+     "pages": 4
+    },
+    {
+     "label": "Reject All Bids",
+     "download": "https://drive.usercontent.google.com/download?id=1D5jqvM41r9FiFRW28Tad-MqG1O1zJ7wi&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "2c6afae06df5a96030bdef54173dc6629f5124340cdbddcba077cf3c1b104970",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 49,
+   "title": "James Lick, Aptos, & Hoover MS SNS Kitchen Facility Upgrade Project - Project 12431",
+   "projectNumbers": [
+    "12431"
+   ],
+   "postedAsPrinted": "03/11/2025",
+   "openingAsPrinted": "04/09/2025 02:00 PM",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Final Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Final Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1NDpFA5sRuYsXlW2WQ8NrwGHhGUovK6V6&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "589f475822a722b3eac5b5532a3a2f67c45140537e7de453af32dff6fd392c4e",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 50,
+   "title": "Mission High School SNS Kitchen Facility Upgrade Project - Project 12430",
+   "projectNumbers": [
+    "12430"
+   ],
+   "postedAsPrinted": "03/04/2025",
+   "openingAsPrinted": "04/08/2025 02:00 PM",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Final Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Final Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1yV3VY8U_5S9w9hKFSrRxR1IvXRT9HRWY&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "4e5542aef37ea6d1fb4656f610dab9d8c55aacde7d7559ba2e0dbbfdd0fcfdc8",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 51,
+   "title": "Grattan Elementary School - Roof Replacement at Waterproofing Project, Project No. 12460",
+   "projectNumbers": [
+    "12460"
+   ],
+   "postedAsPrinted": "02/25/2025",
+   "openingAsPrinted": "03/21/2025",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1l-9Drs7Fl_7lXtTw-xK7vyeHvhz8qsGw&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "7df83a65d27bcaf0ebd997dbdefbe3a6fad2edaa017850851d4704b178b32e1e",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 52,
+   "title": "Bryant Elementary School: Project 12418 - Technology Upgrades, Project; and Project - 12424 - PA System Upgrades - REBID.",
+   "projectNumbers": [
+    "12418"
+   ],
+   "postedAsPrinted": "02/21/2025",
+   "openingAsPrinted": "03/20/2025 2:00 P.M.",
+   "explicitRebid": true,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results (Reject All Bid)"
+   ],
+   "documents": [
+    {
+     "label": "Notice",
+     "download": "https://drive.usercontent.google.com/download?id=11spyYrjFyCCskLGXqby7Yk_9YCPSmape&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "d7e850f337f2a3234a02f360e08d1a12e3ce0c74c7ae10c966bc6b9016f8657a",
+     "pages": 1
+    },
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1hQfONK5gl5IK3gZla9f_iLiFJm7E7HBK&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "9a54bb881f91fd931c9f4e18c5375c2e165f500cc02fa93806f1960880e32050",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 53,
+   "title": "Visitacion Valley Middle School – Schoolyard Outdoor Learning Project - Project: 11973",
+   "projectNumbers": [
+    "11973"
+   ],
+   "postedAsPrinted": "02/21/2025",
+   "openingAsPrinted": "03/19/2025 2:00 P.M.",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1kDPc-1vzOmHa_iaSYgXQPr92rjWhAAsu&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "fdc6a75c398c180c89b26357eefa3d31813bb45517270853dcf517f272159c87",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 54,
+   "title": "Jefferson Elementary School – Schoolyard Outdoor Learning Project - Project: 12383",
+   "projectNumbers": [
+    "12383"
+   ],
+   "postedAsPrinted": "02/10/2025",
+   "openingAsPrinted": "03/07/2025 2:00 P.M.",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1i4JJDhaLdIfk1fsGT_EAgjDcRm4oObhO&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "ecd3a860a4c1e930a2c97729ee78df52e11fca4dc8f0cd8abf5768cf52dbd5c9",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 55,
+   "title": "John Muir Elementary School - Fence Project, Project No. 12361",
+   "projectNumbers": [
+    "12361"
+   ],
+   "postedAsPrinted": "01/29/2025",
+   "openingAsPrinted": "04/08/2025",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1UJsWOaQEQsPqN-DdffbDNfoFQwXyz56a&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "f479cd07dce21df49212df137f5bb8a4df27089d989b51709b516dd32716b6f3",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 56,
+   "title": "Argonne Elementary School - HVAC Replacement, Project No. 12365",
+   "projectNumbers": [
+    "12365"
+   ],
+   "postedAsPrinted": "02/18/2025",
+   "openingAsPrinted": "03/19/2025",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1rOHCd6cygiTkz-Hd-LKY7sGIXqRBu7dz&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "dac354dd714697a584271516af194365b75e818153c9cf942da2138bc06ffc0a",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 57,
+   "title": "Bret Harte Elementary School & Outdoor Learning Green Schoolyard Project, Project No. 12388",
+   "projectNumbers": [
+    "12388"
+   ],
+   "postedAsPrinted": "02/14/2025",
+   "openingAsPrinted": "03/18/2025 11:00 A.M.",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Notice of Intent to Reject All Bids"
+   ],
+   "documents": [
+    {
+     "label": "Notice",
+     "download": "https://drive.usercontent.google.com/download?id=180v_UlYqPPqM8ul3qnfzJ8C-9wr1pELP&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "2b1e84da448ba860583138a2b535ff1d969b496476a597c67bd75e557ece4bba",
+     "pages": 4
+    },
+    {
+     "label": "Reject All Bids",
+     "download": "https://drive.usercontent.google.com/download?id=1fSWk6wAJDXF2sG0TKLdKgxHjYigP0xd-&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "8b8ff8ade99b9301dc9d86f5c70a10f0d92d61037893dfccb33a5ac9e20c15a7",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 58,
+   "title": "Ulloa Elementary School - Indoor Heat Pumps Replacement, Project No. 12440",
+   "projectNumbers": [
+    "12440"
+   ],
+   "postedAsPrinted": "02/07/2025",
+   "openingAsPrinted": "03/13/2025",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1BRv6n5UCh4f3eVVLSZgdDE_mLkM3yZeh&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "b6664a773b91f48dcced8df2a9d088b4a53ddae8bf770a7665a4694afb74c183",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 59,
+   "title": "Luther Burbank School - Exterior Improvements - Project: 12338",
+   "projectNumbers": [
+    "12338"
+   ],
+   "postedAsPrinted": "02/10/2025",
+   "openingAsPrinted": "03/05/2025 2:00 P.M.",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Provisional Bid Results",
+    "Final Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Provisional Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1hLNTkJMjOM0OWaS-VatKOC0LV6SK0lNg&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "d712682174acad9f489e8b63353100baca566552762c82996eb3c3a87e9c2734",
+     "pages": 1
+    },
+    {
+     "label": "Final Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1JloUZwK3uGygb39D7ziS19YYZk20XrsC&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "2fa4d5d5915442d335682ed7af8eb1482a607d846e2038816e41c132ba752f91",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 60,
+   "title": "PA System Upgrades Package 5D - Glen Park, Jean Parker, Marshall, New Traditions, Rosa Parks, Sherman Elementary Schools - Project: 12424",
+   "projectNumbers": [
+    "12424"
+   ],
+   "postedAsPrinted": "02/10/2025",
+   "openingAsPrinted": "03/06/2025 3:00 P.M.",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1EZ2S4GhZplzPjv3jMFJMVam0oKo7uYiL&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "db0e1ad6a36d7183d72a3bc92641352aebb1e1088a84426e6d5800d77a2efbb1",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 61,
+   "title": "Abraham Lincoln High School Roof Replacement, Project No. 12425",
+   "projectNumbers": [
+    "12425"
+   ],
+   "postedAsPrinted": "02/06/2025",
+   "openingAsPrinted": "03/06/2025 2:00 P.M.",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1Xczf50yjSgZsSdhmPs2jhmwIz0nc78Pr&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "3f9f9ee3f9857c566a9976089c4930d8e2f761ff18530f7063f174a52f6f9ce8",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 62,
+   "title": "PA System Upgrades - Package 4 - Aptos, Bessie Carmichael, Everett, Francisco, Presidio, Rooftop Mayeda, and Roosevelt Middle Schools, Project No. 12382",
+   "projectNumbers": [
+    "12382"
+   ],
+   "postedAsPrinted": "01/31/2025",
+   "openingAsPrinted": "03/04/2025 2:00 PM",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1lnthOmnNV_i5xPWevZJazaFY7S4sECzw&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "89f1745673bb9eb180b7e6c9478a579610f98e7e2c834a412dbf11bc807ece72",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 63,
+   "title": "Argonne Elementary School - Academic Building Reroofing Project, Project No. 12365",
+   "projectNumbers": [
+    "12365"
+   ],
+   "postedAsPrinted": "01/21/2025",
+   "openingAsPrinted": "02/19/2025 3:30 p.m.",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1z5ZGBm7mRqnDUCwl8noEgcd7jNPvNKlQ&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "9895f930502ecc7da92a1d9541ad299a42931d19f907e03b98845588efe6f2d9",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 64,
+   "title": "Jefferson Elementary School - Reroofing Project, Project No. 12442",
+   "projectNumbers": [
+    "12442"
+   ],
+   "postedAsPrinted": "01/21/2025",
+   "openingAsPrinted": "02/19/2025 2:00 p.m.",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1qZ_k02DvytSb9MNbngwaY2ZEXKJkqUWK&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "4411bc0f40804cd1d3e8a5f77f943d272f5a8d67a9aa8e1d5f34a67ae69483c2",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 65,
+   "title": "Mission Education Center - Wall and Cornice Repair, Project No. 12254",
+   "projectNumbers": [
+    "12254"
+   ],
+   "postedAsPrinted": "01/21/2025",
+   "openingAsPrinted": "02/19/2025 11:00 a.m.",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1xpFkWrhYtG6czFc4uCW1tu3GWzq-ZryP&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "31d06046318c337dcad89fa305bb5a490064e6cb00c0fa0fe9d3ceda34373d62",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 66,
+   "title": "Luther Burbank Interim Housing Project - Project No. 12338",
+   "projectNumbers": [
+    "12338"
+   ],
+   "postedAsPrinted": "01/17/2025",
+   "openingAsPrinted": "02/12/2025 2/25/2025 3/11/2025 2:00pm",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1U8H9M6cCs-BMHX16-5NCG4dnwoq74H1F&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "674fdc146332ba9f9d90972dc8492f38c16e9fe958e37a15f7202f18bb606716",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 67,
+   "title": "Mission Bay Hub, 4th Floor Interior Construction - Project No. 11963",
+   "projectNumbers": [
+    "11963"
+   ],
+   "postedAsPrinted": "01/17/2025",
+   "openingAsPrinted": "02/20/2025",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=12xDA16UVVId3pbjxi2IyxDn7H-plz6HX&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "8327984613b1a9f6509558706a72db824cd8804cc6ce890eda94b4d547f4af79",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 68,
+   "title": "AP Giannini MSB Replacement Project - Rebid, - Project No. 11897 (REBID)",
+   "projectNumbers": [
+    "11897"
+   ],
+   "postedAsPrinted": "01/16/2025",
+   "openingAsPrinted": "02/18/2025",
+   "explicitRebid": true,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Advertisement Calling for Bids",
+     "download": "https://drive.usercontent.google.com/download?id=1lwqrfQyRrlZ4F8WaXJptalinNZy64m_5&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "35529b5e6518744dc5d2d1e2edd8b6b6a1f772c472f7100ac661f50c23aad466",
+     "pages": 1
+    },
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1LvqM7GdRHKvHUGiRaRNvjwve9GyBGF72&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "38382b714f874b62494471fade08ffc94a6c7c4f36ae2c1c415851f1d02418ce",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 69,
+   "title": "Abraham Lincoln HS Generator and Electrical IT Upgrades Rebid, - Project No. 12384 (REBID)",
+   "projectNumbers": [
+    "12384"
+   ],
+   "postedAsPrinted": "01/13/2025",
+   "openingAsPrinted": "02/11/2025 2:00 PM",
+   "explicitRebid": true,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Advertisement Calling for Bids",
+     "download": "https://drive.usercontent.google.com/download?id=1CreZf5W8TiIWqT2cprGSx6R2vJier4xM&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "6017d32b4617fdb111af9a3fb288db598f26fb276dc007e6574fc18440bda347",
+     "pages": 1
+    },
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1i0FuzMZL999vhult_HPYwilyIcNlW_Rq&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "8f69581b98f62beeafdb1dce95fb89bc671434bcb1802777e9848e86d28987a7",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 70,
+   "title": "Argonne, Claire Lilienthal-Madison, Commodore Sloat, & Lakeshore Elementary Schools PA System Upgrades Package 5C - PROJECT NO: 12424 All Bidders are hereby notified that this Project is subject to the District’s Pre-Qualification Procedure, as defined in Section 00 01 16. The list of Pre-Qualified General Contractors and Sub-Contractors is posted on the PQBids and SFUSD websites.",
+   "projectNumbers": [
+    "12424"
+   ],
+   "postedAsPrinted": "01/08/2025",
+   "openingAsPrinted": "02/06/2025 2:00 PM",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1x8_xY57dInxfljqh-3VbKytczaj4OaEo&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "fce337b8d935441592fabaa531332bba78ae3ab74a1182d96bcc05f4340638a9",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 71,
+   "title": "Alvarado, Bessie Carmichael, Mission Ed, & Sanchez Elementary Schools PA System Upgrades Package 5B - PROJECT NO: 12424 All Bidders are hereby notified that this Project is subject to the District’s Pre-Qualification Procedure, as defined in Section 00 01 16.",
+   "projectNumbers": [
+    "12424"
+   ],
+   "postedAsPrinted": "12/31/2024",
+   "openingAsPrinted": "01/30/2025 2:00 PM",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1okdU0uGh9N7Qg7kY9ngjT69w6hNViim-&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "cc15841e03d284a3b580a1466bd8dc1e4a2a2b9c8380a2aa62d7b93e7f9e84b9",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 72,
+   "title": "G Moscone, L Flynn and Malcom X PA System Upgrade Package 5A - Project No. 12424",
+   "projectNumbers": [
+    "12424"
+   ],
+   "postedAsPrinted": "12/11/2024",
+   "openingAsPrinted": "01/16/2025 2:00 PM",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1QkTpq1Y-jojM4iXIhaLl-bIffDT5BRFC&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "587ef4f784ef0bf5b0af999182a732cb6d251ec7e7e00fe9529a61d020222a94",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 73,
+   "title": "Abraham Lincoln HS Generator and Electrical IT Upgrades - Project No. 12384",
+   "projectNumbers": [
+    "12384"
+   ],
+   "postedAsPrinted": "12/02/2024",
+   "openingAsPrinted": "01/07/2025 1:00 PM",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results",
+    "Rejection of all bid(s)"
+   ],
+   "documents": [
+    {
+     "label": "Advertisement Calling for Bids",
+     "download": "https://drive.usercontent.google.com/download?id=1HsazAZYMpGEuhBYw-9vIJY64fROm5IVw&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "a4eac29614799214b0121a7b2aee8d376f4cab80859ff8954251eb5729c6e342",
+     "pages": 1
+    },
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1stEBq_I16poqUkPyL9mXJcz6bBzVBewp&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "03b4303d18255d51d596bf2ee1bfbc7aae8fd2d5db128ab30bea3c24ea253707",
+     "pages": 1
+    },
+    {
+     "label": "Rejection of all bid(s)",
+     "download": "https://drive.usercontent.google.com/download?id=16LJThzquGYbzIL0fHX8kftQHzOfgrU2X&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "8d6a99869ae9e0862750e7cb3278e9868f4491c6a867438830687d9e6ba49be0",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 74,
+   "title": "Luther Burbank Interior Work - Project No. 12338",
+   "projectNumbers": [
+    "12338"
+   ],
+   "postedAsPrinted": "11/26/2024",
+   "openingAsPrinted": "01/07/2025 2:00 PM",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1ELOoFgIuE7lHeZ4f-C3sGdFCucm33nnQ&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "55f88929234f27ad739b4031dd8dcc5fba7f906b2877dd8078d5e0d7f812803b",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 75,
+   "title": "PA Sys Upgrade Pkg 4A - Aptos MS, Bessie MS, Everett MS, & Francisco MS, Project 12382",
+   "projectNumbers": [
+    "12382"
+   ],
+   "postedAsPrinted": "11/22/2024",
+   "openingAsPrinted": "01/08/2025 2:00 PM",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results",
+    "Rejection of all bid(s)"
+   ],
+   "documents": [
+    {
+     "label": "Advertisement Calling for Bids",
+     "download": "https://drive.usercontent.google.com/download?id=1p8Wu0iecKjGkZL1kVsTqUyj-d9tTS3ZU&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "81221062864b6c711350fc5dd0e4ea799b6a1f4f9de9dd3ae316d2aa69c3d6c0",
+     "pages": 1
+    },
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1mwS7vh70AsDTvbxWWLwKRqCn6ECNJQzF&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "efced04fc23af3d6f29d1cdd3ee2f550539488b4693f177b5ce97ee9db1cbedf",
+     "pages": 1
+    },
+    {
+     "label": "Rejection of all bid(s)",
+     "download": "https://drive.usercontent.google.com/download?id=1AB6DHBkvl0MwAzWcgVrdowUxjMb1wYuU&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "bda00d9ba1ea8cc184defa49bc3d30619c06991710ec8ec1cc16b255ffea3024",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 76,
+   "title": "PA Sys Upgrade Pkg 4B - Presidio MS, Roosevelt MS, & Rooftop Mayeda MS, Project 12382",
+   "projectNumbers": [
+    "12382"
+   ],
+   "postedAsPrinted": "11/22/2024",
+   "openingAsPrinted": "01/09/2025 2:00 PM",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results (No bids received)"
+   ],
+   "documents": [
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1ce_9NL8er-ok1-Z0BdXCsejNS3_12mWy&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "620b4560770b217db63f4f75f0aef8e7ad92e404a75bad0e4be9b30d74683ecf",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 77,
+   "title": "Balboa HS & Galileo HS – PA System Upgrades Package 3, Project No. 12382.",
+   "projectNumbers": [
+    "12382"
+   ],
+   "postedAsPrinted": "11/15/2024",
+   "openingAsPrinted": "12/18/2024 2:00 PM",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=13sG6nutMp27cJpmRAV_wT6kTCVeYPPHA&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "f3653ce74bdaa8c3bb6d6af3cc9516a44665a51773b3df83eea1d4aadee9c6bd",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 78,
+   "title": "James Denman Middle School IH and Modernization Project, Project No. 12344.",
+   "projectNumbers": [
+    "12344"
+   ],
+   "postedAsPrinted": "11/15/2024",
+   "openingAsPrinted": "12/17/2024 2:00 PM",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results",
+    "Notice of Intent to Award"
+   ],
+   "documents": [
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=10gUsjcXCdUjCt96b8jcmmoujqrTDRQwx&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "28bb986ca87f167704fc0178e7a3b87a36506420b0bf86e828b2b014aaac3784",
+     "pages": 1
+    },
+    {
+     "label": "Notice of Intent to Award",
+     "download": "https://drive.usercontent.google.com/download?id=1lNs4w76IcBdbVVfyryRaBfOXNmsn8ndx&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "cd97fd698c32a56e821267a07d9725cb07ed92e972014e2a75ed2b6c15ea75c3",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 79,
+   "title": "Bryant Elementary School: Project 12418 - Technology Upgrades, Project; and Project 12424 - PA System Upgrades.",
+   "projectNumbers": [
+    "12418",
+    "12424"
+   ],
+   "postedAsPrinted": "11/12/2024",
+   "openingAsPrinted": "12/12/2024 2:00 PM",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result (No Bids Received)"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result (No Bids Received)",
+     "download": "https://drive.usercontent.google.com/download?id=1jO1p3v5h4mwc3ZPc75xBXVcg6D2Nx45f&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "43a4b5d1624265411ef8cbd991a83414fbb6557eedcf202d926f67421cb354fc",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 80,
+   "title": "Hilltop High School Technology Upgrades, Project No. 12418",
+   "projectNumbers": [
+    "12418"
+   ],
+   "postedAsPrinted": "11/12/2024",
+   "openingAsPrinted": "12/11/2024 2:00 PM",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1hE3Aej2HGQh7pbZB6v8U-KMiC2gDtR0r&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "3d39c714405855a1693a18b0e1429d7bacdff16bcb68a8011c28cf2a58c156fc",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 81,
+   "title": "Jefferson Elementary School Technology Upgrades, Project No. 12416",
+   "projectNumbers": [
+    "12416"
+   ],
+   "postedAsPrinted": "10/17/2024",
+   "openingAsPrinted": "11/14/2024",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid results"
+   ],
+   "documents": [
+    {
+     "label": "Bid results",
+     "download": "https://drive.usercontent.google.com/download?id=1boNQywF1MUbhPXFOM_4DNxPyD8PwG6Jp&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "a654389f92b4e3a5115fcd8ca64f960fa900038050b867286478207234cba331",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 82,
+   "title": "AP Giannini Middle School Switchgear Replacement Project, Project No. 11897",
+   "projectNumbers": [
+    "11897"
+   ],
+   "postedAsPrinted": "10/15/2024",
+   "openingAsPrinted": "11/20/2024",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid results",
+    "Notice of rejection of all bids"
+   ],
+   "documents": [
+    {
+     "label": "Advertisement Calling for Bids",
+     "download": "https://drive.usercontent.google.com/download?id=1jvAr0NdlhuvsGHHzuk0UeRYkdOOyciuC&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "d4ecd172c93358a5f113ac272657aecf66c01b58ef2ce7b0ae87219ab20f5520",
+     "pages": 1
+    },
+    {
+     "label": "Bid results",
+     "download": "https://drive.usercontent.google.com/download?id=14Jahs1zWS4N55iBvUK56_pUvhgz313fk&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "0e90cce96dd9348b311bbae2a0c19bd07bcf7c31ca35bea95eb6827c9a77e396",
+     "pages": 1
+    },
+    {
+     "label": "Notice of rejection of all bids",
+     "download": "https://drive.usercontent.google.com/download?id=1DPC4e_ahblTDuO9io3ZT3RwJL6LsLqd5&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "e4d3760da1e821c695ea822ef6284ae9f1749da563f97deb6f54e6d7a05fbe69",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 83,
+   "title": "Cesar Chavez Elementary School Technology Upgrades, Project No. 12418",
+   "projectNumbers": [
+    "12418"
+   ],
+   "postedAsPrinted": "09/07/2024",
+   "openingAsPrinted": "10/09/2024",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1C638goLBVgh6IlsTZhbelM32sqSTZvCz&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "cfa41845cbe67715e5c15bf74796992cf11141f6ae382cffb995e142b533fb85",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 84,
+   "title": "Commodore Stockton EES Technology Upgrades, Project No. 11539",
+   "projectNumbers": [
+    "11539"
+   ],
+   "postedAsPrinted": "09/07/2024",
+   "openingAsPrinted": "10/08/2024",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=17pQpdnJLvTsunwagrBwhpOoGaPaz4O_U&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "3d86628ec6771c28f076fd3d276086973cebce0c3f788b262178382352c17d80",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 85,
+   "title": "Bret Harte Elementary School Technology Upgrades, Project No. 12416",
+   "projectNumbers": [
+    "12416"
+   ],
+   "postedAsPrinted": "08/27/2024",
+   "openingAsPrinted": "09/26/2024",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results",
+    "Notice of Rejection of All Bids"
+   ],
+   "documents": [
+    {
+     "label": "Advertisement Calling for Bids",
+     "download": "https://drive.usercontent.google.com/download?id=14uW77aiFSUH_W9kFnAE7weE0StvIdXJL&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "1cdfbfd3a53044a0fd7e274410043762bd435ce41621c8816b3ca16764316e39",
+     "pages": 1
+    },
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1W42TNcYXHA9o8uP87nhrJaAXpQMsDDqx&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "2d980edf17a003f26d512619b6cfbdd282620ecdb489650aea5aba2b7889593a",
+     "pages": 1
+    },
+    {
+     "label": "Notice of Rejection of All Bids",
+     "download": "https://drive.usercontent.google.com/download?id=11CF44Q4H776vDVnsGYKwUszMl19pQ1Sm&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "472df974d175c74d11de38887360cbadb9da5fdd5d8df91ff1546a42b41f2717",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 86,
+   "title": "Theresa Mahler Early Education School Technology Upgrades, Project No. 11983",
+   "projectNumbers": [
+    "11983"
+   ],
+   "postedAsPrinted": "07/09/2024",
+   "openingAsPrinted": "08/06/2024",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1MbJzf1tobcAD2ZV5PBrLtl8c1-BjMiEi&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "9a8325a405617620a101646e272a3e5fc3a503621a51ddf8cabc51ce274203a6",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 87,
+   "title": "Commodore Stockton Early Education School Technology Upgrades, Project No. 11539",
+   "projectNumbers": [
+    "11539"
+   ],
+   "postedAsPrinted": "07/03/2024",
+   "openingAsPrinted": "07/31/2024",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=10C9Vz1S-QCirRKSYH3hLj1HhHSZMg5xp&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "ab2976bc238be610138e3681ad6e22ab3ca47bd9940373f3687e6fe9ed2512d3",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 88,
+   "title": "AP Giannini MS Technology Upgrades, REBID, Project No. 12385",
+   "projectNumbers": [
+    "12385"
+   ],
+   "postedAsPrinted": "06/05/2024",
+   "openingAsPrinted": "07/03/2024",
+   "explicitRebid": true,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Advertisement Calling for Bids",
+     "download": "https://drive.usercontent.google.com/download?id=1N0hSaMwMYNL744zw200ouw0Prvn5Jkno&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "3abad3a02664487a1e4c40df7cb2c1fc6c7b8a3fb251cd1c8ab1fc27b901d3ae",
+     "pages": 1
+    },
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1gYIGz144xD4nORoW9Z8RbLJ34ES0230w&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "cfde6674ee4c832917fecc0952ef37796db83a0465db4ddab1c98b66803a66d0",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 89,
+   "title": "Raoul Wallenberg High School (package 2C) - PA Systems Upgrades, Prop A Bond, Project No. 11916D Bid due on TUESDAY, JULY 2nd, 2024, TIMELY BIDS WILL BE OPENED AT 2:00 P.M. LOCAL TIME",
+   "projectNumbers": [],
+   "postedAsPrinted": "05/29/2024",
+   "openingAsPrinted": "07/02/2024",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=161kyt5fE0XaWNEaq6QPlEsY-6CiJeB_u&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "b1520a8960e5f5fffac56c5e1c38b5d3b5566a214422957eb32629d9dc283402",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 90,
+   "title": "John O'Connell High School - PA Systems Upgrades , Prop A Bond, Project No. 11916D",
+   "projectNumbers": [],
+   "postedAsPrinted": "05/22/2024",
+   "openingAsPrinted": "06/26/2024",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1DZWtmn_QZlCfSalTMIuUk9sX5K3k-IkM&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "1c87c0529ea60867c0c4ec12ef1b06b74f4e6878d82deb06bb27f17815a131c9",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 91,
+   "title": "Zaida Rodriguez Early Education School - Underground MDF Interconnect, Prop A Bond, Project No: 11982",
+   "projectNumbers": [
+    "11982"
+   ],
+   "postedAsPrinted": "05/15/2024",
+   "openingAsPrinted": "06/12/2024",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1tkUh5KLRxQAlNvVEQEZm6CLDwAnBuLWw&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "cd11b1eb0d62245973d406a5c8af5d445403f4ee9dc18a57f04d768e685a3f7d",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 92,
+   "title": "Herbert Hoover Middle School - Play Yard Improvements, Project No. 175",
+   "projectNumbers": [
+    "175"
+   ],
+   "postedAsPrinted": "05/01/2024",
+   "openingAsPrinted": "05/23/2024",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1B8dTQsrSS1HGEskTQwxz62XTegSsIrBf&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "a12aaf527d221e3a18ecb81830c8da60ed19e835f41f7ae713cc12c765f4869c",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 93,
+   "title": "AP Giannini MS Technology Upgrades, Project No. 12385",
+   "projectNumbers": [
+    "12385"
+   ],
+   "postedAsPrinted": "04/29/2024",
+   "openingAsPrinted": "05/23/2024",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Notice of Rejection of All Bids"
+   ],
+   "documents": [
+    {
+     "label": "Advertisement Calling for Bids",
+     "download": "https://drive.usercontent.google.com/download?id=1BcqcrABdL3WZi1w2-xbRF-CQQbtLoqRU&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "b84dde7f2a8cbabb12763d5e4fe3afca6a6f1b2505f68f7bf03f04656e53b2ff",
+     "pages": 1
+    },
+    {
+     "label": "Notice of Rejection of All Bids",
+     "download": "https://drive.usercontent.google.com/download?id=1GCG7W__F4zgZhnyt0FhfG_d1NegUURj5&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "91c3ee95f7b7cf9c8cde7e42c172c71c83ca0ca0580a7a93ded7f30cc7fdd500",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 94,
+   "title": "PA System Upgrades, Package 1B, Abraham Lincoln HS - REBID, Prop A Bond, Project No. 11916",
+   "projectNumbers": [
+    "11916"
+   ],
+   "postedAsPrinted": "04/22/2024",
+   "openingAsPrinted": "05/16/2024",
+   "explicitRebid": true,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Advertisement Calling for Bids",
+     "download": "https://drive.usercontent.google.com/download?id=1yOh2ElAbikXkPfx61Ex3ZM4X1kQmuN6y&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "2e8b9c2a6c31587d6fd12556cccacd0777402b386e0ff4eb2313ab588c858493",
+     "pages": 1
+    },
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1EbE8uL6EFR9OETGHW_3pkGu32KqE7eaz&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "3ff744d95a350a7da986a766c4e111919f0cce78d25ab6352494e1837e2dbb96",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 95,
+   "title": "PA Systems Upgrades, Package 2B - Raoul Wallenberg HS & John O'Connell HS, Project No. 11916 (Rebid, bid date is TBD)",
+   "projectNumbers": [
+    "11916"
+   ],
+   "postedAsPrinted": "04/10/2024",
+   "openingAsPrinted": "05/08/2024",
+   "explicitRebid": true,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Notice of Rejection of All Bids"
+   ],
+   "documents": [
+    {
+     "label": "Advertisement Calling for Bids",
+     "download": "https://drive.usercontent.google.com/download?id=1IJugQa8EahMBH5VC0-Yt6NmEvtZSpcFV&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "fcc576fea2fb35841cd6dd0a4b6e967573975143e281f56ed4bfe5fc812d8eae",
+     "pages": 1
+    },
+    {
+     "label": "Notice of Rejection of All Bids",
+     "download": "https://drive.usercontent.google.com/download?id=1PK6ngYcw4U9B8I45eTA82Ak7ag9QQOx-&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "510a6e8681be7c09786c950d130a1536c1522a579cdf5c9dd6635505e0089fac",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 96,
+   "title": "Dr. Martin Luther King Middle School Exterior Painting, Project No. 12376",
+   "projectNumbers": [
+    "12376"
+   ],
+   "postedAsPrinted": "04/09/2024",
+   "openingAsPrinted": "05/09/2024",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1TrWfsb9TP_utyWsdhR19b5LYiws_f3bt&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "de5fa579f4834f6685ba4279c48f9fa64d2c7582184bdd5c69e3b8600f5475c3",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 97,
+   "title": "John O'Connell High School - Roof, Walls, Floor Repairs at Gym and Other School Areas, Project No. 12395",
+   "projectNumbers": [
+    "12395"
+   ],
+   "postedAsPrinted": "04/08/2024",
+   "openingAsPrinted": "05/09/2024",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1OAkIEkha8jb0cCVAlzN7R3_8g82Di664&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "0827840948281bdfd8ad351dccb3dc81a5d22c30898cc06e15d015eb14510f3e",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 98,
+   "title": "John Muir Elementary School - Fence, Project No. 12361",
+   "projectNumbers": [
+    "12361"
+   ],
+   "postedAsPrinted": "04/02/2024",
+   "openingAsPrinted": "05/08/2024",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Notice of Intent to Reject All Bids"
+   ],
+   "documents": [
+    {
+     "label": "Notice of Intent to Reject All Bids",
+     "download": "https://drive.usercontent.google.com/download?id=106IohqVrw_FwrgN9FrcnebCyJUpBj1uI&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "1e1b12075ebddf4af5aa478e2528ba3e3b0bc0c08c9547d6e14f34b35e48a517",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 99,
+   "title": "Balboa High School - Viewing Stand Building Repairs-Phase 2, Project No. 12269",
+   "projectNumbers": [
+    "12269"
+   ],
+   "postedAsPrinted": "04/11/2024",
+   "openingAsPrinted": "05/07/2024",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1Ms5ERDU2XZuoUHRA-V5Yh81uljknz1rv&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "bf281c99ac3c053380d3ccee6413c23e7d4691a7d6443cc8f162bdcc16d84955",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 100,
+   "title": "PA System Upgrades, Package 2a - Lowell High School, Project No. 11916",
+   "projectNumbers": [
+    "11916"
+   ],
+   "postedAsPrinted": "04/03/2024",
+   "openingAsPrinted": "05/01/2024",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1eXCpXqS9O5dWwCLiFYqxblLZNBZGk0Ri&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "133710dc97b08b821d900a99d4e76e1510d8d385eb1ab3bae47afea7a665deb7",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 101,
+   "title": "Everett Middle School Schoolyard Improvement, Project No. 11969",
+   "projectNumbers": [
+    "11969"
+   ],
+   "postedAsPrinted": "03/13/2024",
+   "openingAsPrinted": "04/30/2024",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1w_UISUyLq7kEzZk7ZAKK62gt6w7ZL-Hg&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "a7e2d255378bc9fae27df301efddb57a5ec5b84197eb8172a6d10315c22c527c",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 102,
+   "title": "Dolores Huerta Elementary School - Building Envelope Restoration, Project No. 12322",
+   "projectNumbers": [
+    "12322"
+   ],
+   "postedAsPrinted": "03/29/2024",
+   "openingAsPrinted": "04/24/2024 04/18/2024",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1yOHxdRjWCdw2-mFVJi3Z4hCAHJsvzvs3&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "c941b5fa8fd5e4d1a2b39538f94f18bd2803446dacc05ec7d295234c97a8c271",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 103,
+   "title": "Presidio Middle School - Roof Repairs and Replacement, Project No. 12324",
+   "projectNumbers": [
+    "12324"
+   ],
+   "postedAsPrinted": "03/20/2024",
+   "openingAsPrinted": "04/16/2024",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1ONJMc6f0EVYfx5chC8CnkLsSLURioUmJ&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "d19bd46ebc354398d4059f058946abaf7d1f4b7ab319d77c9484f35d08c7d587",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 104,
+   "title": "PA System Upgrades, Package 1B - Abraham Lincoln HS, Project No. 11916",
+   "projectNumbers": [
+    "11916"
+   ],
+   "postedAsPrinted": "03/11/2024",
+   "openingAsPrinted": "04/10/2024",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Notice of Rejection of All Bids"
+   ],
+   "documents": [
+    {
+     "label": "Advertisement Calling for Bids",
+     "download": "https://drive.usercontent.google.com/download?id=11291X7uJwrDeYAyP3UDAGTLqnf7ae-Tf&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "416c6b8cdfbf3706b2fee85f056a88133ca6b9a16d2453638a89aed45f1abb8c",
+     "pages": 1
+    },
+    {
+     "label": "Notice of Rejection of All Bids",
+     "download": "https://drive.usercontent.google.com/download?id=1I0bF07reqopZzkLiatMVNAguqY1D8qJj&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "09868326549181cd29fd4111114a79c989c5f4371df2536b71db5d04090cc8e9",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 105,
+   "title": "West Portal Elementary School - Phase 1, Project No. 11910",
+   "projectNumbers": [
+    "11910"
+   ],
+   "postedAsPrinted": "03/11/2024",
+   "openingAsPrinted": "04/23/2024",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1MvYEhMbDOxWt9_OluBysePtiw0UF_JHY&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "029a33adf784d33c7f56017b61e4a43f97fdab606663bf59877c686458edc9e7",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 106,
+   "title": "PA System Upgrades, Package 1A - George Washington HS and Hilltop HS, Project No. 11916",
+   "projectNumbers": [
+    "11916"
+   ],
+   "postedAsPrinted": "03/04/2024",
+   "openingAsPrinted": "04/02/2024",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1ZrA53UNXnoiQ88zuIuk7TJrGsvCPkzO5&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "e91cc894fd543820059c8564fd746614847ce2ea89b2219d3cba829897f63a92",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 107,
+   "title": "Hillcrest Elementary School Schoolyard Site Improvements - REBID, Project No. 11903",
+   "projectNumbers": [
+    "11903"
+   ],
+   "postedAsPrinted": "02/29/2024",
+   "openingAsPrinted": "04/03/2024",
+   "explicitRebid": true,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Advertisement Calling for Bids",
+     "download": "https://drive.usercontent.google.com/download?id=1H6hhkRc3ZEGXAPT_Ij_cvuXyt4yuRmX_&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "1b7c4c40813b160f2889a7c909b4ff0e66bb42302f1ad503cc8256aafabca789",
+     "pages": 1
+    },
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1FWEUrcsMiuf3VG0efgrrM5maoDNGwS6K&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "96a37d6aec764289eed37de30e8025824b8dc46abd83a05c1495c83f223f19e3",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 108,
+   "title": "Lowell High School - Auditorium Building Wall Repair Coating - Project No. 12355",
+   "projectNumbers": [
+    "12355"
+   ],
+   "postedAsPrinted": "02/22/2024",
+   "openingAsPrinted": "03/20/2024",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1b9DGRAyIVvtugHPikrBImVrzTGJmtuhO&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "17b90bd4c8458fa06bbd5e92aaf68d4ec9260a88ab0c80316706d808eaa2d46d",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 109,
+   "title": "AP Giannini Middle School Exterior Maintenance Door Replacement Project - Project No. 11897",
+   "projectNumbers": [
+    "11897"
+   ],
+   "postedAsPrinted": "02/21/2024",
+   "openingAsPrinted": "03/14/2024",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1b3eyQhzf4zpsaUXc8LBXgWJGHdyKMcP9&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "eaa6ff57ad58f26d5e5d0ecc0a591484d5db4620ab16e8e49501910f9f4cac5d",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 110,
+   "title": "Galileo Academy of Science and Technology - Bleacher Building Repair, Project No. 12275",
+   "projectNumbers": [
+    "12275"
+   ],
+   "postedAsPrinted": "01/24/2024",
+   "openingAsPrinted": "03/19/2024",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1-P98ZLT4a69IMBu-psyHnxoUl7gWd2TE&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "80a2021fb130f9551f3a87c3f21cc62186b830e54995394a0a177e72457c0a4f",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 111,
+   "title": "Re-Bid of 801 Toland Street, Buildings and Grounds Warehouse - Main Switchgear and Panels Replacement and Lighting Upgrade, Project No. 12313",
+   "projectNumbers": [
+    "12313"
+   ],
+   "postedAsPrinted": "02/07/2024",
+   "openingAsPrinted": "03/11/2024",
+   "explicitRebid": true,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Notice",
+     "download": "https://drive.usercontent.google.com/download?id=1ZwZXzfpNAmRCh7JIte1gDf2nunsctALa&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "9be028167aed631e17ec0b3782ae372f8c7c1f09f0b73be6d41c7b660b08bfd5",
+     "pages": 4
+    },
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1ti6Upn0_S_toqZLl6G7tP7ij5_bMJaHA&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "5c5206c2dd54202752c1f9537262a7639981d285924af539ee4d7ebe3f3ba6ca",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 112,
+   "title": "Argonne Elementary School - Reroofing, Project No. 12365",
+   "projectNumbers": [
+    "12365"
+   ],
+   "postedAsPrinted": "02/14/2024",
+   "openingAsPrinted": "03/08/2024",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1cJeBjLHJCe6y0fVcTtKPA5z9zeCHl2b4&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "55e3866c10e2b094ac867cade484d6a70a369ed553bfa92067991b17b0ab002f",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 113,
+   "title": "Leonard Flynn Elementary School - Building Walls and Fence Repairs, Project No. 12321",
+   "projectNumbers": [
+    "12321"
+   ],
+   "postedAsPrinted": "01/30/2024",
+   "openingAsPrinted": "03/06/2024",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1Mrd2HwHTS2z5phLIWfUQ0T2GijGS7KOa&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "fe9759e84fb803e6e77c4eaa66d47db68dd6fb747d33fe45b9db34732207dc94",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 114,
+   "title": "AP Giannini Middle School Exterior Maintenance Door Replacement Project - Project No. 11897 VOIDED - SEE NEW POSTING",
+   "projectNumbers": [
+    "11897"
+   ],
+   "postedAsPrinted": "01/30/2024",
+   "openingAsPrinted": "02/28/2024",
+   "explicitRebid": false,
+   "status": "No separately identified result or award attachment on this directory row",
+   "outcomeLinksAsLabelled": [],
+   "documents": []
+  },
+  {
+   "directoryRow": 115,
+   "title": "Hillcrest Elementary School - Schoolyard Site Improvements - Project No. 11903",
+   "projectNumbers": [
+    "11903"
+   ],
+   "postedAsPrinted": "01/29/2024",
+   "openingAsPrinted": "02/27/2024",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Notice of Rejection of All Bids"
+   ],
+   "documents": [
+    {
+     "label": "Advertisement Calling for Bids",
+     "download": "https://drive.usercontent.google.com/download?id=1H-4jjhYGVeNTOwqFAVLukVvWkQGHEkpD&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "1a2c790466eca4398530331a3ae946ee40aec161e0df6d745fac5aa97583a6fe",
+     "pages": 1
+    },
+    {
+     "label": "Notice of Rejection of All Bids",
+     "download": "https://drive.usercontent.google.com/download?id=1K5xAMIWuXhibDmHT8HLSGtj8m4Jjk8Gh&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "b12b18303ad917b0a342004ec0cb67b2ab6b3fbc75261c1570ebe5eb6a061d51",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 116,
+   "title": "801 Toland Street, Buildings and Grounds Warehouse - Main Switchgear and Panels Replacement and Lighting Upgrade, Project No. 12313",
+   "projectNumbers": [
+    "12313"
+   ],
+   "postedAsPrinted": "12/15/2023",
+   "openingAsPrinted": "01/16/2024",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Notice of Intent to Reject All Bids"
+   ],
+   "documents": [
+    {
+     "label": "Notice of Intent to Reject All Bids",
+     "download": "https://drive.usercontent.google.com/download?id=17i-Y5YBotXRgP2E6U5CCE07jHHe_A6Ge&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "67092d93850d2d0c7bb16cf4277bee555b52c0845b95b46bd470ca0947a3167f",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 117,
+   "title": "George Moscone Elementary School - Gym Wall and Roof Repairs, Project No. 12349",
+   "projectNumbers": [
+    "12349"
+   ],
+   "postedAsPrinted": "12/06/2023",
+   "openingAsPrinted": "01/11/2024",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1Az1rNAl3QFSfGcSI8PniO61LIOw1gXpP&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "f407165f6742d5e308ca8ac8d160447e81c409c18ac330cab16113d0a205f3a8",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 118,
+   "title": "Buena Vista Horace Mann Modernization - Material Testing Project, Project No. 11959",
+   "projectNumbers": [
+    "11959"
+   ],
+   "postedAsPrinted": "10/10/2023",
+   "openingAsPrinted": "11/09/2023",
+   "explicitRebid": false,
+   "status": "Referenced documents were inaccessible",
+   "outcomeLinksAsLabelled": [
+    "Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1Nfdz41gpRouEBvwBR4_s01KGMxbTkdna&export=download&confirm=t",
+     "status": "Public request returned a sign-in screen"
+    }
+   ]
+  },
+  {
+   "directoryRow": 119,
+   "title": "James Lick Middle School - Auditorium Alterations, Project No. 12281",
+   "projectNumbers": [
+    "12281"
+   ],
+   "postedAsPrinted": "09/20/2023",
+   "openingAsPrinted": "10/18/2023",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1Fkyx54a0esw-kcVS1gFbDREtYX61tdVe&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "6e6ffa98b33c398dbbfa8d67db50b33d1cdb070ac97118a5895dc76764fbde05",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 120,
+   "title": "AP Giannini MS Theater Rigging Upgrades Project, Project No. 11897",
+   "projectNumbers": [
+    "11897"
+   ],
+   "postedAsPrinted": "",
+   "openingAsPrinted": "10/03/2023",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1mexV0ezV8VTFzy1_Izb8sX4VQcJ1pTRI&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "0a1a0b3124126d292831f64161b8aa51cb7dd6429637d5abe3d29054e82c817b",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 121,
+   "title": "George Washington HS Disaster Recovery Generator, Project No. 11532",
+   "projectNumbers": [
+    "11532"
+   ],
+   "postedAsPrinted": "08/30/2023",
+   "openingAsPrinted": "09/26/2023",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1-8sIrtuw0H92MgmjxOsFAcn7werfenfm&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "6c18d8716339ad6ded35daa6bafce7fd7efc1925a914cd7bd379ab6be4d54728",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 122,
+   "title": "Security Lockset Replacement - Package 5 at West Portal Elementary School and Denman Middle School",
+   "projectNumbers": [],
+   "postedAsPrinted": "08/28/2023",
+   "openingAsPrinted": "09/27/2023",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=11bv6WtGXOT8FTEgh3u76MvSLdVYOjxNt&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "993d01464c674487bb9447000e4e7592375eb61f806b9e8796ea487ca18bb166",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 123,
+   "title": "Security Lockset Replacement - Package 3B at Balboa High School and Phillip and Sala Burton High School",
+   "projectNumbers": [],
+   "postedAsPrinted": "07/14/2023",
+   "openingAsPrinted": "08/16/2023",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://docs.google.com/document/d/1D5EmzXkUMeTorseL1HmY_uJx3fZX_QXz/export?format=pdf",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "1ca9b4da953f174ec2275d33797f83bc66a38e2399a28e422072a7059e979e17",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 124,
+   "title": "AP Giannini Exterior Maintenance Door Replacement Project, Project No. 11897",
+   "projectNumbers": [
+    "11897"
+   ],
+   "postedAsPrinted": "04/26/2023",
+   "openingAsPrinted": "06/21/2023",
+   "explicitRebid": false,
+   "status": "No separately identified result or award attachment on this directory row",
+   "outcomeLinksAsLabelled": [],
+   "documents": []
+  },
+  {
+   "directoryRow": 125,
+   "title": "Security Lockset Replacement - Package 3A at Galileo Academy and Commodore Sloat ES, Project No. 11915",
+   "projectNumbers": [
+    "11915"
+   ],
+   "postedAsPrinted": "04/04/2023",
+   "openingAsPrinted": "05/09/2023",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1TvLw8eXAOTM8DJn3Pxuxq66Jreh9drP9&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "d5258c3f4f66e75134d6598adde2f39ccea171e70b41add266c13f91ab0d461d",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 126,
+   "title": "Raoul Wallenberg High School - Play Yard Improvements, Project No. 12311",
+   "projectNumbers": [
+    "12311"
+   ],
+   "postedAsPrinted": "03/22/2023",
+   "openingAsPrinted": "04/14/2023",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=195l9_fAkuo52Ub2mZ6Ex0t-wvDqUPgL0&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "fb071c32a981f79cc76ddba7c646680c2106c65c8d9d6a905cc105b115887bec",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 127,
+   "title": "Phillip and Sala Burton High School - Play Yard Site Improvements, Project No. 175",
+   "projectNumbers": [
+    "175"
+   ],
+   "postedAsPrinted": "03/14/2023",
+   "openingAsPrinted": "04/07/2023",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.google.com/uc?id=1ovjEbpdcZP2fdFcuR-R3A_4llEZMFBWM&export=download",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "9c8d7a196481190dd1f14718397d1b83b58fbd96457ccbe5063ccd930d15a000",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 128,
+   "title": "Sheridan Elementary School Roofing Project, Project No. 11909",
+   "projectNumbers": [
+    "11909"
+   ],
+   "postedAsPrinted": "03/13/2023",
+   "openingAsPrinted": "04/11/2023",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results",
+    "Notice of Intent to Award Contract"
+   ],
+   "documents": [
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1p_I4puEk1qiWJ_cNovvHqkSfQYtYYoi9&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "cd564ff8409118ba9c1b818291f088f6865b4fa07b5d70c0e6e46a5861365dfa",
+     "pages": 1
+    },
+    {
+     "label": "Notice of Intent to Award Contract",
+     "download": "https://drive.usercontent.google.com/download?id=1RGQ5iwzIAS385yBMXED9EHem8J7CRpgM&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "8f5efeacb936978b795ad395a9b6e7d0e6b1f20c39a447a4e3d638e90c05742d",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 129,
+   "title": "Balboa High School - Viewing Stand Building Repairs, Phase 1, Project No. 12269",
+   "projectNumbers": [
+    "12269"
+   ],
+   "postedAsPrinted": "02/282023",
+   "openingAsPrinted": "03/22/2023",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1GlFIzyKESBgd-hEhG7q-uXnDmpBYoVgm&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "d17927aa805aa3f03a814ea93c827b626716da54e1af086ea9b67bcd2a95abf1",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 130,
+   "title": "Marina Middle School Courtyard Restoration Project, Project No. 11894",
+   "projectNumbers": [
+    "11894"
+   ],
+   "postedAsPrinted": "02/16/2023",
+   "openingAsPrinted": "03/14/2023",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Notice of Intent to Award Contract"
+   ],
+   "documents": [
+    {
+     "label": "Notice of Intent to Award Contract",
+     "download": "https://drive.usercontent.google.com/download?id=1xx8KRVLaOBvQn3974x_E5yWNyF8MMWIT&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "1b8ec4332d903944000f77bc0eba212da4201a76ceebdc5b875e4f95113d619a",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 131,
+   "title": "Security Lockset Replacement - Package 2B, Project No. 11902",
+   "projectNumbers": [
+    "11902"
+   ],
+   "postedAsPrinted": "01/19/2023",
+   "openingAsPrinted": "02/21/2023",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result",
+    "Notice of Intent to Award Contract"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1-FKUApi3EmCIUs14mhcMCR6nsRYYRc7a&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "59159f4b70ad181fc8f116b0e9938ef3f8a5238da996558c645017ba17cf0432",
+     "pages": 1
+    },
+    {
+     "label": "Notice of Intent to Award Contract",
+     "download": "https://drive.usercontent.google.com/download?id=1vfEzu8R-gH3HkypLh89ntE7-oeFFctz5&export=download&confirm=t",
+     "status": "Public request returned a sign-in screen"
+    }
+   ]
+  },
+  {
+   "directoryRow": 132,
+   "title": "Noriega Early Education School - Roof Repairs and Replacement, Project No. 12282",
+   "projectNumbers": [
+    "12282"
+   ],
+   "postedAsPrinted": "11/02/2022",
+   "openingAsPrinted": "11/29/2022",
+   "explicitRebid": false,
+   "status": "Referenced documents were inaccessible",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1rH4wbWhf-9InGXI_BybAFx6GHMHDTkNS&export=download&confirm=t",
+     "status": "Public request returned a missing file"
+    }
+   ]
+  },
+  {
+   "directoryRow": 133,
+   "title": "Security Lockset Replacement - Package 2 at Abraham Lincoln High School and San Francisco International High School, Project No. 11902",
+   "projectNumbers": [
+    "11902"
+   ],
+   "postedAsPrinted": "10/19/2022",
+   "openingAsPrinted": "11/29/2022",
+   "explicitRebid": false,
+   "status": "Referenced documents were inaccessible",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=16Mvfcaklh_CgkKpO8zIPm1eByvlGu9Wh&export=download&confirm=t",
+     "status": "Public request returned a missing file"
+    }
+   ]
+  },
+  {
+   "directoryRow": 134,
+   "title": "Lowell High School - RE-BID of Boiler and Control Replacement, Project No. 12287",
+   "projectNumbers": [
+    "12287"
+   ],
+   "postedAsPrinted": "09/02/2022",
+   "openingAsPrinted": "10/05/2022",
+   "explicitRebid": true,
+   "status": "Referenced documents were inaccessible",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Notice to Contractors",
+     "download": "https://drive.usercontent.google.com/download?id=1DegM8zny-JwyjOlJrPNJ6PJn7gfhlXwX&export=download&confirm=t",
+     "status": "Public request returned a missing file"
+    },
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=17VYCv8mkOn-Cf4d8xyGJACqwmgj6XUYg&export=download&confirm=t",
+     "status": "Public request returned a missing file"
+    }
+   ]
+  },
+  {
+   "directoryRow": 135,
+   "title": "AP Giannini Middle School - Upper Yard Renovation, Project No. 11897",
+   "projectNumbers": [
+    "11897"
+   ],
+   "postedAsPrinted": "08/04/2022",
+   "openingAsPrinted": "08/23/2022",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.google.com/uc?id=1TK43UW4ISiRtpfaSCaKrtJNysjXkBtVP&export=download",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "6c534e6fc15218a86ec8d5f1b86b966e0667d0778ca2f183b2aa2cd7aa87c68c",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 136,
+   "title": "Lowell High School - Boiler and Control Replacement, Project No. 12287",
+   "projectNumbers": [
+    "12287"
+   ],
+   "postedAsPrinted": "07/21/2022",
+   "openingAsPrinted": "08/10/2022",
+   "explicitRebid": false,
+   "status": "Referenced documents were inaccessible",
+   "outcomeLinksAsLabelled": [
+    "Notice of Intent to Reject All Bids"
+   ],
+   "documents": [
+    {
+     "label": "Notice of Intent to Reject All Bids",
+     "download": "https://drive.usercontent.google.com/download?id=1ySp5eLHNkFpJg4l7DmEE-LOE7bj3y7Dc&export=download&confirm=t",
+     "status": "Public request returned a missing file"
+    }
+   ]
+  },
+  {
+   "directoryRow": 137,
+   "title": "Installation of \"All Gender Restroom\" Signage at 125 Building Sites, Project No. 12193",
+   "projectNumbers": [
+    "12193"
+   ],
+   "postedAsPrinted": "05/04/2022",
+   "openingAsPrinted": "06/01/2022",
+   "explicitRebid": false,
+   "status": "No separately identified result or award attachment on this directory row",
+   "outcomeLinksAsLabelled": [],
+   "documents": []
+  },
+  {
+   "directoryRow": 138,
+   "title": "San Miguel Early Education School Technology Upgrade, Project No. 11528",
+   "projectNumbers": [
+    "11528"
+   ],
+   "postedAsPrinted": "04/13/2022",
+   "openingAsPrinted": "05/17/2022",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "San Miguel EES Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "San Miguel EES Bid Results",
+     "download": "https://docs.google.com/document/d/119-zYIHGx2CCJJUAFbSseiPxCw6GRAkv/export?format=pdf",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "d24ff954bb7bad044a46e09c606d38954bb083a54caeb7b748abad7af9e9db8f",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 139,
+   "title": "Rosa Parks Elementary School - Play Yard Improvements, Project No. 12288",
+   "projectNumbers": [
+    "12288"
+   ],
+   "postedAsPrinted": "04/05/2022",
+   "openingAsPrinted": "05/04/2022",
+   "explicitRebid": false,
+   "status": "Referenced documents were inaccessible",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=16Wo9No_dEN-AlkYEAyt-a7igG67leRcl&export=download&confirm=t",
+     "status": "Public request returned a missing file"
+    }
+   ]
+  },
+  {
+   "directoryRow": 140,
+   "title": "Aptos Middle School - (Rebid) Yard Improvements, Project No. 12214",
+   "projectNumbers": [
+    "12214"
+   ],
+   "postedAsPrinted": "03/11/2022",
+   "openingAsPrinted": "04/11/2022",
+   "explicitRebid": true,
+   "status": "Referenced documents were inaccessible",
+   "outcomeLinksAsLabelled": [],
+   "documents": [
+    {
+     "label": "Notice to Contractors",
+     "download": "https://drive.usercontent.google.com/download?id=1DPIVQVbEpvB5hQrJZdqo3g2w_HHbI3HM&export=download&confirm=t",
+     "status": "Public request returned a missing file"
+    }
+   ]
+  },
+  {
+   "directoryRow": 141,
+   "title": "Marshall Elementary School - Site Improvements, Project No. 12284",
+   "projectNumbers": [
+    "12284"
+   ],
+   "postedAsPrinted": "03/08/2022",
+   "openingAsPrinted": "04/07/2022",
+   "explicitRebid": false,
+   "status": "Referenced documents were inaccessible",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1wXBokSSJu_X_H59CxvlQwaL_mgtqhgCv&export=download&confirm=t",
+     "status": "Public request returned a missing file"
+    }
+   ]
+  },
+  {
+   "directoryRow": 142,
+   "title": "McKinley Elementary School - Site Improvements, Project No. 12285",
+   "projectNumbers": [
+    "12285"
+   ],
+   "postedAsPrinted": "02/28/2022",
+   "openingAsPrinted": "03/31/2022",
+   "explicitRebid": false,
+   "status": "Referenced documents were inaccessible",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1Y_OGkAIxAuAHx2ozmegWQWyrEQZ1bg96&export=download&confirm=t",
+     "status": "Public request returned a missing file"
+    }
+   ]
+  },
+  {
+   "directoryRow": 143,
+   "title": "Mission Education Center - Building Envelope Repairs, Project No. 12254",
+   "projectNumbers": [
+    "12254"
+   ],
+   "postedAsPrinted": "02/24/2022",
+   "openingAsPrinted": "04/06/2022",
+   "explicitRebid": false,
+   "status": "Referenced documents were inaccessible",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1_CuH4mtjwp6BiKkE_CKd-_wOGsLSLotD&export=download&confirm=t",
+     "status": "Public request returned a missing file"
+    }
+   ]
+  },
+  {
+   "directoryRow": 144,
+   "title": "Noriega Early Education School - Roof Repairs and Replacement, Project No. 12282",
+   "projectNumbers": [
+    "12282"
+   ],
+   "postedAsPrinted": "02/15/2022",
+   "openingAsPrinted": "03/10/2022",
+   "explicitRebid": false,
+   "status": "Referenced documents were inaccessible",
+   "outcomeLinksAsLabelled": [
+    "Notice of Intent to Reject All Bids"
+   ],
+   "documents": [
+    {
+     "label": "Notice",
+     "download": "https://drive.usercontent.google.com/download?id=1U_r1jxSwB5hFHZ3UuqSskx26Zn132E8E&export=download&confirm=t",
+     "status": "Public request returned a missing file"
+    },
+    {
+     "label": "Notice of Intent to Reject All Bids",
+     "download": "https://drive.usercontent.google.com/download?id=1Oku-22Nvd5waPLQGneK_a3NCOn48CS8D&export=download&confirm=t",
+     "status": "Public request returned a missing file"
+    }
+   ]
+  },
+  {
+   "directoryRow": 145,
+   "title": "135 Van Ness Avenue Sydney Goldstein/Nourse Theater - Fire Pump Replacement, Project No. 12165",
+   "projectNumbers": [
+    "12165"
+   ],
+   "postedAsPrinted": "02/09/2022",
+   "openingAsPrinted": "03/07/2022 2:30 pm",
+   "explicitRebid": false,
+   "status": "Referenced documents were inaccessible",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1lalLK749ZXfwqDcde3a_OrlbQNdC277g&export=download&confirm=t",
+     "status": "Public request returned a missing file"
+    }
+   ]
+  },
+  {
+   "directoryRow": 146,
+   "title": "San Francisco International High School - PA / Clock System Installation, Project No. 12277",
+   "projectNumbers": [
+    "12277"
+   ],
+   "postedAsPrinted": "02/08/2022",
+   "openingAsPrinted": "03/07/2022 1:00 pm",
+   "explicitRebid": false,
+   "status": "Referenced documents were inaccessible",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1nQGpfBarWbLELuhgF659fztYnkY6auob&export=download&confirm=t",
+     "status": "Public request returned a missing file"
+    }
+   ]
+  },
+  {
+   "directoryRow": 147,
+   "title": "Grattan Elementary School - PA / Clock System Installation, Project No. 12280",
+   "projectNumbers": [
+    "12280"
+   ],
+   "postedAsPrinted": "02/08/2022",
+   "openingAsPrinted": "03/07/2022 11:00 am",
+   "explicitRebid": false,
+   "status": "Referenced documents were inaccessible",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1mUSittxpZK-4hTftE6k05NuUlEZxfXAs&export=download&confirm=t",
+     "status": "Public request returned a missing file"
+    }
+   ]
+  },
+  {
+   "directoryRow": 148,
+   "title": "Cleveland Elementary School - New Classroom Building and Interim Housing, Project No. 12215",
+   "projectNumbers": [
+    "12215"
+   ],
+   "postedAsPrinted": "01/18/2022",
+   "openingAsPrinted": "02/18/2022",
+   "explicitRebid": false,
+   "status": "Referenced documents were inaccessible",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=19CIQQ5MGpbnp-5rSrPsGhvZyduHWFka8&export=download&confirm=t",
+     "status": "Public request returned a missing file"
+    }
+   ]
+  },
+  {
+   "directoryRow": 149,
+   "title": "Lowell High School - State A.B. 211 Door Lockset Replacement, Project No. 12260",
+   "projectNumbers": [
+    "12260"
+   ],
+   "postedAsPrinted": "01/12/2022",
+   "openingAsPrinted": "02/17/2022",
+   "explicitRebid": false,
+   "status": "Referenced documents were inaccessible",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=119n4_KZP2PVj9lHNi7qjWBysENzQPPEQ&export=download&confirm=t",
+     "status": "Public request returned a missing file"
+    }
+   ]
+  },
+  {
+   "directoryRow": 150,
+   "title": "Aptos Middle School - Yard Improvements, Project No. 12214",
+   "projectNumbers": [
+    "12214"
+   ],
+   "postedAsPrinted": "01/12/2022",
+   "openingAsPrinted": "02/22/2022",
+   "explicitRebid": false,
+   "status": "Referenced documents were inaccessible",
+   "outcomeLinksAsLabelled": [
+    "Notice of Intent to Reject all Bids"
+   ],
+   "documents": [
+    {
+     "label": "Notice",
+     "download": "https://drive.usercontent.google.com/download?id=1VMf0pxKF0lIG1eaQA9mA12MJC4NFbVkc&export=download&confirm=t",
+     "status": "Public request returned a missing file"
+    },
+    {
+     "label": "Notice of Intent to Reject all Bids",
+     "download": "https://drive.usercontent.google.com/download?id=1yR22Vp1FgCkTOiolXfBPRpqadbcBYROA&export=download&confirm=t",
+     "status": "Public request returned a missing file"
+    }
+   ]
+  },
+  {
+   "directoryRow": 151,
+   "title": "John Muir Elementary School - Reroofing, Project No. 12291",
+   "projectNumbers": [
+    "12291"
+   ],
+   "postedAsPrinted": "01/03/2022",
+   "openingAsPrinted": "01/27/2022",
+   "explicitRebid": false,
+   "status": "Referenced documents were inaccessible",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=11CNJmaDgTU7FV1z3eQKYKMyjuiZ9ReSv&export=download&confirm=t",
+     "status": "Public request returned a missing file"
+    }
+   ]
+  },
+  {
+   "directoryRow": 152,
+   "title": "JAMF Casper Software Licenses, Maintenance & Support RFB No. SFUSD-PD-FY21-22#11 (JAMF)",
+   "projectNumbers": [],
+   "postedAsPrinted": "12/08/2021",
+   "openingAsPrinted": "12/27/2021",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Notice Of Intent To Award (Posted on 12/28/2021)"
+   ],
+   "documents": [
+    {
+     "label": "Notice Of Intent To Award (Posted on 12/28/2021)",
+     "download": "https://drive.usercontent.google.com/download?id=1fETml7E0QsIesuaa158_khOirhBSRNdC&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "0f610823808c34b94ef76e3739e730e77e27619acbaeacac5c52f60482e4051e",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 153,
+   "title": "Cesar Chavez Elementary School - Replacement of Auditorium Windows, Project No. 12237",
+   "projectNumbers": [
+    "12237"
+   ],
+   "postedAsPrinted": "11/23/2021",
+   "openingAsPrinted": "12/21/2021",
+   "explicitRebid": false,
+   "status": "Referenced documents were inaccessible",
+   "outcomeLinksAsLabelled": [
+    "Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=123TKBJTV8lkxcg1ipuCgOR9b4wYm3pd5&export=download&confirm=t",
+     "status": "Public request returned a missing file"
+    }
+   ]
+  },
+  {
+   "directoryRow": 154,
+   "title": "Bessie Carmichael Elementary School - Mitigation of Water Intrusion, Project No. 12257",
+   "projectNumbers": [
+    "12257"
+   ],
+   "postedAsPrinted": "11/15/2021",
+   "openingAsPrinted": "12/16/2021",
+   "explicitRebid": false,
+   "status": "Referenced documents were inaccessible",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1fN55cu9IZIsIbzFp3QJ1dGMEXZXhgJzm&export=download&confirm=t",
+     "status": "Public request returned a missing file"
+    }
+   ]
+  },
+  {
+   "directoryRow": 155,
+   "title": "Bret Harte Elementary School (Kipp Bayview ES) - Installation of Interim Housing, Four (4) Temporary Portable Classrooms, Project No. 12268",
+   "projectNumbers": [
+    "12268"
+   ],
+   "postedAsPrinted": "11/10/2021",
+   "openingAsPrinted": "12/15/2021 3:00 pm",
+   "explicitRebid": false,
+   "status": "Referenced documents were inaccessible",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1WIEv8bEGxPz8GZqO_FCoCfRJSGxvQd0A&export=download&confirm=t",
+     "status": "Public request returned a missing file"
+    }
+   ]
+  },
+  {
+   "directoryRow": 156,
+   "title": "601 McAllister Street - Fans Repair, Cooling Tower and Chiller Replacement, Project No. 12245",
+   "projectNumbers": [
+    "12245"
+   ],
+   "postedAsPrinted": "11/10/2021",
+   "openingAsPrinted": "12/15/2021 1:30 pm",
+   "explicitRebid": false,
+   "status": "Referenced documents were inaccessible",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=14Kb8pWeBGm_3QajCoN8P0DbIfn08xOzS&export=download&confirm=t",
+     "status": "Public request returned a missing file"
+    }
+   ]
+  },
+  {
+   "directoryRow": 157,
+   "title": "Hillcrest ES New Building",
+   "projectNumbers": [],
+   "postedAsPrinted": "10/25/2021",
+   "openingAsPrinted": "12/14/2021",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1g5hIDDTzFQbpbE_gqMsZAZOdD9i77PJ8&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "778bbf5259eeaeb42f073574be35ad1ef8e54802f2732314d9d2d2dea0501a36",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 158,
+   "title": "SFUSD Budget Office at 135 Van Ness Avenue - Roof Repairs",
+   "projectNumbers": [],
+   "postedAsPrinted": "10/18/2021",
+   "openingAsPrinted": "11/17/2021",
+   "explicitRebid": false,
+   "status": "Referenced documents were inaccessible",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=15mACviELUbmW3KyHR8YFBgtMAfO0ALrj&export=download&confirm=t",
+     "status": "Public request returned a missing file"
+    }
+   ]
+  },
+  {
+   "directoryRow": 159,
+   "title": "Galileo High School - Boilers and Vacuum Boiler Feedwater System Replacement",
+   "projectNumbers": [],
+   "postedAsPrinted": "07/08/2021",
+   "openingAsPrinted": "08/04/2021",
+   "explicitRebid": false,
+   "status": "Referenced documents were inaccessible",
+   "outcomeLinksAsLabelled": [
+    "Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1dzlfguWlmpM4nVc_mZ4CLkijJMBSirtw&export=download&confirm=t",
+     "status": "Public request returned a missing file"
+    }
+   ]
+  },
+  {
+   "directoryRow": 160,
+   "title": "Mission High School - Alteration of Classroom 342",
+   "projectNumbers": [],
+   "postedAsPrinted": "06/22/2021",
+   "openingAsPrinted": "07/21/2021",
+   "explicitRebid": false,
+   "status": "Referenced documents were inaccessible",
+   "outcomeLinksAsLabelled": [
+    "Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1j1jHC3Vp9LOizNRZDDt6VQpbZdMuAB1w&export=download&confirm=t",
+     "status": "Public request returned a missing file"
+    }
+   ]
+  },
+  {
+   "directoryRow": 161,
+   "title": "George Washington HS Storefront & Terracotta Replacement",
+   "projectNumbers": [],
+   "postedAsPrinted": "05/03/2021",
+   "openingAsPrinted": "06/01/2021",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid results"
+   ],
+   "documents": [
+    {
+     "label": "Bid results",
+     "download": "https://drive.usercontent.google.com/download?id=19OCp6p7mKh2uAAD3zJojcQO5IGOFbiJm&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "d1e8a1eccf142864e57d5f82a8724f6f19d5da41e30c035b0408e01f114a032d",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 162,
+   "title": "Hillcrest ES Roof Improvement",
+   "projectNumbers": [],
+   "postedAsPrinted": "04/22/2021",
+   "openingAsPrinted": "05/18/2021",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid results"
+   ],
+   "documents": [
+    {
+     "label": "Bid results",
+     "download": "https://drive.usercontent.google.com/download?id=1Y5g-Af2tKhfKe7I8czm9cY9eTA_2jcpC&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "de39426e5d3fe4cdf3867ba3829568309c038b471c56a2d74d6d258acb1f9dff",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 163,
+   "title": "SFUSD Science Core Curriculum 2021-2022 IFB No. SCC-2022",
+   "projectNumbers": [],
+   "postedAsPrinted": "04/07/2021",
+   "openingAsPrinted": "04/28/2021",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Intent to Award Notice (Posted 04/29/2021)"
+   ],
+   "documents": [
+    {
+     "label": "Intent to Award Notice (Posted 04/29/2021)",
+     "download": "https://drive.usercontent.google.com/download?id=1kWwUITTtRV4a9U9sy5IEWq7L3IeHilyI&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "4258bc12247584a5c5e1a703e756c8830acfaaf113f030e6353a3f0c6a2d8799",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 164,
+   "title": "555 Franklin Street - 601 McAllister Street SFUSD District Offices - Roof Replacement",
+   "projectNumbers": [],
+   "postedAsPrinted": "04/05/2021",
+   "openingAsPrinted": "05/05/2021",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=10G0g2AVT7vjJakdrsBcP4TKPfYkkbQrT&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "96eeaf76c2e91ca3160be9eb4ffac3f9d34a3eae850de32589158be06f655c81",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 165,
+   "title": "Sunset Elementary School - A.D.A. Site Improvement of Play Yard",
+   "projectNumbers": [],
+   "postedAsPrinted": "04/05/2021",
+   "openingAsPrinted": "05/04/2021",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1m7CBW11aiH48qK1MPIzOn80AoZbZNFmw&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "6500ad7d8fa849358d9d7c1768e96d85f9888d21d05d8171b42cc29b4112df58",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 166,
+   "title": "Aptos Middle School - Yard Improvements Project",
+   "projectNumbers": [],
+   "postedAsPrinted": "03/31/2021",
+   "openingAsPrinted": "04/29/2021",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Notice of Intent to Reject All Bids"
+   ],
+   "documents": [
+    {
+     "label": "Notice to Contractors Calling for Bids",
+     "download": "https://drive.usercontent.google.com/download?id=1-gK1K0JS_R85vWPxKTrJEPDvywshICtC&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "7e4243a296332bf3fa50b9c4de5cf9fcd2a60eb7da6a7112e50e49dd570be167",
+     "pages": 4
+    },
+    {
+     "label": "Notice of Intent to Reject All Bids",
+     "download": "https://drive.usercontent.google.com/download?id=1OcuqQpCaALhl1jilvVDKI83m66X7vjUs&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "063719d236284913ae3a15513d45e715130a204b38c568068f7d9847fcafbc1c",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 167,
+   "title": "Glen Park Elementary School - Yard Repaving Project",
+   "projectNumbers": [],
+   "postedAsPrinted": "03/31/2021",
+   "openingAsPrinted": "04/28/2021",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1aFuZf1cA5zvMcrHlJfQCSBrXg09F03u4&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "112060d379143c833f86a7407f619f32cbdbc4f2d175c1991195e1d2ff536315",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 168,
+   "title": "Rosa Parks Elementary School - Parking Lot Improvements",
+   "projectNumbers": [],
+   "postedAsPrinted": "03/31/2021",
+   "openingAsPrinted": "04/27/2021",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1HXcnKzlsseIBuvnCAvvWQYXigtzrqnZg&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "d52db11c0110129670bb8a44fc6902c8a5611965685bd043ca055fef2880cb26",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 169,
+   "title": "Gateway/KIPP Charter Schools - Reroofing Project",
+   "projectNumbers": [],
+   "postedAsPrinted": "03/29/2021",
+   "openingAsPrinted": "04/27/2021",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1oQRVjl6Ja3l8shv4SlMXJ3CEfUs1fDDT&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "59602931942376b05a96fdfffb057ac1d0c9f3ad96f5b3b189433c5a50ff3163",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 170,
+   "title": "George Washington High School - Expansion of Auto Shop Program Window Replacement",
+   "projectNumbers": [],
+   "postedAsPrinted": "03/25/2021",
+   "openingAsPrinted": "04/22/2021",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1-ApWKfTCOl_2NfznGhyo54Bp4tVhl2Q6&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "6cedd3efb0570f532737d1ecd6cb98a376bcdead2f5e80ec14e10a42f4e1150c",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 171,
+   "title": "Cleveland Elementary School - New Classroom Building and Interim Housing",
+   "projectNumbers": [],
+   "postedAsPrinted": "03/16/2021",
+   "openingAsPrinted": "04/21/2021",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Notice of Intent to Reject All Bids"
+   ],
+   "documents": [
+    {
+     "label": "Notice to Contractors Calling for Bids",
+     "download": "https://drive.usercontent.google.com/download?id=12ZxMtsy8e-DSgU2uB2TJLPsqNIW0IcB-&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "541edd65ac3f7986f20dc28e218860e4d04311ef0eaa7e300e9f595c94d5fd68",
+     "pages": 4
+    },
+    {
+     "label": "Notice of Intent to Reject All Bids",
+     "download": "https://drive.usercontent.google.com/download?id=1fTqBfFVsPVXSGSB3t-ZxVemk0plvrDVx&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "9a78a53924afce1b4d7d2f58ceb109b2365168aa7cf9096738337ef699eba854",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 172,
+   "title": "Paul Revere Elementary School Annex Building - Roofing Replacement Project",
+   "projectNumbers": [],
+   "postedAsPrinted": "03/01/2021",
+   "openingAsPrinted": "04/02/2021",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1ML--K5-7UN1qIJ_Y_kTQnQ-IzyMm_qxd&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "49f16704e58af4481f3983e1452e4e309c2662c5a31d8bcec82829eac306d273",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 173,
+   "title": "1235 Mission Street Office Building - Scope 4 Fire Alarm",
+   "projectNumbers": [],
+   "postedAsPrinted": "02/03/2021",
+   "openingAsPrinted": "03/17/2021",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1xYIHBB4ceCJq6TTvuxuepPgDgrv8OdKZ&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "0c66b7fcf36392f6e348d69f12d8629d01aee2022d8b2557888ce6ade4463e42",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 174,
+   "title": "Mission High School - Reroofing and Waterproofing Project - Phase 2",
+   "projectNumbers": [],
+   "postedAsPrinted": "01/26/2021",
+   "openingAsPrinted": "02/24/2021",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1krHsxssRgkKHXFwhLQVnxVBzuHYOv6Uf&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "a2bfd2fe6f3a6944373afc10a4f89e5b5b4968d01ca1ff213ed8419709004d02",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 175,
+   "title": "Argonne ES and Jean Parker ES",
+   "projectNumbers": [],
+   "postedAsPrinted": "01/21/2021",
+   "openingAsPrinted": "02/23/2021",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1elOh352TCPA0RRKyZvmU9tPOTins2j1n&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "cafcedc66aaa644f8d1a6a32f308c94ef251be2a9ae6677cea7585a08aed0e89",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 176,
+   "title": "135 Van Ness Avenue - Boiler #2, Vacuum Boiler Feedwater System and Sump Pump Replacement",
+   "projectNumbers": [],
+   "postedAsPrinted": "01/11/2021",
+   "openingAsPrinted": "02/11/2021",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Result"
+   ],
+   "documents": [
+    {
+     "label": "Bid Result",
+     "download": "https://drive.usercontent.google.com/download?id=1HjWsfng9-Xjnc3RPejceGtYZicfj6WNd&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "fda715420a3095098890c011671a6f33850962b85dfb26270b08d4efa16ba4ea",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 177,
+   "title": "Splunk IFB No. Splunk_2201219221",
+   "projectNumbers": [],
+   "postedAsPrinted": "12/23/2020",
+   "openingAsPrinted": "01/05/2021",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Intent to Award Notice (Posted 01/07/2021)"
+   ],
+   "documents": [
+    {
+     "label": "Intent to Award Notice (Posted 01/07/2021)",
+     "download": "https://drive.usercontent.google.com/download?id=1xj46ACWCIf6i9qSpL5gXhf0HJ5wnkUb2&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "a8c67b35c95b53a4ea242b5e36baf260e62d92fddaa35eb4624ad9baf9fce86c",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 178,
+   "title": "Infoblox & Maintenance IFB No. Infoblox_22012119321",
+   "projectNumbers": [],
+   "postedAsPrinted": "12/23/2020",
+   "openingAsPrinted": "01/05/2021",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Intent to Award Notice (Posted 01/06/2021)"
+   ],
+   "documents": [
+    {
+     "label": "Intent to Award Notice (Posted 01/06/2021)",
+     "download": "https://drive.usercontent.google.com/download?id=1saZGA4Smtg7S2pB8rdRd47ZlYun3gJoM&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "e4692d4c7c73756efc1e6166e366793339b87823664a72162ae6827bceca0038",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 179,
+   "title": "Palo Alto Networks Card IFB No. PAN_220-12-1189-21",
+   "projectNumbers": [],
+   "postedAsPrinted": "12/09/2020",
+   "openingAsPrinted": "12/21/2020",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Intent to Award Notice (Posted 12/22/2020)"
+   ],
+   "documents": [
+    {
+     "label": "Intent to Award Notice (Posted 12/22/2020)",
+     "download": "https://drive.usercontent.google.com/download?id=1oWBfgz_A45QjFovfA-nxoEAF8Mitukib&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "3ae8ff3ba4b329925cc619c32d66d8cddff12d054f072524d7c26f58942b3519",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 180,
+   "title": "SOTA/McAteer World Music Room Modernization",
+   "projectNumbers": [],
+   "postedAsPrinted": "11/5/2020",
+   "openingAsPrinted": "12/8/2020",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid results"
+   ],
+   "documents": [
+    {
+     "label": "Bid results",
+     "download": "https://drive.usercontent.google.com/download?id=179ovSHGrsxqCG3CSeD2zMq-SgyPn9AYn&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "ebe6fef363d26361cbfb2023e2f02c8717a4004300a6bc7979312a1d1a1888c6",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 181,
+   "title": "JAMF Casper Software Licenses, Maintenance & Support IFB No.",
+   "projectNumbers": [],
+   "postedAsPrinted": "10/07/2020",
+   "openingAsPrinted": "10/21/2020",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Intent to Award Notice (Posted 10/22/2020)"
+   ],
+   "documents": [
+    {
+     "label": "Intent to Award Notice (Posted 10/22/2020)",
+     "download": "https://drive.usercontent.google.com/download?id=1BM9i9sQtvOAVWjjMaXe5UYM7LNdoyD_w&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "a5ac4b1159f6298b363521b675d7ac423fee1b3ca60af82278cfcd58aab99caa",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 182,
+   "title": "Thurgood Marshall High School Modernization",
+   "projectNumbers": [],
+   "postedAsPrinted": "10/07/2020",
+   "openingAsPrinted": "11/04/2020",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Bid Results"
+   ],
+   "documents": [
+    {
+     "label": "Bid Results",
+     "download": "https://drive.usercontent.google.com/download?id=1x1qd3mmUGz61ZIEsklUHW46VkALn9jJO&export=download&confirm=t",
+     "status": "Original Word file retrieved and decoded",
+     "sha256": "4c987407bb0853e762d3f90db41ac5c52a3e8ed47cd3c122300406cfb60f53f1"
+    }
+   ]
+  },
+  {
+   "directoryRow": 183,
+   "title": "DELL/EMC IDPA DP5800 IFB No.",
+   "projectNumbers": [],
+   "postedAsPrinted": "09/23/2020",
+   "openingAsPrinted": "10/07/2020",
+   "explicitRebid": false,
+   "status": "At least one attachment reviewed",
+   "outcomeLinksAsLabelled": [
+    "Intent To Award (Posted 10/09/2020)"
+   ],
+   "documents": [
+    {
+     "label": "Intent To Award (Posted 10/09/2020)",
+     "download": "https://drive.usercontent.google.com/download?id=1z7uvfefm9uRMeN9gPkULLhuTLbZ0xU8B&export=download&confirm=t",
+     "status": "Original PDF retrieved and decoded",
+     "sha256": "8998cd427bdfe6c3c7eace25837845061f867cb71cba807c4bb933c1f3b4b7f7",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "directoryRow": 184,
+   "title": "Noriega Early Education School PA/Clock and Data Upgrades",
+   "projectNumbers": [],
+   "postedAsPrinted": "08/06/2020",
+   "openingAsPrinted": "09/03/2020",
+   "explicitRebid": false,
+   "status": "No separately identified result or award attachment on this directory row",
+   "outcomeLinksAsLabelled": [],
+   "documents": []
+  }
+ ]
+}

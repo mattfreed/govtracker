@@ -1,0 +1,166 @@
+{
+  "title": "SFUSD bid sheets checked against school board price tables",
+  "reviewed": "2026-11-28",
+  "dollars": "Nominal US dollars in the relevant solicitation years. Amounts refer to offers as printed. Signed losing bids, revisions and adjustments may explain a difference. Do not add losing prices to the winning offer or treat discrepancies as losses.",
+  "coverage": {
+    "formalDirectoryRows": 184,
+    "candidateDocumentsListed": 209,
+    "selection": "The review compared eligible available result sheets with at least two readable first-page prices against pricing references on the 2025 and 2026 annual board pages. These five entries were independently checked in the rendered result files. Historical files and missing or restricted copies prevent a district-wide error rate.",
+    "comparisonRows": 5,
+    "projectsWithDifferentReportedPrices": 4,
+    "renderingMismatchExcluded": 1
+  },
+  "records": [
+    {
+      "project": "Sunnydale administrative offices",
+      "projectNumber": "12463",
+      "contract": "6438",
+      "opening": "2025-09-24",
+      "selected": "Bana Builders, Inc.",
+      "selectedUSD": 2825000,
+      "comparisons": [
+        {
+          "bidder": "Better Building Construction",
+          "amountOnProcurementSheetUSD": 3380000,
+          "amountOnBoardRecordUSD": 595000,
+          "boardMinusProcurementUSD": -2785000
+        }
+      ],
+      "disposition": "The numerical ordering changes on the board table. The publicly posted bid sheet identifies the selected firm as lowest and puts Better Building fourth among priced bids. The original signed competing offer has not been collected. The bid sheet’s heading itself misdates the opening to April; the solicitation and executed agreement give September 24.",
+      "sources": [
+        {
+          "download": "https://drive.usercontent.google.com/download?id=1pjDilikiB7q594ADZttqYRfezlxw2qKX&export=download&confirm=t",
+          "where": "Published bid result, page 1, visible rendered copy",
+          "sha256": "99888d8d192a3928b2ecc5ea7cd28aae13a76bd036924f25bce53605a14d1624"
+        },
+        {
+          "download": "https://drive.usercontent.google.com/download?id=1kZzTmcfORfn20wNVTgekAIZ0vmGu1Cj5&export=download&confirm=t",
+          "where": "District-signed agreement page 2; adopted BoardDocs comparison, PDF pages 5–6",
+          "sha256": "f11aec5d1fc62f2bdb34ec33da49e96a148af74c84d30d89ba9c136f78d0f2b5"
+        }
+      ]
+    },
+    {
+      "project": "Marshall Elementary flooring and metal railings",
+      "projectNumber": "12508",
+      "contract": "6599",
+      "opening": "2026-03-20",
+      "selected": "Angotti & Reilly, Inc.",
+      "selectedUSD": 315000,
+      "comparisons": [
+        {
+          "bidder": "Better Building Construction",
+          "amountOnProcurementSheetUSD": 325000,
+          "amountOnBoardRecordUSD": 350000,
+          "boardMinusProcurementUSD": 25000
+        },
+        {
+          "bidder": "CER Construction",
+          "amountOnProcurementSheetUSD": 555500,
+          "amountOnBoardRecordUSD": 550000,
+          "boardMinusProcurementUSD": -5500
+        }
+      ],
+      "disposition": "The district’s annual board archive and project bid-result PDF print different losing prices. Both list the same low prime at $315,000; neither difference changes the selected firm. Separate bidder-signed forms and the final board approval copy were not obtained in this comparison.",
+      "sources": [
+        {
+          "download": "https://drive.usercontent.google.com/download?id=1W7YFynuAa4Jt2nXKTkhFc1l60oRBCmaO&export=download&confirm=t",
+          "where": "Published bid result, page 1, visible rendered copy",
+          "sha256": "0d798680736083ac10b89ad26adcb3bd8529f514e946154eb91aeb6396923ac5"
+        },
+        {
+          "download": "https://www.sfusd.edu/about-sfusd/board-education/board-meeting-calendar-and-agendas/2026-meeting-documents",
+          "where": "April 14, 2026, contract 6599, item 47",
+          "sha256": "f435f40b476a27c2ffd6972d885fef12697f7a0cc8f1e3235c3bbe4ae5e85035"
+        }
+      ]
+    },
+    {
+      "project": "Thurgood Marshall Academic High School auditorium finish work",
+      "projectNumber": "12380",
+      "contract": "6575",
+      "opening": "2026-03-09",
+      "selected": "Bana Builders, Inc.",
+      "selectedUSD": 334000,
+      "comparisons": [
+        {
+          "bidder": "Wickman Development & Construction",
+          "amountOnProcurementSheetUSD": 452000,
+          "amountOnBoardRecordUSD": 465000,
+          "boardMinusProcurementUSD": 13000
+        }
+      ],
+      "disposition": "The March public result was provisional. The April board archive gives a different Wickman bid and the same $334,000 low Bana selection. Any allowance or revision explaining the change requires the signed submission. This was smaller auditorium finish work, separate from the later gym and auditorium construction at the same project number.",
+      "sources": [
+        {
+          "download": "https://drive.usercontent.google.com/download?id=15ynXyiveMkjlfogHfN2APvz7X546SbsJ&export=download&confirm=t",
+          "where": "Published bid result, page 1, visible rendered copy",
+          "sha256": "8704008374bf7a401dfaa88ef101e474e4bf9fb8f0301784f13055fb9490cb50"
+        },
+        {
+          "download": "https://www.sfusd.edu/about-sfusd/board-education/board-meeting-calendar-and-agendas/2026-meeting-documents",
+          "where": "April 14, 2026, contract 6575, item 39",
+          "sha256": "f435f40b476a27c2ffd6972d885fef12697f7a0cc8f1e3235c3bbe4ae5e85035"
+        }
+      ]
+    },
+    {
+      "project": "Jefferson Elementary technology upgrades",
+      "projectNumber": "12416",
+      "contract": "6197",
+      "opening": "2024-11-14",
+      "selected": "CER Construction",
+      "selectedUSD": 886600,
+      "comparisons": [
+        {
+          "bidder": "Better Building Construction (listed as Better Builder Construction on the bid sheet)",
+          "amountOnProcurementSheetUSD": 985300,
+          "amountOnBoardRecordUSD": 895300,
+          "boardMinusProcurementUSD": -90000
+        }
+      ],
+      "disposition": "The two district publications give different prices for a losing tender. The discrepancy reverses the order of the two losing firms. Both publications agree on CER at $886,600 and Cal Pacific at $983,700. The public documents reviewed do not establish the amount the losing firm originally signed.",
+      "sources": [
+        {
+          "download": "https://drive.usercontent.google.com/download?id=1boNQywF1MUbhPXFOM_4DNxPyD8PwG6Jp&export=download&confirm=t",
+          "where": "Published bid result, page 1, visible rendered copy",
+          "sha256": "a654389f92b4e3a5115fcd8ca64f960fa900038050b867286478207234cba331"
+        },
+        {
+          "download": "https://www.sfusd.edu/about-sfusd/board-education/board-meeting-calendar-and-agendas/2025-meeting-documents",
+          "where": "January 14, 2025, contract 6197, item 43",
+          "sha256": "5b5afc32caef3ebaa82675dd6a3e40eb9af888fb1ae56969ecdd73594de79420"
+        }
+      ]
+    },
+    {
+      "project": "Balboa and Galileo high school public-address upgrade, package 3",
+      "projectNumber": "12382",
+      "contract": "6220",
+      "opening": "2024-12-18",
+      "selected": "Cal Pacific Construction, Inc.",
+      "selectedUSD": 4167000,
+      "comparisons": [
+        {
+          "bidder": "Cal Pacific Construction, Inc.",
+          "amountOnProcurementSheetUSD": 4167000,
+          "amountOnBoardRecordUSD": 4167000,
+          "boardMinusProcurementUSD": 0
+        }
+      ],
+      "disposition": "Ruled out. Native PDF text extraction yielded $4,162,000 followed by a stray 7. Rendering the public result makes the corrected $4,167,000 visible; the board record agrees. No $5,000 contract discrepancy is established.",
+      "sources": [
+        {
+          "download": "https://drive.usercontent.google.com/download?id=13sG6nutMp27cJpmRAV_wT6kTCVeYPPHA&export=download&confirm=t",
+          "where": "Published bid result, page 1, visible rendered copy",
+          "sha256": "f3653ce74bdaa8c3bb6d6af3cc9516a44665a51773b3df83eea1d4aadee9c6bd"
+        },
+        {
+          "download": "https://www.sfusd.edu/about-sfusd/board-education/board-meeting-calendar-and-agendas/2025-meeting-documents",
+          "where": "February 11, 2025, contract 6220, item 36",
+          "sha256": "5b5afc32caef3ebaa82675dd6a3e40eb9af888fb1ae56969ecdd73594de79420"
+        }
+      ]
+    }
+  ]
+}

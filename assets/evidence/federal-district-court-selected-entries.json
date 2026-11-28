@@ -1,5 +1,5 @@
 {
- "title": "Selected entries from six Northern District of California criminal dockets",
+ "title": "Selected entries from eight Northern District of California criminal dockets",
  "scope": "Clerk docket metadata and verified court-filed PDFs. Amounts are reported only where an entry names the payment. A federal fine or assessment is distinct from a recovery by San Francisco.",
  "dockets": [
   {
@@ -43,6 +43,20 @@
    "number": "3:17-cr-00175",
    "archivedHtmlSHA256": "b9b8cdf0d1e10c33471c4e8da39605ae1cb1b6ff76e4b9df0af8cd2c2c6b421f",
    "extractSHA256": "5c3956436aa4977ef8e4dc64499c8ddee3097f3bf6b191467dfaf353ed4608cf"
+  },
+  {
+   "docket": "67637301",
+   "url": "https://www.courtlistener.com/docket/67637301/united-states-v-zl-properties/",
+   "number": "3:23-cr-00221",
+   "archivedHtmlSHA256": "330fd9ab745d1568cc7b08aa3f84b25550b44219ae6981cbc568a13944593c0b",
+   "extractSHA256": "fc2ac8fc37a034fc6840243feec62f21719a78e87e712449bc7db90b54107162"
+  },
+  {
+   "docket": "67619483",
+   "url": "https://www.courtlistener.com/docket/67619483/united-states-v-li/",
+   "number": "3:23-cr-00220",
+   "archivedHtmlSHA256": "0c2addcd26669921d768c3bc73cd03485550f0355fdc88f18fccb9a8b9ed1855",
+   "extractSHA256": "0e99ee3cf07d862f3c6b7cf4df17186cb7613c6769567e9b0cdd9471d657fb6f"
   }
  ],
  "entries": [
@@ -202,6 +216,38 @@
    "filed": "Sep 14, 2020",
    "title": "Payment Record Card",
    "amountUSD": null
+  },
+  {
+   "docket": "67637301",
+   "documentNumber": "13",
+   "filed": "Oct 18, 2023",
+   "originalPdf": "https://storage.courtlistener.com/recap/gov.uscourts.cand.415513/gov.uscourts.cand.415513.13.0.pdf",
+   "pdfSHA256": "45e4764708b62ca8130582ed81bb6376af6c3ca3f8687d0f64feb60ead95c8f5",
+   "title": "Criminal judgment and corporate fine"
+  },
+  {
+   "docket": "67637301",
+   "documentNumber": "15",
+   "filed": "Nov 2, 2023",
+   "title": "Payment of special assessment",
+   "paidOn": "2023-10-23",
+   "amountUSD": 800
+  },
+  {
+   "docket": "67637301",
+   "documentNumber": "16",
+   "filed": "Nov 2, 2023",
+   "title": "Payment of criminal fine",
+   "paidOn": "2023-10-23",
+   "amountUSD": 1000000
+  },
+  {
+   "docket": "67619483",
+   "documentNumber": "36",
+   "filed": "Jul 27, 2026",
+   "originalPdf": "https://storage.courtlistener.com/recap/gov.uscourts.cand.415538/gov.uscourts.cand.415538.36.0.pdf",
+   "pdfSHA256": "8e790a982594116bc6349807cbaa161d3e10ab8abfa0e91843edee7fedc99697",
+   "title": "Dismissal of information after deferred prosecution"
   }
  ]
 }

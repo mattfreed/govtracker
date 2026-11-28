@@ -2748,5 +2748,35 @@
   "seconds": 43.0,
   "passages": 11,
   "audioStatus": "temporary-local"
+ },
+ "academy-of-art-settlement-and-491-post": {
+  "seconds": 55.9,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "glide-housing-rent-receivable-writeoffs": {
+  "seconds": 40.6,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "hotel-des-arts-room-use-exchange": {
+  "seconds": 43.0,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "larkin-street-donor-restriction-balances": {
+  "seconds": 44.9,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "meda-housing-cost-and-grant-accruals": {
+  "seconds": 41.1,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "sfusd-five-elevator-single-bidder": {
+  "seconds": 58.3,
+  "passages": 13,
+  "audioStatus": "temporary-local"
  }
 }
