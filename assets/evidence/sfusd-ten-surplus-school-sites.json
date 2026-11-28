@@ -1,0 +1,226 @@
+{
+ "title": "Ten properties designated surplus by the school district in 2007",
+ "asOf": "2026-11-28",
+ "scope": "Dated evidence of use and disposition. The 2013 district letter names seven of ten. For the remaining properties the register identifies the record used and limits of any address match. Later proposals and alternatives are not completed transactions.",
+ "rows": [
+  {
+   "site": "20 Cook Street",
+   "date": "2013",
+   "verified": "The district said its early-learning administrative center was fully occupied.",
+   "sources": [
+    "response",
+    "hearing"
+   ]
+  },
+  {
+   "site": "1155 Page Street",
+   "date": "2013",
+   "verified": "The district described a twenty-year ground lease for a private early-childhood school.",
+   "sources": [
+    "response",
+    "hearing"
+   ]
+  },
+  {
+   "site": "700 Font Boulevard",
+   "date": "2011",
+   "verified": "The district reported a sale to San Francisco State University for $11.1 million. The 2009 report describes an earlier $20.1 million contingent bid that did not close. The university separately filed a 2011 acquisition notice.",
+   "sources": [
+    "response",
+    "jury",
+    "auction",
+    "state"
+   ]
+  },
+  {
+   "site": "2340 Jackson Street",
+   "date": "2013",
+   "verified": "The district reported renovation and reopening as a district Montessori school.",
+   "sources": [
+    "response",
+    "hearing"
+   ]
+  },
+  {
+   "site": "1512 Golden Gate Avenue",
+   "date": "2013",
+   "verified": "The district reported renovation and reopening for two public charter middle schools.",
+   "sources": [
+    "response",
+    "hearing"
+   ]
+  },
+  {
+   "site": "1950 Mission Street",
+   "date": "2021",
+   "verified": "The 2014 approved exchange included City land and $2.675 million. The housing department documented the April 2021 opening and 157 units.",
+   "sources": [
+    "response",
+    "exchange",
+    "bla",
+    "housing21"
+   ]
+  },
+  {
+   "site": "1101 Connecticut Street",
+   "date": "2019",
+   "verified": "The City separately authorized a $1.8 million exercise of its 2014 option in February 2016. The housing department reported 72 units completed in January 2019.",
+   "sources": [
+    "response",
+    "option",
+    "housing19"
+   ]
+  },
+  {
+   "site": "1340 Bush Street",
+   "date": "2014",
+   "verified": "District testimony reported a school playground above a revenue-producing leased garage. No current garage revenue or lease expiration is assigned.",
+   "sources": [
+    "hearing",
+    "slides"
+   ]
+  },
+  {
+   "site": "7th Avenue and Lawton Street",
+   "date": "2022",
+   "verified": "2014 testimony discussed open land and competing potential uses. A signed 2022 proposal described an unfulfilled 2019 request for qualifications and proposed cooperative educator housing. This does not establish an award, funding, start or completion.",
+   "sources": [
+    "hearing",
+    "proposal",
+    "slides"
+   ]
+  },
+  {
+   "site": "1350 7th Avenue parking lot",
+   "date": "2026 directory retrieval",
+   "verified": "The reproduced 2014 district presentation distinguishes this parking lot from 7th and Lawton. SFMTA operates a 7th/Irving lot at 1340 7th Avenue. The two numbers differ; a lease or assessor-parcel exhibit is needed before attributing current lease income or ownership from the directory alone.",
+   "sources": [
+    "slides",
+    "lot",
+    "hearing"
+   ]
+  }
+ ],
+ "exchange_detail": {
+  "city_appraisal_1950_mission_usd": [
+   6300000,
+   9450000
+  ],
+  "school_appraisal_1950_mission_usd": 13400000,
+  "negotiated_1950_mission_usd": 9775000,
+  "negotiated_parcel_e_and_lot_53_net_of_easement_usd": 7100000,
+  "cash_authorized_by_exchange_usd": 2675000,
+  "prior_parcel_e_appraisal_subject_to_school_parking_lease_usd": 4584000,
+  "prior_parcel_e_appraisal_without_lease_usd": 7500000,
+  "notes": "The school district held the parking lease. The two values for the City-owned parcel measured different property interests. Appraiser assumptions for 1950 Mission also matter. The fiscal analyst recommended approval of the negotiated exchange. These comparisons do not measure a loss.",
+  "sources": [
+   "bla",
+   "prior",
+   "exchange"
+  ]
+ },
+ "sources": [
+  {
+   "id": "jury",
+   "title": "Use It or Lose It, PDF pages 5–7 and 9, with the earlier school board resolution in Appendix 2",
+   "url": "https://civilgrandjury.archive.sf.gov/2008_2009/UseIT_OR_LoseIT.pdf",
+   "sha256": "3d3b6ee3c84df9eb96139e4323dfd6d4ba848fc76b749e4c5cab1747d064b75a"
+  },
+  {
+   "id": "auction",
+   "title": "School board hearing on 700 Font, written and oral bids, contingencies, escrow deadlines and deferred final acceptance",
+   "url": "https://sanfrancisco.granicus.com/TranscriptViewer.php?clip_id=4421&view_id=47",
+   "sha256": "ad1cd27643e30db9c34e0da4a879e7336b7a9154301f9e6df0809dfae807b280"
+  },
+  {
+   "id": "resolution",
+   "title": "Resolution 435-09 responding to the civil grand jury, including the voter-approved 2004 education fund",
+   "url": "https://sfbos.org/ftp/uploadedfiles/bdsupvrs/resolutions09/r0435-09.pdf",
+   "sha256": "6c89f6527279d42640863fc94bd68384015900dce95d52a6230f69eb7dbc56d4"
+  },
+  {
+   "id": "response",
+   "title": "Written District response, PDF pages 3–5 and 7–8, including the 2011 price, seven named sites and property working group",
+   "url": "https://sanfrancisco.legistar1.com/sanfrancisco/attachments/65796.pdf",
+   "sha256": "fa656396c02d4356ef07f7d14290a77c2473c53b3a4e9b65b9b4831ac9b7dbe6"
+  },
+  {
+   "id": "state",
+   "title": "State environmental filing 2011098249 for the University’s planned acquisition of the former School of the Arts",
+   "url": "https://ceqanet.lci.ca.gov/2011098249",
+   "sha256": "5ac0a0ba379aac827f39ce9b5501cca0204b66a9019c47594e7809ec49dc6a6e"
+  },
+  {
+   "id": "controller",
+   "title": "Recommendation tracking, PDF pages 18–19, reproducing district, Board and Mayor responses",
+   "url": "https://www.sf.gov/sites/default/files/2025-01/08-09%20Status%20of%20the%20Civil%20Grand%20Jury%20Recommendations.pdf",
+   "sha256": "86ed27a4b12f934649d25be77484c482d7c914899792cdaa892b032c850ae1cb"
+  },
+  {
+   "id": "exchange",
+   "title": "Resolution 331-14 approving the Mission Street exchange and $2,675,000 payment",
+   "url": "https://sfbos.org/ftp/uploadedfiles/bdsupvrs/resolutions14/r0331-14.pdf",
+   "sha256": "f83e231afaab0f761a51353344c41eb8049f528d70e636e6a0be4853ac4f0ccf"
+  },
+  {
+   "id": "option",
+   "title": "Resolution 55-16, separate acquisition of 1101 Connecticut Street, exercising November 2014 option",
+   "url": "https://www.sfbos.org/ftp/uploadedfiles/bdsupvrs/resolutions16/r0055-16.pdf",
+   "sha256": "a24a521a7489a03388ea2bce590a44ddf747a1578a05e364ceabfe118e0924db"
+  },
+  {
+   "id": "housing19",
+   "title": "2018–19 progress report, PDF page 17 on the new homes at 1101 Connecticut",
+   "url": "https://media.api.sf.gov/documents/MOHCD_Annual_Progress_Report_2018-2019.pdf",
+   "sha256": "65b818ab8e5b19741a106779460312220f99ea910d59157b17a29d67c02098a7"
+  },
+  {
+   "id": "housing21",
+   "title": "2020–21 progress report, PDF page 16 for opening and page 56 for the 157 homes at 1950 Mission",
+   "url": "https://media.api.sf.gov/documents/MOHCD_Annual_Progress_Report_FY2020-2021.pdf",
+   "sha256": "16194a96626efd24a8bed866796cfbb2a7e3956d793829ebc0f83cbb9e00895a"
+  },
+  {
+   "id": "hearing",
+   "title": "District presentation to the January 30, 2014 City and School District Select Committee, official broadcast captions",
+   "url": "https://sanfrancisco.granicus.com/TranscriptViewer.php?clip_id=19230",
+   "sha256": "de8890fa21b61f09b259b5c7f34a44358aa5408d0ef579156de82bca8eb3526d"
+  },
+  {
+   "id": "meeting",
+   "title": "Committee file 140019, official agenda and recording index",
+   "url": "https://sfgov.legistar.com/MeetingDetail.aspx?GUID=6E4942DC-2CBB-495C-8D3F-A5AFAC584DBB&ID=296480",
+   "sha256": "3894f42c3f924d9c5b3c94037e4173a7b233e7040ad45f4bbd5eae107b89eed3"
+  },
+  {
+   "id": "slides",
+   "title": "Third-party reproduction of district presentation, slides 5–8; spelling and addresses checked separately where possible",
+   "url": "https://www.sambuz.com/doc/city-and-school-district-select-committee-ppt-presentation-417836",
+   "sha256": "c8979faceae1da9209a01052fe6fe2e6a8e63dfafb93b9a3aebdd31116099e8a"
+  },
+  {
+   "id": "proposal",
+   "title": "February 13, 2022 district supervisor proposal to Housing Stability Fund Oversight Board",
+   "url": "https://media.api.sf.gov/documents/Proposal_-_Education_Housing_Co-Op_.pdf",
+   "sha256": "d906cc5be6ecb98c1a9ded06866293d15c7f9e080dde39b2c03b1163e33daf53"
+  },
+  {
+   "id": "lot",
+   "title": "SFMTA public parking directory, operating street address 1340 7th Avenue",
+   "url": "https://www.sfmta.com/garages-lots/7th-aveirving-lot",
+   "sha256": "d42cc27ef46c1ae38c92160f7d64e24386739b24b2a58045c2dfb96b10404323"
+  },
+  {
+   "id": "bla",
+   "title": "2014 Budget and Legislative Analyst, printed pages 27–32, file 140810; appraisals and negotiated values",
+   "url": "https://sfgov.legistar.com/View.ashx?M=F&ID=3237948&GUID=1BC30A76-4A27-4832-9379-DA9C3BC26722",
+   "sha256": "8c2d1345f15d77b7f0bb9f87e8f33213e8898c91e0ad4e96973728d39b60a83d"
+  },
+  {
+   "id": "prior",
+   "title": "2013 Budget and Legislative Analyst, file 131126, valuations with and without school lease",
+   "url": "https://sfgov.legistar.com/View.ashx?M=F&ID=2747807&GUID=0DC40CF1-FAAA-442F-BC0C-1921B5009CF6",
+   "sha256": "a1168d8ec6eb14025cbffa12151171098bde6339f9c69918639a4cf1a25b2145"
+  }
+ ]
+}

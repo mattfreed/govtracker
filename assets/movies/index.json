@@ -2883,5 +2883,30 @@
   "seconds": 63.1,
   "passages": 13,
   "audioStatus": "temporary-local"
+ },
+ "sfusd-arts-bond-reallocation": {
+  "seconds": 62.2,
+  "passages": 13,
+  "audioStatus": "temporary-local"
+ },
+ "sfusd-earthquake-duplicate-benefits": {
+  "seconds": 51.0,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "sfusd-surplus-school-property-dispositions": {
+  "seconds": 56.5,
+  "passages": 13,
+  "audioStatus": "temporary-local"
+ },
+ "summer-meal-site-review-deadlines": {
+  "seconds": 43.7,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "water-utility-mitigation-grant-reports": {
+  "seconds": 44.5,
+  "passages": 11,
+  "audioStatus": "temporary-local"
  }
 }
