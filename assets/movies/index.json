@@ -388,8 +388,10 @@
   "passages": 30
  },
  "contract-window-donations": {
-  "seconds": 121.1,
-  "passages": 33
+  "seconds": 121.8,
+  "passages": 33,
+  "audioStatus": "mixed-narration",
+  "narrator": "Maven and temporary local narration"
  },
  "contracting-out-city-could-staff": {
   "seconds": 135.4,
@@ -3153,6 +3155,21 @@
  },
  "city-attorney-campaign-termination-cash": {
   "seconds": 46.0,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "campaign-search-registration-gaps": {
+  "seconds": 49.8,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "mayoral-campaign-negative-closing-balance": {
+  "seconds": 52.6,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "mayoral-mailer-debt-before-donor-receipt": {
+  "seconds": 48.7,
   "passages": 11,
   "audioStatus": "temporary-local"
  }

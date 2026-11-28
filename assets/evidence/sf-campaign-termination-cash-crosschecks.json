@@ -1,0 +1,100 @@
+{
+  "as_of": "2026-11-28",
+  "source_filing_index": "https://data.sfgov.org/resource/qizs-bwft.csv?%24select=form_type%2Cfiling_id_number%2Cfppc_id%2Cfiler_name%2Cfiling_date%2Cstart_date%2Cend_date%2Cfiling_type%2Cfiling_version%2Cfiler_nid%2Cfiling_nid%2Ccurrent_status%2Crejected%2Cis_termination%2Crendering_url&%24where=form_type%20in%20%28%27FPPC460%27%2C%27FPPC410%27%29&%24order=filing_id_number&%24limit=50000",
+  "source_financial_summary": "https://data.sfgov.org/resource/9ggq-m8hp.csv?%24select=form_type%2Cfiling_id_number%2Cfiling_date%2Cstart_date%2Cend_date%2Cfiling_type%2Cfiler_name%2Cfppc_id%2Cfiler_nid%2Cfiling_nid%2Cline_12_col_a%2Cline_13_col_a%2Cline_14_col_a%2Cline_15_col_a%2Cline_16_col_a%2Cline_19_col_a&%24where=form_type%3D%27FPPC460%27&%24order=filing_id_number&%24limit=50000",
+  "registered_termination_filter": "https://data.sfgov.org/resource/qizs-bwft.csv?%24select=form_type%2Cfiling_id_number%2Cfppc_id%2Cfiler_name%2Cfiling_date%2Cstart_date%2Cend_date%2Cfiling_type%2Cfiling_version%2Cfiler_nid%2Cfiling_nid%2Ccurrent_status%2Crejected%2Cis_termination%2Crendering_url&%24where=form_type%3D%27FPPC460%27%20and%20is_termination%3Dtrue&%24limit=50000",
+  "coverage": {
+    "Form 460 versions in city filing index": 32868,
+    "Form 460 versions flagged as termination": 2469,
+    "Current indexed versions with nonzero electronic line 16 matched to original by filing ID": 97,
+    "Of those 97, original cover did not check termination": 35,
+    "Current indexed versions with electronic zero": 1149,
+    "Current indexed versions with no matched electronic line 16": 1014
+  },
+  "method": "The City’s termination flag and financial summary are separate records. Filter by the actual statement version and signed cover. Compare the signed line 16 with the electronic field and later reporting periods for the same committee registration. Counts of versions can include repeated one-time money. These are not amounts lost or counts of guilty campaigns.",
+  "examples": [
+    {
+      "committee": "Shahram Shariati for Mayor 2024",
+      "registered_id": "1475802",
+      "disposition": "The closing financial form printed negative $10,375.18, with no outstanding debts. The organizational form checked termination on March 9, 2025. The index lists no subsequent reporting period for its financial statement.",
+      "originals": [
+        {
+          "filing_id": "213563056",
+          "download": "https://netfile.com/Connect2/api/public/image/213563056",
+          "sha256": "663a207e18bf42776e4c11d2eeb33735fc14a1c2f6e84e7e753017857b93b012"
+        },
+        {
+          "filing_id": "213563069",
+          "download": "https://netfile.com/Connect2/api/public/image/213563069",
+          "sha256": "52a42e9031e63c93bd714ab4ed5fbc38ebc246c1e2a7a2a21849a1967be4f9d2"
+        },
+        {
+          "filing_id": "213563173",
+          "download": "https://netfile.com/Connect2/api/public/image/213563173",
+          "sha256": "909cb44a88b9a220d29bd6535fd9d7c07ff94923e5910ca46feed11e32164e24"
+        }
+      ]
+    },
+    {
+      "committee": "Nelson Mei for Mayor 2024",
+      "registered_id": "1473044",
+      "disposition": "A January termination reported $1,500. The subsequent financial statement recorded a negative $1,500 Schedule A entry and closed at zero. The final organizational filing checked termination.",
+      "originals": [
+        {
+          "filing_id": "212744477",
+          "download": "https://netfile.com/Connect2/api/public/image/212744477",
+          "sha256": "1568f022e1081a5754acefae56d4b1722b01c07d3d196bf321b7cb377ee325cb"
+        },
+        {
+          "filing_id": "213140511",
+          "download": "https://netfile.com/Connect2/api/public/image/213140511",
+          "sha256": "1287ad79a99cc7fd528d6ac706bd42ce08eecb75109d5e1e026d7f0a6a99f799"
+        },
+        {
+          "filing_id": "213140458",
+          "download": "https://netfile.com/Connect2/api/public/image/213140458",
+          "sha256": "fc266c7456c662759218326b23baa3cc6798fd51baa8d4ee3cc0cc936d227658"
+        }
+      ]
+    },
+    {
+      "committee": "John Hamasaki for District Attorney 2022",
+      "registered_id": "1452239",
+      "disposition": "The June 2023 copy retrieved under a major-donor registration checked termination and showed $750.89. The candidate committee copy covering the same period checked semiannual. In March 2025 the committee submitted a later financial statement with zero ending cash and a separate organizational termination.",
+      "originals": [
+        {
+          "filing_id": "208548406",
+          "download": "https://netfile.com/Connect2/api/public/image/208548406",
+          "sha256": "f7724593bbfe74540bac68cb781442b01fe61ff080ed2a8c79618cb23ec194f6"
+        },
+        {
+          "filing_id": "208548537",
+          "download": "https://netfile.com/Connect2/api/public/image/208548537",
+          "sha256": "209e6adeb6afc883a45d79a315dd29d6ac9959cd8237e790952a306b186accca"
+        },
+        {
+          "filing_id": "213708820",
+          "download": "https://netfile.com/Connect2/api/public/image/213708820",
+          "sha256": "86789db907512db65cf4bcd5901a488bd30df667884cf6023d6d8b24f166f1ea"
+        },
+        {
+          "filing_id": "213708980",
+          "download": "https://netfile.com/Connect2/api/public/image/213708980",
+          "sha256": "da38b47265551e8d8f6872000b0b1f443e5dff996631e4d803684efdf3acec91"
+        }
+      ]
+    },
+    {
+      "committee": "Bassan for Supervisor 2018",
+      "registered_id": "1407252",
+      "disposition": "For filing 176156947, the electronic summary dataset reports negative $70.34. The public signed amended PDF checks termination and prints $0.00 on line 16. Its signed summary shows opening $1,726.93 and payments $3,295.57. The electronic record shows opening $1,656.58 and payments $3,295.56. The signed PDF prints its committee ID as pending. The public record does not establish why the two sources disagree.",
+      "originals": [
+        {
+          "filing_id": "176156947",
+          "download": "https://netfile.com/Connect2/api/public/image/176156947",
+          "sha256": "6282fc65c67c5b8466c50a3b9113aa994e4f15d07534c10c453a0bb4bea89be7"
+        }
+      ]
+    }
+  ]
+}

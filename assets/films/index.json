@@ -547,6 +547,10 @@
   "seconds": 50.6,
   "poster": "campaign-receipts-five-supervisor-committees.jpg"
  },
+ "campaign-search-registration-gaps": {
+  "seconds": 49.8,
+  "poster": "campaign-search-registration-gaps.jpg"
+ },
  "campaign-vendor-invoices-before-formation": {
   "seconds": 51.3,
   "poster": "campaign-vendor-invoices-before-formation.jpg"
@@ -784,7 +788,7 @@
   "poster": "contract-notices-filed-late.jpg"
  },
  "contract-window-donations": {
-  "seconds": 121.1,
+  "seconds": 121.8,
   "poster": "contract-window-donations.jpg"
  },
  "contracting-out-city-could-staff": {
@@ -1538,6 +1542,14 @@
  "maxine-hall-clinic-construction-settlement": {
   "seconds": 48.0,
   "poster": "maxine-hall-clinic-construction-settlement.jpg"
+ },
+ "mayoral-campaign-negative-closing-balance": {
+  "seconds": 52.6,
+  "poster": "mayoral-campaign-negative-closing-balance.jpg"
+ },
+ "mayoral-mailer-debt-before-donor-receipt": {
+  "seconds": 48.7,
+  "poster": "mayoral-mailer-debt-before-donor-receipt.jpg"
  },
  "meal-contracts-under-the-line": {
   "seconds": 130.6,
