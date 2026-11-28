@@ -471,6 +471,10 @@
   "seconds": 56.3,
   "poster": "caltrain-farebox-setaside-receivable.jpg"
  },
+ "caltrain-guadalupe-bridge-cost-reset": {
+  "seconds": 52.6,
+  "poster": "caltrain-guadalupe-bridge-cost-reset.jpg"
+ },
  "caltrain-operator-performance-fee-disclosures": {
   "seconds": 43.1,
   "poster": "caltrain-operator-performance-fee-disclosures.jpg"
@@ -818,6 +822,14 @@
  "disputed-grant-reimbursement-two-reporting-levels": {
   "seconds": 44.3,
   "poster": "disputed-grant-reimbursement-two-reporting-levels.jpg"
+ },
+ "district-nine-campaign-subvendors-and-refund": {
+  "seconds": 40.8,
+  "poster": "district-nine-campaign-subvendors-and-refund.jpg"
+ },
+ "district-six-2002-spending-ceiling": {
+  "seconds": 46.7,
+  "poster": "district-six-2002-spending-ceiling.jpg"
  },
  "district-six-newsletter-and-campaign-resources": {
   "seconds": 40.5,
@@ -2598,6 +2610,10 @@
  "turk-street-construction-award-and-delivery": {
   "seconds": 46.9,
   "poster": "turk-street-construction-award-and-delivery.jpg"
+ },
+ "two-2004-campaigns-missing-audit-records": {
+  "seconds": 43.3,
+  "poster": "two-2004-campaigns-missing-audit-records.jpg"
  },
  "two-campaigns-one-mistaken-deposit": {
   "seconds": 46.3,

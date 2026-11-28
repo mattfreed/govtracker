@@ -3048,5 +3048,25 @@
   "seconds": 46.3,
   "passages": 11,
   "audioStatus": "temporary-local"
+ },
+ "caltrain-guadalupe-bridge-cost-reset": {
+  "seconds": 52.6,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "district-nine-campaign-subvendors-and-refund": {
+  "seconds": 40.8,
+  "passages": 10,
+  "audioStatus": "temporary-local"
+ },
+ "district-six-2002-spending-ceiling": {
+  "seconds": 46.7,
+  "passages": 10,
+  "audioStatus": "temporary-local"
+ },
+ "two-2004-campaigns-missing-audit-records": {
+  "seconds": 43.3,
+  "passages": 11,
+  "audioStatus": "temporary-local"
  }
 }
