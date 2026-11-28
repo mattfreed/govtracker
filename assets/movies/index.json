@@ -3008,5 +3008,45 @@
   "seconds": 45.8,
   "passages": 11,
   "audioStatus": "temporary-local"
+ },
+ "caltrain-25th-avenue-construction-closeout": {
+  "seconds": 52.1,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "cornerstone-contractor-contributions": {
+  "seconds": 45.9,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "kim-2010-campaign-cash-and-settlement": {
+  "seconds": 41.4,
+  "passages": 10,
+  "audioStatus": "temporary-local"
+ },
+ "maufas-school-board-campaign-records": {
+  "seconds": 43.4,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "medina-campaign-loan-conversion": {
+  "seconds": 40.3,
+  "passages": 10,
+  "audioStatus": "temporary-local"
+ },
+ "supervisor-campaign-minimum-wage-ad": {
+  "seconds": 47.2,
+  "passages": 10,
+  "audioStatus": "temporary-local"
+ },
+ "technology-marketplace-contract-balance-reconciliation": {
+  "seconds": 52.9,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "two-campaigns-one-mistaken-deposit": {
+  "seconds": 46.3,
+  "passages": 11,
+  "audioStatus": "temporary-local"
  }
 }
