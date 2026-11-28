@@ -1070,8 +1070,10 @@
   "passages": 39
  },
  "school-district-high-risk-three-times": {
-  "seconds": 178.5,
-  "passages": 38
+  "seconds": 173.9,
+  "passages": 38,
+  "audioStatus": "mixed-narration",
+  "narrator": "Michael and temporary local narration"
  },
  "scoot-subcontractor-permit-penalty": {
   "seconds": 93.3,
@@ -2563,6 +2565,46 @@
  "sfpuc-capital-scheduling-consultants": {
   "seconds": 42.5,
   "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "academy-of-sciences-grant-overhead": {
+  "seconds": 40.1,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "bart-promotional-inventory-destinations": {
+  "seconds": 44.5,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "bart-retiree-property-return-checklists": {
+  "seconds": 43.6,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "bart-station-closing-pay-adjustments": {
+  "seconds": 45.6,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "conservatory-student-loan-disbursements": {
+  "seconds": 40.7,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "housing-assistance-rent-recertifications": {
+  "seconds": 42.6,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "reality-house-west-inspection-and-rent-records": {
+  "seconds": 41.6,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "st-peters-place-replacement-reserve": {
+  "seconds": 42.1,
+  "passages": 10,
   "audioStatus": "temporary-local"
  }
 }
