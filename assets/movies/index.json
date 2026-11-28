@@ -2983,5 +2983,30 @@
   "seconds": 44.2,
   "passages": 10,
   "audioStatus": "temporary-local"
+ },
+ "breed-campaign-audit-and-contribution": {
+  "seconds": 48.4,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "campaign-receipts-five-supervisor-committees": {
+  "seconds": 50.6,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "haney-campaign-charges-and-mailers": {
+  "seconds": 47.8,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "kelly-campaign-finance-reconciliation": {
+  "seconds": 49.4,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "leno-campaign-forfeiture-and-mailings": {
+  "seconds": 45.8,
+  "passages": 11,
+  "audioStatus": "temporary-local"
  }
 }

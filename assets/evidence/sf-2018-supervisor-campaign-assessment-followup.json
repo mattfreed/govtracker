@@ -1,0 +1,419 @@
+{
+  "title": "2018 publicly financed supervisor committees: audit findings, responses and later filings",
+  "review_date": "2026-11-28",
+  "coverage": "Seven selected mandatory assessments spanning 13 numbered observations, plus one mandatory assessment with no numbered observation. Other candidates are tracked in the complete 25-committee cycle roster. These committees are not a statistical sample. Amounts measure different things and must not be added across different types of finding.",
+  "committee_assessments": [
+    {
+      "committee": "Rafael Mandelman",
+      "registration": "1395947",
+      "report_date": "2020-07-10",
+      "associated_cases": [
+        "campaign-receipts-five-supervisor-committees"
+      ],
+      "findings": [
+        {
+          "number": "2019-01",
+          "subject": "Unitemized contributions",
+          "result": "Across three periods the committee reported $9,753.38 against $9,992.58 in available records, net $239.20 understated. The signed response characterized the differences as immaterial."
+        },
+        {
+          "number": "2019-02",
+          "subject": "Missing expenditure documentation",
+          "result": "129 of 900 expenditure transactions, $5,300.33, spanning five periods. The treasurer described debit card entries on statements, unsuccessful recovery of some receipts and additional recordkeeping protocols."
+        }
+      ],
+      "filing_index_rows": 22,
+      "available_transaction_rows": 1776,
+      "sources": [
+        {
+          "url": "https://sfethics.org/wp-content/uploads/2020/10/Mandelman-Committee-Assessment-Report-Final-MGO.pdf",
+          "sha256": "6778f4e8454393f40d6665fdd4d78437a4d8ed2ccbcbfcf17ba29e5a5487bd7a"
+        },
+        {
+          "url": "https://data.sfgov.org/resource/qizs-bwft.csv?fppc_id=1395947&%24limit=5000",
+          "sha256": "9ea73dd8fe4a7c5fdc145663a0ad40799b33d2b469f99220799822506470dde2"
+        },
+        {
+          "url": "https://data.sfgov.org/resource/pitq-e56w.csv?%24where=fppc_id%3D%271395947%27&%24limit=50000",
+          "sha256": "67fa2d232fa2d0aa4c60a0425fbb89c567a383ca05b20def7a81f01436f5aad9"
+        }
+      ]
+    },
+    {
+      "committee": "Schuyler Hudak",
+      "registration": "1396875",
+      "report_date": "2020-03-31",
+      "associated_cases": [
+        "campaign-receipts-five-supervisor-committees"
+      ],
+      "findings": [
+        {
+          "number": "2019-01",
+          "subject": "A separate $66 payment was not itemized",
+          "result": "The audit had no amendment as of March 1, 2020. April 1 amendment 189058832 identifies changes to Schedule E. Against the original, itemized spending rises $65.58, unitemized falls $65.58, and a second $65.58 insurance payment appears. The $65.94 social-media charge was already itemized in the original."
+        },
+        {
+          "number": "2019-02",
+          "subject": "Missing expenditure documentation",
+          "result": "118 of 349 expenditures, $7,394.77 across four periods. The committee did not give a written response. The amendment addresses a different observation."
+        }
+      ],
+      "filing_index_rows": 22,
+      "available_transaction_rows": 860,
+      "sources": [
+        {
+          "url": "https://sfethics.org/wp-content/uploads/2020/10/Hudak-MGO-Final-Report-with-Cover-memo.pdf",
+          "sha256": "8feb33963b00cbfb47801fcb0539d3461656b9bd79d5bfe8853f4433f518d1e0"
+        },
+        {
+          "url": "https://data.sfgov.org/resource/qizs-bwft.csv?fppc_id=1396875&%24limit=5000",
+          "sha256": "b4ee434d8af0e5672836f9bccc0ce1765de6ae10eced14432c872a7789c20e50"
+        },
+        {
+          "url": "https://data.sfgov.org/resource/pitq-e56w.csv?%24where=fppc_id%3D%271396875%27&%24limit=50000",
+          "sha256": "a3541228d896f9cd88102189620621d43f23d26d9c8434f8ddbad29ff3575f4c"
+        },
+        {
+          "url": "https://netfile.com/Connect2/api/public/image/176204051",
+          "sha256": "b6fee73665d69433d93145114f4eea68bf859ab5e21580ea433efbec17551201"
+        },
+        {
+          "url": "https://netfile.com/Connect2/api/public/image/189058832",
+          "sha256": "05ef02d6321d4ba15f6311b98beb861c241aaae6504a5012284fde15d7d120bf"
+        }
+      ]
+    },
+    {
+      "committee": "Theo Ellington",
+      "registration": "1398949",
+      "report_date": "2020-06-29",
+      "associated_cases": [
+        "campaign-receipts-five-supervisor-committees"
+      ],
+      "findings": [
+        {
+          "number": "2019-01",
+          "subject": "Missing contributor card",
+          "result": "One of two cash contributions, $50, lacked a signed card. The other cash contribution had a card. The committee called the unsupported item immaterial."
+        },
+        {
+          "number": "2019-02",
+          "subject": "Missing expenditure documentation",
+          "result": "20 of 263 payments, $1,017. The campaign said 19 were debit-card payments shown on monthly statements. $1,017/$320,664 is approximately 0.317%, inconsistent with the smaller percentage in the report narrative."
+        },
+        {
+          "number": "2019-03",
+          "subject": "Late mass-mailing disclosures",
+          "result": "The executive summary says four. Detailed observation, dated exhibit and committee response each identify three of eight filings and delays of one, two and one calendar days. The auditor calculated $25+$50+$25=$100 liability under the then applicable rule. The July 18, 2018 $270.18 forfeiture predates these October mailings. No uniquely identified receipt for the $100 fee located.",
+          "independent_calendar_check": "The auditor appears to have counted calendar days for the first two mailings. The official election training and original form directions specify five working days after mailing outside the final 16 days. Report 1 (mailed Wednesday October 10) was filed Tuesday October 16, the fourth working day, one day before Wednesday October 17. Report 2 (mailed Tuesday October 9) was emailed Tuesday October 16, the fifth working day; the paper copy bears a later October 22 stamp and a handwritten October 16 email notation. The electronic register records October 16. On the working-day rule these two filings do not reproduce the $25 and $50 amounts in the audit. Report 6 was mailed Friday October 26 within the final 16 days, and filed Monday October 29; the auditor used a 48-hour deadline and counted one day. The audit provides no City assessment notice, waiver, receipt or separate formal decision on weekend deadlines. The $100 remains the auditor’s calculation."
+        }
+      ],
+      "filing_index_rows": 24,
+      "available_transaction_rows": 1034,
+      "sources": [
+        {
+          "url": "https://sfethics.org/wp-content/uploads/2020/10/Ellington-Committee-Assessment-Report-Final-pdf.pdf",
+          "sha256": "35bfff488f6f3ce7b0035a0ce98abc8de5670a51a31d8f5edeebdaba0514f87e"
+        },
+        {
+          "url": "https://data.sfgov.org/resource/qizs-bwft.csv?fppc_id=1398949&%24limit=5000",
+          "sha256": "a720fa80b923ccd9d91899b15b7ed42b4da8d7aeb795ac5542170355694b237e"
+        },
+        {
+          "url": "https://data.sfgov.org/resource/pitq-e56w.csv?%24where=fppc_id%3D%271398949%27&%24limit=50000",
+          "sha256": "c931f60a4d55cab76a46fcb00b4d4d5dba6f2f9f52d7a02a131d97c7ba342d43"
+        },
+        {
+          "url": "https://netfile.com/Connect2/api/public/image/189604323",
+          "sha256": "a7ccf9a4264faf313e7648ff8462897bb7629249a67bfcd7658aa386751b8da1"
+        },
+        {
+          "url": "https://sfethics.org/wp-content/uploads/2018/07/Candidate-Information-Session-Presentation-Nov-2018-Election-.pdf",
+          "sha256": "56fe2357872b77b50ac7b5c7e76b2b743874dff31d324f47679844d87104f150"
+        },
+        {
+          "url": "https://netfile.com/Connect2/api/public/image/174334350",
+          "sha256": "b30e47b353934273c6339c6167e70765a326e57827a636efbc5f71feaf4503eb"
+        },
+        {
+          "url": "https://netfile.com/Connect2/api/public/image/174382680",
+          "sha256": "7cf1294d9f2dc61b5b223cac1efbbc62d388de0b0772f805e7630a6800129690"
+        },
+        {
+          "url": "https://netfile.com/Connect2/api/public/image/174566394",
+          "sha256": "8a97c8d227eefc5af59e86c6413b5a0b573e4c42bf6bc2644ef8feb6283cefe5"
+        }
+      ]
+    },
+    {
+      "committee": "Tony Kelly",
+      "registration": "1399091",
+      "report_date": "2020-05-14",
+      "associated_cases": [
+        "kelly-campaign-finance-reconciliation",
+        "campaign-receipts-five-supervisor-committees"
+      ],
+      "findings": [
+        {
+          "number": "2019-01",
+          "subject": "Contributions were underreported",
+          "result": "Across four 2018 periods, +$1,743.70 after audit. Original and amended funds received from the City can be traced separately. The January 2019 original filed the same $6,627.65 city receipt twice. Its January 2020 and April 2020 amendments report it once."
+        },
+        {
+          "number": "2019-02",
+          "subject": "Expenditures were underreported",
+          "result": "Net +$13,526.66 over the four periods. Differences include omitted payments, duplicated reported entries and overstatements, with four corresponding April 10 amended 460s. MGO reported no unexpended public funds owed."
+        },
+        {
+          "number": "2019-03",
+          "subject": "Missing expense documentation",
+          "result": "14 of 306 expenditures, $2,471.14. The campaign acknowledged absent support, identifying online debit-card purchases for ten. No later expense-level support identified."
+        }
+      ],
+      "filing_index_rows": 29,
+      "available_transaction_rows": 796,
+      "sources": [
+        {
+          "url": "https://sfethics.org/wp-content/uploads/2020/10/Kelly-Committee-Assessment-Report-Final-scanned.pdf",
+          "sha256": "d60e3a6f74db06c43f305b4c4ea87308a10d9f3530b685b6de1ed5dfc1960afa"
+        },
+        {
+          "url": "https://data.sfgov.org/resource/qizs-bwft.csv?fppc_id=1399091&%24limit=5000",
+          "sha256": "917a5c1659004dbd1891a6052bb5697ada8562905b25f00520150273984e3b1a"
+        },
+        {
+          "url": "https://data.sfgov.org/resource/pitq-e56w.csv?fppc_id=1399091&%24limit=50000",
+          "sha256": "2b5c34a10356d93e8e890ea219e7feaacd5df74c9438d40e9a61d321d606103f"
+        },
+        {
+          "url": "https://netfile.com/Connect2/api/public/image/176232082",
+          "sha256": "ef7b0a9f3e5bcb52d3131a702f4f064bd391956c7caa21f59c0e9a9943ede4c2"
+        },
+        {
+          "url": "https://netfile.com/Connect2/api/public/image/176277257",
+          "sha256": "a4874c004da801fcf1005c886fa989ee1f6ec5ee4d2aa89d4286b8a5d1880f87"
+        },
+        {
+          "url": "https://netfile.com/Connect2/api/public/image/186055634",
+          "sha256": "3007c68defb415a5c928f8a82c002808c7c1b847b82c3d182cf5291519b6ca82"
+        },
+        {
+          "url": "https://netfile.com/Connect2/api/public/image/189226551",
+          "sha256": "f82be4f8024636d0d3a550a71c8fb0e8e94e4bcfd1c19631633119f268df235f"
+        },
+        {
+          "url": "https://netfile.com/Connect2/api/public/image/189226640",
+          "sha256": "38a7e56bd79becd1ebf343c7f371cfaa22eba247e26cc5a9a5300cc268a99515"
+        },
+        {
+          "url": "https://netfile.com/Connect2/api/public/image/189226372",
+          "sha256": "ef6118b1e0deb545258f7a8d2dcf80b956bed852b1578f68c23d0951c279c429"
+        },
+        {
+          "url": "https://netfile.com/Connect2/api/public/image/189226737",
+          "sha256": "cabfdd0cf1f284c7c8e92c481add3d126e9f330464fe79fa14bece3c59058762"
+        }
+      ]
+    },
+    {
+      "committee": "Shamann Walton",
+      "registration": "1395470",
+      "report_date": "2020-07-16",
+      "associated_cases": [
+        "campaign-receipts-five-supervisor-committees"
+      ],
+      "findings": [
+        {
+          "number": "2019-01",
+          "subject": "Missing expenditure documentation",
+          "result": "Two of 317 payments lacked receipts, $75. The treasurer requested no change to the report. Walton’s separate 2026 gift/conflict settlement concerns different conduct."
+        }
+      ],
+      "filing_index_rows": 43,
+      "available_transaction_rows": 1444,
+      "sources": [
+        {
+          "url": "https://sfethics.org/wp-content/uploads/2020/10/Walton-MGO-Final-Report-with-Cover-memo-3.pdf",
+          "sha256": "bd006428bb1f1058787399e206b5d379100a717c5db89e3b29ead1940e1e579d"
+        },
+        {
+          "url": "https://data.sfgov.org/resource/qizs-bwft.csv?fppc_id=1395470&%24limit=5000",
+          "sha256": "8fa69f8a2fcc51eaaf1c03ddc3faf121c5a6597cd2b619e3b88105080cfb0205"
+        },
+        {
+          "url": "https://data.sfgov.org/resource/pitq-e56w.csv?%24where=fppc_id%3D%271395470%27&%24limit=50000",
+          "sha256": "9c4fdd471096e2b53259990f1d36549351d6086316c294549786216e9a9f5915"
+        }
+      ]
+    },
+    {
+      "committee": "Catherine Stefani",
+      "registration": "1402502",
+      "report_date": "2020-04-27",
+      "associated_cases": [
+        "campaign-audit-2018-two-closures"
+      ],
+      "findings": [
+        {
+          "number": "2019-01",
+          "subject": "Candidate-purchased volunteer gifts misclassified as a reimbursement",
+          "result": "The April 2020 assessment described $546 personally spent on volunteer gifts, reportable as an in-kind contribution. The original January 2019 final-period filing 176225412 shows the precise $546.45 on Schedule F and on its Schedule G supplier entry. A January 2020 filing still carried the accrual. July 30, 2020 filing 191461706 Schedule F, PDF page 7, then cancels $546.45, with zero paid and zero ending balance. Its summary reports no nonmonetary contribution for that six-month period. No reimbursement is shown on that line, and the reversal alone is insufficient to establish the recommended separate in-kind reclassification. No written response in the audit."
+        }
+      ],
+      "filing_index_rows": 29,
+      "available_transaction_rows": 1838,
+      "sources": [
+        {
+          "url": "https://sfethics.org/wp-content/uploads/2020/10/Stefani-MGO-Final-Report-with-Cover-memo.pdf",
+          "sha256": "871a37a44e70ebde7b4b548cd68939e4d69c4fa3d4d7102fce8292283974afb1"
+        },
+        {
+          "url": "https://data.sfgov.org/resource/qizs-bwft.csv?fppc_id=1402502&%24limit=5000",
+          "sha256": "d3c53f40c10d8f0f5ba5a9ab9aad2d4f931bf65df4f68366710662ca83f5a318"
+        },
+        {
+          "url": "https://data.sfgov.org/resource/pitq-e56w.csv?%24where=fppc_id%3D%271402502%27&%24limit=50000",
+          "sha256": "a07aa8c561c4974dbe7ffe472a4d49f66ef85558aa597762ae742acb9f30d777"
+        },
+        {
+          "url": "https://netfile.com/Connect2/api/public/image/176225412",
+          "sha256": "32568d2e967f4a8b0102da6b847edd72088bf1660db33e726fec3bf0a7ede673"
+        },
+        {
+          "url": "https://netfile.com/Connect2/api/public/image/186059523",
+          "sha256": "0061fa052c129340ce893f15626cb8565464ab3980f85ec7335dad774f0d6eae"
+        },
+        {
+          "url": "https://netfile.com/Connect2/api/public/image/191461706",
+          "sha256": "146549f192fb93b2aca98ca374ee162db33b222449612722b7bdacb7aa5bb3fc"
+        }
+      ]
+    },
+    {
+      "committee": "Jessica Ho",
+      "registration": "1406738",
+      "report_date": "2020-01-20",
+      "associated_cases": [
+        "campaign-audit-2018-two-closures"
+      ],
+      "findings": [
+        {
+          "number": "2019-01",
+          "subject": "One $100 campaign contribution excess",
+          "result": "Two $300 payments from one contributor totaled $600 against the historical $500 individual contribution limit for that campaign. The January 2020 response acknowledged the error and offered to pay the $100 excess. A prior November 26, 2018 $1,000 filing to the City describes a combined forfeiture and public-fund return. It contains no allocation to the January 2020 assessment. We found no subsequent uniquely identified receipt for its $100. Do not count the $1,000 as the $100."
+        }
+      ],
+      "filing_index_rows": 25,
+      "available_transaction_rows": 784,
+      "sources": [
+        {
+          "url": "https://sfethics.org/wp-content/uploads/2020/10/Ho-MGO-Final-Report-with-Cover-memo.pdf",
+          "sha256": "4d472a1f2f7ffd335112cffc67cad097be0b6cc4df7878562348bd1dce1686ad"
+        },
+        {
+          "url": "https://data.sfgov.org/resource/qizs-bwft.csv?fppc_id=1406738&%24limit=5000",
+          "sha256": "8da2652709f1708c6d74766dfd7973306cd579c3a391259a2e8ccf567f985452"
+        },
+        {
+          "url": "https://data.sfgov.org/resource/pitq-e56w.csv?fppc_id=1406738&%24limit=50000",
+          "sha256": "cc593544ca4fe85351962e10bf763939bc1bc5348f57248185722c1f38df7561"
+        },
+        {
+          "url": "https://netfile.com/Connect2/api/public/image/177593927",
+          "sha256": "793d43032109ce6d6fc0352deda3583a67a2753593af077eed62b9236db4d465"
+        }
+      ]
+    }
+  ],
+  "no_numbered_observation": {
+    "committee": "Christine Johnson for District 6 Supervisor – 2018",
+    "registration": "1402051",
+    "assessment_date": "2019-12-17",
+    "scope": "Assessment reported $125,645.54 public funds and no unexpended funds owed. Committee gave no additional comments.",
+    "source": {
+      "url": "https://sfethics.org/wp-content/uploads/2020/10/Johnson-MGO-Final-Report-with-Cover-memo.pdf",
+      "sha256": "fcef5babd77f15507e3d84975b4ca430c5cb8eadc362019c9b3d90c1a43eb6ba"
+    }
+  },
+  "kelly_city_financing_payments": [
+    {
+      "date": "2018-08-14",
+      "amount": "20000.0",
+      "description": "Public finance",
+      "filing_id": "189226372"
+    },
+    {
+      "date": "2018-08-30",
+      "amount": "41822.0",
+      "description": "Public Finance",
+      "filing_id": "189226372"
+    },
+    {
+      "date": "2018-09-17",
+      "amount": "34432.7",
+      "description": "Public Finance",
+      "filing_id": "189226372"
+    },
+    {
+      "date": "2018-10-18",
+      "amount": "6554.0",
+      "description": "Public finance",
+      "filing_id": "189226737"
+    },
+    {
+      "date": "2018-10-25",
+      "amount": "6006.0",
+      "description": "Public finance",
+      "filing_id": "189226551"
+    },
+    {
+      "date": "2018-10-29",
+      "amount": "7744.0",
+      "description": "Public financing matching request #4",
+      "filing_id": "189226551"
+    },
+    {
+      "date": "2018-11-01",
+      "amount": "6627.65",
+      "description": "Public finance",
+      "filing_id": "189226551"
+    },
+    {
+      "date": "2018-11-15",
+      "amount": "3153.0",
+      "description": "Public financing",
+      "filing_id": "189226551"
+    },
+    {
+      "date": "2018-11-21",
+      "amount": "5953.0",
+      "description": "Public financing",
+      "filing_id": "189226551"
+    },
+    {
+      "date": "2018-12-05",
+      "amount": "2498.0",
+      "description": "Public financing",
+      "filing_id": "189226551"
+    },
+    {
+      "date": "2018-12-12",
+      "amount": "1135.0",
+      "description": "Public financing",
+      "filing_id": "189226551"
+    }
+  ],
+  "historical_rules": {
+    "source_documents": "SF Campaign and Governmental Conduct Code §1.109(a) as quoted in the signed 2018-period assessments; original source documentation generally retained for four years.",
+    "mailings": "Historical SF C&GCC §§1.161(b)(3)(A)–(B), 1.170(d)(2), including the shorter final 16-day period and the $25/day filing liability described in the 2020 Ellington report.",
+    "individual_limit": "Historical SF C&GCC §1.114(a) and (f): $500 maximum per person per campaign election and handling of excess, quoted in Ho assessment.",
+    "campaign_bank": "California Code of Regulations, title 2, §18524, discussed in Stefani assessment.",
+    "penalty_register": "The City penalty register lists two separate Mandelman advertising-disclaimer settlements and a later Walton gifts/conflict matter. None is a penalty for the receipt discrepancies in this comparison.",
+    "penalty_register_source": {
+      "url": "https://data.sfgov.org/api/views/yre9-mzkb/rows.csv?accessType=DOWNLOAD",
+      "sha256": "5318a64cc1c7d5fdb776d91e93dcc911473b7aa6351b87ae3f11d1e99a9d13b5"
+    },
+    "late_fees_page": "https://sfethics.org/enforcement/late-fees",
+    "late_fees_limit": "The Commission removes published unpaid fees once paid or four years after final determination. Absence from today’s list cannot establish payment of a 2018 fee."
+  }
+}
