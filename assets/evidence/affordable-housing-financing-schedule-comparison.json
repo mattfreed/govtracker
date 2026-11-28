@@ -1,0 +1,876 @@
+{
+ "scope": "Both original first- and second-half 2025 financing reports. Extracted printed project rows where the name, unit count and complete date appear on one line. Only exact unique names or the Potrero title verified manually across the two reports are matched. Unmatched names and wrapped lines require separate review. A revised projected date is not a missed enforceable deadline.",
+ "sources": {
+  "first": {
+   "sha256": "bb7d8e37b05babbdfb42085c0da553f7a106ba05d6f4ef18c1ef3c12949714a1",
+   "rows": [
+    {
+     "printedProject": "Potrero Yard Affordable Housing",
+     "units": 99,
+     "date": "2029-11-30",
+     "pdfPage": 3
+    },
+    {
+     "printedProject": "1234 Great Highway",
+     "units": 199,
+     "date": "2029-07-31",
+     "pdfPage": 3
+    },
+    {
+     "printedProject": "1979 Mission Family",
+     "units": 148,
+     "date": "2030-12-31",
+     "pdfPage": 3
+    },
+    {
+     "printedProject": "2059 Mission",
+     "units": 35,
+     "date": "2026-05-01",
+     "pdfPage": 3
+    },
+    {
+     "printedProject": "2205 Mission",
+     "units": 63,
+     "date": "2027-12-15",
+     "pdfPage": 3
+    },
+    {
+     "printedProject": "249 Pennsylvania Family",
+     "units": 120,
+     "date": "2029-01-01",
+     "pdfPage": 3
+    },
+    {
+     "printedProject": "250 Laguna Honda",
+     "units": 172,
+     "date": "2028-07-01",
+     "pdfPage": 3
+    },
+    {
+     "printedProject": "2901 16th",
+     "units": 63,
+     "date": "2027-06-01",
+     "pdfPage": 3
+    },
+    {
+     "printedProject": "2970 16th Street (PSH)",
+     "units": 136,
+     "date": "2028-03-31",
+     "pdfPage": 3
+    },
+    {
+     "printedProject": "772 Pacific Ave",
+     "units": 175,
+     "date": "2029-11-30",
+     "pdfPage": 4
+    },
+    {
+     "printedProject": "835 Turk",
+     "units": 106,
+     "date": "2026-10-01",
+     "pdfPage": 4
+    },
+    {
+     "printedProject": "Normandy Apartments",
+     "units": 108,
+     "date": "2025-12-01",
+     "pdfPage": 4
+    },
+    {
+     "printedProject": "Treasure Island E1.2 - Senior",
+     "units": 100,
+     "date": "2027-04-30",
+     "pdfPage": 4
+    },
+    {
+     "printedProject": "Treasure Island IC4.3 - HomeRise",
+     "units": 150,
+     "date": "2028-12-30",
+     "pdfPage": 4
+    },
+    {
+     "printedProject": "629 Post",
+     "units": 62,
+     "date": "2026-11-05",
+     "pdfPage": 4
+    },
+    {
+     "printedProject": "650 Divisadero St",
+     "units": 107,
+     "date": "2028-11-01",
+     "pdfPage": 4
+    },
+    {
+     "printedProject": "Balboa Reservoir Building A",
+     "units": 159,
+     "date": "2028-02-01",
+     "pdfPage": 4
+    },
+    {
+     "printedProject": "Bernal Bundle Scattered Sites -",
+     "units": 7,
+     "date": "2025-12-31",
+     "pdfPage": 5
+    },
+    {
+     "printedProject": "Bernal Bundle Scattered Sites -",
+     "units": 10,
+     "date": "2025-12-31",
+     "pdfPage": 5
+    },
+    {
+     "printedProject": "HPSY II-CPS, Block 11A",
+     "units": 175,
+     "date": "2030-06-01",
+     "pdfPage": 5
+    },
+    {
+     "printedProject": "Larkin Pine Senior Housing",
+     "units": 68,
+     "date": "2027-06-01",
+     "pdfPage": 5
+    },
+    {
+     "printedProject": "1939 Market",
+     "units": 187,
+     "date": "2028-08-15",
+     "pdfPage": 5
+    },
+    {
+     "printedProject": "967 Mission (Land Dedication Site)",
+     "units": 95,
+     "date": "2027-10-15",
+     "pdfPage": 5
+    },
+    {
+     "printedProject": "The Dudley Apartments",
+     "units": 75,
+     "date": "2025-11-24",
+     "pdfPage": 5
+    },
+    {
+     "printedProject": "The Rose",
+     "units": 76,
+     "date": "2026-09-30",
+     "pdfPage": 5
+    },
+    {
+     "printedProject": "160 Freelon (Land Dedication Site)",
+     "units": 85,
+     "date": "2027-04-30",
+     "pdfPage": 5
+    },
+    {
+     "printedProject": "2550 Irving",
+     "units": 90,
+     "date": "2026-03-23",
+     "pdfPage": 5
+    },
+    {
+     "printedProject": "3300 Mission",
+     "units": 35,
+     "date": "2026-06-01",
+     "pdfPage": 5
+    },
+    {
+     "printedProject": "375 14th St",
+     "units": 16,
+     "date": "2025-06-19",
+     "pdfPage": 5
+    },
+    {
+     "printedProject": "3975 24th St",
+     "units": 6,
+     "date": "2026-01-01",
+     "pdfPage": 6
+    },
+    {
+     "printedProject": "40-42 Sycamore",
+     "units": 5,
+     "date": "2025-10-03",
+     "pdfPage": 6
+    },
+    {
+     "printedProject": "78 Haight (Parcel U)",
+     "units": 64,
+     "date": "2025-09-29",
+     "pdfPage": 6
+    },
+    {
+     "printedProject": "730 Stanyan",
+     "units": 160,
+     "date": "2025-10-31",
+     "pdfPage": 6
+    },
+    {
+     "printedProject": "850 Turk",
+     "units": 92,
+     "date": "2027-03-01",
+     "pdfPage": 6
+    },
+    {
+     "printedProject": "Hunters View Phase III",
+     "units": 118,
+     "date": "2025-08-29",
+     "pdfPage": 6
+    },
+    {
+     "printedProject": "Knox SRO",
+     "units": 140,
+     "date": "2025-08-01",
+     "pdfPage": 6
+    },
+    {
+     "printedProject": "Maria Alicia Apartments",
+     "units": 20,
+     "date": "2025-10-01",
+     "pdfPage": 6
+    },
+    {
+     "printedProject": "Potrero Block B",
+     "units": 156,
+     "date": "2025-08-29",
+     "pdfPage": 6
+    },
+    {
+     "printedProject": "SFCLT Scattered Sites - 4042 Fulton",
+     "units": 6,
+     "date": "2025-09-01",
+     "pdfPage": 6
+    },
+    {
+     "printedProject": "Transbay Block 2 West (Senior)",
+     "units": 151,
+     "date": "2026-01-15",
+     "pdfPage": 6
+    },
+    {
+     "printedProject": "2425 Post",
+     "units": 3,
+     "date": "2025-05-31",
+     "pdfPage": 7
+    },
+    {
+     "printedProject": "383 6th Avenue ( 4200 Geary )",
+     "units": 98,
+     "date": "2025-04-17",
+     "pdfPage": 7
+    },
+    {
+     "printedProject": "El Dorado",
+     "units": 62,
+     "date": "2025-01-11",
+     "pdfPage": 7
+    },
+    {
+     "printedProject": "Granada Hotel",
+     "units": 214,
+     "date": "2025-01-31",
+     "pdfPage": 7
+    },
+    {
+     "printedProject": "HPSY I, Block 52 & 54",
+     "units": 112,
+     "date": "2025-04-30",
+     "pdfPage": 7
+    },
+    {
+     "printedProject": "Hunters Point Shipyard Block 56",
+     "units": 73,
+     "date": "2025-01-31",
+     "pdfPage": 7
+    },
+    {
+     "printedProject": "Kelsey Civic Center",
+     "units": 112,
+     "date": "2025-04-09",
+     "pdfPage": 7
+    },
+    {
+     "printedProject": "Merry Go Round Shared Housing",
+     "units": 14,
+     "date": "2025-06-27",
+     "pdfPage": 7
+    },
+    {
+     "printedProject": "SFCLT Scattered Sites - Pigeon Palace",
+     "units": 6,
+     "date": "2025-05-31",
+     "pdfPage": 7
+    }
+   ],
+   "download": "https://media.api.sf.gov/documents/AH_Report-2025_Q12.pdf"
+  },
+  "second": {
+   "sha256": "5a4d504812407c41ec66dc12f20c95c712df475f31762188ded3f68838e58c5e",
+   "rows": [
+    {
+     "printedProject": "Potrero Yard Affordable",
+     "units": 98,
+     "date": "2032-11-30",
+     "pdfPage": 2
+    },
+    {
+     "printedProject": "1234 Great Highway",
+     "units": 197,
+     "date": "2029-12-15",
+     "pdfPage": 2
+    },
+    {
+     "printedProject": "249 Pennsylvania Family",
+     "units": 124,
+     "date": "2029-02-12",
+     "pdfPage": 2
+    },
+    {
+     "printedProject": "250 Laguna Honda",
+     "units": 171,
+     "date": "2028-07-01",
+     "pdfPage": 2
+    },
+    {
+     "printedProject": "2901 16th",
+     "units": 61,
+     "date": "2027-06-01",
+     "pdfPage": 2
+    },
+    {
+     "printedProject": "Casa Adelante -",
+     "units": 63,
+     "date": "2027-12-15",
+     "pdfPage": 2
+    },
+    {
+     "printedProject": "Laguna Honda Hospital",
+     "units": 158,
+     "date": "2029-09-01",
+     "pdfPage": 2
+    },
+    {
+     "printedProject": "HPSY II-CPS, Block 11A",
+     "units": 175,
+     "date": "2030-06-01",
+     "pdfPage": 2
+    },
+    {
+     "printedProject": "Treasure Island IC4.3",
+     "units": 120,
+     "date": "2028-12-30",
+     "pdfPage": 2
+    },
+    {
+     "printedProject": "1939 Market",
+     "units": 185,
+     "date": "2028-08-15",
+     "pdfPage": 3
+    },
+    {
+     "printedProject": "Balboa Reservoir Building A",
+     "units": 158,
+     "date": "2028-02-01",
+     "pdfPage": 3
+    },
+    {
+     "printedProject": "The Dudley Apartments",
+     "units": 74,
+     "date": "2026-09-01",
+     "pdfPage": 3
+    },
+    {
+     "printedProject": "2550 Irving",
+     "units": 89,
+     "date": "2026-02-23",
+     "pdfPage": 3
+    },
+    {
+     "printedProject": "2970 16th Street",
+     "units": 136,
+     "date": "2027-11-20",
+     "pdfPage": 3
+    },
+    {
+     "printedProject": "3300 Mission",
+     "units": 34,
+     "date": "2026-07-01",
+     "pdfPage": 3
+    },
+    {
+     "printedProject": "3975 24th St",
+     "units": 4,
+     "date": "2026-10-31",
+     "pdfPage": 3
+    },
+    {
+     "printedProject": "40-42 Sycamore",
+     "units": 5,
+     "date": "2026-02-01",
+     "pdfPage": 3
+    },
+    {
+     "printedProject": "629 Post",
+     "units": 62,
+     "date": "2026-11-05",
+     "pdfPage": 3
+    },
+    {
+     "printedProject": "850 Turk",
+     "units": 91,
+     "date": "2027-03-01",
+     "pdfPage": 3
+    },
+    {
+     "printedProject": "Balboa Reservoir Building E",
+     "units": 127,
+     "date": "2028-02-01",
+     "pdfPage": 3
+    },
+    {
+     "printedProject": "Bernal Bundle Scattered Sites",
+     "units": 10,
+     "date": "2026-02-01",
+     "pdfPage": 3
+    },
+    {
+     "printedProject": "Casa Adelante -",
+     "units": 167,
+     "date": "2027-03-12",
+     "pdfPage": 3
+    },
+    {
+     "printedProject": "El Dorado",
+     "units": 62,
+     "date": "2026-03-06",
+     "pdfPage": 3
+    },
+    {
+     "printedProject": "Knox SRO",
+     "units": 140,
+     "date": "2025-08-01",
+     "pdfPage": 4
+    },
+    {
+     "printedProject": "Larkin Pine Senior Housing",
+     "units": 62,
+     "date": "2027-03-20",
+     "pdfPage": 4
+    },
+    {
+     "printedProject": "Normandy Apartments",
+     "units": 108,
+     "date": "2026-12-01",
+     "pdfPage": 4
+    },
+    {
+     "printedProject": "Oscar James Residences",
+     "units": 110,
+     "date": "2025-11-09",
+     "pdfPage": 4
+    },
+    {
+     "printedProject": "SFCLT Scattered Sites -",
+     "units": 6,
+     "date": "2026-01-31",
+     "pdfPage": 4
+    },
+    {
+     "printedProject": "Sunnydale Block 7",
+     "units": 88,
+     "date": "2027-03-16",
+     "pdfPage": 4
+    },
+    {
+     "printedProject": "Sunnydale Block 9",
+     "units": 94,
+     "date": "2027-05-04",
+     "pdfPage": 4
+    },
+    {
+     "printedProject": "Transbay Block 2 West",
+     "units": 150,
+     "date": "2026-02-18",
+     "pdfPage": 4
+    },
+    {
+     "printedProject": "Bernal Bundle Scattered Sites",
+     "units": 7,
+     "date": "2025-12-31",
+     "pdfPage": 4
+    },
+    {
+     "printedProject": "Dorris M. Vincent Apartments",
+     "units": 72,
+     "date": "2026-01-16",
+     "pdfPage": 4
+    },
+    {
+     "printedProject": "Maria Alicia Apartments",
+     "units": 19,
+     "date": "2025-10-01",
+     "pdfPage": 4
+    }
+   ],
+   "download": "https://media.api.sf.gov/documents/AH_Report-2025_Q34.pdf"
+  }
+ },
+ "pairs": [
+  {
+   "first": {
+    "printedProject": "Potrero Yard Affordable Housing",
+    "units": 99,
+    "date": "2029-11-30",
+    "pdfPage": 3
+   },
+   "second": {
+    "printedProject": "Potrero Yard Affordable",
+    "units": 98,
+    "date": "2032-11-30",
+    "pdfPage": 2
+   },
+   "changeDays": 1096
+  },
+  {
+   "first": {
+    "printedProject": "El Dorado",
+    "units": 62,
+    "date": "2025-01-11",
+    "pdfPage": 7
+   },
+   "second": {
+    "printedProject": "El Dorado",
+    "units": 62,
+    "date": "2026-03-06",
+    "pdfPage": 3
+   },
+   "changeDays": 419
+  },
+  {
+   "first": {
+    "printedProject": "Normandy Apartments",
+    "units": 108,
+    "date": "2025-12-01",
+    "pdfPage": 4
+   },
+   "second": {
+    "printedProject": "Normandy Apartments",
+    "units": 108,
+    "date": "2026-12-01",
+    "pdfPage": 4
+   },
+   "changeDays": 365
+  },
+  {
+   "first": {
+    "printedProject": "3975 24th St",
+    "units": 6,
+    "date": "2026-01-01",
+    "pdfPage": 6
+   },
+   "second": {
+    "printedProject": "3975 24th St",
+    "units": 4,
+    "date": "2026-10-31",
+    "pdfPage": 3
+   },
+   "changeDays": 303
+  },
+  {
+   "first": {
+    "printedProject": "The Dudley Apartments",
+    "units": 75,
+    "date": "2025-11-24",
+    "pdfPage": 5
+   },
+   "second": {
+    "printedProject": "The Dudley Apartments",
+    "units": 74,
+    "date": "2026-09-01",
+    "pdfPage": 3
+   },
+   "changeDays": 281
+  },
+  {
+   "first": {
+    "printedProject": "1234 Great Highway",
+    "units": 199,
+    "date": "2029-07-31",
+    "pdfPage": 3
+   },
+   "second": {
+    "printedProject": "1234 Great Highway",
+    "units": 197,
+    "date": "2029-12-15",
+    "pdfPage": 2
+   },
+   "changeDays": 137
+  },
+  {
+   "first": {
+    "printedProject": "40-42 Sycamore",
+    "units": 5,
+    "date": "2025-10-03",
+    "pdfPage": 6
+   },
+   "second": {
+    "printedProject": "40-42 Sycamore",
+    "units": 5,
+    "date": "2026-02-01",
+    "pdfPage": 3
+   },
+   "changeDays": 121
+  },
+  {
+   "first": {
+    "printedProject": "249 Pennsylvania Family",
+    "units": 120,
+    "date": "2029-01-01",
+    "pdfPage": 3
+   },
+   "second": {
+    "printedProject": "249 Pennsylvania Family",
+    "units": 124,
+    "date": "2029-02-12",
+    "pdfPage": 2
+   },
+   "changeDays": 42
+  },
+  {
+   "first": {
+    "printedProject": "3300 Mission",
+    "units": 35,
+    "date": "2026-06-01",
+    "pdfPage": 5
+   },
+   "second": {
+    "printedProject": "3300 Mission",
+    "units": 34,
+    "date": "2026-07-01",
+    "pdfPage": 3
+   },
+   "changeDays": 30
+  },
+  {
+   "first": {
+    "printedProject": "250 Laguna Honda",
+    "units": 172,
+    "date": "2028-07-01",
+    "pdfPage": 3
+   },
+   "second": {
+    "printedProject": "250 Laguna Honda",
+    "units": 171,
+    "date": "2028-07-01",
+    "pdfPage": 2
+   },
+   "changeDays": 0
+  },
+  {
+   "first": {
+    "printedProject": "2901 16th",
+    "units": 63,
+    "date": "2027-06-01",
+    "pdfPage": 3
+   },
+   "second": {
+    "printedProject": "2901 16th",
+    "units": 61,
+    "date": "2027-06-01",
+    "pdfPage": 2
+   },
+   "changeDays": 0
+  },
+  {
+   "first": {
+    "printedProject": "629 Post",
+    "units": 62,
+    "date": "2026-11-05",
+    "pdfPage": 4
+   },
+   "second": {
+    "printedProject": "629 Post",
+    "units": 62,
+    "date": "2026-11-05",
+    "pdfPage": 3
+   },
+   "changeDays": 0
+  },
+  {
+   "first": {
+    "printedProject": "Balboa Reservoir Building A",
+    "units": 159,
+    "date": "2028-02-01",
+    "pdfPage": 4
+   },
+   "second": {
+    "printedProject": "Balboa Reservoir Building A",
+    "units": 158,
+    "date": "2028-02-01",
+    "pdfPage": 3
+   },
+   "changeDays": 0
+  },
+  {
+   "first": {
+    "printedProject": "HPSY II-CPS, Block 11A",
+    "units": 175,
+    "date": "2030-06-01",
+    "pdfPage": 5
+   },
+   "second": {
+    "printedProject": "HPSY II-CPS, Block 11A",
+    "units": 175,
+    "date": "2030-06-01",
+    "pdfPage": 2
+   },
+   "changeDays": 0
+  },
+  {
+   "first": {
+    "printedProject": "1939 Market",
+    "units": 187,
+    "date": "2028-08-15",
+    "pdfPage": 5
+   },
+   "second": {
+    "printedProject": "1939 Market",
+    "units": 185,
+    "date": "2028-08-15",
+    "pdfPage": 3
+   },
+   "changeDays": 0
+  },
+  {
+   "first": {
+    "printedProject": "850 Turk",
+    "units": 92,
+    "date": "2027-03-01",
+    "pdfPage": 6
+   },
+   "second": {
+    "printedProject": "850 Turk",
+    "units": 91,
+    "date": "2027-03-01",
+    "pdfPage": 3
+   },
+   "changeDays": 0
+  },
+  {
+   "first": {
+    "printedProject": "Knox SRO",
+    "units": 140,
+    "date": "2025-08-01",
+    "pdfPage": 6
+   },
+   "second": {
+    "printedProject": "Knox SRO",
+    "units": 140,
+    "date": "2025-08-01",
+    "pdfPage": 4
+   },
+   "changeDays": 0
+  },
+  {
+   "first": {
+    "printedProject": "Maria Alicia Apartments",
+    "units": 20,
+    "date": "2025-10-01",
+    "pdfPage": 6
+   },
+   "second": {
+    "printedProject": "Maria Alicia Apartments",
+    "units": 19,
+    "date": "2025-10-01",
+    "pdfPage": 4
+   },
+   "changeDays": 0
+  },
+  {
+   "first": {
+    "printedProject": "2550 Irving",
+    "units": 90,
+    "date": "2026-03-23",
+    "pdfPage": 5
+   },
+   "second": {
+    "printedProject": "2550 Irving",
+    "units": 89,
+    "date": "2026-02-23",
+    "pdfPage": 3
+   },
+   "changeDays": -28
+  },
+  {
+   "first": {
+    "printedProject": "Larkin Pine Senior Housing",
+    "units": 68,
+    "date": "2027-06-01",
+    "pdfPage": 5
+   },
+   "second": {
+    "printedProject": "Larkin Pine Senior Housing",
+    "units": 62,
+    "date": "2027-03-20",
+    "pdfPage": 4
+   },
+   "changeDays": -73
+  }
+ ],
+ "asOf": "2026-11-28",
+ "reviewOfDateChangesOver100Days": [
+  {
+   "project": "Potrero Yard Affordable Housing",
+   "calendarDays": 1096,
+   "finding": "Both financing forecasts retain a $3 million housing commitment. The housing design changed, with distinct financing for the bus yard.",
+   "case": "potrero-yard-housing-schedule-and-first-milestone"
+  },
+  {
+   "project": "El Dorado",
+   "calendarDays": 419,
+   "finding": "One report actually grouped the project as Complete, before the next grouped it under first construction document issued. The operator confirms rehabilitation in 2025; construction, tax-credit and occupancy dates remain separate.",
+   "case": "el-dorado-rehabilitation-completion-dates"
+  },
+  {
+   "project": "Normandy Apartments",
+   "calendarDays": 365,
+   "finding": "The operator records acquisition January 31, 2025 and 108 operating homes. The separate 108-unit rehabilitation permit was issued January 27, 2026. The later report date December 1, 2026 is still in the future as of this review. No project default was established.",
+   "sources": [
+    "https://www.tndc.org/property/normandy-apartments",
+    "https://www.sf.gov/sites/default/files/2024-11/Approved_Normandy_Apartments_Permanent_Financing_Loan_Evaluation-_LC-11-01-2024_0.pdf",
+    "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=202510248082"
+   ]
+  },
+  {
+   "project": "3975 24th St",
+   "calendarDays": 303,
+   "finding": "December 2024 official PASS report specifies four housing units and two commercial spaces, reconciling the later four with the six spaces at the property. The purchase closed in January 2024. A limited window and ventilation permit was completed in January 2025; that is not a whole-project certificate.",
+   "sources": [
+    "https://media.api.sf.gov/documents/CGOBOC_Report_-_PASS_Program_December_2024.pdf#page=20",
+    "https://media.api.sf.gov/documents/Approved_3975_24th_Street_Acquistion_Rehab_Eval-LC-12.01.23.pdf",
+    "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=202410283900"
+   ]
+  },
+  {
+   "project": "The Dudley Apartments",
+   "calendarDays": 281,
+   "finding": "The March 2024 underwriting counts 75 total homes, including one manager unit and 74 restricted homes. No loss of a home was established by the later change from 75 to 74. The two annual reports offer different completion forecasts.",
+   "sources": [
+    "https://media.api.sf.gov/documents/Approved_Dudley_Apartments_Request_for_Rehab_Funding_Loan_Evaluation_LC_3-01-24.pdf",
+    "https://www.mercyhousing.org/california/the-dudley/"
+   ]
+  },
+  {
+   "project": "1234 Great Highway",
+   "calendarDays": 137,
+   "finding": "Both dates were construction forecasts. A later signed loan amendment raised the ceiling after anticipated state financing failed to materialize and gave different outside contractual dates. Four actual City loan disbursements are documented.",
+   "case": "great-highway-senior-housing-financing-and-vouchers"
+  },
+  {
+   "project": "40-42 Sycamore",
+   "calendarDays": 121,
+   "finding": "The June 2024 financing appendix listed three units. Permit 202407106115 expressly added two accessory dwellings and was marked complete April 17, 2026. Two address rows for the same permit represent one permit. Both 2025 financing reports used five units. The permit closeout is a distinct milestone.",
+   "sources": [
+    "https://media.api.sf.gov/documents/Approved_-_2901_16th_Street_Loan_Evaluation_-_LC_6-21-24.pdf",
+    "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=202407106115"
+   ]
+  }
+ ]
+}
