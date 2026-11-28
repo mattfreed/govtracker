@@ -2968,5 +2968,20 @@
   "seconds": 49.3,
   "passages": 11,
   "audioStatus": "temporary-local"
+ },
+ "disputed-grant-reimbursement-two-reporting-levels": {
+  "seconds": 44.3,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "mar-campaign-matching-fund-refund": {
+  "seconds": 40.5,
+  "passages": 10,
+  "audioStatus": "temporary-local"
+ },
+ "seawall-campaign-in-kind-filing-delays": {
+  "seconds": 44.2,
+  "passages": 10,
+  "audioStatus": "temporary-local"
  }
 }
