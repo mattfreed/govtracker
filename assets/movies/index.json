@@ -2315,5 +2315,30 @@
   "seconds": 43.7,
   "passages": 11,
   "audioStatus": "temporary-local"
+ },
+ "bayview-city-cost-settlement-collections": {
+  "seconds": 45.5,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "mariposa-gardens-management-approval": {
+  "seconds": 42.3,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "mtc-transit-contract-prevailing-wage-clauses": {
+  "seconds": 44.9,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "usf-withdrawn-student-aid-returns": {
+  "seconds": 46.5,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "youthbuild-program-time-monitoring-standard": {
+  "seconds": 42.9,
+  "passages": 11,
+  "audioStatus": "temporary-local"
  }
 }
