@@ -1991,6 +1991,10 @@
   "seconds": 115.0,
   "poster": "registered-after-the-city-paid.jpg"
  },
+ "rejected-campaign-forms-still-in-transactions": {
+  "seconds": 40.7,
+  "poster": "rejected-campaign-forms-still-in-transactions.jpg"
+ },
  "residential-hotel-extension-decisions": {
   "seconds": 49.6,
   "poster": "residential-hotel-extension-decisions.jpg"
@@ -2034,6 +2038,10 @@
  "salvation-army-food-eligibility-records": {
   "seconds": 45.5,
   "poster": "salvation-army-food-eligibility-records.jpg"
+ },
+ "sanchez-campaign-unpaid-vendor-invoice": {
+  "seconds": 53.4,
+  "poster": "sanchez-campaign-unpaid-vendor-invoice.jpg"
  },
  "scattered-site-housing-rebid": {
   "seconds": 67.3,
