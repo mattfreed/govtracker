@@ -1216,8 +1216,10 @@
   "passages": 13
  },
  "sfo-runway-grant-reimbursement": {
-  "seconds": 44.0,
-  "passages": 9
+  "seconds": 66.7,
+  "passages": 14,
+  "audioStatus": "mixed-narration",
+  "narrator": "Phil and temporary local narration"
  },
  "sfo-terminal-three-retail-holdover-and-rent": {
   "seconds": 40.7,
@@ -2474,6 +2476,61 @@
  "serco-parking-meter-contractor-campaign-contributions": {
   "seconds": 43.2,
   "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "bart-construction-manager-spouse-profit-sharing": {
+  "seconds": 42.5,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "bart-workplan-selection-former-employer-disclosure": {
+  "seconds": 40.6,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "buena-vista-terrace-replacement-reserves": {
+  "seconds": 45.6,
+  "passages": 10,
+  "audioStatus": "temporary-local"
+ },
+ "coleman-housing-subsidy-and-reserve-delay": {
+  "seconds": 46.0,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "ebart-train-parts-customs-storage-and-delivery": {
+  "seconds": 48.4,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "fine-arts-museums-director-disclosures": {
+  "seconds": 50.6,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "geary-senior-housing-debt-forgiveness": {
+  "seconds": 47.5,
+  "passages": 10,
+  "audioStatus": "temporary-local"
+ },
+ "mendelsohn-house-meal-reimbursement": {
+  "seconds": 44.8,
+  "passages": 10,
+  "audioStatus": "temporary-local"
+ },
+ "mission-bay-bond-underwriter-meal-disclosures": {
+  "seconds": 45.1,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "permitsf-issuance-counts-and-processing-times": {
+  "seconds": 52.6,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "pilot-commission-parking-gifts": {
+  "seconds": 47.1,
+  "passages": 13,
   "audioStatus": "temporary-local"
  }
 }

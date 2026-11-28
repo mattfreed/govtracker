@@ -1,0 +1,151 @@
+{
+  "title": "PermitSF issuance measures and elapsed time by application type",
+  "asOf": "2026-11-28",
+  "sourceAsOf": "2026-11-28T10:06:29.183",
+  "scope": "All 14,552 distinct portal submissions from 2026-02-10 through 2026-11-27. City review and applicant response time are combined. City-issued business-day field, median and nearest-rank 90th percentile among issued records. Latest statuses cannot recreate the full historical status log. Special event intake ends at a checklist, not final permission to hold the event. This source does not cover permits filed outside the portal.",
+  "spring": {
+    "reportedSubmitted": 723,
+    "reportedActiveIssued": 443,
+    "reportedComplete": 130,
+    "reportedInProgress": 95,
+    "otherOrUnlistedStatus": 55,
+    "activeIssuedSharePct": 61.27,
+    "issuedOrCompleteSharePct": 79.25,
+    "retrospectiveIssueDates": 576,
+    "retrospectiveMedianBusinessDays": 3,
+    "periodEndLocal": "2026-05-15T12:10:47",
+    "note": "The May historical table and November issue timestamps agree to within three records on issued or complete. Neither source identifies why the three differ."
+  },
+  "launchWeek": {
+    "from": "2026-09-14",
+    "through": "2026-09-18",
+    "types": [
+      "Electrical permit (non-addressed)",
+      "Electrical permit (standard)",
+      "Kitchen or bath remodeling permit",
+      "Plumbing and mechanical permit"
+    ],
+    "submitted": 614,
+    "issuedByWeekEnd": 308,
+    "sameDay": 175,
+    "percentOfIssued": 56.82,
+    "percentOfSubmitted": 28.5
+  },
+  "allTypes": {
+    "submitted": 14552,
+    "issued": 12701,
+    "medianBusinessDays": 2.0,
+    "p90BusinessDays": 11.0,
+    "moreThan2BusinessDays": 5463,
+    "maxBusinessDays": 171.0
+  },
+  "types": {
+    "Doors, siding, windows permit": {
+      "submitted": 2324,
+      "issued": 1948,
+      "medianBusinessDays": 4.0,
+      "p90BusinessDays": 14.0,
+      "moreThan2BusinessDays": 1320,
+      "maxBusinessDays": 131.0
+    },
+    "Electrical permit (non-addressed)": {
+      "submitted": 8,
+      "issued": 4,
+      "medianBusinessDays": 1.0,
+      "p90BusinessDays": 5.0,
+      "moreThan2BusinessDays": 1,
+      "maxBusinessDays": 5.0
+    },
+    "Electrical permit (standard)": {
+      "submitted": 3271,
+      "issued": 2888,
+      "medianBusinessDays": 1.0,
+      "p90BusinessDays": 4.0,
+      "moreThan2BusinessDays": 574,
+      "maxBusinessDays": 40.0
+    },
+    "Fire alarm permit": {
+      "submitted": 1491,
+      "issued": 1220,
+      "medianBusinessDays": 9.0,
+      "p90BusinessDays": 33.0,
+      "moreThan2BusinessDays": 1149,
+      "maxBusinessDays": 171.0
+    },
+    "Fire sprinkler permit": {
+      "submitted": 912,
+      "issued": 775,
+      "medianBusinessDays": 9.0,
+      "p90BusinessDays": 37.0,
+      "moreThan2BusinessDays": 750,
+      "maxBusinessDays": 139.0
+    },
+    "Kitchen or bath remodeling permit": {
+      "submitted": 464,
+      "issued": 382,
+      "medianBusinessDays": 2.0,
+      "p90BusinessDays": 6.0,
+      "moreThan2BusinessDays": 128,
+      "maxBusinessDays": 29.0
+    },
+    "Plumbing and mechanical permit": {
+      "submitted": 3325,
+      "issued": 2991,
+      "medianBusinessDays": 1.0,
+      "p90BusinessDays": 4.0,
+      "moreThan2BusinessDays": 642,
+      "maxBusinessDays": 38.0
+    },
+    "Reroofing permit": {
+      "submitted": 2027,
+      "issued": 1880,
+      "medianBusinessDays": 2.0,
+      "p90BusinessDays": 7.0,
+      "moreThan2BusinessDays": 714,
+      "maxBusinessDays": 54.0
+    },
+    "Sign or awning permit": {
+      "submitted": 155,
+      "issued": 76,
+      "medianBusinessDays": 22.0,
+      "p90BusinessDays": 50.0,
+      "moreThan2BusinessDays": 76,
+      "maxBusinessDays": 106.0
+    },
+    "Special event intake form": {
+      "submitted": 575,
+      "issued": 537,
+      "medianBusinessDays": 2.0,
+      "p90BusinessDays": 3.0,
+      "moreThan2BusinessDays": 109,
+      "maxBusinessDays": 55.0
+    }
+  },
+  "downloads": {
+    "presentation": {
+      "url": "https://media.api.sf.gov/documents/BIC_Meeting_5-20-2026__Item_5b.pdf",
+      "sha256": "a32af9af3ff8f8825db023d3b1aad51872b301cf1abd2d8d6c231612813f288e",
+      "filename": "may-slides.pdf"
+    },
+    "frozen": {
+      "url": "https://data.sf.gov/resource/tyz3-vt28.json?%24select=recordid%2Crecordtype%2Cstatus_detail%2Csubmitted_date%2Cpermit_issued_date%2Ccompleted_date%2Csubmit_to_issue_biz%2Cdata_as_of&%24where=submitted_date+%3C+%272026-11-28%27+AND+submitted_date+%3E%3D+%272026-02-10%27&%24limit=50000&%24order=recordid",
+      "sha256": "431687abb369e51f58abbabfe6e104781514f220b9146791b02bdb546d01acb3",
+      "filename": "cohort.json"
+    },
+    "counts": {
+      "url": "https://data.sf.gov/resource/tyz3-vt28.csv?%24select=recordtype%2Ccount%28distinct+recordid%29+as+submitted%2Ccount%28permit_issued_date%29+as+issued&%24where=submitted_date+%3C+%272026-11-28%27+AND+submitted_date+%3E%3D+%272026-02-10%27&%24group=recordtype&%24order=recordtype",
+      "sha256": "54e926315241d55a8e948ba712084ed6100ceaad943bcd01e1beac9f42d7ec50",
+      "filename": "counts.csv"
+    },
+    "meta": {
+      "url": "https://data.sf.gov/api/views/tyz3-vt28",
+      "sha256": "3ed952f07f507aa8a68301f6e9c0bce55f944ad7da9d4dba388a2c00f68622dc",
+      "filename": "field-definitions.json"
+    },
+    "report": {
+      "url": "https://media.api.sf.gov/documents/PermitSF_portal_Weekly_Status_Report_-_September_21_2026_1.pdf",
+      "sha256": "d6fe03b764a42fc038a34ba95ac00e717ecdadcabf37a51cfa788e16d8d459db",
+      "filename": "september-slides.pdf"
+    }
+  }
+}

@@ -171,6 +171,10 @@
   "seconds": 41.1,
   "poster": "bart-commercial-parking-permit-recovery.jpg"
  },
+ "bart-construction-manager-spouse-profit-sharing": {
+  "seconds": 42.5,
+  "poster": "bart-construction-manager-spouse-profit-sharing.jpg"
+ },
  "bart-construction-work-tag-settlement": {
   "seconds": 45.8,
   "poster": "bart-construction-work-tag-settlement.jpg"
@@ -279,6 +283,10 @@
   "seconds": 40.8,
   "poster": "bart-workers-compensation-claims-referral-rates.jpg"
  },
+ "bart-workplan-selection-former-employer-disclosure": {
+  "seconds": 40.6,
+  "poster": "bart-workplan-selection-former-employer-disclosure.jpg"
+ },
  "bauer-port-rent-and-sprinkler-settlement": {
   "seconds": 59.6,
   "poster": "bauer-port-rent-and-sprinkler-settlement.jpg"
@@ -338,6 +346,10 @@
  "brown-mayoral-donor-sources": {
   "seconds": 49.7,
   "poster": "brown-mayoral-donor-sources.jpg"
+ },
+ "buena-vista-terrace-replacement-reserves": {
+  "seconds": 45.6,
+  "poster": "buena-vista-terrace-replacement-reserves.jpg"
  },
  "building-inspection-favours": {
   "seconds": 130.3,
@@ -603,6 +615,10 @@
   "seconds": 46.0,
   "poster": "colbruno-lobbying-contacts-and-client-payments.jpg"
  },
+ "coleman-housing-subsidy-and-reserve-delay": {
+  "seconds": 46.0,
+  "poster": "coleman-housing-subsidy-and-reserve-delay.jpg"
+ },
  "comcast-franchise-rebuild-settlement": {
   "seconds": 54.9,
   "poster": "comcast-franchise-rebuild-settlement.jpg"
@@ -719,6 +735,10 @@
   "seconds": 130.1,
   "poster": "dwayne-jones-connector.jpg"
  },
+ "ebart-train-parts-customs-storage-and-delivery": {
+  "seconds": 48.4,
+  "poster": "ebart-train-parts-customs-storage-and-delivery.jpg"
+ },
  "el-dorado-rehabilitation-completion-dates": {
   "seconds": 49.2,
   "poster": "el-dorado-rehabilitation-completion-dates.jpg"
@@ -815,6 +835,10 @@
   "seconds": 58.7,
   "poster": "film-rebate-local-spending-and-budget.jpg"
  },
+ "fine-arts-museums-director-disclosures": {
+  "seconds": 50.6,
+  "poster": "fine-arts-museums-director-disclosures.jpg"
+ },
  "fireboat-station-budget-and-completion": {
   "seconds": 48.3,
   "poster": "fireboat-station-budget-and-completion.jpg"
@@ -846,6 +870,10 @@
  "garvey-coop-bookkeeping-and-accruals": {
   "seconds": 51.3,
   "poster": "garvey-coop-bookkeeping-and-accruals.jpg"
+ },
+ "geary-senior-housing-debt-forgiveness": {
+  "seconds": 47.5,
+  "poster": "geary-senior-housing-debt-forgiveness.jpg"
  },
  "general-hospital-architect-fee-settlement": {
   "seconds": 42.0,
@@ -1235,6 +1263,10 @@
   "seconds": 130.5,
   "poster": "medicaid-far-above-the-norm.jpg"
  },
+ "mendelsohn-house-meal-reimbursement": {
+  "seconds": 44.8,
+  "poster": "mendelsohn-house-meal-reimbursement.jpg"
+ },
  "mexican-museum-grant-and-duplicate-expenses": {
   "seconds": 40.5,
   "poster": "mexican-museum-grant-and-duplicate-expenses.jpg"
@@ -1250,6 +1282,10 @@
  "mission-action-contribution-cutoff": {
   "seconds": 44.4,
   "poster": "mission-action-contribution-cutoff.jpg"
+ },
+ "mission-bay-bond-underwriter-meal-disclosures": {
+  "seconds": 45.1,
+  "poster": "mission-bay-bond-underwriter-meal-disclosures.jpg"
  },
  "mission-flood-settlement-authorizations": {
   "seconds": 52.4,
@@ -1419,6 +1455,10 @@
   "seconds": 130.2,
   "poster": "permit-reviews-miss-city-deadline.jpg"
  },
+ "permitsf-issuance-counts-and-processing-times": {
+  "seconds": 52.6,
+  "poster": "permitsf-issuance-counts-and-processing-times.jpg"
+ },
  "physician-workers-compensation-restitution": {
   "seconds": 44.8,
   "poster": "physician-workers-compensation-restitution.jpg"
@@ -1434,6 +1474,10 @@
  "pier-45-fire-insurance-and-wharf-funding": {
   "seconds": 65.1,
   "poster": "pier-45-fire-insurance-and-wharf-funding.jpg"
+ },
+ "pilot-commission-parking-gifts": {
+  "seconds": 47.1,
+  "poster": "pilot-commission-parking-gifts.jpg"
  },
  "planning-revision-to-letter-review-times": {
   "seconds": 54.1,
@@ -1880,7 +1924,7 @@
   "poster": "sfo-rent-late-fee-policy.jpg"
  },
  "sfo-runway-grant-reimbursement": {
-  "seconds": 44.0,
+  "seconds": 66.7,
   "poster": "sfo-runway-grant-reimbursement.jpg"
  },
  "sfo-shared-ride-curb-fees": {

@@ -134,12 +134,21 @@
     if (s.opener && s.opener.focus) s.opener.focus();
   }
 
+  function narrationCredit(movie) {
+    if (movie?.audioStatus === 'temporary-local') return 'Temporary local narration';
+    if (movie?.audioStatus === 'mixed-narration') {
+      const narrator = String(movie.narrator || '').replace(/ and temporary local narration$/i, '').trim();
+      return narrator ? narrator + ' (ElevenLabs) and temporary local narration' : 'ElevenLabs and temporary local narration';
+    }
+    return '';
+  }
+
   const TIER_TAG = { REDFLAG: 'Lead', OFFICIAL: 'Official finding', PROVEN: 'Proven', CHARGED: 'Charged' };   // what the film is about, by the case's tier
   function open(c, opener, opts = {}) {
     close();
     const inline = !!opts.host;                                                     // inline: inside a page element (the watch feed), not a full-screen dialog
     const root = document.createElement('div'); root.className = 'mv' + (inline ? ' mv-inline' : ''); root.setAttribute('role', inline ? 'region' : 'dialog'); if (!inline) root.setAttribute('aria-modal', 'true'); root.setAttribute('aria-label', 'Film: ' + c.title);
-    root.innerHTML = `<div class="mv-wrap"><div class="mv-stage"><div class="mv-top"><b>${c.movie?.audioStatus === 'temporary-local' ? 'Temporary local narration' : 'SF Money Trail'}</b><span class="pill">${esc(TIER_TAG[c.tier] || 'Case')}</span><span class="ch"></span><div class="mv-prog" aria-hidden="true"></div><button type="button" class="mv-x" data-act="close" aria-label="Close the film" title="Close (Esc)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="mv-view"></div><div class="mv-view6" aria-hidden="true"></div><div class="mv-cap" aria-live="off"></div><div class="mv-msg">Opening the film…</div></div><button type="button" class="mv-bigplay" data-act="toggle" aria-label="Play the film"><span aria-hidden="true"></span></button></div>
+    root.innerHTML = `<div class="mv-wrap"><div class="mv-stage"><div class="mv-top"><b>${esc(narrationCredit(c.movie) || 'SF Money Trail')}</b><span class="pill">${esc(TIER_TAG[c.tier] || 'Case')}</span><span class="ch"></span><div class="mv-prog" aria-hidden="true"></div><button type="button" class="mv-x" data-act="close" aria-label="Close the film" title="Close (Esc)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="mv-view"></div><div class="mv-view6" aria-hidden="true"></div><div class="mv-cap" aria-live="off"></div><div class="mv-msg">Opening the film…</div></div><button type="button" class="mv-bigplay" data-act="toggle" aria-label="Play the film"><span aria-hidden="true"></span></button></div>
       <div class="mv-bar"><div class="mv-chap"></div><button type="button" data-act="back" title="Back 10 seconds (Left arrow)" aria-label="Back 10 seconds">−10s</button><button type="button" class="play" data-act="toggle">Play</button><button type="button" data-act="fwd" title="Forward 10 seconds (Right arrow)" aria-label="Forward 10 seconds">+10s</button><span class="time">0:00 / 0:00</span>
         <div class="mv-scrub"><div class="ticks"></div><input type="range" min="0" max="100" step="0.01" value="0" aria-label="Position in the film"></div>
         <a class="mv-citation" target="_blank" rel="noopener noreferrer" hidden></a><button type="button" data-act="speed" title="Playing speed">1×</button><button type="button" data-act="cap" aria-pressed="true" title="Show or hide the words (C)">Words</button><button type="button" data-act="music" aria-pressed="true" title="Music and sounds on or off (M)">Sound bed</button><button type="button" data-act="voice" class="narr" aria-pressed="true" title="Narration on or off (N); the pictures and words keep playing"></button>
@@ -468,7 +477,7 @@
     return s;
   }
 
-  window.FDMOVIE = { open, close, prefetch, has: c => !!(c && c.movie) };
+  window.FDMOVIE = { open, close, prefetch, narrationCredit, has: c => !!(c && c.movie) };
   // a still of any moment, for checking the pictures: /?movie=<case id>&t=<seconds>
   window.addEventListener('load', () => { const q = new URLSearchParams(location.search), id = q.get('movie'); if (!id) return; const c = ((window.FD_CORE || {}).cases || []).find(x => x.id === id); if (c) setTimeout(() => open(c, null, { t: +(q.get('t') || 0) }), 60); });
 })();
