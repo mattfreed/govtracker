@@ -909,7 +909,9 @@
  },
  "permit-reviews-miss-city-deadline": {
   "seconds": 130.2,
-  "passages": 35
+  "passages": 35,
+  "audioStatus": "mixed-narration",
+  "narrator": "Jerry B. and temporary local narration"
  },
  "physician-workers-compensation-restitution": {
   "seconds": 44.8,
@@ -3136,6 +3138,21 @@
  },
  "district-five-campaign-contractor-affiliate-dates": {
   "seconds": 42.0,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "accessory-dwelling-permit-review-clocks": {
+  "seconds": 66.7,
+  "passages": 14,
+  "audioStatus": "temporary-local"
+ },
+ "campaign-audit-contract-approval-dates": {
+  "seconds": 48.7,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "city-attorney-campaign-termination-cash": {
+  "seconds": 46.0,
   "passages": 11,
   "audioStatus": "temporary-local"
  }

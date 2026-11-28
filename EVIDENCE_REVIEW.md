@@ -2,7 +2,7 @@
 
 ## Investigations reopened November 27 and updated November 28
 
-The current edition contains 721 case files. The public citation check tested 5,580 distinct URLs across 7,432 case citations. 5,479 returned content. 94 refused automated retrieval. The other responses are recorded separately from successful downloads. A successful response verifies access; each case states what its sources establish.
+The current edition contains 724 case files. The public citation check tested 5,615 distinct URLs across 7,469 case citations. 5,514 returned content. 94 refused automated retrieval. The other responses are recorded separately from successful downloads. A successful response verifies access; each case states what its sources establish.
 
 The school review traced all 46 numbered findings across nine fiscal years to 17 case files. The City’s single-audit review accounted for all 15 numbered findings across FY2014–2025. A separate review of FY2010–2013 covered 11 federal findings and checked additional evidence in the FY2009 hearing. Case files identify which corrective actions were documented and where repayment or underlying records remain outstanding.
 
