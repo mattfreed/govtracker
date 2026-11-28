@@ -71,6 +71,10 @@
   "seconds": 50.7,
   "poster": "airport-bond-trustee-retroactive-approval.jpg"
  },
+ "airport-display-local-certification": {
+  "seconds": 44.8,
+  "poster": "airport-display-local-certification.jpg"
+ },
  "airport-electrical-one-bidder": {
   "seconds": 130.2,
   "poster": "airport-electrical-one-bidder.jpg"
@@ -191,6 +195,10 @@
   "seconds": 45.4,
   "poster": "bart-antioch-project-invoice-review.jpg"
  },
+ "bart-bulk-fuel-volume-reconciliation": {
+  "seconds": 49.8,
+  "poster": "bart-bulk-fuel-volume-reconciliation.jpg"
+ },
  "bart-certified-payroll-before-payment": {
   "seconds": 46.9,
   "poster": "bart-certified-payroll-before-payment.jpg"
@@ -230,6 +238,10 @@
  "bart-financial-advisory-administration-cost": {
   "seconds": 43.7,
   "poster": "bart-financial-advisory-administration-cost.jpg"
+ },
+ "bart-fleet-card-car-wash-charges": {
+  "seconds": 60.8,
+  "poster": "bart-fleet-card-car-wash-charges.jpg"
  },
  "bart-graffiti-safety-and-investigator-access": {
   "seconds": 45.7,
@@ -514,6 +526,10 @@
  "campaign-audit-2018-two-closures": {
   "seconds": 52.8,
   "poster": "campaign-audit-2018-two-closures.jpg"
+ },
+ "campaign-ledger-copies-across-committee-ids": {
+  "seconds": 49.2,
+  "poster": "campaign-ledger-copies-across-committee-ids.jpg"
  },
  "campaign-receipts-five-supervisor-committees": {
   "seconds": 50.6,
@@ -1246,6 +1262,10 @@
  "huckleberry-youth-grant-reporting": {
   "seconds": 42.5,
   "poster": "huckleberry-youth-grant-reporting.jpg"
+ },
+ "human-services-guard-bid-scoring": {
+  "seconds": 47.4,
+  "poster": "human-services-guard-bid-scoring.jpg"
  },
  "human-services-security-holiday-billing": {
   "seconds": 42.8,
@@ -2534,6 +2554,10 @@
  "supervisor-campaign-minimum-wage-ad": {
   "seconds": 47.2,
   "poster": "supervisor-campaign-minimum-wage-ad.jpg"
+ },
+ "supervisor-campaign-reversed-debit-and-refund": {
+  "seconds": 43.5,
+  "poster": "supervisor-campaign-reversed-debit-and-refund.jpg"
  },
  "supervisors-voted-on-recent-employers-grants": {
   "seconds": 130.4,

@@ -3093,5 +3093,35 @@
   "seconds": 53.6,
   "passages": 12,
   "audioStatus": "temporary-local"
+ },
+ "airport-display-local-certification": {
+  "seconds": 44.8,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "bart-bulk-fuel-volume-reconciliation": {
+  "seconds": 49.8,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "bart-fleet-card-car-wash-charges": {
+  "seconds": 60.8,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "campaign-ledger-copies-across-committee-ids": {
+  "seconds": 49.2,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "human-services-guard-bid-scoring": {
+  "seconds": 47.4,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "supervisor-campaign-reversed-debit-and-refund": {
+  "seconds": 43.5,
+  "passages": 12,
+  "audioStatus": "temporary-local"
  }
 }
