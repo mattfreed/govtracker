@@ -2778,5 +2778,40 @@
   "seconds": 58.3,
   "passages": 13,
   "audioStatus": "temporary-local"
+ },
+ "academy-of-art-priority-permit-review": {
+  "seconds": 49.7,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "clipper-system-asset-and-prepaid-fare-accounting": {
+  "seconds": 41.7,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "court-city-payroll-contract-and-reconciliation": {
+  "seconds": 50.9,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "court-traffic-fine-distributions": {
+  "seconds": 44.6,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "sf-superior-court-civil-counsel-grant-reports": {
+  "seconds": 43.0,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "sf-superior-court-departed-staff-access": {
+  "seconds": 44.6,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "sf-superior-court-year-end-accounting": {
+  "seconds": 48.6,
+  "passages": 11,
+  "audioStatus": "temporary-local"
  }
 }
