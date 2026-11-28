@@ -2681,5 +2681,40 @@
   "seconds": 45.5,
   "passages": 11,
   "audioStatus": "temporary-local"
+ },
+ "de-avila-waterproofing-bid-protest": {
+  "seconds": 45.5,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "five-keys-connectivity-device-inventory": {
+  "seconds": 43.2,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "guadalupe-school-boiler-rebid-timeline": {
+  "seconds": 49.3,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "sf-state-science-travel-credit": {
+  "seconds": 47.5,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "sfusd-library-software-compensation-clause": {
+  "seconds": 48.6,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "sfusd-prepared-meal-emergency-replacement": {
+  "seconds": 49.0,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "ucsf-science-grant-cost-disposition": {
+  "seconds": 51.3,
+  "passages": 12,
+  "audioStatus": "temporary-local"
  }
 }
