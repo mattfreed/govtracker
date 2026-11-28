@@ -2948,5 +2948,25 @@
   "seconds": 52.0,
   "passages": 11,
   "audioStatus": "temporary-local"
+ },
+ "airport-revenue-diversion-and-airline-repayment": {
+  "seconds": 50.8,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "campaign-audit-2018-two-closures": {
+  "seconds": 52.8,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "candidate-public-fund-refund-reconciliation": {
+  "seconds": 48.3,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "federal-transportation-audit-evidence": {
+  "seconds": 49.3,
+  "passages": 11,
+  "audioStatus": "temporary-local"
  }
 }

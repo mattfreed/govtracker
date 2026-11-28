@@ -83,6 +83,10 @@
   "seconds": 77.3,
   "poster": "airport-local-business-participation-credit.jpg"
  },
+ "airport-revenue-diversion-and-airline-repayment": {
+  "seconds": 50.8,
+  "poster": "airport-revenue-diversion-and-airline-repayment.jpg"
+ },
  "airport-shuttle-campaign-payments": {
   "seconds": 44.0,
   "poster": "airport-shuttle-campaign-payments.jpg"
@@ -486,6 +490,14 @@
  "calworks-discharge-report-negative-counts": {
   "seconds": 45.5,
   "poster": "calworks-discharge-report-negative-counts.jpg"
+ },
+ "campaign-audit-2018-two-closures": {
+  "seconds": 52.8,
+  "poster": "campaign-audit-2018-two-closures.jpg"
+ },
+ "candidate-public-fund-refund-reconciliation": {
+  "seconds": 48.3,
+  "poster": "candidate-public-fund-refund-reconciliation.jpg"
  },
  "care-home-payroll-and-state-fund-restitution": {
   "seconds": 46.0,
@@ -918,6 +930,10 @@
  "federal-money-passed-on-not-in-the-register": {
   "seconds": 130.3,
   "poster": "federal-money-passed-on-not-in-the-register.jpg"
+ },
+ "federal-transportation-audit-evidence": {
+  "seconds": 49.3,
+  "poster": "federal-transportation-audit-evidence.jpg"
  },
  "felton-child-care-recertification": {
   "seconds": 40.1,
