@@ -2400,5 +2400,40 @@
   "seconds": 44.4,
   "passages": 11,
   "audioStatus": "temporary-local"
+ },
+ "bart-measure-rr-campaign-disclosures": {
+  "seconds": 47.4,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "brown-mayoral-donor-sources": {
+  "seconds": 49.7,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "construction-firm-opposing-airport-ballot-measures": {
+  "seconds": 50.4,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "forty-niners-agnos-campaign-reimbursements": {
+  "seconds": 42.8,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "jordan-mayoral-fundraising-disclosures": {
+  "seconds": 52.2,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "two-committees-and-anti-leno-ad-funders": {
+  "seconds": 48.5,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "ywca-management-overpayment-recovery": {
+  "seconds": 47.3,
+  "passages": 10,
+  "audioStatus": "temporary-local"
  }
 }
