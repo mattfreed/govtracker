@@ -82,22 +82,31 @@
   },
   {
    "site": "7th Avenue and Lawton Street",
-   "date": "2022",
-   "verified": "2014 testimony discussed open land and competing potential uses. A signed 2022 proposal described an unfulfilled 2019 request for qualifications and proposed cooperative educator housing. This does not establish an award, funding, start or completion.",
+   "date": "2007–2026",
+   "verified": "The district identified this site as 1620 7th Avenue. A 2022 supervisor proposal said a 2019 request had stalled. The local school board approved seeking a state waiver for a housing proposal process at this site and 95 Gough. On November 13, 2024 the State Board of Education approved the staff recommendation with conditions by nine votes to zero. The state application identified seasonal vendor use and no long-term site contract. In May 2026, City Planning recorded approval for another seasonal pumpkin and Christmas tree lot. The City records screened here establish no educator-housing construction or final development agreement.",
    "sources": [
-    "hearing",
     "proposal",
-    "slides"
+    "hearing",
+    "school24",
+    "waiver",
+    "minutes",
+    "actions",
+    "season",
+    "parcelNonProjects",
+    "parcelProjects",
+    "parcelPermits"
    ]
   },
   {
    "site": "1350 7th Avenue parking lot",
-   "date": "2026 directory retrieval",
-   "verified": "The reproduced 2014 district presentation distinguishes this parking lot from 7th and Lawton. SFMTA operates a 7th/Irving lot at 1340 7th Avenue. The two numbers differ; a lease or assessor-parcel exhibit is needed before attributing current lease income or ownership from the directory alone.",
+   "date": "1981–2026",
+   "verified": "The City’s 1981 environmental record cleared conversion of the schoolyard at 1350 7th Avenue to a public lot of about 50 parking spaces. The City parcel map uses 1350 for block 1761 lot 040. SFMTA’s public directory uses 1340 and its map marker falls inside that same mapped parcel. The historical and current use match; the directory does not give annual rent or a lease end date.",
    "sources": [
     "slides",
+    "history",
+    "parcel",
     "lot",
-    "hearing"
+    "parcelPermits"
    ]
   }
  ],
@@ -221,6 +230,180 @@
    "title": "2013 Budget and Legislative Analyst, file 131126, valuations with and without school lease",
    "url": "https://sfgov.legistar.com/View.ashx?M=F&ID=2747807&GUID=0DC40CF1-FAAA-442F-BC0C-1921B5009CF6",
    "sha256": "a1168d8ec6eb14025cbffa12151171098bde6339f9c69918639a4cf1a25b2145"
+  },
+  {
+   "id": "school24",
+   "title": "April 2024 district announcement on both potential educator-housing sites",
+   "url": "https://www.sfusd.edu/about-sfusd/sfusd-news/press-releases/2024-04-04-sfusd-identifies-additional-sites-educator-housing",
+   "sha256": "b7a7719ea74108226cba4002a138498a2517614dc1b42c9151631492cbe22c62"
+  },
+  {
+   "id": "waiver",
+   "title": "State item W-11, November 2024, including the named district submission, each parcel, conditions and term",
+   "url": "https://www.cde.ca.gov/be/ag/ag/yr24/documents/nov24w11.docx",
+   "sha256": "84fbdec9b596dc29584a5607f4ef136d61660cb908e51e5d572a8e183cae2014"
+  },
+  {
+   "id": "minutes",
+   "title": "Final minutes of November 13, 2024, identifying W-11 / 7-5-2024, all 13 waiver items and recorded 9–0 vote",
+   "url": "https://www.cde.ca.gov/be/mt/ms/documents/finalminutes13nov2024.docx",
+   "sha256": "9a3b9f0a7f600234e1f764eb189414eaf4616aa7cb1240d607f5a5923d605aa6"
+  },
+  {
+   "id": "actions",
+   "title": "State Board 2024 waiver decisions, first worksheet row 18, grouped by statutory combination and waiver type",
+   "url": "https://www.cde.ca.gov/re/lr/wr/documents/supportingdoc24.xlsx",
+   "sha256": "6698c3b2d8494563ffedf76292a6d79bc615a595fe35a6a703e570bc766e3ed4"
+  },
+  {
+   "id": "hcd",
+   "title": "June 4, 2024 state housing department determination specifically naming 95 Gough Street",
+   "url": "https://www.hcd.ca.gov/sites/default/files/docs/planning-and-community/HAU/sfusd-exempt-review-060424.pdf",
+   "sha256": "20c8eca988d4ac38376016ce6c68667178e011fab245cc6c0316db3fdb523b99"
+  },
+  {
+   "id": "season",
+   "title": "San Francisco Planning record 2026-003469GEN, seasonal use approval closed May 19, 2026",
+   "url": "https://data.sfgov.org/resource/y673-d69b.json?record_id=2026-003469GEN",
+   "sha256": "6d6689a909e5a307522d205112770359ea5517de728f26478e8408d0fed5727d"
+  },
+  {
+   "id": "history",
+   "title": "San Francisco Planning EE80.360, 1981 environmental clearance for conversion to a public parking lot",
+   "url": "https://data.sfgov.org/resource/y673-d69b.json?record_id=EE80.360",
+   "sha256": "8f49b3f77cb87e89833824a27ed6f4e8610413954321fb72d0b6750919ba31c2"
+  },
+  {
+   "id": "parcel",
+   "title": "City parcel 1761/040, mapped street number 1350 and public parcel outline",
+   "url": "https://data.sfgov.org/resource/acdm-wktn.geojson?blklot=1761040",
+   "sha256": "44df00faa119d6110028970b241a6079d51a071d26ee7e5ec2d2bc008434e7f6"
+  },
+  {
+   "id": "parcelProjects",
+   "title": "Three-parcel City register, qvu5-m3a2",
+   "url": "https://data.sfgov.org/resource/qvu5-m3a2.json?%24where=%28block%3D%271937%27+AND+lot%3D%27001%27%29+OR+%28block%3D%27001%27+AND+lot%3D%271937%27%29+OR+%28block%3D%270853%27+AND+lot%3D%27020%27%29+OR+%28block%3D%27020%27+AND+lot%3D%270853%27%29+OR+%28block%3D%271761%27+AND+lot%3D%27040%27%29+OR+%28block%3D%27040%27+AND+lot%3D%271761%27%29&%24limit=50000&%24order=record_id",
+   "sha256": "a4375848d1e7bf587ffb4c1a1204cc26115a15ad8ee738fb7cde54777959cb24"
+  },
+  {
+   "id": "parcelNonProjects",
+   "title": "Three-parcel City register, y673-d69b",
+   "url": "https://data.sfgov.org/resource/y673-d69b.json?%24where=%28block%3D%271937%27+AND+lot%3D%27001%27%29+OR+%28block%3D%27001%27+AND+lot%3D%271937%27%29+OR+%28block%3D%270853%27+AND+lot%3D%27020%27%29+OR+%28block%3D%27020%27+AND+lot%3D%270853%27%29+OR+%28block%3D%271761%27+AND+lot%3D%27040%27%29+OR+%28block%3D%27040%27+AND+lot%3D%271761%27%29&%24limit=50000&%24order=record_id",
+   "sha256": "20487ff4501efd4a2bb7e11fbf38c3a7aa0bee084d3b8b7fe8f07519fa57cc0e"
+  },
+  {
+   "id": "parcelPermits",
+   "title": "Three-parcel City register, i98e-djp9",
+   "url": "https://data.sfgov.org/resource/i98e-djp9.json?%24where=%28block%3D%271937%27+AND+lot%3D%27001%27%29+OR+%28block%3D%27001%27+AND+lot%3D%271937%27%29+OR+%28block%3D%270853%27+AND+lot%3D%27020%27%29+OR+%28block%3D%27020%27+AND+lot%3D%270853%27%29+OR+%28block%3D%271761%27+AND+lot%3D%27040%27%29+OR+%28block%3D%27040%27+AND+lot%3D%271761%27%29&%24limit=50000&%24order=permit_number",
+   "sha256": "021f6fa693bc86ab7d8761ed60639af5908c6c2013cd3848716b3fd097ba30d7"
   }
- ]
+ ],
+ "state_waiver": {
+  "id": "7-5-2024",
+  "sites": [
+   "1620 7th Avenue",
+   "95 Gough Street"
+  ],
+  "local_approval": "2024-04-16",
+  "received": "2024-05-21",
+  "district_requested_period": [
+   "2024-07-10",
+   "2026-07-10"
+  ],
+  "staff_recommended_period": [
+   "2024-07-10",
+   "2026-07-08"
+  ],
+  "request": "Use a competitive request for proposals and negotiation in place of the usual highest-bid process to pursue educator housing. The district recorded support from SEIU Local 1021, United Administrators of San Francisco and United Educators of San Francisco. The cited materials do not show those organizations wrote the law or selected a developer.",
+  "recommended_conditions": "Select the most desirable proposal within 30–60 days after the public meeting at which it was received. Discuss the reasons in public and include them in the minutes.",
+  "state_action_crosscheck": "The final November 13, 2024 minutes identify W-11 and 7-5-2024 by district. The Board adopted the staff recommendations for all 13 consent waiver items. Nine voted yes, zero voted no and two were absent. The annual register independently reports one conditional approval in the matching statutory class. The adopted staff recommendation ran through July 8, 2026. Any renewal or subsequent selection is unverified.",
+  "distinct_hcd_action": "The separate June 2024 Department of Housing and Community Development letter specifically approves the exempt-surplus finding for 95 Gough. It does not itself approve an award or establish exempt status for 1620 7th Avenue.",
+  "sources": [
+   "waiver",
+   "minutes",
+   "actions",
+   "hcd"
+  ]
+ },
+ "parking_address_match": {
+  "transport_agency_address": "1340 7th Avenue",
+  "parcel_map_address": "1350 7th Avenue",
+  "transport_agency_marker": [
+   -122.463801,
+   37.763546
+  ],
+  "city_block_lot": "1761040",
+  "point_in_parcel": true
+ },
+ "three_parcel_screen": {
+  "date": "2026-11-28",
+  "register": [
+   {
+    "source": "parcelProjects",
+    "rows": 1,
+    "record_ids": [
+     "1996.629"
+    ]
+   },
+   {
+    "source": "parcelNonProjects",
+    "rows": 35,
+    "record_ids": [
+     "1996.629R",
+     "2015-012311GEN",
+     "2015-012312GEN",
+     "2016-010939PRL",
+     "2016-010940PRL",
+     "2016-011004GEN",
+     "2016-011008GEN",
+     "2017-010763GEN",
+     "2017-010765GEN",
+     "2018-011502GEN",
+     "2018-011503GEN",
+     "2019-021790GEN",
+     "2020-006474GEN",
+     "2020-006475GEN",
+     "2021-009552GEN",
+     "2022-008383GEN",
+     "2022-008384GEN",
+     "2023-002207ENF",
+     "2023-007636GEN",
+     "2023-007637GEN",
+     "2024-002722GEN",
+     "2024-007803GEN",
+     "2025-006131GEN",
+     "2026-003469GEN",
+     "4501ZAV",
+     "EE80.135",
+     "EE80.360",
+     "MB1101350",
+     "MB1101351",
+     "MB1201670",
+     "MB1201671",
+     "MB1301358",
+     "MB1301359",
+     "MB1401650",
+     "MB1401651"
+    ]
+   },
+   {
+    "source": "parcelPermits",
+    "rows": 10,
+    "record_ids": [
+     "20000120554",
+     "201306129373",
+     "8209773",
+     "8714104",
+     "9917368",
+     "M273172",
+     "M282468",
+     "M503109",
+     "M503147",
+     "M534307"
+    ]
+   }
+  ],
+  "method": "Queried the three actual parcels in both block/lot field orders because eight old planning rows reverse those fields. The address-only screen had missed a 1996 land-transfer project at Seventh and Warren. The 2023 parking complaint for the Lawton parcel was closed as referred and contains an allegation. This register does not provide an adverse finding, project award or construction there.",
+  "continued_records": "Obtain any post-July 2026 waiver renewal, both requests for proposals if issued, submissions, evaluation and public-selection minutes, each ground lease, and annual revenue and interim-use agreements for the two Seventh Avenue sites."
+ }
 }

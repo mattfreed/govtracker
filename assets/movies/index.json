@@ -2928,5 +2928,25 @@
   "seconds": 48.7,
   "passages": 11,
   "audioStatus": "temporary-local"
+ },
+ "building-owner-campaign-donor-late-fees": {
+  "seconds": 43.3,
+  "passages": 10,
+  "audioStatus": "temporary-local"
+ },
+ "chamber-campaign-check-reissues": {
+  "seconds": 56.3,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "city-revenue-recognition-collection-window": {
+  "seconds": 48.4,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "educators-campaign-text-disclosures": {
+  "seconds": 52.0,
+  "passages": 11,
+  "audioStatus": "temporary-local"
  }
 }
