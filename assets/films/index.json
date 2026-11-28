@@ -560,7 +560,7 @@
   "poster": "city-college-findings-that-came-back.jpg"
  },
  "city-college-grant-and-asset-closeout": {
-  "seconds": 44.9,
+  "seconds": 63.8,
   "poster": "city-college-grant-and-asset-closeout.jpg"
  },
  "city-college-reserve-policy-budget": {
@@ -859,6 +859,10 @@
   "seconds": 153.2,
   "poster": "failed-checkups-kept-funding.jpg"
  },
+ "families-first-davis-billing-settlement": {
+  "seconds": 48.0,
+  "poster": "families-first-davis-billing-settlement.jpg"
+ },
  "family-housing-state-funding-delay": {
   "seconds": 54.8,
   "poster": "family-housing-state-funding-delay.jpg"
@@ -922,6 +926,10 @@
  "folsom-stormwater-construction-rebid": {
   "seconds": 65.2,
   "poster": "folsom-stormwater-construction-rebid.jpg"
+ },
+ "formula-retail-bargaining-waiver-and-lobbying": {
+  "seconds": 43.4,
+  "poster": "formula-retail-bargaining-waiver-and-lobbying.jpg"
  },
  "forty-niners-agnos-campaign-reimbursements": {
   "seconds": 42.8,
@@ -1064,7 +1072,7 @@
   "poster": "hotel-assessment-and-transfer-tax-refunds.jpg"
  },
  "hotel-des-arts-room-use-exchange": {
-  "seconds": 43.0,
+  "seconds": 51.0,
   "poster": "hotel-des-arts-room-use-exchange.jpg"
  },
  "housing-assistance-rent-recertifications": {
@@ -1803,6 +1811,10 @@
   "seconds": 115.0,
   "poster": "registered-after-the-city-paid.jpg"
  },
+ "residential-hotel-extension-decisions": {
+  "seconds": 49.6,
+  "poster": "residential-hotel-extension-decisions.jpg"
+ },
  "restricted-housing-project-debt-payments": {
   "seconds": 66.3,
   "poster": "restricted-housing-project-debt-payments.jpg"
@@ -2235,6 +2247,10 @@
   "seconds": 40.4,
   "poster": "sfusd-school-bus-maintenance-claims.jpg"
  },
+ "sfusd-school-construction-certification-closures": {
+  "seconds": 64.4,
+  "poster": "sfusd-school-construction-certification-closures.jpg"
+ },
  "sfusd-school-safety-plan-deadlines": {
   "seconds": 43.7,
   "poster": "sfusd-school-safety-plan-deadlines.jpg"
@@ -2558,6 +2574,10 @@
  "westside-recycled-water-pump-failures": {
   "seconds": 56.3,
   "poster": "westside-recycled-water-pump-failures.jpg"
+ },
+ "westside-recycled-water-pump-service": {
+  "seconds": 54.3,
+  "poster": "westside-recycled-water-pump-service.jpg"
  },
  "wharf-retail-and-restaurant-rent-adjustments": {
   "seconds": 44.4,

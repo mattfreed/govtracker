@@ -2080,8 +2080,8 @@
   "audioStatus": "temporary-local"
  },
  "city-college-grant-and-asset-closeout": {
-  "seconds": 44.9,
-  "passages": 11,
+  "seconds": 63.8,
+  "passages": 15,
   "audioStatus": "temporary-local"
  },
  "city-college-student-support-service-samples": {
@@ -2760,8 +2760,8 @@
   "audioStatus": "temporary-local"
  },
  "hotel-des-arts-room-use-exchange": {
-  "seconds": 43.0,
-  "passages": 11,
+  "seconds": 51.0,
+  "passages": 12,
   "audioStatus": "temporary-local"
  },
  "larkin-street-donor-restriction-balances": {
@@ -2842,6 +2842,31 @@
  "townsend-office-legalization-and-lobbying": {
   "seconds": 46.7,
   "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "families-first-davis-billing-settlement": {
+  "seconds": 48.0,
+  "passages": 10,
+  "audioStatus": "temporary-local"
+ },
+ "formula-retail-bargaining-waiver-and-lobbying": {
+  "seconds": 43.4,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "residential-hotel-extension-decisions": {
+  "seconds": 49.6,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "sfusd-school-construction-certification-closures": {
+  "seconds": 64.4,
+  "passages": 14,
+  "audioStatus": "temporary-local"
+ },
+ "westside-recycled-water-pump-service": {
+  "seconds": 54.3,
+  "passages": 12,
   "audioStatus": "temporary-local"
  }
 }
