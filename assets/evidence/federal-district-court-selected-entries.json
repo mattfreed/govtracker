@@ -1,0 +1,194 @@
+{
+ "title": "Selected entries from six Northern District of California criminal dockets",
+ "scope": "Clerk docket metadata and verified court-filed PDFs. Amounts are reported only where an entry names the payment. A federal fine or assessment is distinct from a recovery by San Francisco.",
+ "dockets": [
+  {
+   "docket": "59888583",
+   "url": "https://www.courtlistener.com/docket/59888583/united-states-v-varela/",
+   "number": "3:21-cr-00192",
+   "archivedHtmlSHA256": "71db09d94e7b17986a4121c8879eac1cd0515083b468699cb9aff9fd8a19eba2",
+   "extractSHA256": "6fa9dad23ed95b3eac5e5e33c0998bd10c636c67b69a3f58f0ee3eb37d50d8f0"
+  },
+  {
+   "docket": "59888584",
+   "url": "https://www.courtlistener.com/docket/59888584/united-states-v-varela/",
+   "number": "3:21-cr-00192",
+   "archivedHtmlSHA256": "8da0c39fe3406963bb7cf7cde1a25293a237e597aa5ec7a8687b8c341e7bdc32",
+   "extractSHA256": "d237ffae8a7508ea672290a18eda9e4e472bf061803e628861989e619058a029"
+  },
+  {
+   "docket": "18445676",
+   "url": "https://www.courtlistener.com/docket/18445676/united-states-v-kong/",
+   "number": "3:20-cr-00354",
+   "archivedHtmlSHA256": "ec5e3a84a7efc3e0d56538b0d074afd710b57113b61e05224a05fb460074b618",
+   "extractSHA256": "025302bd7a85982faa333fe4deeaaeb92e0e60664287a424ca0c9cb9ea9b4cfc"
+  },
+  {
+   "docket": "60091097",
+   "url": "https://www.courtlistener.com/docket/60091097/united-states-v-giusti/",
+   "number": "3:21-cr-00294",
+   "archivedHtmlSHA256": "2f089c3d336a051fb10b158a8da1e68f40cbc608613e9dffe8450f3801f1c3aa",
+   "extractSHA256": "f87dd957ee319902df4d9c7ea41da40f111f1f0c0359c175f7256a4ff74c03f0"
+  },
+  {
+   "docket": "17289933",
+   "url": "https://www.courtlistener.com/docket/17289933/united-states-v-wong/",
+   "number": "3:20-cr-00257",
+   "archivedHtmlSHA256": "69e0fa87215bd1e0c503e85fb722a49e79e8d9b22fee30939d70aceea37f70f8",
+   "extractSHA256": "b4237e42fc3cc4d324034a0b808f65341fa2e6809537419bcc34de3873952225"
+  },
+  {
+   "docket": "6781285",
+   "url": "https://www.courtlistener.com/docket/6781285/united-states-v-worthen/",
+   "number": "3:17-cr-00175",
+   "archivedHtmlSHA256": "b9b8cdf0d1e10c33471c4e8da39605ae1cb1b6ff76e4b9df0af8cd2c2c6b421f",
+   "extractSHA256": "5c3956436aa4977ef8e4dc64499c8ddee3097f3bf6b191467dfaf353ed4608cf"
+  }
+ ],
+ "entries": [
+  {
+   "docket": "59888583",
+   "documentNumber": "52",
+   "filed": "Sep 21, 2021",
+   "originalPdf": "https://storage.courtlistener.com/recap/gov.uscourts.cand.378170/gov.uscourts.cand.378170.52.0.pdf",
+   "pdfSHA256": "27f99a686f4eabee437c6a6b9d7f0028bf6c4cce764a9699e9475dc0a8219205"
+  },
+  {
+   "docket": "59888583",
+   "documentNumber": "54",
+   "filed": "Oct 21, 2021",
+   "title": "Payment of special assessment",
+   "paidOn": "2021-10-14",
+   "amountUSD": 100
+  },
+  {
+   "docket": "59888583",
+   "documentNumber": "55",
+   "filed": "Oct 21, 2021",
+   "title": "Payment of fine",
+   "paidOn": "2021-10-14",
+   "amountUSD": 127000
+  },
+  {
+   "docket": "59888584",
+   "documentNumber": "78",
+   "filed": "Jan 4, 2024",
+   "originalPdf": "https://storage.courtlistener.com/recap/gov.uscourts.cand.378171/gov.uscourts.cand.378171.78.0.pdf",
+   "pdfSHA256": "c12e04670e6dbc6fda39af1d0a63a957755e44ea77908bd862e491187fdc6006"
+  },
+  {
+   "docket": "59888584",
+   "documentNumber": "80",
+   "filed": "Jan 19, 2024",
+   "title": "Payment Record Card",
+   "amountUSD": null
+  },
+  {
+   "docket": "18445676",
+   "documentNumber": "26",
+   "filed": "Oct 8, 2020",
+   "originalPdf": "https://storage.courtlistener.com/recap/gov.uscourts.cand.365972/gov.uscourts.cand.365972.26.0.pdf",
+   "pdfSHA256": "b78173e2d057b1f2633ae368e9db7981ff3c24d402dab5e451731584c113fb07"
+  },
+  {
+   "docket": "18445676",
+   "documentNumber": "34",
+   "filed": "Feb 4, 2021",
+   "originalPdf": "https://storage.courtlistener.com/recap/gov.uscourts.cand.365972/gov.uscourts.cand.365972.34.0.pdf",
+   "pdfSHA256": "6e23c737dd0823753ab073275b4a671ab07d52ad8a93bcd6e390f80304d0b5ab"
+  },
+  {
+   "docket": "18445676",
+   "documentNumber": "38",
+   "filed": "Feb 11, 2021"
+  },
+  {
+   "docket": "60091097",
+   "documentNumber": "26",
+   "filed": "Aug 12, 2021"
+  },
+  {
+   "docket": "60091097",
+   "documentNumber": "39",
+   "filed": "Feb 3, 2023",
+   "originalPdf": "https://storage.courtlistener.com/recap/gov.uscourts.cand.382515/gov.uscourts.cand.382515.39.0.pdf",
+   "pdfSHA256": "92f805ddc29e35762eeee09e9589bdc21c077a44c8e843094175aabb1958fb00"
+  },
+  {
+   "docket": "60091097",
+   "documentNumber": "56",
+   "filed": "Dec 14, 2023"
+  },
+  {
+   "docket": "60091097",
+   "documentNumber": "59",
+   "filed": "Jan 11, 2024",
+   "title": "Payment Record Card",
+   "amountUSD": null
+  },
+  {
+   "docket": "17289933",
+   "documentNumber": "26",
+   "filed": "Mar 18, 2021"
+  },
+  {
+   "docket": "17289933",
+   "documentNumber": "49",
+   "filed": "Mar 17, 2023"
+  },
+  {
+   "docket": "17289933",
+   "documentNumber": "68",
+   "filed": "Jan 22, 2025"
+  },
+  {
+   "docket": "17289933",
+   "documentNumber": "70",
+   "filed": "Jan 22, 2025",
+   "title": "Payment Record Card",
+   "amountUSD": null
+  },
+  {
+   "docket": "6781285",
+   "documentNumber": "325",
+   "filed": "Nov 8, 2018",
+   "originalPdf": "https://storage.courtlistener.com/recap/gov.uscourts.cand.309896/gov.uscourts.cand.309896.325.0.pdf",
+   "pdfSHA256": "aae02eaadd864bce2db3210845b4e2cdcc5a681a2554aa2c1217e24d3c83a33d"
+  },
+  {
+   "docket": "6781285",
+   "documentNumber": "395",
+   "filed": "Feb 20, 2019",
+   "originalPdf": "https://storage.courtlistener.com/recap/gov.uscourts.cand.309896/gov.uscourts.cand.309896.395.0.pdf",
+   "pdfSHA256": "b87fa50686825c3c3e8c79f0be7f1d36bbb783728cab35e91ff26a67a5b8ff85"
+  },
+  {
+   "docket": "6781285",
+   "documentNumber": "466",
+   "filed": "Aug 19, 2019",
+   "originalPdf": "https://storage.courtlistener.com/recap/gov.uscourts.cand.309896/gov.uscourts.cand.309896.466.0.pdf",
+   "pdfSHA256": "524efd38200f86a3cf255a4362c8dadf62cd1041fe81ae6eb8e515c014947799"
+  },
+  {
+   "docket": "6781285",
+   "documentNumber": "581",
+   "filed": "Jul 25, 2020",
+   "originalPdf": "https://storage.courtlistener.com/recap/gov.uscourts.cand.309896/gov.uscourts.cand.309896.581.0.pdf",
+   "pdfSHA256": "aff9d7515c0b10d273b6fd1f73b813a6b78d4c93743b99dc12b2e8c0fcec5c73"
+  },
+  {
+   "docket": "6781285",
+   "documentNumber": "598",
+   "filed": "Aug 3, 2020",
+   "originalPdf": "https://storage.courtlistener.com/recap/gov.uscourts.cand.309896/gov.uscourts.cand.309896.598.0.pdf",
+   "pdfSHA256": "9c275fa3befbdc28fcf5194149de8a60959e6b4dc93e23b27ea4abc04f556661"
+  },
+  {
+   "docket": "6781285",
+   "documentNumber": "611",
+   "filed": "Sep 14, 2020",
+   "title": "Payment Record Card",
+   "amountUSD": null
+  }
+ ]
+}

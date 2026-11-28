@@ -2606,5 +2606,25 @@
   "seconds": 42.1,
   "passages": 10,
   "audioStatus": "temporary-local"
+ },
+ "air-district-federal-highway-overcharge": {
+  "seconds": 44.4,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "open-hand-meal-eligibility-records": {
+  "seconds": 40.4,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "sfusd-math-contract-two-vendor-names": {
+  "seconds": 40.8,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "sfusd-therapy-agreements-listed-twice": {
+  "seconds": 45.1,
+  "passages": 11,
+  "audioStatus": "temporary-local"
  }
 }
