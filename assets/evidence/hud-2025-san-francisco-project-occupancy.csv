@@ -1,0 +1,413 @@
+Row #,CocState,CoC,HudNum,Year,Organization Name,HMIS Org ID,Project Name,HMIS Project ID,HIC Date,Project Type,Inventory Type,Year-Round Beds,Pit Count,Total Beds
+1,CA,San Francisco CoC,CA-501,2025,Bayview Hunters Point Foundation for Community Improvement,112,Monterey Boulevard Apartments - LOSP,8,28-Jan-25,OPH,C,12,12,12
+2,CA,San Francisco CoC,CA-501,2025,Catholic Charities CYO,6,Leland House - CoC,12,28-Jan-25,PSH,C,45,41,45
+3,CA,San Francisco CoC,CA-501,2025,Catholic Charities CYO,6,Rita da Cascia - CoC,14,28-Jan-25,PSH,C,60,38,60
+4,CA,San Francisco CoC,CA-501,2025,Catholic Charities CYO,6,CCCYO Scattered Sites TRA - CoC,15,28-Jan-25,PSH,C,102,88,102
+5,CA,San Francisco CoC,CA-501,2025,Catholic Charities CYO,6,St. Josephs Family Center,17,28-Jan-25,ES,C,27,18,27
+6,CA,San Francisco CoC,CA-501,2025,Sequoia Living,109,Mary Helen Rogers Senior Community - CoC,20,28-Jan-25,PSH,C,20,20,20
+7,CA,San Francisco CoC,CA-501,2025,Sequoia Living,109,Parkview Terrace - LOSP,21,28-Jan-25,OPH,C,20,18,20
+8,CA,San Francisco CoC,CA-501,2025,Chinatown Community Development Center,8,Broadway Sansome - LOSP,24,28-Jan-25,OPH,C,101,85,101
+9,CA,San Francisco CoC,CA-501,2025,HomeRise,11,Cambridge - HUD PBV,27,28-Jan-25,PSH,C,60,54,60
+10,CA,San Francisco CoC,CA-501,2025,HomeRise,11,Hamlin Hotel - HUD PBV,28,28-Jan-25,PSH,C,67,61,67
+11,CA,San Francisco CoC,CA-501,2025,HomeRise,11,Iroquois Hotel - HUD PBV,29,28-Jan-25,PSH,C,73,65,73
+12,CA,San Francisco CoC,CA-501,2025,HomeRise,11,Island Bay Homes - LOSP,30,28-Jan-25,OPH,C,100,66,100
+13,CA,San Francisco CoC,CA-501,2025,HomeRise,11,San Cristina - HUD PBV,33,28-Jan-25,PSH,C,58,51,58
+14,CA,San Francisco CoC,CA-501,2025,Community Forward SF,10,Coronado Hotel - GF,34,28-Jan-25,OPH,C,65,60,65
+15,CA,San Francisco CoC,CA-501,2025,HomeRise,11,Arnett Watson Apartments - LOSP,35,28-Jan-25,PSH,C,165,128,165
+16,CA,San Francisco CoC,CA-501,2025,HomeRise,11,Essex Hotel - LOSP,36,28-Jan-25,PSH,C,46,45,46
+17,CA,San Francisco CoC,CA-501,2025,HomeRise,11,Senator Hotel - HUD PBV,37,28-Jan-25,PSH,C,89,84,89
+18,CA,San Francisco CoC,CA-501,2025,HomeRise,11,Zygmunt Arendt House - LOSP,38,28-Jan-25,PSH,C,31,30,31
+19,CA,San Francisco CoC,CA-501,2025,Compass Family Services,12,Compass Clara House,41,28-Jan-25,TH,C,39,32,39
+20,CA,San Francisco CoC,CA-501,2025,Compass Family Services,12,Compass Family Shelter,43,28-Jan-25,ES,C,52,56,52
+21,CA,San Francisco CoC,CA-501,2025,Conard House,13,Allen Hotel - CoC,47,28-Jan-25,PSH,C,56,51,56
+22,CA,San Francisco CoC,CA-501,2025,Conard House,13,El Dorado - CoC,48,28-Jan-25,PSH,C,10,7,10
+23,CA,San Francisco CoC,CA-501,2025,Conard House,13,Lyric Hotel - CoC,49,28-Jan-25,PSH,C,58,47,58
+24,CA,San Francisco CoC,CA-501,2025,Conard House,13,Midori Hotel - CoC,50,28-Jan-25,PSH,C,10,7,10
+25,CA,San Francisco CoC,CA-501,2025,HSH - Federal Programs,53,SPC Tenant-Based Rental Assistance,52,28-Jan-25,PSH,C,13,13,13
+26,CA,San Francisco CoC,CA-501,2025,UCSF Citywide,103,Empress - CoC,54,28-Jan-25,PSH,C,86,74,86
+27,CA,San Francisco CoC,CA-501,2025,UCSF Citywide,103,Windsor Hotel - GF,55,28-Jan-25,OPH,C,92,81,92
+28,CA,San Francisco CoC,CA-501,2025,Mission Action,15,Dolores Shelter Program,63,28-Jan-25,ES,C,91,81,91
+29,CA,San Francisco CoC,CA-501,2025,Mission Action,15,Dolores Shelter Program,63,28-Jan-25,ES,U,68,0,68
+30,CA,San Francisco CoC,CA-501,2025,Episcopal Community Services (ECS),16,Sanctuary Shelter - ESG,66,28-Jan-25,ES,C,200,192,200
+31,CA,San Francisco CoC,CA-501,2025,Hamilton Families,19,Hamilton Families - Rapid Rehousing - ESG,71,28-Jan-25,RRH,C,18,18,18
+32,CA,San Francisco CoC,CA-501,2025,Episcopal Community Services (ECS),16,Bishop Swing Community House - LOSP,72,28-Jan-25,PSH,C,75,74,75
+33,CA,San Francisco CoC,CA-501,2025,Episcopal Community Services (ECS),16,Canon Barcus - CoC,74,28-Jan-25,PSH,C,45,41,45
+34,CA,San Francisco CoC,CA-501,2025,Episcopal Community Services (ECS),16,Canon Kip - RHCP,75,28-Jan-25,PSH,C,4,3,4
+35,CA,San Francisco CoC,CA-501,2025,Episcopal Community Services (ECS),16,Canon Kip - CoC,76,28-Jan-25,PSH,C,80,73,80
+36,CA,San Francisco CoC,CA-501,2025,Episcopal Community Services (ECS),16,Elm Hotel - HSH Fund,77,28-Jan-25,OPH,C,80,76,80
+37,CA,San Francisco CoC,CA-501,2025,Episcopal Community Services (ECS),16,Mentone Hotel - HSH Fund,78,28-Jan-25,OPH,C,68,64,68
+38,CA,San Francisco CoC,CA-501,2025,Department of Homelessness and Supportive Housing,2,Pacific Bay Inn - GF,79,28-Jan-25,OPH,C,75,67,75
+39,CA,San Francisco CoC,CA-501,2025,Episcopal Community Services (ECS),16,Rose Hotel - HUD PBV,80,28-Jan-25,PSH,C,75,59,75
+40,CA,San Francisco CoC,CA-501,2025,Glide Community Housing,17,Cecil Williams - CoC,82,28-Jan-25,PSH,C,22,20,22
+41,CA,San Francisco CoC,CA-501,2025,GP/TODCO Inc.,18,Hotel Isabel - CoC,83,28-Jan-25,PSH,C,16,15,16
+42,CA,San Francisco CoC,CA-501,2025,GP/TODCO Inc.,18,Knox Apartments - CoC,84,28-Jan-25,PSH,C,18,13,18
+43,CA,San Francisco CoC,CA-501,2025,Hamilton Families,19,Hamilton Transitional Housing,87,28-Jan-25,TH,C,60,57,60
+44,CA,San Francisco CoC,CA-501,2025,Hamilton Families,19,Hamilton Family Emergency Center (HFEC),100,28-Jan-25,ES,C,44,34,44
+45,CA,San Francisco CoC,CA-501,2025,Hamilton Families,19,Hamilton Family Residence,101,28-Jan-25,ES,C,135,91,135
+46,CA,San Francisco CoC,CA-501,2025,Huckleberry Youth Programs,20,Huckleberry House - Emergency Shelter,102,28-Jan-25,ES,C,6,2,6
+47,CA,San Francisco CoC,CA-501,2025,Tenderloin Neighborhood Development Corporation,32,864 Ellis Street  - HUD PBV,106,28-Jan-25,OPH,C,24,21,24
+48,CA,San Francisco CoC,CA-501,2025,Larkin Street Youth Services,21,G House,107,28-Jan-25,TH,C,35,27,35
+49,CA,San Francisco CoC,CA-501,2025,Bayview Hunters Point Foundation for Community Improvement,112,Bayview Hill Gardens - LOSP,108,28-Jan-25,OPH,C,66,42,66
+50,CA,San Francisco CoC,CA-501,2025,Bayview Hunters Point Foundation for Community Improvement,112,Arlington Residence - CoC,109,28-Jan-25,PSH,C,21,17,21
+51,CA,San Francisco CoC,CA-501,2025,Mission Housing Development Corporation,25,Altamont - HUD PBV,113,28-Jan-25,PSH,C,88,73,88
+52,CA,San Francisco CoC,CA-501,2025,Mission Housing Development Corporation,25,Juan Pifarre Plaza - CoC + HOPWA,114,28-Jan-25,PSH,C,12,5,12
+53,CA,San Francisco CoC,CA-501,2025,Mission Housing Development Corporation,25,South Park Residence - Park View - HUD PBV,116,28-Jan-25,PSH,C,25,21,25
+54,CA,San Francisco CoC,CA-501,2025,Salvation Army,37,GPD - Railton,117,28-Jan-25,TH,C,31,15,31
+55,CA,San Francisco CoC,CA-501,2025,Salvation Army,37,Harbor House,118,28-Jan-25,ES,C,120,82,120
+56,CA,San Francisco CoC,CA-501,2025,SF SafeHouse,120,SafeHouse for Women,123,28-Jan-25,TH,C,10,6,10
+57,CA,San Francisco CoC,CA-501,2025,Tenderloin Housing Clinic,31,Union Hotel - HSH Fund,125,28-Jan-25,OPH,C,58,53,58
+58,CA,San Francisco CoC,CA-501,2025,Tenderloin Housing Clinic,31,Vincent Hotel - GF,126,28-Jan-25,OPH,C,94,94,94
+60,CA,San Francisco CoC,CA-501,2025,Tenderloin Neighborhood Development Corporation,32,Ambassador Hotel - CoC,128,28-Jan-25,PSH,C,50,41,50
+61,CA,San Francisco CoC,CA-501,2025,Tenderloin Neighborhood Development Corporation,32,Curran House - CoC,129,28-Jan-25,PSH,C,30,28,30
+62,CA,San Francisco CoC,CA-501,2025,Tenderloin Neighborhood Development Corporation,32,Dalt Hotel - GF + MHSA,130,28-Jan-25,PSH,C,10,9,10
+63,CA,San Francisco CoC,CA-501,2025,Lutheran Social Services of Norcal,92,Folsom/Dore - CoC,131,28-Jan-25,PSH,C,20,20,20
+64,CA,San Francisco CoC,CA-501,2025,Tenderloin Neighborhood Development Corporation,32,Franciscan Towers Scattered Sites - CoC,132,28-Jan-25,PSH,C,49,39,49
+65,CA,San Francisco CoC,CA-501,2025,Tenderloin Neighborhood Development Corporation,32,Ritz Hotel - HUD PBV + MHSA,133,28-Jan-25,PSH,C,2,2,2
+66,CA,San Francisco CoC,CA-501,2025,Tenderloin Neighborhood Development Corporation,32,West - GF,134,28-Jan-25,PSH,C,40,37,40
+67,CA,San Francisco CoC,CA-501,2025,Conard House,13,Aranda Hotel - HSH Fund,139,28-Jan-25,OPH,C,110,106,110
+68,CA,San Francisco CoC,CA-501,2025,Conard House,13,McAllister Hotel - HSH Fund,141,28-Jan-25,OPH,C,80,78,80
+69,CA,San Francisco CoC,CA-501,2025,Conard House,13,Plaza - HUD PBV,142,28-Jan-25,PSH,C,53,46,53
+70,CA,San Francisco CoC,CA-501,2025,Department of Homelessness and Supportive Housing,2,Star Hotel - GF,143,28-Jan-25,OPH,C,54,49,54
+71,CA,San Francisco CoC,CA-501,2025,Episcopal Community Services (ECS),16,Alder - HSH Fund,144,28-Jan-25,OPH,C,116,115,116
+72,CA,San Francisco CoC,CA-501,2025,Episcopal Community Services (ECS),16,Bishop Swing Community House - CoC,145,28-Jan-25,PSH,C,17,17,17
+73,CA,San Francisco CoC,CA-501,2025,Episcopal Community Services (ECS),16,Crosby Hotel - HSH Fund,147,28-Jan-25,OPH,C,124,123,124
+74,CA,San Francisco CoC,CA-501,2025,Episcopal Community Services (ECS),16,Hillsdale Hotel - HSH Fund,148,28-Jan-25,OPH,C,75,74,75
+75,CA,San Francisco CoC,CA-501,2025,UCSF Citywide,103,Le Nain Hotel - GF,149,28-Jan-25,OPH,C,85,73,85
+76,CA,San Francisco CoC,CA-501,2025,Episcopal Community Services (ECS),16,1180 4th St - LOSP,150,28-Jan-25,OPH,C,150,127,150
+77,CA,San Francisco CoC,CA-501,2025,Episcopal Community Services (ECS),16,Henry Hotel - GF,151,28-Jan-25,OPH,C,67,68,67
+78,CA,San Francisco CoC,CA-501,2025,Episcopal Community Services (ECS),16,Henry Hotel - CoC,152,28-Jan-25,PSH,C,54,53,54
+79,CA,San Francisco CoC,CA-501,2025,Mary Elizabeth Inn,22,Mary Elizabeth Inn - GF,155,28-Jan-25,OPH,C,58,54,58
+80,CA,San Francisco CoC,CA-501,2025,Abode Services,111,Verona - GF,156,28-Jan-25,OPH,C,64,57,64
+81,CA,San Francisco CoC,CA-501,2025,Catholic Charities CYO,6,10th and Mission - LOSP,157,28-Jan-25,OPH,C,132,111,132
+82,CA,San Francisco CoC,CA-501,2025,Bayview Hunters Point Foundation for Community Improvement,112,Bayview Hill Gardens - CoC,158,28-Jan-25,PSH,C,18,16,18
+83,CA,San Francisco CoC,CA-501,2025,Mission Housing Development Corporation,25,Apollo - HUD PBV,159,28-Jan-25,PSH,C,80,68,80
+84,CA,San Francisco CoC,CA-501,2025,Mission Housing Development Corporation,25,South Park Residence - Hotel Madrid - CoC,160,28-Jan-25,PSH,C,9,7,9
+85,CA,San Francisco CoC,CA-501,2025,Salvation Army,37,Railton - VASH PBV,161,28-Jan-25,PSH,C,15,14,15
+86,CA,San Francisco CoC,CA-501,2025,Tenderloin Housing Clinic,31,All Star - HSH Fund,162,28-Jan-25,OPH,C,75,75,75
+87,CA,San Francisco CoC,CA-501,2025,Tenderloin Housing Clinic,31,Boyd Hotel - HSH Fund,163,28-Jan-25,OPH,C,75,72,75
+88,CA,San Francisco CoC,CA-501,2025,Reality House West,35,Cadillac Hotel - CoC,164,28-Jan-25,PSH,C,80,77,80
+89,CA,San Francisco CoC,CA-501,2025,Tenderloin Housing Clinic,31,CalDrake Arms Hotel - HSH Fund,165,28-Jan-25,OPH,C,44,41,44
+90,CA,San Francisco CoC,CA-501,2025,Tenderloin Housing Clinic,31,Edgeworth - GF,166,28-Jan-25,OPH,C,36,33,36
+91,CA,San Francisco CoC,CA-501,2025,Tenderloin Housing Clinic,31,Graystone Hotel - HSH Fund,167,28-Jan-25,OPH,C,68,65,68
+92,CA,San Francisco CoC,CA-501,2025,Tenderloin Housing Clinic,31,Hartland Hotel - GF,168,28-Jan-25,OPH,C,130,122,130
+93,CA,San Francisco CoC,CA-501,2025,Tenderloin Housing Clinic,31,Jefferson Hotel - GF,169,28-Jan-25,OPH,C,103,96,103
+94,CA,San Francisco CoC,CA-501,2025,Tenderloin Housing Clinic,31,Mission Hotel - GF,170,28-Jan-25,OPH,C,229,213,229
+95,CA,San Francisco CoC,CA-501,2025,Tenderloin Housing Clinic,31,Pierre Hotel - HSH Fund,171,28-Jan-25,OPH,C,84,86,84
+96,CA,San Francisco CoC,CA-501,2025,Tenderloin Housing Clinic,31,Raman - GF,172,28-Jan-25,OPH,C,81,73,81
+97,CA,San Francisco CoC,CA-501,2025,Tenderloin Housing Clinic,31,Royan Hotel - HSH Fund,173,28-Jan-25,OPH,C,65,64,65
+98,CA,San Francisco CoC,CA-501,2025,Tenderloin Housing Clinic,31,Seneca Hotel - GF,174,28-Jan-25,OPH,C,193,170,193
+99,CA,San Francisco CoC,CA-501,2025,Tenderloin Housing Clinic,31,Elk Hotel - HSH Fund,175,28-Jan-25,OPH,C,77,69,77
+100,CA,San Francisco CoC,CA-501,2025,Tenderloin Housing Clinic,31,Crown Hotel - CoC,176,28-Jan-25,PSH,C,16,15,16
+101,CA,San Francisco CoC,CA-501,2025,Tenderloin Neighborhood Development Corporation,32,Civic Center Residence - CoC,177,28-Jan-25,PSH,C,25,21,25
+102,CA,San Francisco CoC,CA-501,2025,Tenderloin Neighborhood Development Corporation,32,Franciscan Towers - CoC,178,28-Jan-25,PSH,C,49,36,49
+103,CA,San Francisco CoC,CA-501,2025,Larkin Street Youth Services,21,Basic Center - Diamond Youth Shelter - RHY,182,28-Jan-25,ES,C,16,4,16
+104,CA,San Francisco CoC,CA-501,2025,Swords to Plowshares,30,Veterans Academy - HUD PBV,188,28-Jan-25,PSH,C,100,91,100
+105,CA,San Francisco CoC,CA-501,2025,Swords to Plowshares,30,Veterans Commons - CoC,189,28-Jan-25,PSH,C,15,12,15
+106,CA,San Francisco CoC,CA-501,2025,Swords to Plowshares,30,SSVF RRH,190,28-Jan-25,RRH,C,120,120,120
+107,CA,San Francisco CoC,CA-501,2025,Swords to Plowshares,30,Fairfax Hotel - CoC,191,28-Jan-25,PSH,C,20,15,20
+108,CA,San Francisco CoC,CA-501,2025,Swords to Plowshares,30,Treasure Island Maceo May - CoC,192,28-Jan-25,PSH,C,24,23,24
+109,CA,San Francisco CoC,CA-501,2025,Compass Family Services,12,Compass Family Services - Rapid Rehousing Program - GF,204,28-Jan-25,RRH,C,94,94,94
+110,CA,San Francisco CoC,CA-501,2025,Hamilton Families,19,Hamilton Families - Rapid Rehousing - GF,206,28-Jan-25,RRH,C,49,49,49
+111,CA,San Francisco CoC,CA-501,2025,Homeless Prenatal Program,44,HPP - SHARE Rapid Rehousing - GF,208,28-Jan-25,RRH,C,116,116,116
+112,CA,San Francisco CoC,CA-501,2025,Larkin Street Youth Services,21,Larkin Street Youth Services - Pathways II - CoC,212,28-Jan-25,RRH,C,11,11,11
+113,CA,San Francisco CoC,CA-501,2025,Openhouse,131,Richardson Hall - CoC,213,28-Jan-25,PSH,C,8,8,8
+114,CA,San Francisco CoC,CA-501,2025,Felton Institute,119,Harbor Haven - CoC,215,28-Jan-25,PSH,C,29,28,29
+116,CA,San Francisco CoC,CA-501,2025,Catholic Charities CYO,6,Hazel Betsey - CoC + HOPWA,216,28-Jan-25,PSH,C,12,7,12
+117,CA,San Francisco CoC,CA-501,2025,Catholic Charities CYO,6,Star View Court - CoC,217,28-Jan-25,PSH,C,174,149,174
+118,CA,San Francisco CoC,CA-501,2025,HomeRise,11,Arnett Watson Apartments - CoC,218,28-Jan-25,PSH,C,10,4,10
+119,CA,San Francisco CoC,CA-501,2025,Compass Family Services,12,Compass Family Services - Rapid Rehousing Program - CoC,219,28-Jan-25,RRH,C,107,107,107
+120,CA,San Francisco CoC,CA-501,2025,Hamilton Families,19,Hamilton Families - Rapid Rehousing - CoC,220,28-Jan-25,RRH,C,101,101,101
+121,CA,San Francisco CoC,CA-501,2025,Reality House West,35,Cadillac Hotel - VASH PBV,226,28-Jan-25,PSH,C,2,1,2
+122,CA,San Francisco CoC,CA-501,2025,Tenderloin Housing Clinic,31,Crown Hotel - VASH PBV,227,28-Jan-25,PSH,C,6,5,6
+123,CA,San Francisco CoC,CA-501,2025,Tenderloin Housing Clinic,31,Winton Hotel - VASH PBV,228,28-Jan-25,PSH,C,13,9,13
+124,CA,San Francisco CoC,CA-501,2025,Tenderloin Neighborhood Development Corporation,32,Civic Center Residence - VASH PBV,229,28-Jan-25,PSH,C,2,1,2
+125,CA,San Francisco CoC,CA-501,2025,Tenderloin Neighborhood Development Corporation,32,Dalt - VASH PBV,230,28-Jan-25,PSH,C,7,6,7
+126,CA,San Francisco CoC,CA-501,2025,Swords to Plowshares,30,Stanford Hotel - VASH PBV,231,28-Jan-25,PSH,C,122,105,122
+127,CA,San Francisco CoC,CA-501,2025,Swords to Plowshares,30,Veterans Academy - VASH HCV,232,28-Jan-25,PSH,C,8,7,8
+128,CA,San Francisco CoC,CA-501,2025,Swords to Plowshares,30,Veterans Commons - VASH PBV,233,28-Jan-25,PSH,C,60,54,60
+129,CA,San Francisco CoC,CA-501,2025,Mission Housing Development Corporation,25,2524 Mission - VASH HCV,234,28-Jan-25,PSH,C,10,8,10
+130,CA,San Francisco CoC,CA-501,2025,Raphael House,55,Raphael House Residential Shelter Program,235,28-Jan-25,ES,C,57,37,57
+131,CA,San Francisco CoC,CA-501,2025,Larkin Street Youth Services,21,1020 Haight Street - RHY,241,28-Jan-25,TH,C,12,11,12
+132,CA,San Francisco CoC,CA-501,2025,Episcopal Community Services (ECS),16,Auburn - VASH,247,28-Jan-25,PSH,C,7,6,7
+133,CA,San Francisco CoC,CA-501,2025,Homeless Prenatal Program,44,HPP PATH Emergency Housing,249,28-Jan-25,ES,C,18,17,18
+134,CA,San Francisco CoC,CA-501,2025,Felton Institute,119,Harbor Haven for Veterans - CoC,256,28-Jan-25,PSH,C,4,1,4
+136,CA,San Francisco CoC,CA-501,2025,Catholic Charities CYO,6,Housing Plus - CoC,258,28-Jan-25,PSH,C,30,24,30
+137,CA,San Francisco CoC,CA-501,2025,Catholic Charities CYO,6,Catholic Charities - Rapid Rehousing SF HOME - CoC+GF,262,28-Jan-25,RRH,C,80,80,80
+138,CA,San Francisco CoC,CA-501,2025,Tenderloin Neighborhood Development Corporation,32,1036 Mission - LOSP,263,28-Jan-25,OPH,C,45,38,45
+140,CA,San Francisco CoC,CA-501,2025,Tenderloin Neighborhood Development Corporation,32,1036 Mission - CoC,264,28-Jan-25,PSH,C,62,58,62
+141,CA,San Francisco CoC,CA-501,2025,Episcopal Community Services (ECS),16,Minna Lee Hotel - GF,268,28-Jan-25,OPH,C,50,42,50
+142,CA,San Francisco CoC,CA-501,2025,Larkin Street Youth Services,21,Larkin Street Youth Services - Pathways I - GF,269,28-Jan-25,RRH,C,26,26,26
+143,CA,San Francisco CoC,CA-501,2025,Human Services Agency,66,Bringing Families Home - FUP,273,28-Jan-25,OPH,C,390,355,390
+144,CA,San Francisco CoC,CA-501,2025,Episcopal Community Services (ECS),16,Canon Kip - VASH PBV,274,28-Jan-25,PSH,C,19,17,19
+145,CA,San Francisco CoC,CA-501,2025,Reality House West,35,William Penn Hotel - CoC,275,28-Jan-25,PSH,C,5,5,5
+146,CA,San Francisco CoC,CA-501,2025,Tenderloin Neighborhood Development Corporation,32,626 Mission Bay - LOSP,276,28-Jan-25,OPH,C,51,47,51
+147,CA,San Francisco CoC,CA-501,2025,Tenderloin Neighborhood Development Corporation,32,626 Mission Bay - CoC,277,28-Jan-25,PSH,C,36,31,36
+148,CA,San Francisco CoC,CA-501,2025,Brilliant Corners,67,Brilliant Corners - Flexible Housing Subsidy Pool - Private,278,28-Jan-25,OPH,C,120,104,120
+149,CA,San Francisco CoC,CA-501,2025,Conard House,13,Allen Hotel - GF,280,28-Jan-25,PSH,C,5,3,5
+150,CA,San Francisco CoC,CA-501,2025,Swords to Plowshares,30,Safe Haven,285,28-Jan-25,ES,C,19,15,19
+151,CA,San Francisco CoC,CA-501,2025,Bayview Hunters Point Multipurpose Senior Services,72,HCHV - BHPMSS,303,28-Jan-25,ES,C,9,6,9
+152,CA,San Francisco CoC,CA-501,2025,Metropolitan Fresh Start House,73,Metro Fresh Start,305,28-Jan-25,ES,C,17,10,17
+153,CA,San Francisco CoC,CA-501,2025,Mission Action,15,Buena Vista Horace Mann Family Shelter (Stay Over),306,28-Jan-25,ES,C,80,44,80
+154,CA,San Francisco CoC,CA-501,2025,First Place for Youth,91,1100 Ocean - LOSP,308,28-Jan-25,OPH,C,33,22,33
+155,CA,San Francisco CoC,CA-501,2025,Bayview Hunters Point Multipurpose Senior Services,72,Dr. Davis Senior Community - HUD PBV,309,28-Jan-25,OPH,C,23,20,23
+156,CA,San Francisco CoC,CA-501,2025,Lutheran Social Services of Norcal,92,1950 Mission - LOSP,310,28-Jan-25,OPH,C,120,107,120
+157,CA,San Francisco CoC,CA-501,2025,Institute on Aging,110,Coronet Senior Housing - LOSP,315,28-Jan-25,OPH,C,25,22,25
+158,CA,San Francisco CoC,CA-501,2025,Catholic Charities CYO,6,Edith Witt Senior Community - LOSP,316,28-Jan-25,OPH,C,11,11,11
+159,CA,San Francisco CoC,CA-501,2025,Chinatown Community Development Center,8,William Penn Hotel - CoC Chron A,317,28-Jan-25,PSH,C,10,9,10
+160,CA,San Francisco CoC,CA-501,2025,Community Forward SF,10,Eddy Street Apartments - CoC,318,28-Jan-25,PSH,C,9,11,9
+161,CA,San Francisco CoC,CA-501,2025,HomeRise,11,5th Street Apartments Transitional,320,28-Jan-25,TH,C,44,39,44
+162,CA,San Francisco CoC,CA-501,2025,Larkin Street Youth Services,21,Edward II - LOSP,322,28-Jan-25,OPH,C,24,25,24
+163,CA,San Francisco CoC,CA-501,2025,UCSF Citywide,103,Camelot Hotel - GF,326,28-Jan-25,OPH,C,54,46,54
+164,CA,San Francisco CoC,CA-501,2025,Mission Action,15,Casa Quezada - LOSP,330,28-Jan-25,OPH,C,52,48,52
+165,CA,San Francisco CoC,CA-501,2025,Asian Women's Shelter,74,Asian Women's Shelter,334,28-Jan-25,ES,C,10,10,10
+166,CA,San Francisco CoC,CA-501,2025,Lutheran Social Services of Norcal,92,990 Polk - LOSP,336,28-Jan-25,OPH,C,17,16,17
+167,CA,San Francisco CoC,CA-501,2025,Episcopal Community Services (ECS),16,Interfaith Winter Shelter,338,28-Jan-25,ES,C,0,57,57
+169,CA,San Francisco CoC,CA-501,2025,Glide Community Housing,17,149 Mason - LOSP,341,28-Jan-25,PSH,C,55,53,55
+170,CA,San Francisco CoC,CA-501,2025,GP/TODCO Inc.,18,Bayanihan House - CoC,342,28-Jan-25,PSH,C,8,7,8
+171,CA,San Francisco CoC,CA-501,2025,La Casa de Las Madres,75,La Casa de las Madres,343,28-Jan-25,ES,C,37,17,37
+172,CA,San Francisco CoC,CA-501,2025,Larkin Street Youth Services,21,Castro Youth Housing Initiative,345,28-Jan-25,TH,C,30,26,30
+173,CA,San Francisco CoC,CA-501,2025,Larkin Street Youth Services,21,Castro Youth Housing Initiative,345,28-Jan-25,TH,U,8,0,8
+174,CA,San Francisco CoC,CA-501,2025,Larkin Street Youth Services,21,Lark Inn for Youth,347,28-Jan-25,ES,C,36,36,36
+175,CA,San Francisco CoC,CA-501,2025,Larkin Street Youth Services,21,Routz-TH,350,28-Jan-25,TH,C,14,11,14
+176,CA,San Francisco CoC,CA-501,2025,Openhouse,131,95 Laguna Senior Housing - CoC,352,28-Jan-25,PSH,C,15,14,15
+177,CA,San Francisco CoC,CA-501,2025,Mercy Housing,23,Mission Creek Senior Community - LOSP,353,28-Jan-25,OPH,C,51,49,51
+178,CA,San Francisco CoC,CA-501,2025,Mercy Housing,23,Vera Haile - LOSP,354,28-Jan-25,PSH,C,3,2,3
+179,CA,San Francisco CoC,CA-501,2025,North Beach Citizens,76,North Beach Citizens Stabilization,356,28-Jan-25,TH,C,15,15,15
+180,CA,San Francisco CoC,CA-501,2025,Providence Foundation,49,Armstrong Place Senior Housing - LOSP,357,28-Jan-25,OPH,C,23,19,23
+181,CA,San Francisco CoC,CA-501,2025,St. Vincent de Paul Society,77,MSC South Shelter,361,28-Jan-25,ES,C,299,270,299
+182,CA,San Francisco CoC,CA-501,2025,St. Vincent de Paul - Confidential,113,Rosalie House,362,28-Jan-25,ES,C,22,27,22
+183,CA,San Francisco CoC,CA-501,2025,St. Vincent de Paul - Confidential,113,Brennan House,363,28-Jan-25,TH,C,33,23,33
+184,CA,San Francisco CoC,CA-501,2025,Tenderloin Housing Clinic,31,Mayfair Hotel - GF,367,28-Jan-25,OPH,C,49,44,49
+185,CA,San Francisco CoC,CA-501,2025,Tenderloin Neighborhood Development Corporation,32,Eddy and Taylor - LOSP,368,28-Jan-25,OPH,C,51,47,51
+187,CA,San Francisco CoC,CA-501,2025,Tenderloin Neighborhood Development Corporation,32,Kelly Cullen Community - LOSP,370,28-Jan-25,PSH,C,84,75,84
+188,CA,San Francisco CoC,CA-501,2025,Lutheran Social Services of Norcal,92,Mosaica - LOSP,371,28-Jan-25,OPH,C,71,62,71
+189,CA,San Francisco CoC,CA-501,2025,Sequoia Living,109,Willie B. Kennedy - HUD 202 + MHSA,372,28-Jan-25,PSH,C,3,3,3
+190,CA,San Francisco CoC,CA-501,2025,Salvation Army,37,Railton - LOSP,375,28-Jan-25,PSH,C,40,31,40
+191,CA,San Francisco CoC,CA-501,2025,Felton Institute,119,Richardson Apartments - LOSP + MHSA,376,28-Jan-25,PSH,C,11,10,11
+192,CA,San Francisco CoC,CA-501,2025,Felton Institute,119,Rene Cazenave Apartments - LOSP + MHSA,377,28-Jan-25,PSH,C,2,2,2
+193,CA,San Francisco CoC,CA-501,2025,Larkin Street Youth Services,21,Larkin Street YAC Collaborative - CoC,380,28-Jan-25,PSH,C,11,11,11
+194,CA,San Francisco CoC,CA-501,2025,3rd Street Youth Center and Clinic,80,3rd St Homeless Youth RRH Program - CoC + GF,381,28-Jan-25,RRH,C,8,8,8
+195,CA,San Francisco CoC,CA-501,2025,Episcopal Community Services (ECS),16,Auburn - GF,385,28-Jan-25,OPH,C,44,41,44
+196,CA,San Francisco CoC,CA-501,2025,Tenderloin Neighborhood Development Corporation,32,Eddy and Taylor - CoC,392,28-Jan-25,PSH,C,22,10,22
+197,CA,San Francisco CoC,CA-501,2025,Five Keys Charter Schools & Programs,84,Bayshore Navigation Center,399,28-Jan-25,ES,C,128,127,128
+198,CA,San Francisco CoC,CA-501,2025,Five Keys Charter Schools & Programs,84,Bayshore Navigation Center,399,28-Jan-25,ES,U,43,0,43
+199,CA,San Francisco CoC,CA-501,2025,Rafiki Coalition for Health and Wellness,88,Brandy Moore House,405,28-Jan-25,TH,C,11,10,11
+200,CA,San Francisco CoC,CA-501,2025,Episcopal Community Services (ECS),16,455 Fell - LOSP,413,28-Jan-25,OPH,C,99,70,99
+201,CA,San Francisco CoC,CA-501,2025,Positive Resource Center (PRC),90,Hummingbird Place,414,28-Jan-25,ES,C,59,49,59
+202,CA,San Francisco CoC,CA-501,2025,Community Forward SF,10,A Woman's Place CARE,417,28-Jan-25,TH,C,6,6,6
+203,CA,San Francisco CoC,CA-501,2025,Community Forward SF,10,A Woman's Place Drop-In Center,418,28-Jan-25,ES,C,34,25,34
+204,CA,San Francisco CoC,CA-501,2025,Five Keys Charter Schools & Programs,84,Next Door Shelter,422,28-Jan-25,ES,C,334,324,334
+205,CA,San Francisco CoC,CA-501,2025,Lutheran Social Services of Norcal,92,735 Davis Senior - LOSP,425,28-Jan-25,OPH,C,15,15,15
+206,CA,San Francisco CoC,CA-501,2025,GP/TODCO Inc.,18,Hotel Isabel - CoC Chron A,426,28-Jan-25,PSH,C,4,4,4
+207,CA,San Francisco CoC,CA-501,2025,GP/TODCO Inc.,18,Knox Apartments - CoC Chron A,427,28-Jan-25,PSH,C,12,9,12
+208,CA,San Francisco CoC,CA-501,2025,3rd Street Youth Center and Clinic,80,3rd Street Youth Center and Clinic - Rising Up Rapid Rehousing - HEAP+Private,428,28-Jan-25,RRH,C,23,23,23
+209,CA,San Francisco CoC,CA-501,2025,Five Keys Charter Schools & Programs,84,Five Keys - Rising Up Rapid Rehousing - HEAP+Private,429,28-Jan-25,RRH,C,14,14,14
+210,CA,San Francisco CoC,CA-501,2025,First Place for Youth,91,First Place For Youth - Rising Up Rapid Rehousing - HEAP+Private,430,28-Jan-25,RRH,C,31,31,31
+211,CA,San Francisco CoC,CA-501,2025,St. Vincent de Paul Society,77,Division Circle Navigation Center,431,28-Jan-25,ES,C,186,182,186
+212,CA,San Francisco CoC,CA-501,2025,Larkin Street Youth Services,21,Larkin Street Youth Services - Rising Up Rapid Rehousing - HEAP+Private,432,28-Jan-25,RRH,C,49,49,49
+213,CA,San Francisco CoC,CA-501,2025,Department of Public Health,41,MHSA / Behavioral Health Stabilization Units,434,28-Jan-25,ES,C,25,19,25
+214,CA,San Francisco CoC,CA-501,2025,Department of Public Health,41,SFHN Transitions Stabilization Units,435,28-Jan-25,ES,C,27,21,27
+215,CA,San Francisco CoC,CA-501,2025,Veterans Administration,34,VASH-HUD-VASH (Housing Choice Voucher),436,28-Jan-25,PSH,C,702,523,702
+216,CA,San Francisco CoC,CA-501,2025,Asian Women's Shelter,74,Asian Women's Transitional Housing,437,28-Jan-25,TH,C,44,44,44
+217,CA,San Francisco CoC,CA-501,2025,First Place for Youth,91,John Burton Housing - LOSP,439,28-Jan-25,OPH,C,30,21,30
+218,CA,San Francisco CoC,CA-501,2025,Larkin Street Youth Services,21,Aarti - HUD PBV + MHSA,440,28-Jan-25,PSH,C,36,23,36
+219,CA,San Francisco CoC,CA-501,2025,Catholic Charities CYO,6,Catholic Charities-CalWORKs-HSP,443,28-Jan-25,RRH,C,182,182,182
+220,CA,San Francisco CoC,CA-501,2025,Hamilton Families,19,Hamilton Families: CalWORKs-HSP,444,28-Jan-25,RRH,C,156,156,156
+221,CA,San Francisco CoC,CA-501,2025,Homeless Prenatal Program,44,Jelani- GF+HEAP,452,28-Jan-25,TH,C,17,27,17
+222,CA,San Francisco CoC,CA-501,2025,Chinatown Community Development Center,8,1296 Shotwell - CoC,453,28-Jan-25,PSH,C,12,12,12
+223,CA,San Francisco CoC,CA-501,2025,Chinatown Community Development Center,8,1296 Shotwell - GF,454,28-Jan-25,OPH,C,10,10,10
+224,CA,San Francisco CoC,CA-501,2025,Swords to Plowshares,30,Edwin M. Lee - CoC,456,28-Jan-25,PSH,C,7,6,7
+225,CA,San Francisco CoC,CA-501,2025,Larkin Street Youth Services,21,Assisted Care-GF+HOPWA,457,28-Jan-25,TH,C,20,19,20
+226,CA,San Francisco CoC,CA-501,2025,Larkin Street Youth Services,21,1020 Haight- GF,458,28-Jan-25,TH,C,3,3,3
+227,CA,San Francisco CoC,CA-501,2025,Episcopal Community Services (ECS),16,ECS - Mainstream Voucher Program - HUD 811,461,28-Jan-25,PSH,C,229,227,229
+228,CA,San Francisco CoC,CA-501,2025,Reality House West,35,Cadillac Hotel - Prop C,462,28-Jan-25,OPH,C,40,37,40
+229,CA,San Francisco CoC,CA-501,2025,Episcopal Community Services (ECS),16,Post Hotel - CoC,466,28-Jan-25,PSH,C,69,68,69
+230,CA,San Francisco CoC,CA-501,2025,Tenderloin Housing Clinic,31,THC - Abigail Hotel Housing Ladder - ERAF,467,28-Jan-25,OPH,C,59,54,59
+231,CA,San Francisco CoC,CA-501,2025,Tenderloin Housing Clinic,31,THC - Bristol Hotel Housing Ladder - Private,468,28-Jan-25,OPH,C,57,54,57
+232,CA,San Francisco CoC,CA-501,2025,Five Keys Charter Schools & Programs,84,Embarcadero SAFE Navigation Center - GF+HEAP,470,28-Jan-25,ES,C,200,197,200
+233,CA,San Francisco CoC,CA-501,2025,Providence Foundation,49,Providence Oasis Family Shelter,510,28-Jan-25,ES,C,162,155,162
+234,CA,San Francisco CoC,CA-501,2025,Larkin Street Youth Services,21,Casa Adelante - LOSP,528,28-Jan-25,OPH,C,43,37,43
+235,CA,San Francisco CoC,CA-501,2025,Hospitality House,48,Hospitality House Adult Emergency Shelter - GF,529,28-Jan-25,ES,C,22,21,22
+236,CA,San Francisco CoC,CA-501,2025,Conard House,13,Plaza - LOSP,545,28-Jan-25,PSH,C,53,41,53
+237,CA,San Francisco CoC,CA-501,2025,Tenderloin Neighborhood Development Corporation,32,Kelly Cullen Community - HUD PBV,546,28-Jan-25,PSH,C,71,63,71
+238,CA,San Francisco CoC,CA-501,2025,Tenderloin Neighborhood Development Corporation,32,Kelly Cullen Community - LOSP + MHSA,548,28-Jan-25,PSH,C,14,12,14
+239,CA,San Francisco CoC,CA-501,2025,Lutheran Social Services of Norcal,92,990 Polk - HUD PBV,556,28-Jan-25,OPH,C,25,20,25
+240,CA,San Francisco CoC,CA-501,2025,Mercy Housing,23,Dudley Apartments - GF,559,28-Jan-25,OPH,C,4,3,4
+241,CA,San Francisco CoC,CA-501,2025,Catholic Charities CYO,6,Edith Witt Senior Community - HUD 202,560,28-Jan-25,OPH,C,16,15,16
+242,CA,San Francisco CoC,CA-501,2025,Mercy Housing,23,Vera Haile - HUD 202,561,28-Jan-25,OPH,C,15,15,15
+243,CA,San Francisco CoC,CA-501,2025,Sequoia Living,109,Willie B. Kennedy - HUD 202,562,28-Jan-25,OPH,C,17,17,17
+244,CA,San Francisco CoC,CA-501,2025,Lutheran Social Services of Norcal,92,990 Polk - HUD PBV + MHSA,563,28-Jan-25,PSH,C,4,4,4
+245,CA,San Francisco CoC,CA-501,2025,Lutheran Social Services of Norcal,92,990 Polk - LOSP + MHSA,564,28-Jan-25,PSH,C,4,4,4
+246,CA,San Francisco CoC,CA-501,2025,Community Forward SF,10,Eddy Street Apartments - GF,565,28-Jan-25,PSH,C,6,7,6
+247,CA,San Francisco CoC,CA-501,2025,Episcopal Community Services (ECS),16,Granada Hotel - LOSP,568,28-Jan-25,OPH,C,32,32,32
+248,CA,San Francisco CoC,CA-501,2025,Episcopal Community Services (ECS),16,Granada Hotel - LOSP,568,28-Jan-25,OPH,U,143,0,143
+249,CA,San Francisco CoC,CA-501,2025,UCSF Citywide,103,Empress - GF,576,28-Jan-25,OPH,C,3,2,3
+250,CA,San Francisco CoC,CA-501,2025,Felton Institute,119,Richardson Apartments - LOSP,577,28-Jan-25,PSH,C,64,59,64
+251,CA,San Francisco CoC,CA-501,2025,Felton Institute,119,Richardson Apartments - HUD PBV,578,28-Jan-25,PSH,C,45,41,45
+252,CA,San Francisco CoC,CA-501,2025,Lutheran Social Services of Norcal,92,Folsom/Dore - LOSP,582,28-Jan-25,OPH,C,20,21,20
+253,CA,San Francisco CoC,CA-501,2025,Felton Institute,119,Rene Cazenave Apartments - LOSP + HOPWA,583,28-Jan-25,PSH,C,8,8,8
+254,CA,San Francisco CoC,CA-501,2025,Felton Institute,119,Rene Cazenave Apartments - LOSP,585,28-Jan-25,PSH,C,58,55,58
+255,CA,San Francisco CoC,CA-501,2025,Felton Institute,119,Rene Cazenave Apartments - HUD PBV,586,28-Jan-25,PSH,C,52,41,52
+256,CA,San Francisco CoC,CA-501,2025,Bayview Hunters Point Foundation for Community Improvement,112,Bayview SAFE Navigation Center - HHAP+GF+ERAF,587,28-Jan-25,ES,C,203,192,203
+257,CA,San Francisco CoC,CA-501,2025,3rd Street Youth Center and Clinic,80,Lower Polk TAY Navigation Center - HHAP+GF+ERAF,588,28-Jan-25,ES,C,75,64,75
+258,CA,San Francisco CoC,CA-501,2025,Bayview Hunters Point Foundation for Community Improvement,112,Arlington Residence - HUD PBV,590,28-Jan-25,PSH,C,65,50,65
+259,CA,San Francisco CoC,CA-501,2025,Bayview Hunters Point Foundation for Community Improvement,112,Arlington Residence - LOSP,591,28-Jan-25,OPH,C,47,42,47
+260,CA,San Francisco CoC,CA-501,2025,Tenderloin Neighborhood Development Corporation,32,Civic Center Residence - GF,592,28-Jan-25,PSH,C,75,66,75
+261,CA,San Francisco CoC,CA-501,2025,GP/TODCO Inc.,18,Bayanihan House - GF,593,28-Jan-25,PSH,C,1,0,1
+262,CA,San Francisco CoC,CA-501,2025,GP/TODCO Inc.,18,Knox Apartments - LOSP,594,28-Jan-25,PSH,U,30,0,30
+263,CA,San Francisco CoC,CA-501,2025,GP/TODCO Inc.,18,Knox Apartments - HUD PBV,595,28-Jan-25,PSH,C,4,3,4
+264,CA,San Francisco CoC,CA-501,2025,Mercy Housing,23,Casa de la MisiÃ³n - LOSP,596,28-Jan-25,OPH,C,44,42,44
+265,CA,San Francisco CoC,CA-501,2025,Tenderloin Neighborhood Development Corporation,32,Ambassador Hotel - GF + MHSA,597,28-Jan-25,PSH,C,9,8,9
+266,CA,San Francisco CoC,CA-501,2025,Episcopal Community Services (ECS),16,Diva Hotel - LOSP,599,28-Jan-25,OPH,C,146,127,146
+267,CA,San Francisco CoC,CA-501,2025,Episcopal Community Services (ECS),16,Tahanan - LOSP,600,28-Jan-25,OPH,C,145,130,145
+268,CA,San Francisco CoC,CA-501,2025,Episcopal Community Services (ECS),16,1064 Mission - LOSP,602,28-Jan-25,OPH,C,77,73,77
+269,CA,San Francisco CoC,CA-501,2025,Five Keys Charter Schools & Programs,84,Artmar Hotel - Prop C,603,28-Jan-25,OPH,C,53,46,53
+270,CA,San Francisco CoC,CA-501,2025,Tenderloin Neighborhood Development Corporation,32,TNDC - 270 Turk Housing Ladder - ERAF,604,28-Jan-25,OPH,C,30,29,30
+271,CA,San Francisco CoC,CA-501,2025,Department of Public Health,41,Medical Respite & Sobering Center,605,28-Jan-25,ES,C,79,67,79
+272,CA,San Francisco CoC,CA-501,2025,Community Forward SF,10,A Woman's Place SUD,607,28-Jan-25,ES,C,8,8,8
+273,CA,San Francisco CoC,CA-501,2025,HomeRise,11,HomeRise at Mission Bay - LOSP,608,28-Jan-25,PSH,C,140,139,140
+274,CA,San Francisco CoC,CA-501,2025,Abode Services,111,Abode Services-Rapid Rehousing-Prop C,609,28-Jan-25,RRH,C,51,51,51
+275,CA,San Francisco CoC,CA-501,2025,Abode Services,111,Abode Services-Rapid Rehousing-Prop C,609,28-Jan-25,RRH,U,120,0,120
+276,CA,San Francisco CoC,CA-501,2025,Abode Services,111,Abode Services - Flexible Housing Subsidy Pool - Prop C,610,28-Jan-25,OPH,C,70,71,70
+277,CA,San Francisco CoC,CA-501,2025,Bayview Hunters Point Foundation for Community Improvement,112,BVHP-Rapid Rehousing-Prop C,612,28-Jan-25,RRH,C,24,24,24
+278,CA,San Francisco CoC,CA-501,2025,Brilliant Corners,67,Brilliant Corners - Flexible Housing Subsidy Pool Over 60 - Prop C,613,28-Jan-25,OPH,C,150,124,150
+279,CA,San Francisco CoC,CA-501,2025,Episcopal Community Services (ECS),16,ECS-Rapid Rehousing-Prop C,614,28-Jan-25,RRH,C,63,63,63
+280,CA,San Francisco CoC,CA-501,2025,Episcopal Community Services (ECS),16,ECS-Rapid Rehousing-Prop C,614,28-Jan-25,RRH,U,75,0,75
+281,CA,San Francisco CoC,CA-501,2025,Episcopal Community Services (ECS),16,ECS - Flexible Housing Subsidy Pool - Prop C,615,28-Jan-25,OPH,C,130,116,130
+282,CA,San Francisco CoC,CA-501,2025,Five Keys Charter Schools & Programs,84,Five Keys - Rapid Rehousing - Prop C,616,28-Jan-25,RRH,C,27,27,27
+283,CA,San Francisco CoC,CA-501,2025,Five Keys Charter Schools & Programs,84,Five Keys - Rapid Rehousing - Prop C,616,28-Jan-25,RRH,U,15,0,15
+284,CA,San Francisco CoC,CA-501,2025,Abode Services,111,Abode Services - CalWORKs - HSP,618,28-Jan-25,RRH,C,163,163,163
+285,CA,San Francisco CoC,CA-501,2025,Brilliant Corners,67,Brilliant Corners - Flexible Housing Subsidy Pool Under 60 - Prop C,619,28-Jan-25,OPH,C,150,122,150
+286,CA,San Francisco CoC,CA-501,2025,Brilliant Corners,67,Brilliant Corners - Flexible Housing Subsidy Pool Expansion - Private,620,28-Jan-25,OPH,C,80,61,80
+287,CA,San Francisco CoC,CA-501,2025,Asian Women's Shelter,74,Rapid Rehousing - CoC,624,28-Jan-25,RRH,C,66,66,66
+288,CA,San Francisco CoC,CA-501,2025,Curry Senior Center (CC),59,321 Turk - HUD PBV,625,28-Jan-25,PSH,C,4,3,4
+289,CA,San Francisco CoC,CA-501,2025,Five Keys Charter Schools & Programs,84,Central Waterfront Navigation Center,631,28-Jan-25,ES,C,62,62,62
+290,CA,San Francisco CoC,CA-501,2025,Episcopal Community Services (ECS),16,Auburn - CoC,634,28-Jan-25,PSH,C,16,15,16
+291,CA,San Francisco CoC,CA-501,2025,First Place for Youth,91,1100 Ocean - GF + MHSA,635,28-Jan-25,PSH,C,6,4,6
+292,CA,San Francisco CoC,CA-501,2025,Lutheran Social Services of Norcal,92,Kinney Hotel - GF,636,28-Jan-25,PSH,C,30,23,30
+293,CA,San Francisco CoC,CA-501,2025,San Francisco Housing Authority,124,Emergency Housing Voucher Program,637,28-Jan-25,OPH,C,1586,1586,1586
+294,CA,San Francisco CoC,CA-501,2025,San Francisco Community Health Center,106,Taimon Booton Navigation Center - GF,641,28-Jan-25,ES,C,64,62,64
+295,CA,San Francisco CoC,CA-501,2025,San Francisco Community Health Center,106,Taimon Booton Navigation Center - GF,641,28-Jan-25,ES,U,11,0,11
+296,CA,San Francisco CoC,CA-501,2025,Urban Alchemy,127,Gough Cabins,643,28-Jan-25,ES,C,70,72,70
+297,CA,San Francisco CoC,CA-501,2025,Lutheran Social Services of Norcal,92,Kinney Hotel - Stabilization Rooms - GF,644,28-Jan-25,ES,C,21,21,21
+298,CA,San Francisco CoC,CA-501,2025,Abode Services,111,Bayview Flexible Housing Subsidy Pool- Prop C,645,28-Jan-25,OPH,C,25,22,25
+299,CA,San Francisco CoC,CA-501,2025,Compass Family Services,12,Compass Family Services - Flexible Housing Subsidy Pool - Prop C,646,28-Jan-25,OPH,C,495,513,495
+300,CA,San Francisco CoC,CA-501,2025,Unity Care,126,Unity Care - Flexible Housing Subsidy Pool - Prop C,647,28-Jan-25,OPH,C,53,49,53
+301,CA,San Francisco CoC,CA-501,2025,Unity Care,126,Unity Care - Flexible Housing Subsidy Pool - Prop C,647,28-Jan-25,OPH,U,17,0,17
+302,CA,San Francisco CoC,CA-501,2025,Compass Family Services,12,Compass Family Services - Housing Ladder - Prop C,648,28-Jan-25,OPH,C,210,158,210
+303,CA,San Francisco CoC,CA-501,2025,Urban Alchemy,127,711 Post - Prop C,649,28-Jan-25,ES,C,280,261,280
+304,CA,San Francisco CoC,CA-501,2025,Bayview Hunters Point Foundation for Community Improvement,112,Bayview Hill Gardens - HUD PBV,650,28-Jan-25,OPH,C,99,79,99
+305,CA,San Francisco CoC,CA-501,2025,HomeRise,11,Island Bay Homes - HUD PBV,651,28-Jan-25,OPH,C,48,47,48
+306,CA,San Francisco CoC,CA-501,2025,Five Keys Charter Schools & Programs,84,835 Turk - Prop C,652,28-Jan-25,OPH,C,90,85,90
+307,CA,San Francisco CoC,CA-501,2025,Larkin Street Youth Services,21,Casa Esperanza - Prop C,653,28-Jan-25,OPH,C,22,19,22
+309,CA,San Francisco CoC,CA-501,2025,Larkin Street Youth Services,21,Casa Colibri - Prop C [Temporarily Operating as Transitional Housing],654,28-Jan-25,OPH,C,39,36,39
+311,CA,San Francisco CoC,CA-501,2025,Tenderloin Neighborhood Development Corporation,32,681 Florida - LOSP,655,28-Jan-25,OPH,C,117,110,117
+312,CA,San Francisco CoC,CA-501,2025,HomeRise,11,Jazzie Collins Apartments - LOSP,656,28-Jan-25,PSH,C,96,104,96
+313,CA,San Francisco CoC,CA-501,2025,UCSF Citywide,103,The Margot - Prop C,657,28-Jan-25,OPH,C,174,169,174
+314,CA,San Francisco CoC,CA-501,2025,Swords to Plowshares,30,Stanford Hotel - CoC,660,28-Jan-25,PSH,C,6,5,6
+315,CA,San Francisco CoC,CA-501,2025,HomeRise,11,Island Bay Homes - CoC,661,28-Jan-25,PSH,C,32,33,32
+316,CA,San Francisco CoC,CA-501,2025,HomeRise,11,Zygmunt Arendt House - CoC,662,28-Jan-25,PSH,C,16,15,16
+317,CA,San Francisco CoC,CA-501,2025,Tenderloin Housing Clinic,31,Winton Hotel - CoC,663,28-Jan-25,PSH,C,53,49,53
+318,CA,San Francisco CoC,CA-501,2025,Mission Housing Development Corporation,25,South Park Residence - Park View - CoC,664,28-Jan-25,PSH,C,7,5,7
+319,CA,San Francisco CoC,CA-501,2025,HomeRise,11,Essex Hotel - HUD PBV,665,28-Jan-25,PSH,C,38,31,38
+320,CA,San Francisco CoC,CA-501,2025,Episcopal Community Services (ECS),16,Bishop Swing Community House - HUD PBV,666,28-Jan-25,PSH,C,42,37,42
+321,CA,San Francisco CoC,CA-501,2025,Swords to Plowshares,30,Edwin M. Lee - VASH PBV,668,28-Jan-25,PSH,C,55,55,55
+322,CA,San Francisco CoC,CA-501,2025,UCSF Citywide,103,The Margot - Prop C (CH Required),669,28-Jan-25,PSH,C,60,57,60
+323,CA,San Francisco CoC,CA-501,2025,SF SafeHouse,120,Housing For Survivors (RRH) - CoC,671,28-Jan-25,RRH,C,59,59,59
+324,CA,San Francisco CoC,CA-501,2025,Compass Family Services,12,14-Day Family UAV - GF,673,28-Jan-25,ES,C,45,5,45
+326,CA,San Francisco CoC,CA-501,2025,Tenderloin Housing Clinic,31,National Hotel - CoC,674,28-Jan-25,PSH,C,70,61,70
+327,CA,San Francisco CoC,CA-501,2025,Tenderloin Housing Clinic,31,Garland Hotel - CoC,675,28-Jan-25,PSH,C,69,63,69
+328,CA,San Francisco CoC,CA-501,2025,Asian Women's Resource Center,133,Gum Moon Women's Residence,677,28-Jan-25,TH,C,30,25,30
+329,CA,San Francisco CoC,CA-501,2025,Episcopal Community Services (ECS),16,1064 Mission - LOSP + NPLH,679,28-Jan-25,PSH,C,76,74,76
+330,CA,San Francisco CoC,CA-501,2025,Episcopal Community Services (ECS),16,1066 Mission - LOSP,680,28-Jan-25,OPH,C,52,49,52
+331,CA,San Francisco CoC,CA-501,2025,Episcopal Community Services (ECS),16,1066 Mission - LOSP + NPLH,681,28-Jan-25,PSH,C,51,50,51
+332,CA,San Francisco CoC,CA-501,2025,Five Keys Charter Schools & Programs,84,Baldwin Navigation Center,682,28-Jan-25,ES,C,179,176,179
+333,CA,San Francisco CoC,CA-501,2025,Community Forward SF,10,A Woman's Place Emergency Shelter - GF,684,28-Jan-25,ES,C,25,25,25
+334,CA,San Francisco CoC,CA-501,2025,Mission Housing Development Corporation,25,South Park Residence - Gran Oriente - HUD PBV,685,28-Jan-25,PSH,C,1,0,1
+335,CA,San Francisco CoC,CA-501,2025,Mission Housing Development Corporation,25,South Park Residence - Hotel Madrid - HUD PBV,686,28-Jan-25,PSH,C,18,14,18
+336,CA,San Francisco CoC,CA-501,2025,WeHope,141,Monarch Hotel - GF,697,28-Jan-25,ES,C,102,112,102
+337,CA,San Francisco CoC,CA-501,2025,Episcopal Community Services (ECS),16,Cova Hotel - GF,698,28-Jan-25,ES,C,7,7,7
+338,CA,San Francisco CoC,CA-501,2025,Five Keys Charter Schools & Programs,84,Ellis Semi-Congregate Shelter - GF,702,28-Jan-25,ES,C,134,131,134
+339,CA,San Francisco CoC,CA-501,2025,Hamilton Families,19,Hamilton Families - Rapid Rehousing Extension - Prop C,707,28-Jan-25,RRH,C,30,30,30
+340,CA,San Francisco CoC,CA-501,2025,Compass Family Services,12,Compass Family Services - Rapid Rehousing Extension - Prop C,708,28-Jan-25,RRH,C,53,53,53
+341,CA,San Francisco CoC,CA-501,2025,Catholic Charities CYO,6,Catholic Charities - Rapid Rehousing Extension - Prop C,709,28-Jan-25,RRH,C,17,17,17
+342,CA,San Francisco CoC,CA-501,2025,Tenderloin Neighborhood Development Corporation,32,383 6th Avenue - LOSP,713,28-Jan-25,OPH,U,10,0,10
+343,CA,San Francisco CoC,CA-501,2025,SF SafeHouse,120,Housing For Survivors - EHV,714,28-Jan-25,OPH,C,40,40,40
+344,CA,San Francisco CoC,CA-501,2025,Episcopal Community Services (ECS),16,600 7th St - LOSP,715,28-Jan-25,OPH,C,90,13,90
+345,CA,San Francisco CoC,CA-501,2025,Tenderloin Neighborhood Development Corporation,32,180 Jones - CoC,717,28-Jan-25,PSH,C,35,35,35
+346,CA,San Francisco CoC,CA-501,2025,Abode Services,111,City Gardens - Prop C,718,28-Jan-25,OPH,C,330,332,330
+347,CA,San Francisco CoC,CA-501,2025,Insight Housing,142,Insight Housing - SSVF - RRH,719,28-Jan-25,RRH,C,57,57,57
+348,CA,San Francisco CoC,CA-501,2025,Asian Women's Shelter,74,Housing For Survivors - EHV,721,28-Jan-25,OPH,C,111,111,111
+349,CA,San Francisco CoC,CA-501,2025,St. Vincent de Paul Society,77,TAY Urgent Accommodation Vouchers - GF,722,28-Jan-25,ES,C,8,5,8
+350,CA,San Francisco CoC,CA-501,2025,Five Keys Charter Schools & Programs,84,Adante Hotel - GF,723,28-Jan-25,ES,C,72,96,72
+351,CA,San Francisco CoC,CA-501,2025,Five Keys Charter Schools & Programs,84,Adante Hotel (Shelter Overflow) - GF,724,28-Jan-25,ES,C,0,0,14
+352,CA,San Francisco CoC,CA-501,2025,La Casa de Las Madres,75,Housing For Survivors - EHV,725,28-Jan-25,OPH,C,94,94,94
+353,CA,San Francisco CoC,CA-501,2025,St. Vincent de Paul - Confidential,113,Housing For Survivors - EHV,726,28-Jan-25,OPH,C,52,52,52
+354,CA,San Francisco CoC,CA-501,2025,Abode Services,111,City Gardens - HUD PBV,727,28-Jan-25,OPH,C,150,156,150
+355,CA,San Francisco CoC,CA-501,2025,Tenderloin Housing Clinic,31,Crown Hotel - GF,729,28-Jan-25,OPH,C,17,14,17
+356,CA,San Francisco CoC,CA-501,2025,Tenderloin Housing Clinic,31,Winton Hotel - GF,730,28-Jan-25,OPH,C,21,21,21
+357,CA,San Francisco CoC,CA-501,2025,Tenderloin Housing Clinic,31,National Hotel - GF,731,28-Jan-25,OPH,C,15,15,15
+358,CA,San Francisco CoC,CA-501,2025,Episcopal Community Services (ECS),16,Post Hotel - GF,738,28-Jan-25,OPH,C,12,12,12
+359,CA,San Francisco CoC,CA-501,2025,Catholic Charities CYO,6,Catholic Charities - Flexible Housing Subsidy Pool - GF,741,28-Jan-25,OPH,C,24,24,24
+360,CA,San Francisco CoC,CA-501,2025,HomeRise,11,Iroquois Hotel - CoC,742,28-Jan-25,PSH,C,1,1,1
+361,CA,San Francisco CoC,CA-501,2025,Mercy Housing,23,Dudley Apartments - HUD PBV,747,28-Jan-25,OPH,C,15,10,15
+362,CA,San Francisco CoC,CA-501,2025,Larkin Street Youth Services,21,Larkin Street TAY UAV Program,748,28-Jan-25,ES,C,0,3,3
+363,CA,San Francisco CoC,CA-501,2025,Community Forward SF,10,Community Forward - ETH Flexible Housing Subsidy Pool - Prop C,755,28-Jan-25,OPH,C,62,16,62
+364,CA,San Francisco CoC,CA-501,2025,Transgender Gender Variant Intersex Justice Project (TGIJP),132,TGI Justice Project - ETH Flexible Housing Subsidy Pool - Prop C,756,28-Jan-25,OPH,C,50,21,50
+365,CA,San Francisco CoC,CA-501,2025,Five Keys Charter Schools & Programs,84,Mission Cabins,759,28-Jan-25,ES,C,68,59,68
+366,CA,San Francisco CoC,CA-501,2025,Five Keys Charter Schools & Programs,84,42 Otis - CoC,760,28-Jan-25,PSH,U,24,0,24
+367,CA,San Francisco CoC,CA-501,2025,Lyric,83,1178 Folsom - Prop C,761,28-Jan-25,OPH,U,41,0,41
+368,CA,San Francisco CoC,CA-501,2025,Swords to Plowshares,30,Treasure Island Maceo May - VASH PBV,762,28-Jan-25,PSH,C,65,58,65
+369,CA,San Francisco CoC,CA-501,2025,Human Services Agency,66,Bringing Families Home - RRH,763,28-Jan-25,RRH,C,117,117,117
+370,CA,San Francisco CoC,CA-501,2025,St. Vincent de Paul - Confidential,113,UAV for Survivors of Violence,764,28-Jan-25,ES,C,17,3,17
+371,CA,San Francisco CoC,CA-501,2025,Asian Women's Shelter,74,Rapid Rehousing Extension - Prop C,765,28-Jan-25,RRH,C,4,4,4
+372,CA,San Francisco CoC,CA-501,2025,Department of Public Health,41,BHBH - Bayview Senior Services Transitional Housing,767,28-Jan-25,TH,C,13,4,13
+373,CA,San Francisco CoC,CA-501,2025,Community Forward SF,10,A Woman's Place BHBH,772,28-Jan-25,ES,C,15,13,15
+375,CA,San Francisco CoC,CA-501,2025,Tenderloin Neighborhood Development Corporation,32,Kelly Cullen Community - HUD PBV + MHSA,774,28-Jan-25,PSH,C,3,3,3
+376,CA,San Francisco CoC,CA-501,2025,Bayview Hunters Point Foundation for Community Improvement,112,Arlington Residence - GF,775,28-Jan-25,OPH,C,3,2,3
+377,CA,San Francisco CoC,CA-501,2025,Catholic Charities CYO,6,Star View Court - HUD PBV,778,28-Jan-25,OPH,C,39,29,39
+378,CA,San Francisco CoC,CA-501,2025,Episcopal Community Services (ECS),16,600 7th St - LOSP + NPLH,780,28-Jan-25,PSH,C,50,20,50
+379,CA,San Francisco CoC,CA-501,2025,Episcopal Community Services (ECS),16,600 7th St - LOSP + NPLH,780,28-Jan-25,PSH,U,20,0,20
+380,CA,San Francisco CoC,CA-501,2025,Brilliant Corners,67,Octavia Court - MHP,781,28-Jan-25,PSH,C,9,14,9
+381,CA,San Francisco CoC,CA-501,2025,Mission Neighborhood Centers,136,Mission Neighborhood Centers - Shallow Subsidy Program - Families - Prop C,784,28-Jan-25,OPH,C,180,7,180
+382,CA,San Francisco CoC,CA-501,2025,Mission Neighborhood Centers,136,Mission Neighborhood Centers - Shallow Subsidy Program - Families - Prop C,784,28-Jan-25,OPH,U,105,0,105
+383,CA,San Francisco CoC,CA-501,2025,Abode Services,111,Abode Services - Shallow Subsidy Program - Adults - Prop C,785,28-Jan-25,OPH,C,60,0,60
+384,CA,San Francisco CoC,CA-501,2025,Compass Family Services,12,90-Day Family UAV - GF,786,28-Jan-25,ES,C,345,238,345
+386,CA,San Francisco CoC,CA-501,2025,Community Forward SF,10,Community Forward - Flexible Housing Subsidy Pool for Women - Prop C,787,28-Jan-25,OPH,C,50,2,50
+387,CA,San Francisco CoC,CA-501,2025,Compass Family Services,12,Compass Family Services - Safer Families Plan RRH - Prop C,791,28-Jan-25,RRH,C,0,0,0
+388,CA,San Francisco CoC,CA-501,2025,Catholic Charities CYO,6,Catholic Charities - Safer Families Plan RRH - Prop C,792,28-Jan-25,RRH,U,87,0,87
+389,CA,San Francisco CoC,CA-501,2025,Hamilton Families,19,Hamilton Families - Safer Families Plan RRH - Prop C,793,28-Jan-25,RRH,U,84,0,84
+390,CA,San Francisco CoC,CA-501,2025,Homeless Prenatal Program,44,Homeless Prenatal Program - Safer Families Plan RRH - Prop C,794,28-Jan-25,RRH,U,84,0,84
+391,CA,San Francisco CoC,CA-501,2025,Five Keys Charter Schools & Programs,84,BHBH - Emergency Stabilization Units,797,28-Jan-25,ES,U,15,0,15
+392,CA,San Francisco CoC,CA-501,2025,Tenderloin Neighborhood Development Corporation,32,383 6th Avenue - CoC,803,28-Jan-25,PSH,U,10,0,10
+393,CA,San Francisco CoC,CA-501,2025,WeHope,141,The Commons - Cabins,806,28-Jan-25,ES,U,122,0,122
+394,CA,San Francisco CoC,CA-501,2025,Tenderloin Neighborhood Development Corporation,32,1036 Mission - HUD PBV,809,28-Jan-25,OPH,U,9,0,9
+395,CA,San Francisco CoC,CA-501,2025,Tenderloin Neighborhood Development Corporation,32,Eddy and Taylor - HUD PBV,810,28-Jan-25,OPH,C,18,9,18
+396,CA,San Francisco CoC,CA-501,2025,Tenderloin Neighborhood Development Corporation,32,Eddy and Taylor - HUD PBV,810,28-Jan-25,OPH,U,6,0,6
+397,CA,San Francisco CoC,CA-501,2025,Mercy Housing,23,1633 Valencia - LOSP,814,28-Jan-25,OPH,U,145,0,145
+398,CA,San Francisco CoC,CA-501,2025,Chinatown Community Development Center,8,Transbay Block 2 West - LOSP,817,28-Jan-25,OPH,U,30,0,30
+399,CA,San Francisco CoC,CA-501,2025,Tenderloin Neighborhood Development Corporation,32,730 Stanyan - LOSP + NPLH,822,28-Jan-25,PSH,U,33,0,33
+400,CA,San Francisco CoC,CA-501,2025,Tenderloin Neighborhood Development Corporation,32,383 6th Avenue - VASH PBV,823,28-Jan-25,PSH,U,20,0,20
+401,CA,San Francisco CoC,CA-501,2025,Department of Public Health,41,BHBH - Epiphany Stabilization,825,28-Jan-25,ES,U,6,0,6
+402,CA,San Francisco CoC,CA-501,2025,Tenderloin Neighborhood Development Corporation,32,730 Stanyan - LOSP,826,28-Jan-25,OPH,U,23,0,23
+403,CA,San Francisco CoC,CA-501,2025,Larkin Street Youth Services,21,78 Haight - LOSP,827,28-Jan-25,OPH,U,17,0,17
+404,CA,San Francisco CoC,CA-501,2025,Westside Community Services,155,James Baldwin Place Sober Living Program,829,28-Jan-25,TH,U,54,0,54
+405,CA,San Francisco CoC,CA-501,2025,Mission Action,15,Family Shelter Stay-Over Program,830,28-Jan-25,ES,U,80,0,80
+406,CA,San Francisco CoC,CA-501,2025,Lyric,83,LYRIC - TAY IBV RRH - Prop C,831,28-Jan-25,RRH,U,16,0,16
+407,CA,San Francisco CoC,CA-501,2025,First Place for Youth,91,First Place for Youth - TAY Rapid Rehousing - Prop C,832,28-Jan-25,RRH,U,48,0,48
+408,CA,San Francisco CoC,CA-501,2025,Five Keys Charter Schools & Programs,84,Five Keys - TAY IBV RRH - Prop C,833,28-Jan-25,RRH,U,15,0,15
+409,CA,San Francisco CoC,CA-501,2025,Five Keys Charter Schools & Programs,84,Five Keys - TAY Rapid Rehousing - Prop C,834,28-Jan-25,RRH,U,48,0,48
+410,CA,San Francisco CoC,CA-501,2025,Five Keys Charter Schools & Programs,84,Larkin Street Youth Services - TAY Rapid Rehousing - Prop C,835,28-Jan-25,RRH,U,60,0,60
+411,CA,San Francisco CoC,CA-501,2025,Salvation Army,37,Sharon Hotel Recovery-Focused Shelter,836,28-Jan-25,ES,U,60,0,60
+412,CA,San Francisco CoC,CA-501,2025,3rd Street Youth Center and Clinic,80,3rd Street Youth Center and Clinic - Safer TAY Families Plan RRH - Prop C,837,28-Jan-25,RRH,U,60,0,60
+413,CA,San Francisco CoC,CA-501,2025,Homeless Prenatal Program,44,Homeless Prenatal Program - Safer TAY Families Plan RRH - Prop C,838,28-Jan-25,RRH,U,90,0,90
+414,CA,San Francisco CoC,CA-501,2025,Larkin Street Youth Services,21,Larkin Street YAC Collaborative - Prop C,839,28-Jan-25,OPH,U,8,0,8
+415,CA,San Francisco CoC,CA-501,2025,SF SafeHouse,120,Housing For Survivors (RRH) - Prop C,840,28-Jan-25,RRH,U,40,0,40
+416,CA,San Francisco CoC,CA-501,2025,Unity Care,126,Unity Care - TAY Housing Ladder - Prop C,841,28-Jan-25,OPH,U,12,0,12
+417,CA,San Francisco CoC,CA-501,2025,3rd Street Youth Center and Clinic,80,3rd Street - TAY Rapid Rehousing - Prop C,842,28-Jan-25,RRH,U,48,0,48
+418,CA,San Francisco CoC,CA-501,2025,Larkin Street Youth Services,21,Larkin Street Youth Services - TAY Rapid Rehousing - Prop C,843,28-Jan-25,RRH,U,60,0,60
+419,CA,San Francisco CoC,CA-501,2025,Department of Homelessness and Supportive Housing,2,The Commons - Congregate,844,28-Jan-25,ES,U,82,0,82
+420,CA,San Francisco CoC,CA-501,2025,3rd Street Youth Center and Clinic,80,Just Home San Francisco,845,28-Jan-25,TH,U,19,0,19
+421,CA,San Francisco CoC,CA-501,2025,Bayview Hunters Point Foundation for Community Improvement,112,Holloway House,846,28-Jan-25,TH,C,19,3,19
+422,CA,San Francisco CoC,CA-501,2025,Swords to Plowshares,30,SSVF RRH (EHA),190-EHA,28-Jan-25,ES,C,0,5,5
+423,CA,San Francisco CoC,CA-501,2025,Insight Housing,142,Insight Housing - EHA,719-EHA,28-Jan-25,ES,C,0,1,1
