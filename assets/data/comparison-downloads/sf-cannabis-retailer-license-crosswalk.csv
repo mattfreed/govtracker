@@ -1,0 +1,4 @@
+state_license_number,legal_entity,doing_business_as,commercial_premises,status,license_issue_date,state_source
+C10-0000670-LIC,"Displeased Marmot, LLC",California Street Cannabis Co.,1398 California St,Active,12/27/2019 00:00:00,https://fa-dcc-pub-vip-cann-ww-p-001.azurewebsites.net/api/ExportAll?premiseCounty=San%20Francisco
+C10-0000918-LIC,Gnarly Narwhal LLC,California Street Cannabis Co,235 Clement St,Active,12/06/2021 00:00:00,https://fa-dcc-pub-vip-cann-ww-p-001.azurewebsites.net/api/ExportAll?premiseCounty=San%20Francisco
+C10-0001117-LIC,Aggrieved Elk LLC,California Street Cannabis at Sansome,615 Sansome St,Active,06/24/2022 00:00:00,https://fa-dcc-pub-vip-cann-ww-p-001.azurewebsites.net/api/ExportAll?premiseCounty=San%20Francisco

@@ -3278,8 +3278,8 @@
   "audioStatus": "temporary-local"
  },
  "cannabis-permit-queue-and-hayes-valley-spacing-rule": {
-  "seconds": 48.9,
-  "passages": 12,
+  "seconds": 71.7,
+  "passages": 16,
   "audioStatus": "temporary-local"
  },
  "departmental-blanket-agreement-competition": {
@@ -3300,6 +3300,26 @@
  "vehicle-purchase-delays-and-contract-remedies": {
   "seconds": 50.4,
   "passages": 13,
+  "audioStatus": "temporary-local"
+ },
+ "cannabis-cafe-permits-and-incumbent-storefront-owners": {
+  "seconds": 59.5,
+  "passages": 14,
+  "audioStatus": "temporary-local"
+ },
+ "san-francisco-cannabis-grant-interest-and-closeout": {
+  "seconds": 46.6,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "state-cannabis-license-timing-in-san-francisco": {
+  "seconds": 50.9,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "flower-market-permit-lobbying-disclosure": {
+  "seconds": 42.4,
+  "passages": 12,
   "audioStatus": "temporary-local"
  }
 }
