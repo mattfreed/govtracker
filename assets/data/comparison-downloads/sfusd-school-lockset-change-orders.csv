@@ -1,0 +1,16 @@
+contract,package,board_date,measure,unit,value,days_printed_on_order,context,source_url
+5581,2A,2023-01-24,Original award,USD,609000,,Eight bids opened 2022-11-29,https://sfusd.community.diligentoneplatform.com/document/17537/agenda.html
+5581,2A,2023-01-24,Original service end,date,2023-07-10,,Award service term begins 2023-01-25,https://sfusd.community.diligentoneplatform.com/document/17537/agenda.html
+5581,2A,2024-04-16,Revised substantial completion,date,2024-04-30,121,Prior date corrected on form to 2023-12-31,https://sfusd.community.diligentoneplatform.com/document/be04e281-1ab2-4665-abc0-5a48ed026475#page=3
+5581,2A,2025-01-14,Revised substantial completion,date,2025-01-31,276,Prior target 2024-04-30,https://sfusd.community.diligentoneplatform.com/document/61a2c339-f69d-4a3e-bcb2-9dfbee29cb4a#page=3
+5581,2A,2025-01-14,Change order 3,USD,6844.85,,Two prior changes total 2339.88,https://sfusd.community.diligentoneplatform.com/document/61a2c339-f69d-4a3e-bcb2-9dfbee29cb4a#page=3
+5581,2A,2025-01-14,Contract after order 3,USD,618184.73,,"Authorization, actual payments unknown",https://sfusd.community.diligentoneplatform.com/document/61a2c339-f69d-4a3e-bcb2-9dfbee29cb4a#page=3
+5810,3B,2023-10-10,Original award,USD,770000,,"Three bids, original service end 2024-05-06",https://sfusd.community.diligentoneplatform.com/document/14447/agenda.html
+5810,3B,2025-02-11,Revised substantial completion,date,2025-03-31,329,Prior target 2024-05-06,https://sfusd.community.diligentoneplatform.com/document/55848938-048c-4248-adf1-247e4da1a822#page=2
+5810,3B,2025-02-11,Change order 1,USD,107503.50,,Post-change total 877503.50,https://sfusd.community.diligentoneplatform.com/document/55848938-048c-4248-adf1-247e4da1a822#page=2
+5810,3B,2025-02-11,Published percentage for order 1,percent,0.13,,Calculate change divided by original price,https://sfusd.community.diligentoneplatform.com/document/8782/agenda.html
+5810,3B,2025-02-11,Form percentage for order 1,percent,13.9,,13.96 percent computed to two decimals,https://sfusd.community.diligentoneplatform.com/document/55848938-048c-4248-adf1-247e4da1a822#page=2
+5810,3B,2026-04-14,Beneficial occupancy target,date,2026-03-31,367,"Form has 367 days, endpoints 2025-03-31 and 2026-03-31 differ by 365",https://sfusd.community.diligentoneplatform.com/document/3dc3fcea-65df-400a-8470-ee518d5057a9#page=2
+5810,3B,2026-04-14,Net increase from cost schedule,USD,3634.08,,5847.17 added less 2213.09 credited,https://sfusd.community.diligentoneplatform.com/document/3dc3fcea-65df-400a-8470-ee518d5057a9#page=2
+5810,3B,2026-04-14,Computed contract amount after order 2,USD,881137.58,,"Equals board summary total, attached form shows 881138.00",https://sfusd.community.diligentoneplatform.com/document/65455/agenda.html
+5810,3B,2026-04-14,Total printed on attached form,USD,881138.00,,Difference versus arithmetical total 0.42; no payment established,https://sfusd.community.diligentoneplatform.com/document/3dc3fcea-65df-400a-8470-ee518d5057a9#page=2
