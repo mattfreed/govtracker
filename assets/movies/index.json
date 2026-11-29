@@ -218,8 +218,10 @@
   "passages": 30
  },
  "building-jobs-and-change-orders": {
-  "seconds": 148.0,
-  "passages": 39
+  "seconds": 154.6,
+  "passages": 40,
+  "audioStatus": "mixed-narration",
+  "narrator": "Phil and temporary local narration"
  },
  "building-permits-still-listed-open": {
   "seconds": 57.0,
@@ -254,8 +256,10 @@
   "passages": 12
  },
  "caltrain-train-control-contract-replacement": {
-  "seconds": 46.8,
-  "passages": 12
+  "seconds": 53.7,
+  "passages": 13,
+  "audioStatus": "mixed-narration",
+  "narrator": "Jerry B. and temporary local narration"
  },
  "caltrain-trainset-repair-and-insurance": {
   "seconds": 59.4,
@@ -3191,6 +3195,21 @@
  },
  "democratic-club-overdue-financial-statements": {
   "seconds": 48.2,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "supervisor-campaign-six-missing-statements": {
+  "seconds": 46.1,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "supervisor-mailer-sponsor-disclosure-size": {
+  "seconds": 43.9,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "college-board-late-statements-and-two-judgments": {
+  "seconds": 41.7,
   "passages": 12,
   "audioStatus": "temporary-local"
  }

@@ -1,0 +1,5 @@
+filing_id,due_date,filing_date,days_after_due_date,reported_receipts_period,reported_expenditures_period,reported_receipts_year_to_date,reported_expenditures_year_to_date,original_filing_summary
+138013166,2012-07-31,2012-12-13,135,1688.00,783.00,1688.00,783.00,https://netfile.com/Connect2/api/public/image/138013166#page=3
+138013330,2012-10-05,2012-12-13,69,1673.85,6179.00,3361.85,6962.00,https://netfile.com/Connect2/api/public/image/138013330#page=3
+138013478,2012-10-25,2012-12-13,49,657.94,607.94,4019.79,7569.94,https://netfile.com/Connect2/api/public/image/138013478#page=3
+139464295,2013-01-31,2013-01-31,0,706.91,671.73,4726.70,8241.67,https://netfile.com/Connect2/api/public/image/139464295#page=3
