@@ -3341,5 +3341,45 @@
   "seconds": 47.0,
   "passages": 12,
   "audioStatus": "temporary-local"
+ },
+ "business-energy-incentive-grant-uptake": {
+  "seconds": 43.9,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "golden-gate-fare-recovery-after-fare-increases": {
+  "seconds": 63.9,
+  "passages": 13,
+  "audioStatus": "temporary-local"
+ },
+ "infill-housing-grant-site-reallocation": {
+  "seconds": 46.3,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "laguna-honda-patient-abuse-and-class-settlement": {
+  "seconds": 54.3,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "city-college-restricted-funds-reported-as-available": {
+  "seconds": 56.4,
+  "passages": 13,
+  "audioStatus": "temporary-local"
+ },
+ "electric-charger-checklist-and-harrison-permits": {
+  "seconds": 51.5,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "laguna-honda-consultant-and-quality-improvement-expert": {
+  "seconds": 57.7,
+  "passages": 13,
+  "audioStatus": "temporary-local"
+ },
+ "tryfacta-laguna-honda-two-purchase-orders": {
+  "seconds": 55.0,
+  "passages": 12,
+  "audioStatus": "temporary-local"
  }
 }
