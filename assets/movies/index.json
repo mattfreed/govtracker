@@ -238,7 +238,7 @@
   "passages": 38
  },
  "bvhpf-tier3-still-funded": {
-  "seconds": 130.0,
+  "seconds": 130.4,
   "passages": 34
  },
  "caltrain-broadband-award-and-coverage-tests": {
@@ -590,7 +590,7 @@
   "passages": 37
  },
  "homerise-wind-down": {
-  "seconds": 147.8,
+  "seconds": 146.1,
   "passages": 35
  },
  "hornblower-port-rent-credits": {
@@ -1084,7 +1084,7 @@
   "passages": 31
  },
  "school-contracts-signed-before-the-vote": {
-  "seconds": 161.3,
+  "seconds": 159.3,
   "passages": 39
  },
  "school-district-high-risk-three-times": {
@@ -1548,8 +1548,10 @@
   "passages": 14
  },
  "zoo-loan-and-ledger": {
-  "seconds": 159.5,
-  "passages": 42
+  "seconds": 167.4,
+  "passages": 44,
+  "audioStatus": "mixed-narration",
+  "narrator": "Michael and temporary local narration"
  },
  "zsfg-rehabilitation-design-change-orders": {
   "seconds": 50.9,
@@ -3250,6 +3252,11 @@
  "india-basin-five-grant-installments-and-invoice-review": {
   "seconds": 53.1,
   "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "sfusd-cleveland-classroom-construction": {
+  "seconds": 51.5,
+  "passages": 12,
   "audioStatus": "temporary-local"
  }
 }
