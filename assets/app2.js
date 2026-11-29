@@ -23,16 +23,46 @@
   const status = s => `<span class="st st-${STATUS[s][1]}"><svg viewBox="0 0 16 16" aria-hidden="true">${STATUS[s][2]}</svg>${STATUS[s][0]}</span>`;
 
   /* ================= the plan ================= */
+  function bindQuestionSearch() {
+    const input = main.querySelector('#question-search');
+    if (!input) return;
+    const count = main.querySelector('#question-count');
+    const groups = [...main.querySelectorAll('[data-question-group]')].map(group => {
+      const title = group.querySelector('summary b').textContent;
+      const rows = [...group.querySelectorAll('li')].map(row => [row, (title + ' ' + row.textContent + ' ' + row.querySelector('a').hash).toLowerCase()]);
+      return { group, rows, count: group.querySelector('summary span'), wasOpen: group.open };
+    });
+    let filtering = false;
+    input.addEventListener('input', () => {
+      const words = input.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+      let total = 0;
+      for (const item of groups) {
+        if (!filtering) item.wasOpen = item.group.open;
+        let matches = 0;
+        for (const [row, text] of item.rows) {
+          row.hidden = !words.every(word => text.includes(word));
+          if (!row.hidden) matches++;
+        }
+        item.group.hidden = matches === 0;
+        item.group.open = words.length ? matches > 0 : item.wasOpen;
+        item.count.textContent = matches + (matches === 1 ? ' question' : ' questions');
+        total += matches;
+      }
+      filtering = words.length > 0;
+      count.textContent = total + (total === 1 ? ' question' : ' questions') + (filtering ? ' match' + (total === 1 ? 'es' : '') : '');
+    });
+  }
   X.plan = () => {
     const P = C.plan || { steps: [], schemes: [] }, f = S.tab || '', fams = [...new Set(P.schemes.map(s => s.family))], n = k => P.schemes.filter(s => s.status === k).length;
     const list = P.schemes.filter(s => !f || s.status === f);
+    after.push(bindQuestionSearch);
     after.push(() => main.querySelectorAll('[data-st]').forEach(b => b.addEventListener('click', () => { S.tab = b.dataset.st; rerender(); })));
-    return `${head('Fraud detection plan', 'Every kind of fraud we look for, and where each search stands', `${P.schemes.length} ways public money goes missing in and around San Francisco. For each: how it works, what it looks like in the records, the screen that hunts for it, what this edition found, and the steps to trace it yourself.`)}
+    return `${head('Fraud detection plan', 'How we investigate public spending', `${P.schemes.length} investigative methods. Each entry describes the records tested, the result and the evidence still needed.`)}
       <div class="grid g3">${stat(String(n('run')), 'search methods tested', 'Open each search to see which records it covered.')}${stat(String(n('partly')), 'partly run', 'Some of the signal is covered; the rest needs data listed on the card.')}${stat(String(n('not yet')), 'not yet run', 'Named here so the gap is visible. Each card says what is missing.')}</div>
       ${P.register?.length ? `<section class="section"><h2>Search register</h2><p class="sub">Each dated entry records the search, its outcome and the evidence that could change it. Revisit the open question when a new source arrives.</p>${P.register.map(r => `<details class="card pad"><summary><strong>${esc(r.name)}</strong> · ${esc(r.status)}</summary><p>${esc(r.date)} · ${esc(r.scope)}</p><p><strong>Test</strong> ${esc(r.test)}</p><p><strong>Result</strong> ${esc(r.result)}</p><p><strong>Open question</strong> ${esc(r.gap)}</p><a href="${esc(r.route)}">View records →</a></details>`).join('')}</section>` : ''}
       ${P.definitions?.length ? `<section class="section"><h2>Working definitions</h2><div class="grid g3">${P.definitions.map(([term,explanation]) => `<div class="card pad"><h3>${esc(term)}</h3><p>${esc(explanation)}</p></div>`).join('')}</div><p class="small muted">These definitions guide the searches. Court outcomes, audit findings and investigative leads retain their own evidence labels.</p></section>` : ''}
       ${sec('Six questions asked of every dollar', 'The same order every time, so two people tracing the same payment reach the same place.', `<ol class="steps">${P.steps.map(([a, b]) => `<li><b>${esc(a)}</b><span>${esc(b)}</span></li>`).join('')}</ol>`)}
-      ${P.questions?.length ? `<section class="section"><h2>Investigation questions</h2><p class="sub">Each question names the evidence that would settle it and shows how much of the test has been run.</p>${P.questions.map(g => `<details class="card pad"><summary><b>${esc(g.title)}</b> · ${g.questions.length} questions</summary><ol>${g.questions.map(q => `<li><strong>${esc(q.q)}</strong><p>${esc(q.status)}. ${esc(q.record)} <a href="${esc(q.route)}">View records →</a></p></li>`).join('')}</ol></details>`).join('')}</section>` : ''}
+      ${P.questions?.length ? `<section class="section"><h2>Investigation questions</h2><div class="filters"><label for="question-search">Search questions and findings</label><input id="question-search" type="search"><span id="question-count" class="small muted" role="status">${P.questions.reduce((total, group) => total + group.questions.length, 0)} questions</span></div>${P.questions.map(g => `<details class="card pad" data-question-group><summary><b>${esc(g.title)}</b> · <span>${g.questions.length} questions</span></summary><ol>${g.questions.map(q => `<li><strong>${esc(q.q)}</strong><p>${esc(q.status)}. ${esc(q.record)} <a href="${esc(q.route)}">View records →</a></p></li>`).join('')}</ol></details>`).join('')}</section>` : ''}
       <section class="section"><h2>The searches</h2><div class="filters" role="group" aria-label="Filter by status">${[['', 'All ' + P.schemes.length], ['run', 'Run'], ['partly', 'Partly'], ['not yet', 'Not yet']].map(([k, t]) => `<button class="chip" data-st="${k}" aria-pressed="${f === k}">${t}</button>`).join('')}<a class="btn" style="margin-left:auto" href="FRAUD_DETECTION_PLAN.md" download>Download the plan (Markdown)</a></div>
       ${fams.map(fm => { const rows = list.filter(s => s.family === fm); return rows.length ? `<h3 class="fam">${esc(fm)}</h3><div class="grid g2">${rows.map(s => `<article class="card pad scheme" id="s-${esc(s.id)}"><div class="row">${status(s.status)}<span class="tag">${esc(s.kind)}</span></div><h3>${esc(s.name)}</h3><p>${esc(s.how)}</p>
         <dl><dt>In the records</dt><dd>${esc(s.signals)}</dd><dt>Found</dt><dd><b>${esc(s.found)}</b></dd></dl>
