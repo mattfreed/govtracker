@@ -1,0 +1,14 @@
+scope,description,amount_usd,relationship,source
+change 76,Part 1,664664,component of change 76,https://bart.legistar.com/View.ashx?G=30B5606A-A925-486B-AC83-925D2A0D8946&GUID=0F553003-056F-4BE3-9A0B-A06965B9EF66&ID=13585428&M=F#page=2
+change 76,Part 2,3442155,component of change 76,https://bart.legistar.com/View.ashx?G=30B5606A-A925-486B-AC83-925D2A0D8946&GUID=0F553003-056F-4BE3-9A0B-A06965B9EF66&ID=13585428&M=F#page=2
+change 76,Combined,4106819,includes parts 1 and 2,https://bart.legistar.com/View.ashx?G=30B5606A-A925-486B-AC83-925D2A0D8946&GUID=0F553003-056F-4BE3-9A0B-A06965B9EF66&ID=13585428&M=F#page=2
+change 89,Milestone 1 overhead,671947,component of change 89,https://bart.legistar1.com/bart/attachments/f1caa559-a232-4d45-9b18-76db6c30adfa.pdf#page=1
+change 89,Milestone 2 overhead,3395110,component of change 89,https://bart.legistar1.com/bart/attachments/f1caa559-a232-4d45-9b18-76db6c30adfa.pdf#page=1
+change 89,Subcontractor overhead,717243,component of change 89,https://bart.legistar1.com/bart/attachments/f1caa559-a232-4d45-9b18-76db6c30adfa.pdf#page=1
+change 89,Cable replacement,279000,component of change 89,https://bart.legistar1.com/bart/attachments/f1caa559-a232-4d45-9b18-76db6c30adfa.pdf#page=2
+change 89,SFMTA personnel,87700,component of change 89,https://bart.legistar1.com/bart/attachments/f1caa559-a232-4d45-9b18-76db6c30adfa.pdf#page=2
+change 89,Fire-rated wall,48000,component of change 89,https://bart.legistar1.com/bart/attachments/f1caa559-a232-4d45-9b18-76db6c30adfa.pdf#page=2
+contract,Previously executed changes,6965844,contract cumulative before 89,https://bart.legistar1.com/bart/attachments/f1caa559-a232-4d45-9b18-76db6c30adfa.pdf#page=2
+contract,Change 89,5199000,sum of six components,https://bart.legistar1.com/bart/attachments/f1caa559-a232-4d45-9b18-76db6c30adfa.pdf#page=2
+contract,Revised face amount,67123958,includes original and executed changes and 89,https://bart.legistar1.com/bart/attachments/f1caa559-a232-4d45-9b18-76db6c30adfa.pdf#page=2
+project,Budget after proposed commitment remains available,659928,different scope from contract,https://bart.legistar1.com/bart/attachments/f1caa559-a232-4d45-9b18-76db6c30adfa.pdf#page=3

@@ -124,8 +124,10 @@
   "passages": 14
  },
  "bart-m-line-fixture-settlement": {
-  "seconds": 79.0,
-  "passages": 19
+  "seconds": 80.7,
+  "passages": 19,
+  "audioStatus": "mixed-narration",
+  "narrator": "Maven and temporary local narration"
  },
  "bart-maintenance-equipment-progress": {
   "seconds": 56.6,
@@ -3194,6 +3196,26 @@
  "water-bond-procurement-conflict-declarations": {
   "seconds": 54.2,
   "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "bart-intern-selection-and-relative-invoice-approval": {
+  "seconds": 55.4,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "bart-time-entries-investigative-questions-and-payroll-recovery": {
+  "seconds": 47.4,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "bart-west-bay-traction-power-delay-overhead": {
+  "seconds": 47.7,
+  "passages": 10,
+  "audioStatus": "temporary-local"
+ },
+ "sewer-engineering-overhead-and-first-refusal": {
+  "seconds": 44.8,
+  "passages": 11,
   "audioStatus": "temporary-local"
  }
 }

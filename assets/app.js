@@ -51,21 +51,31 @@
     const row = officialEvidence(c);
     const source = row && c.sources.find(s => s.id === row.sourceIds[0]);
     const title = source?.title || '';
-    const by = source?.publisher || '';
+    const by = (source?.publisher || '').replace(/[-_]/g, ' ');
     if (/inspector general/i.test(by + ' ' + title)) return 'Inspector general report';
+    if (/civil grand jury/i.test(by)) return 'Civil grand jury report';
+    if (/executed plea agreement|signed plea agreement|plea and sentencing/i.test(title)) return 'Plea record';
     if (/complaint|indictment|charging announcement|charges filed/i.test(title) && !/decision|judgment|settlement|dismissal/i.test(title)) return 'Complaint or charging record';
     if (/judgment|trial findings|appellate opinion|court order/i.test(title) || /court of appeal|district court|supreme court/i.test(by)) return 'Court record';
     if (/stipulat|signed order|decision and order|adopted order|default decision|administrative penalty/i.test(title)) return 'Administrative order';
     if (/whistleblower/i.test(by) && /report|investigation/i.test(title)) return 'Whistleblower program report';
-    if (/audit|auditor/i.test(title) || /auditor|audit clearinghouse|single audit|independent.{0,16}audit/i.test(by)) return 'Audit record';
+    if (/audit|auditor|finding\s+\d{4}[-–]\d{2,}/i.test(title) || /auditor|audit clearinghouse|single audit|independent.{0,16}audit/i.test(by)) return 'Audit record';
+    if (/administrative code section|revenue and taxation code section|charter section|official ballot text|proposition .{0,6}title and summary/i.test(title)) return 'Law or ballot text';
     if (/resolution|ordinance/i.test(title)) return 'Legislative record';
-    if (/budget and legislative analyst|budget analyst/i.test(by)) return 'Legislative analyst report';
+    if (/budget and legislative analyst|budget analyst/i.test(by + ' ' + title)) return 'Legislative analyst report';
     if (/DataSF|open data/i.test(by) || /\bCSV\b|dataset|data export/i.test(title)) return 'Published data';
     if (/financial report|financial statements|certified.{0,12}budget/i.test(title)) return 'Financial report';
     if (/monitoring|compliance review/i.test(title)) return 'Monitoring report';
-    if (/staff report|commission minutes|board minutes|meeting minutes/i.test(title)) return 'Meeting record';
-    if (/settlement agreement|consent decree/i.test(title)) return 'Settlement record';
+    if (/minutes|board packet|commission presentation/i.test(title)) return 'Meeting record';
+    if (/press release|agency.issued.{0,35}announcement/i.test(title)) return 'Agency announcement';
+    if (/violation notice|notice of violation|citation archive/i.test(title)) return 'Enforcement notice';
+    if (/decision summary|signed administrative settlement/i.test(title)) return 'Administrative disposition';
+    if (/staff report|staff memorandum/i.test(title)) return 'Staff report';
+    if (/settlement agreement|signed settlement|executed settlement|consent decree/i.test(title)) return 'Settlement record';
     if (/disclosure|campaign filing|form 700|form 460/i.test(title)) return 'Disclosure filing';
+    if (/executed lease|signed.{0,18}agreement|original.{0,55}agreement|request for qualifications|\bRFQ \d/i.test(title)) return 'Contract or procurement record';
+    if (/capital (?:quarterly )?(?:report|plan)|quarterly capital|cost contingency|financing schedule|fiscal status letter|bond program report/i.test(title)) return 'Financial or project report';
+    if (/investigation report|investigative report|final.{0,25}investigation|findings of the.{0,12}investigation/i.test(title)) return 'Investigation report';
     return 'Published source record';
   }
   function findingAttribution(c) {
@@ -76,6 +86,16 @@
         return 'The filing identifies who made the allegations. The outcome below reports any later decision SF Money Trail could verify.';
       case 'Court record':
         return 'The linked court record gives the court’s decision or account of the evidence. SF Money Trail traces the outcome in the records below.';
+      case 'Civil grand jury report':
+        return 'The county civil grand jury investigated the issue and published its findings and recommendations. The case identifies any responses it could verify.';
+      case 'Law or ballot text':
+        return 'The cited text sets out the rule in force or the change put to voters. SF Money Trail traces how it applied to this case.';
+      case 'Financial or project report':
+        return 'The reporting agency supplied the budget, spending or project data. SF Money Trail is responsible for comparisons across reporting periods.';
+      case 'Agency announcement':
+        return 'The agency issued the announcement. The linked records show the scope of its claim and any later disposition.';
+      case 'Plea record':
+        return 'The signed federal or state court record identifies the party, conduct and terms covered by the plea. Other parties may have different outcomes.';
       case 'Audit record':
       case 'Performance audit':
       case 'Inspector general report':
@@ -558,6 +578,10 @@
         <section class="section"><h2>Building Repair job-order controls</h2><p><a href="assets/data/comparison-downloads/building-repair-audit-populations.csv" download>Compare the job-order samples and the implementation record (CSV)</a>. The eight rows show the audit populations and dates in the annual reports.</p></section>
         <section class="section"><h2>Bandwidth access-line tax records</h2><p><a href="assets/data/comparison-downloads/bandwidth-refund-docket-and-protested-deposit.csv" download>Compare the assessment, court index and two proceedings (CSV)</a>. The seven entries distinguish the Schneider dismissal from the carrier’s subsequent refund action.</p></section>
         <section class="section"><h2>Wastewater revenue bond expenditures</h2><p><a href="assets/data/comparison-downloads/wastewater-bond-schedule-comparison.csv" download>Compare the reported financing and revised project schedules (CSV)</a>. The seven rows link the financing records, revised project amounts and audit findings. Each row identifies the relevant source and period.</p></section>
+        <section class="section"><h2>BART M-Line tunnel lighting recommendations</h2><p><a href="assets/data/comparison-downloads/bart-m-line-tunnel-lighting-eight-recommendations.csv" download>Compare eight audit recommendations and their recorded outcomes (CSV)</a>. The register links each Inspector General recommendation to the relevant follow-up and date.</p></section>
+        <section class="section"><h2>BART payroll and investigation procedures</h2><p><a href="assets/data/comparison-downloads/bart-timekeeping-recommendation-outcomes.csv" download>Compare the four recommendation records (CSV)</a>. Three recommendations are recorded as implemented. The recommendation register gives the fourth a different disposition.</p></section>
+        <section class="section"><h2>BART intern hiring and invoice approval</h2><p><a href="assets/data/comparison-downloads/bart-intern-hiring-investigation-recommendations.csv" download>Compare seven Inspector General register rows (CSV)</a>. Six rows record recommendations. A separate row records an outcome without a recommendation.</p></section>
+        <section class="section"><h2>BART West Bay traction-power change order</h2><p><a href="assets/data/comparison-downloads/west-bay-change-order-reconciliation.csv" download>Compare the six components with the contract and vote (CSV)</a>. The 13 entries distinguish change-order components from cumulative contract amounts and recorded authorizations.</p></section>
         <section class="section"><h2>Historical campaign audits</h2><p>The <a href="assets/data/comparison-downloads/historical-election-audit-source-register.csv" download>historical election audit source register (CSV)</a> links 354 Ethics Commission publications across 23 election categories and 93 directly linked PDFs. Each of the 447 source rows includes a content hash.</p></section>
         <section class="section"><h2>2018 campaign audits</h2><p>The <a href="assets/data/comparison-downloads/ethics-2018-campaign-audit-register.csv" download>25-committee audit register (CSV)</a> links each committee to the Ethics Commission’s report or closure notice. The review matched 34,683 unique campaign transaction records to the archived filings.</p></section>
         <section class="section"><h2>Campaign donor late-fee checks</h2><p>For each of three donors, the <a href="assets/data/comparison-downloads/building-owner-donor-fee-payments.csv" download>campaign fee register (CSV)</a> pairs the reported contribution with the separate check the committee issued for that donor’s late fee.</p></section>
