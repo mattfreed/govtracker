@@ -2687,5 +2687,20 @@
     "6732870",
     "6733866",
     "6732881"
-  ]
+  ],
+  "state_comparison": {
+    "scope": "The original Nov 25 CAL-ACCESS bulk export was cross-checked for all 1,014 local filing versions. Of these, 984 had numeric committee IDs. The further exact-name or state-registered-alias and full-period screen for all filings identified one additional registration, confirmed on the signed Dhillon cover. All linked comparisons use verified committee registration, complete reporting period and Form 460. State electronic filings and index records may represent parallel filings. They do not replace an unavailable signed City copy.",
+    "cal_access_original": "https://campaignfinance.cdn.sos.ca.gov/dbwebexport.zip",
+    "download": "https://sfgovtracker.com/assets/data/comparison-downloads/state-and-city-campaign-closing-crosswalk.csv",
+    "state_cover_rows_scanned": 727288,
+    "state_filing_index_rows_scanned": 2960894,
+    "state_cash_summary_rows_scanned": 15619315,
+    "city_versions_with_state_comparison": 26,
+    "state_comparison_rows": 38,
+    "state_index_only_unavailable_city_filings": 6,
+    "state_zero_balances": 14,
+    "unavailable_city_originals_with_parallel_state_zero": 6,
+    "unavailable_city_originals_without_numeric_state_comparison": 810,
+    "details": "The Jan–Jun 2017 Jane Kim for Senate 2016 state form codes the same-period statement semiannual. The state reports zero on cash line 16. The San Francisco index flags its local filing as a termination. A parallel filing with a matching period does not establish that both covers carried the same designation."
+  }
 }

@@ -886,8 +886,10 @@
   "passages": 34
  },
  "outside-lands-permit-vote-and-ticket-gifts": {
-  "seconds": 48.8,
-  "passages": 12
+  "seconds": 71.6,
+  "passages": 17,
+  "audioStatus": "mixed-narration",
+  "narrator": "Michael and temporary local narration"
  },
  "overtime-appropriations-after-the-budget-ran-out": {
   "seconds": 50.2,
@@ -3226,6 +3228,26 @@
  "golden-gate-bus-pension-contributions-and-returns": {
   "seconds": 46.7,
   "passages": 13,
+  "audioStatus": "temporary-local"
+ },
+ "apartment-association-lobbying-contact-amendment": {
+  "seconds": 50.1,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "bearstar-state-campaign-consultant-disclosures": {
+  "seconds": 43.3,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "clipper-operator-fare-settlement-controls": {
+  "seconds": 48.0,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "mayoral-campaign-ballot-video": {
+  "seconds": 45.2,
+  "passages": 11,
   "audioStatus": "temporary-local"
  }
 }
