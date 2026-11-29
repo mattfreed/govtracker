@@ -3604,5 +3604,35 @@
   "seconds": 45.1,
   "passages": 11,
   "audioStatus": "temporary-local"
+ },
+ "bay-positives-grant-reimbursements": {
+  "seconds": 43.5,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "citywide-direct-payments-and-invoice-delays": {
+  "seconds": 40.1,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "citywide-payroll-errors-and-inspector-premium": {
+  "seconds": 43.1,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "pier-29-fire-emergency-contract-closeout": {
+  "seconds": 42.6,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "sfmta-cable-car-cash-fare-collection": {
+  "seconds": 59.8,
+  "passages": 13,
+  "audioStatus": "temporary-local"
+ },
+ "sfmta-guard-billing-and-subcontractor-compliance": {
+  "seconds": 41.8,
+  "passages": 11,
+  "audioStatus": "temporary-local"
  }
 }

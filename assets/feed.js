@@ -80,7 +80,7 @@
     const list = ordered(C.cases, tier), counts = {}, first = Math.max(0, list.findIndex(c => c.id === startId));
     C.cases.forEach(c => { if (c.reel) { counts[c.tier] = (counts[c.tier] || 0) + 1; counts[''] = (counts[''] || 0) + 1; } });
     return `<h1 class="sr-only">Watch the cases</h1><div class="feed${store.get('fd.sound') === 'on' ? '' : ' muted'}" id="feed" data-tier="${esc(tier || '')}" data-start="${esc(startId || '')}">
-      <div class="feed-bar">${CHIPS.map(([k, t]) => `<button type="button" class="feed-chip" data-tier="${k}" aria-pressed="${(tier || '') === k}">${t}<b>${counts[k] || 0}</b></button>`).join('')}
+      <div class="feed-bar">${CHIPS.map(([k, t]) => `<button type="button" class="feed-chip" data-tier="${k}"${DEF[k] ? ` title="${esc(DEF[k])}"` : ''} aria-pressed="${(tier || '') === k}">${t}<b>${counts[k] || 0}</b></button>`).join('')}
         <span class="feed-count" aria-live="polite">${list.length ? first + 1 : 0} / ${list.length}</span><a class="feed-all" href="#cases">All cases as a list</a></div>
       <aside class="feed-list" aria-label="All films"><div class="fl-head">${list.length} films · scroll for the next</div><ol>${list.map((c, i) => `<li><button type="button" data-go="${i}"${i === first ? ' class="on" aria-current="true"' : ''}><span class="fl-n">${i + 1}</span><img ${Math.abs(i - first) <= 2 ? 'src' : 'data-poster'}="assets/films/${esc(c.reel.poster)}" alt="" loading="lazy"><span class="fl-t"><span class="fl-title">${esc(c.title)}</span><span class="fl-meta"><i class="t-${esc(c.tier)}"></i>${esc(c.proof?.label || TIER[c.tier] || c.tier)} · ${mmss(c.reel.s)}</span></span></button></li>`).join('')}</ol></aside>
       <div class="feed-scroll" id="feed-scroll" tabindex="-1">${list.map((c, i) =>

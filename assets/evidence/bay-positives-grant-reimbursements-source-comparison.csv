@@ -1,0 +1,10 @@
+record,measure,value,unit,source
+October 2012,Requested reimbursement,9669,USD,https://media.api.sf.gov/documents/Bay_Area_Young_Positives_Did_Not_Maintain_Adequate_Support_for_Reimbursement_R_ql97ZGt.pdf#page=3
+November 2012,Requested reimbursement,9858,USD,https://media.api.sf.gov/documents/Bay_Area_Young_Positives_Did_Not_Maintain_Adequate_Support_for_Reimbursement_R_ql97ZGt.pdf#page=3
+Personnel,Salaries queried,2869,USD,https://media.api.sf.gov/documents/Bay_Area_Young_Positives_Did_Not_Maintain_Adequate_Support_for_Reimbursement_R_ql97ZGt.pdf#page=5
+Personnel,Fringe benefits queried,717,USD,https://media.api.sf.gov/documents/Bay_Area_Young_Positives_Did_Not_Maintain_Adequate_Support_for_Reimbursement_R_ql97ZGt.pdf#page=5
+Collection recommendations,Personnel total,3586,USD,https://media.api.sf.gov/documents/Bay_Area_Young_Positives_Did_Not_Maintain_Adequate_Support_for_Reimbursement_R_ql97ZGt.pdf#page=5
+Collection recommendations,Separately unsupported expenses,1488,USD,https://media.api.sf.gov/documents/Bay_Area_Young_Positives_Did_Not_Maintain_Adequate_Support_for_Reimbursement_R_ql97ZGt.pdf#page=7
+FY2016–17 Q2,Recommendations closed,5,count,https://media.api.sf.gov/documents/City_Services_Auditor_Follow-up_on_Recommendation_Implementation_Status__Fisca_pLGiDNs.pdf#page=5
+OpenBook FY2013 VCHC1300267201,Published voucher amount under PO DPHC1300044601; the export does not give the invoice month or document later collections,9669.1,USD,https://data.sfgov.org/resource/n9pm-xkyq.csv?%24where=upper%28vendor%29+like+%27%25YOUNG+POSITIVE%25%27+AND+fiscal_year+BETWEEN+%272009%27+AND+%272018%27&%24limit=50000
+OpenBook FY2013 VCHC1300267301,Published voucher amount under PO DPHC1300044601; the export does not give the invoice month or document later collections,9858.5,USD,https://data.sfgov.org/resource/n9pm-xkyq.csv?%24where=upper%28vendor%29+like+%27%25YOUNG+POSITIVE%25%27+AND+fiscal_year+BETWEEN+%272009%27+AND+%272018%27&%24limit=50000

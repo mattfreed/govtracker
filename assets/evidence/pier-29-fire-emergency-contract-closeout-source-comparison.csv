@@ -1,0 +1,11 @@
+record,measure,value,unit,source
+"June 25, 2012",Original stabilization scope,1181245,USD,https://media.api.sf.gov/documents/Port_Commission_The_Department_Did_Not_Adequately_Document_Adherence_to_the_Cl_FgKAbBR.pdf#page=2
+Change orders,Restoration scope added,11798367,USD,https://media.api.sf.gov/documents/Port_Commission_The_Department_Did_Not_Adequately_Document_Adherence_to_the_Cl_FgKAbBR.pdf#page=2
+Final contract,Stabilization and restoration,12979612,USD,https://media.api.sf.gov/documents/Port_Commission_The_Department_Did_Not_Adequately_Document_Adherence_to_the_Cl_FgKAbBR.pdf#page=2
+Close-out provisions,Complete records,5,provisions,https://media.api.sf.gov/documents/Port_Commission_The_Department_Did_Not_Adequately_Document_Adherence_to_the_Cl_FgKAbBR.pdf#page=4
+Close-out provisions,Partial records,3,provisions,https://media.api.sf.gov/documents/Port_Commission_The_Department_Did_Not_Adequately_Document_Adherence_to_the_Cl_FgKAbBR.pdf#page=4
+Close-out provisions,No records,4,provisions,https://media.api.sf.gov/documents/Port_Commission_The_Department_Did_Not_Adequately_Document_Adherence_to_the_Cl_FgKAbBR.pdf#page=4
+FY2018–19 Q2,Closed recommendation,1,count,https://media.api.sf.gov/documents/City_Services_Auditor_Follow-up_on_Recommendation_Implementation_Status__Fisca_fPhdfwc.pdf#page=5
+OpenBook FY2012–18,"Turner/Port voucher rows in window, multiple orders and funds",138,rows,https://data.sfgov.org/resource/n9pm-xkyq.csv?%24where=upper%28vendor%29+like+%27%25TURNER+CONSTRUCTION%25%27+AND+department_code%3D%27PRT%27+AND+fiscal_year+BETWEEN+%272012%27+AND+%272018%27&%24limit=50000
+OpenBook FY2012–18,Rows assigning a contract number to the Turner/Port payment,0,rows,https://data.sfgov.org/resource/n9pm-xkyq.csv?%24where=upper%28vendor%29+like+%27%25TURNER+CONSTRUCTION%25%27+AND+department_code%3D%27PRT%27+AND+fiscal_year+BETWEEN+%272012%27+AND+%272018%27&%24limit=50000
+OpenBook supplier register,"Title matches for Pier 29, all Elections parking entries, distinct from the fire restoration",5,rows,https://data.sfgov.org/resource/cqi5-hm2d.csv?%24where=upper%28contract_title%29+like+%27%25PIER+29%25%27+OR+upper%28contract_title%29+like+%27%25PIER++29%25%27&%24limit=50000

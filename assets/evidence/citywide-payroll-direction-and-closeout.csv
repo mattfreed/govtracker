@@ -1,0 +1,18 @@
+basis,measure,value,unit,source
+Sampling,Employees purposefully selected,101,employees,https://media.api.sf.gov/documents/Citywide_Payroll_Audit_Eleven_Departments_Incorrectly_Paid_Employees_Improperl_MC8pfKC.pdf#page=17
+Sampling,Departments in test,20,departments,https://media.api.sf.gov/documents/Citywide_Payroll_Audit_Eleven_Departments_Incorrectly_Paid_Employees_Improperl_MC8pfKC.pdf#page=19
+Sampling,Total payroll records analyzed,267628,records,https://media.api.sf.gov/documents/Citywide_Payroll_Audit_Eleven_Departments_Incorrectly_Paid_Employees_Improperl_MC8pfKC.pdf#page=17
+Audit,Departments with any finding,11,departments,https://media.api.sf.gov/documents/Citywide_Payroll_Audit_Eleven_Departments_Incorrectly_Paid_Employees_Improperl_MC8pfKC.pdf#page=19
+Audit,Departments with pay errors,4,departments,https://media.api.sf.gov/documents/Citywide_Payroll_Audit_Eleven_Departments_Incorrectly_Paid_Employees_Improperl_MC8pfKC.pdf#page=19
+Audit,Employees with pay errors,10,employees,https://media.api.sf.gov/documents/Citywide_Payroll_Audit_Eleven_Departments_Incorrectly_Paid_Employees_Improperl_MC8pfKC.pdf#page=19
+Audit,Overpayments,3340,USD overpaid,https://media.api.sf.gov/documents/Citywide_Payroll_Audit_Eleven_Departments_Incorrectly_Paid_Employees_Improperl_MC8pfKC.pdf#page=19
+Audit,Underpayments,356,USD underpaid,https://media.api.sf.gov/documents/Citywide_Payroll_Audit_Eleven_Departments_Incorrectly_Paid_Employees_Improperl_MC8pfKC.pdf#page=19
+Audit,Gross bidirectional errors,3696,USD gross,https://media.api.sf.gov/documents/Citywide_Payroll_Audit_Eleven_Departments_Incorrectly_Paid_Employees_Improperl_MC8pfKC.pdf#page=19
+Building Inspection,Certification premium,3259,USD overpaid,https://media.api.sf.gov/documents/Citywide_Payroll_Audit_Eleven_Departments_Incorrectly_Paid_Employees_Improperl_MC8pfKC.pdf#page=20
+Fire,Overpayments,51,USD overpaid,https://media.api.sf.gov/documents/Citywide_Payroll_Audit_Eleven_Departments_Incorrectly_Paid_Employees_Improperl_MC8pfKC.pdf#page=19
+Fire,Underpayments,235,USD underpaid,https://media.api.sf.gov/documents/Citywide_Payroll_Audit_Eleven_Departments_Incorrectly_Paid_Employees_Improperl_MC8pfKC.pdf#page=19
+Municipal Transportation,Overpayments,30,USD overpaid,https://media.api.sf.gov/documents/Citywide_Payroll_Audit_Eleven_Departments_Incorrectly_Paid_Employees_Improperl_MC8pfKC.pdf#page=22
+Municipal Transportation,Underpayments,101,USD underpaid,https://media.api.sf.gov/documents/Citywide_Payroll_Audit_Eleven_Departments_Incorrectly_Paid_Employees_Improperl_MC8pfKC.pdf#page=22
+Human Services,Bilingual pay,20,USD underpaid,https://media.api.sf.gov/documents/Citywide_Payroll_Audit_Eleven_Departments_Incorrectly_Paid_Employees_Improperl_MC8pfKC.pdf#page=22
+June 2017,SFMTA recommendations still open,1,recommendation,https://media.api.sf.gov/documents/City_Services_Auditor_Recommendations_Not_Implemented_After_More_Than_Two_Year_r8haJTn.pdf#page=12
+March 2018 quarter,SFMTA recommendations in closed register,7,recommendations,https://media.api.sf.gov/documents/City_Services_Auditor_Follow-up_on_Recommendation_Implementation_Status__Fisca_O7Y5R1W.pdf#page=5

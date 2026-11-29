@@ -1,0 +1,19 @@
+basis,measure,value,unit,source
+Fiscal 2013–14,PR direct payment request category,160600000,"USD, rounded",https://media.api.sf.gov/documents/Citywide_Cash_Disbursements_Assessment_Ten_of_Nineteen_Departments_Tested_Did__jDRmllC.pdf#page=4
+Random sample,Departments tested,19,departments,https://media.api.sf.gov/documents/Citywide_Cash_Disbursements_Assessment_Ten_of_Nineteen_Departments_Tested_Did__jDRmllC.pdf#page=4
+Random sample,Payments tested,94,payments,https://media.api.sf.gov/documents/Citywide_Cash_Disbursements_Assessment_Ten_of_Nineteen_Departments_Tested_Did__jDRmllC.pdf#page=4
+Random sample,Amount tested,342685,USD,https://media.api.sf.gov/documents/Citywide_Cash_Disbursements_Assessment_Ten_of_Nineteen_Departments_Tested_Did__jDRmllC.pdf#page=4
+Timeliness,All late payments,6,payments,https://media.api.sf.gov/documents/Citywide_Cash_Disbursements_Assessment_Ten_of_Nineteen_Departments_Tested_Did__jDRmllC.pdf#page=7
+Timeliness,Guideline from invoice receipt,30,calendar days,https://media.api.sf.gov/documents/Citywide_Cash_Disbursements_Assessment_Ten_of_Nineteen_Departments_Tested_Did__jDRmllC.pdf#page=7
+Technology,One late of two tested,2,days late,https://media.api.sf.gov/documents/Citywide_Cash_Disbursements_Assessment_Ten_of_Nineteen_Departments_Tested_Did__jDRmllC.pdf#page=7
+Juvenile Probation,First late of eleven tested,7,days late,https://media.api.sf.gov/documents/Citywide_Cash_Disbursements_Assessment_Ten_of_Nineteen_Departments_Tested_Did__jDRmllC.pdf#page=7
+Juvenile Probation,Second late of eleven tested,10,days late,https://media.api.sf.gov/documents/Citywide_Cash_Disbursements_Assessment_Ten_of_Nineteen_Departments_Tested_Did__jDRmllC.pdf#page=7
+District Attorney,One late of ten tested,191,days late,https://media.api.sf.gov/documents/Citywide_Cash_Disbursements_Assessment_Ten_of_Nineteen_Departments_Tested_Did__jDRmllC.pdf#page=7
+Public Defender,First late of twenty tested,1,days late,https://media.api.sf.gov/documents/Citywide_Cash_Disbursements_Assessment_Ten_of_Nineteen_Departments_Tested_Did__jDRmllC.pdf#page=7
+Public Defender,Second late of twenty tested,5,days late,https://media.api.sf.gov/documents/Citywide_Cash_Disbursements_Assessment_Ten_of_Nineteen_Departments_Tested_Did__jDRmllC.pdf#page=7
+Records,No receipt date,25,payments in 8 departments,https://media.api.sf.gov/documents/Citywide_Cash_Disbursements_Assessment_Ten_of_Nineteen_Departments_Tested_Did__jDRmllC.pdf#page=6
+Records,No approval evidence,8,payments in 2 departments,https://media.api.sf.gov/documents/Citywide_Cash_Disbursements_Assessment_Ten_of_Nineteen_Departments_Tested_Did__jDRmllC.pdf#page=6
+Control,Departments meeting processing guidelines on all sample items,9,departments,https://media.api.sf.gov/documents/Citywide_Cash_Disbursements_Assessment_Ten_of_Nineteen_Departments_Tested_Did__jDRmllC.pdf#page=7
+Separate test,Departments asked to create procedures,2,departments,https://media.api.sf.gov/documents/Citywide_Cash_Disbursements_Assessment_Ten_of_Nineteen_Departments_Tested_Did__jDRmllC.pdf#page=9
+Separate test,Departments asked to update procedures,8,departments,https://media.api.sf.gov/documents/Citywide_Cash_Disbursements_Assessment_Ten_of_Nineteen_Departments_Tested_Did__jDRmllC.pdf#page=9
+March 2017 quarter,Environment recommendations closed,2,recommendations,https://media.api.sf.gov/documents/City_Services_Auditor_Follow-up_on_Recommendation_Implementation_Status__Fisca_s061R5X.pdf#page=5
