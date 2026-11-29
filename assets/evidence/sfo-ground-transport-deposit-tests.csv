@@ -1,0 +1,8 @@
+test,numerator,denominator,clock_or_scope,source
+checks more than three days,55,58,check date to deposit date,https://sfbos.org/ftp/uploadedfiles/bdsupvrs/communications/2010/100465.pdf#page=31
+at least three weeks,30,58,check date to deposit date; same check sample,https://sfbos.org/ftp/uploadedfiles/bdsupvrs/communications/2010/100465.pdf#page=31
+auditor expected time to deposit,3,,business days from receipt,https://sfbos.org/ftp/uploadedfiles/bdsupvrs/communications/2010/100465.pdf#page=31
+agreed transfer to accounting,1,,next business day after receipt,https://sfbos.org/ftp/uploadedfiles/bdsupvrs/communications/2010/100465.pdf#page=38
+batch summaries missing,2,7,separate June batch test,https://sfbos.org/ftp/uploadedfiles/bdsupvrs/communications/2010/100465.pdf#page=32
+batch summaries missing signoffs,3,7,separate June batch test,https://sfbos.org/ftp/uploadedfiles/bdsupvrs/communications/2010/100465.pdf#page=32
+recommendations,9,,full report; April transmittal does not establish closeout,https://sfbos.org/ftp/uploadedfiles/bdsupvrs/communications/2010/100465.pdf#page=25

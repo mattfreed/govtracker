@@ -3477,8 +3477,8 @@
   "audioStatus": "temporary-local"
  },
  "sfo-paradies-pga-shop-rent-credit": {
-  "seconds": 49.3,
-  "passages": 11,
+  "seconds": 66.5,
+  "passages": 15,
   "audioStatus": "temporary-local"
  },
  "sfo-qantas-landing-fee-reconciliation": {
@@ -3488,6 +3488,26 @@
  },
  "sfo-white-ivie-veterinary-invoice-controls": {
   "seconds": 45.8,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "controller-audit-recommendation-response-times": {
+  "seconds": 45.3,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "public-guardian-estate-property-inventory-and-vendor-controls": {
+  "seconds": 46.6,
+  "passages": 13,
+  "audioStatus": "temporary-local"
+ },
+ "public-guardian-panoramic-banking-fees": {
+  "seconds": 55.6,
+  "passages": 13,
+  "audioStatus": "temporary-local"
+ },
+ "sfo-ground-transport-fee-deposit-times": {
+  "seconds": 43.2,
   "passages": 12,
   "audioStatus": "temporary-local"
  }

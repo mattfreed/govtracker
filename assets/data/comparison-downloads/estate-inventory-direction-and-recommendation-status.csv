@@ -1,0 +1,13 @@
+test_or_date,scope,count,denominator,what_the_count_means,source
+Register to room,Public Administrator,2,4,Entries absent from room at initial check,https://sfcontroller.org/sites/default/files/Department%20Of%20Aging%20And%20Adult%20Services.pdf?documentid=7223#page=22
+Register to room,Public Guardian,10,12,Entries absent from room at initial check,https://sfcontroller.org/sites/default/files/Department%20Of%20Aging%20And%20Adult%20Services.pdf?documentid=7223#page=22
+Register to room,Combined,12,16,Entries absent from room at initial check,https://sfcontroller.org/sites/default/files/Department%20Of%20Aging%20And%20Adult%20Services.pdf?documentid=7223#page=22
+Follow-up of 12 initially absent,Combined,9,12,Later supported as properly distributed,https://sfcontroller.org/sites/default/files/Department%20Of%20Aging%20And%20Adult%20Services.pdf?documentid=7223#page=22
+Follow-up of 12 initially absent,Combined,3,12,No supporting disposition; values and loss not established,https://sfcontroller.org/sites/default/files/Department%20Of%20Aging%20And%20Adult%20Services.pdf?documentid=7223#page=27
+Room to register,Public Administrator,3,5,"Physically present, missing from register",https://sfcontroller.org/sites/default/files/Department%20Of%20Aging%20And%20Adult%20Services.pdf?documentid=7223#page=23
+Room to register,Public Guardian,9,12,"Physically present, missing from register",https://sfcontroller.org/sites/default/files/Department%20Of%20Aging%20And%20Adult%20Services.pdf?documentid=7223#page=23
+Room to register,Combined,12,17,Judgmental physical sample; absent from register,https://sfcontroller.org/sites/default/files/Department%20Of%20Aging%20And%20Adult%20Services.pdf?documentid=7223#page=23
+Procurement,Reported vendors,0,8,Signed contracts provided to auditors,https://sfcontroller.org/sites/default/files/Department%20Of%20Aging%20And%20Adult%20Services.pdf?documentid=7223#page=41
+"June 30, 2019",Still open,11,21,"Includes recommendations 1,2,3,6,7,9,12,17,18,19,20",https://media.api.sf.gov/documents/City_Services_Auditor_Recommendations_Not_Implemented_After_More_Than_Two_Year_jcgp9aX.pdf#page=7
+"September 30, 2019",Quarterly review,11,11,Remaining recommendations closed,https://media.api.sf.gov/documents/City_Services_Auditor_Summary_of_Implementation_Status_of_Recommendations_Foll_IRfqh8J.pdf#page=4
+FY2019–20,Annual report,21,21,Audit listed as closed; no new inventory valuation in annual report,https://media.api.sf.gov/documents/City_Services_Auditor_Follow-up_on_Recommendation_Implementation_Status__Annua_hq9FXvE.pdf#page=5
