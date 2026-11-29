@@ -1,0 +1,5 @@
+contract_number,city_fiscal_year_ending_june,voucher_allocations,distinct_vouchers_within_year,completed_payments_sum_city_ledger_precision,completed_payments_dollars_to_cents,pending_at_snapshot,source_data_loaded
+1000012553,2023,16,5,1415660.21,1415660.21,0,2026-11-23T08:35:18.000
+1000012553,2024,58,13,20223052.19,20223052.19,0,2026-11-23T08:35:18.000
+1000012553,2025,58,12,13737314.7103,13737314.71,0,2026-11-23T08:35:18.000
+1000012553,2026,17,5,672649.8399,672649.84,0,2026-11-23T08:35:18.000
