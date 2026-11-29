@@ -32,6 +32,7 @@
         <td>${esc(x.status || 'Not on file')}${(x.sources || []).filter(q => /^https:/.test(q.u || '')).slice(0, 2).map(q => `<small><a href="${esc(q.u)}" target="_blank" rel="noopener">${esc(q.t || 'Source')} ↗</a></small>`).join('')}</td></tr>`).join('')}
       </tbody></table></div>${o.note ? `<p class="small muted">${esc(o.note)}</p>` : ''}</section>`; };
   function officialEvidence(c) {
+    if (c.proof?.finding && c.proof?.sourceIds?.length) return {text: c.proof.finding, sourceIds: c.proof.sourceIds};
     const records = (c.established || []).filter(row => row.sourceIds?.length);
     const sources = new Map(c.sources.map(s => [s.id, s]));
     const primary = row => row.sourceIds.some(id => {
@@ -76,31 +77,38 @@
       case 'Court record':
         return 'The linked court record gives the court’s decision or account of the evidence. SF Money Trail traces the outcome in the records below.';
       case 'Audit record':
+      case 'Performance audit':
       case 'Inspector general report':
         return 'The cited audit or oversight record identifies who reviewed the issue and what they reported. SF Money Trail is responsible for comparisons with other records.';
       default:
         return 'The citations identify what each source documents. SF Money Trail is responsible for comparisons it draws across records.';
     }
   }
-  window.FDFindings = { label: findingLabel, evidence: officialEvidence, attribution: findingAttribution };
+  function findingOutcome(c) {
+    if (c.proof?.latest) return {text: c.proof.latest, sourceIds: c.proof.latestSourceIds};
+    const timeline = c.timeline || [];
+    const exact = [...timeline, ...(c.established || [])].find(row => row.text === c.status && row.sourceIds?.length);
+    if (exact) return exact;
+    const dated = timeline.filter(row => row.date && row.date <= c.asOf && row.sourceIds?.length).sort((a,b) => b.date.localeCompare(a.date))[0];
+    return {text: c.status, dated};
+  }
+  window.FDFindings = {label: findingLabel, evidence: officialEvidence, attribution: findingAttribution, outcome: findingOutcome};
 
   function evidenceSummary(c, refs) {
     const proven = c.tier === 'PROVEN';
     if (!proven && c.tier !== 'OFFICIAL') return '';
-    const row = proven && c.proof ? {text: c.proof.finding, sourceIds: c.proof.sourceIds} : officialEvidence(c);
+    const row = officialEvidence(c);
     if (!row) return '';
     const records = c.sources.filter(s => row.sourceIds.includes(s.id));
     const publishers = [...new Set(records.map(s => s.publisher).filter(Boolean))];
-    const status = c.proof?.latest || c.status;
-    const statusRow = [...(c.timeline || []), ...(c.established || [])].find(r => r.text === status);
+    const outcome = findingOutcome(c);
     const followup = c.investigationStatus;
-    const dated = !c.proof && !statusRow && (c.timeline || []).filter(r => r.date && r.date <= c.asOf && r.sourceIds?.length).sort((a,b) => b.date.localeCompare(a.date))[0];
     return `<section class="case-finding" aria-label="Finding and follow-up"><h2>${proven ? 'What was proven?' : 'What do the official records establish?'}</h2>
       <p>${esc(row.text)} ${refs(row.sourceIds)}</p>
       ${publishers.length ? `<p class="small muted"><b>Source of this record</b> · ${esc(publishers.join(' · '))}</p>` : ''}
       ${proven ? '' : '<p class="small">' + esc(findingAttribution(c)) + '</p>'}
-      <h3>Latest documented outcome</h3><p>${esc(status)} ${refs(c.proof?.latestSourceIds || statusRow?.sourceIds)}</p>
-      ${dated ? `<details><summary>Latest dated entry · ${esc(fmtDate(dated.date))}</summary><p>${esc(dated.text)} ${refs(dated.sourceIds)}</p></details>` : ''}
+      <h3>Latest documented outcome</h3><p>${esc(outcome.text)} ${refs(outcome.sourceIds)}</p>
+      ${outcome.dated ? `<p class="small"><b>Latest dated record · ${esc(fmtDate(outcome.dated.date))}</b><br>${esc(outcome.dated.text)} ${refs(outcome.dated.sourceIds)}</p>` : ''}
       <h3>Investigation status</h3><p>${followup ? esc(followup.text) + ' ' + refs(followup.sourceIds) : 'SF Money Trail has not verified a currently open investigation into this specific finding.'}</p>
       <p class="small muted">Case reviewed through ${esc(fmtDate(c.asOf))}.</p></section>`;
   }
@@ -549,6 +557,7 @@
         <section class="section"><h2>Public Works street inspection fees</h2><p><a href="assets/data/comparison-downloads/street-improvement-inspection-fees.csv" download>Compare the ordinance, audit and published fee schedule (CSV)</a>. The twelve entries link the historical inspection finding and the current schedule to the applicable records.</p></section>
         <section class="section"><h2>Building Repair job-order controls</h2><p><a href="assets/data/comparison-downloads/building-repair-audit-populations.csv" download>Compare the job-order samples and the implementation record (CSV)</a>. The eight rows show the audit populations and dates in the annual reports.</p></section>
         <section class="section"><h2>Bandwidth access-line tax records</h2><p><a href="assets/data/comparison-downloads/bandwidth-refund-docket-and-protested-deposit.csv" download>Compare the assessment, court index and two proceedings (CSV)</a>. The seven entries distinguish the Schneider dismissal from the carrier’s subsequent refund action.</p></section>
+        <section class="section"><h2>Wastewater revenue bond expenditures</h2><p><a href="assets/data/comparison-downloads/wastewater-bond-schedule-comparison.csv" download>Compare the reported financing and revised project schedules (CSV)</a>. The seven rows link the financing records, revised project amounts and audit findings. Each row identifies the relevant source and period.</p></section>
         <section class="section"><h2>Historical campaign audits</h2><p>The <a href="assets/data/comparison-downloads/historical-election-audit-source-register.csv" download>historical election audit source register (CSV)</a> links 354 Ethics Commission publications across 23 election categories and 93 directly linked PDFs. Each of the 447 source rows includes a content hash.</p></section>
         <section class="section"><h2>2018 campaign audits</h2><p>The <a href="assets/data/comparison-downloads/ethics-2018-campaign-audit-register.csv" download>25-committee audit register (CSV)</a> links each committee to the Ethics Commission’s report or closure notice. The review matched 34,683 unique campaign transaction records to the archived filings.</p></section>
         <section class="section"><h2>Campaign donor late-fee checks</h2><p>For each of three donors, the <a href="assets/data/comparison-downloads/building-owner-donor-fee-payments.csv" download>campaign fee register (CSV)</a> pairs the reported contribution with the separate check the committee issued for that donor’s late fee.</p></section>

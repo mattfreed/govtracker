@@ -1,0 +1,8 @@
+schedule_version,line,usd_millions,relationship,archived_report_page
+Original,2023 Series A proceeds omitted,8.9,component of 98.9,https://media.api.sf.gov/documents/PUC_Revenue_Bonds_Audit_Phase_3_Report_03.19.26.pdf#page=26
+Original,2023 Series B proceeds omitted,90,component of 98.9,https://media.api.sf.gov/documents/PUC_Revenue_Bonds_Audit_Phase_3_Report_03.19.26.pdf#page=26
+Original,Minimum misstatement,98.9,original schedule total,https://media.api.sf.gov/documents/PUC_Revenue_Bonds_Audit_Phase_3_Report_03.19.26.pdf#page=7
+Restated,Government awards,81.1,component of 106.5,https://media.api.sf.gov/documents/PUC_Revenue_Bonds_Audit_Phase_3_Report_03.19.26.pdf#page=25
+Restated,2021 Series B,25.4,component of 106.5,https://media.api.sf.gov/documents/PUC_Revenue_Bonds_Audit_Phase_3_Report_03.19.26.pdf#page=25
+Restated,2018 Series B questioned,106.5,restated schedule total,https://media.api.sf.gov/documents/PUC_Revenue_Bonds_Audit_Phase_3_Report_03.19.26.pdf#page=7
+Restated,2018 Series B expenditures reported,201,"denominator, including the questioned costs",https://media.api.sf.gov/documents/PUC_Revenue_Bonds_Audit_Phase_3_Report_03.19.26.pdf#page=7
