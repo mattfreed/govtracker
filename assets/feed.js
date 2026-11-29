@@ -68,7 +68,7 @@
     ['PROVEN', 'Proven', 'A court decided the specified conduct or a party formally admitted it. SF Money Trail identifies the decision or agreement, its scope and the latest documented outcome.', 'Court decision or formal admission.'],
     ['CHARGED', 'Charged', 'A prosecutor or the City Attorney filed allegations. The case file identifies any verified outcome.', 'A prosecutor or the City Attorney filed allegations.'],
     ['OFFICIAL', 'Official finding', 'An auditor, regulator or other public body documented a finding, decision or underlying figures. SF Money Trail cites that record and identifies its own comparisons. An open investigation requires separate evidence.', 'See the public record and its outcome.'],
-    ['REDFLAG', 'Lead', 'A pattern in the public records that no authority has ruled on. A question, not an accusation; each case says what is established and what is not.', 'Unexplained in the records; a question, not an accusation.'],
+    ['REDFLAG', 'Lead', 'The records raise a question about public spending or conduct. The case explains what remains unresolved and cites any related official action it could verify.', 'A question the records leave open.'],
   ];
   const DEF = Object.fromEntries(MEANS.map(([k, , d]) => [k, d])), DEFS = Object.fromEntries(MEANS.map(([k, , , sh]) => [k, sh]));          // each film says what its label means (owner, 25 Nov 2026: no separate label bar)
   function legend() {
