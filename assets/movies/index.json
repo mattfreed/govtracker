@@ -3276,5 +3276,30 @@
   "seconds": 45.1,
   "passages": 11,
   "audioStatus": "temporary-local"
+ },
+ "cannabis-permit-queue-and-hayes-valley-spacing-rule": {
+  "seconds": 48.9,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "departmental-blanket-agreement-competition": {
+  "seconds": 47.5,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "public-health-supply-price-comparisons": {
+  "seconds": 47.5,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "software-maintenance-waiver-delays": {
+  "seconds": 45.8,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "vehicle-purchase-delays-and-contract-remedies": {
+  "seconds": 50.4,
+  "passages": 13,
+  "audioStatus": "temporary-local"
  }
 }
