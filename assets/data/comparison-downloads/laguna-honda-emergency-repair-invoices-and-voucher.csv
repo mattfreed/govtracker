@@ -1,0 +1,9 @@
+stage,record,amount_usd,status_or_scope,source
+January 2013,Labor,233428,"component of $328,644 invoiced",https://sfgov.legistar.com/View.ashx?From=Granicus&GUID=15252D81-5B3D-4E3F-875F-CA6131CD3492&ID=2522536&M=F#page=4
+January 2013,Equipment,83643,"component of $328,644 invoiced",https://sfgov.legistar.com/View.ashx?From=Granicus&GUID=15252D81-5B3D-4E3F-875F-CA6131CD3492&ID=2522536&M=F#page=4
+January 2013,Materials,11573,"component of $328,644 invoiced",https://sfgov.legistar.com/View.ashx?From=Granicus&GUID=15252D81-5B3D-4E3F-875F-CA6131CD3492&ID=2522536&M=F#page=4
+Estimate,Remaining construction,266723,estimate only,https://sfgov.legistar.com/View.ashx?From=Granicus&GUID=15252D81-5B3D-4E3F-875F-CA6131CD3492&ID=2522536&M=F#page=4
+FY2014,EPEN1400032801,328644,Pending,https://data.sf.gov/resource/n9pm-xkyq.csv?%24where=purchase_order%3D%27ENEN1300000801%27&%24limit=50000
+FY2015,EPEN1400032801,328644,Paid,https://data.sf.gov/resource/n9pm-xkyq.csv?%24where=purchase_order%3D%27ENEN1300000801%27&%24limit=50000
+2014 settlement,"Cash payable, all design claims",14000000,not allocated to this repair,https://sfbos.org/ftp/uploadedfiles/bdsupvrs/ordinances14/o0093-14.pdf#page=1
+2014 settlement,"Unpaid balance waived, all design claims",1285000,not allocated to this repair,https://sfbos.org/ftp/uploadedfiles/bdsupvrs/ordinances14/o0093-14.pdf#page=1

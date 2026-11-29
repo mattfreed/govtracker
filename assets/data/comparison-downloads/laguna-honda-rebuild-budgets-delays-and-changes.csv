@@ -1,0 +1,22 @@
+date,schedule,item,amount_or_date,unit,comparison_or_scope,source
+2011-06-30,Change orders through 146,Errors,11207188,USD,subset of 78909596,https://sfcontroller.org/sites/default/files/FileCenter/Documents/2394-06-30-11%20report%20-GOBOC.pdf#page=10
+2011-06-30,Change orders through 146,Omissions,7431303,USD,subset of 78909596,https://sfcontroller.org/sites/default/files/FileCenter/Documents/2394-06-30-11%20report%20-GOBOC.pdf#page=10
+2011-06-30,Change orders through 146,Site conditions,25479166,USD,subset of 78909596,https://sfcontroller.org/sites/default/files/FileCenter/Documents/2394-06-30-11%20report%20-GOBOC.pdf#page=10
+2011-06-30,Change orders through 146,Global settlement,25083789,USD,subset of 78909596,https://sfcontroller.org/sites/default/files/FileCenter/Documents/2394-06-30-11%20report%20-GOBOC.pdf#page=10
+2011-06-30,Change orders through 146,Client requests,8837304,USD,subset of 78909596,https://sfcontroller.org/sites/default/files/FileCenter/Documents/2394-06-30-11%20report%20-GOBOC.pdf#page=10
+2011-06-30,Change orders through 146,Code changes,870846,USD,subset of 78909596,https://sfcontroller.org/sites/default/files/FileCenter/Documents/2394-06-30-11%20report%20-GOBOC.pdf#page=10
+2011-06-30,Construction phases,"Main buildings, revised baseline",273,elapsed calendar days after baseline,2009-12-31 to 2010-09-30,https://sfcontroller.org/sites/default/files/FileCenter/Documents/2394-06-30-11%20report%20-GOBOC.pdf#page=17
+2011-06-30,Construction phases,"Utilities and access, original baseline",863,elapsed calendar days after baseline,2002-09-04 to 2005-01-14,https://sfcontroller.org/sites/default/files/FileCenter/Documents/2394-06-30-11%20report%20-GOBOC.pdf#page=17
+2010-06-30,Certificates of participation,Building appropriation,120000000,USD,appropriation,https://sfcontroller.org/ftp/meetingarchive/86/sfcontroller.org/modules/GOB_Project_Summary_2010_06_30rev_7_23_10-documentid%3D1020.pdf#page=3
+2010-06-30,Certificates of participation,Equipment appropriation,25000000,USD,appropriation,https://sfcontroller.org/ftp/meetingarchive/86/sfcontroller.org/modules/GOB_Project_Summary_2010_06_30rev_7_23_10-documentid%3D1020.pdf#page=3
+2010-12-31,Funding scopes,Public Works construction budget,584946602,USD,includes different items; not additive,https://sfcontroller.org/sites/default/files/FileCenter/Documents/1524-LHH_12-31-10_report_GOBOC.pdf#page=15
+2010-12-31,Funding scopes,Controller appropriation,613561384,USD,includes different items; not additive,https://sfcontroller.org/sites/default/files/FileCenter/Documents/1524-LHH_12-31-10_report_GOBOC.pdf#page=15
+2013-07-30,Controller assessment,Final program cost,582672054,USD,as reported,https://sfbos.org/ftp/uploadedfiles/bdsupvrs/communications/2013/130817.pdf#page=182
+2013-07-30,Audit of 34 procedures,Valued unfinished-work list,1,applicable procedure,adequate documentation unavailable,https://sfbos.org/ftp/uploadedfiles/bdsupvrs/communications/2013/130817.pdf#page=184
+2013-07-30,Audit of 34 procedures,Inspection within two working days or notification,1,applicable procedure,adequate documentation unavailable,https://sfbos.org/ftp/uploadedfiles/bdsupvrs/communications/2013/130817.pdf#page=184
+2013-07-30,Audit of 34 procedures,Request for reinspection,1,applicable procedure,adequate documentation unavailable,https://sfbos.org/ftp/uploadedfiles/bdsupvrs/communications/2013/130817.pdf#page=184
+2013-07-30,Audit of 34 procedures,"Delivery of City tools, materials and spares",1,applicable procedure,adequate documentation unavailable,https://sfbos.org/ftp/uploadedfiles/bdsupvrs/communications/2013/130817.pdf#page=184
+2013-07-30,Audit of 34 procedures,Certified completed-work list,1,applicable procedure,adequate documentation unavailable,https://sfbos.org/ftp/uploadedfiles/bdsupvrs/communications/2013/130817.pdf#page=184
+2013-07-30,Audit of 34 procedures,Final cleaning,1,applicable procedure,adequate documentation unavailable,https://sfbos.org/ftp/uploadedfiles/bdsupvrs/communications/2013/130817.pdf#page=184
+2013-07-30,Audit of 34 procedures,Removal of temporary facilities and rubbish,1,applicable procedure,adequate documentation unavailable,https://sfbos.org/ftp/uploadedfiles/bdsupvrs/communications/2013/130817.pdf#page=184
+2013-07-30,Audit of 34 procedures,Repair of exposed finishes,1,applicable procedure,adequate documentation unavailable,https://sfbos.org/ftp/uploadedfiles/bdsupvrs/communications/2013/130817.pdf#page=184
