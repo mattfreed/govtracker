@@ -1324,8 +1324,10 @@
   "passages": 16
  },
  "sfo-fox-rental-fees-and-fines": {
-  "seconds": 56.4,
-  "passages": 12
+  "seconds": 77.9,
+  "passages": 16,
+  "audioStatus": "mixed-narration",
+  "narrator": "Roxy and temporary local narration"
  },
  "sfo-kone-escalator-billing-credit": {
   "seconds": 41.5,
@@ -3435,6 +3437,26 @@
  "sfo-luggage-cart-rent-reconciliation": {
   "seconds": 44.6,
   "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "barbary-coast-labor-law-outreach-contract-extension": {
+  "seconds": 61.7,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "nonprofit-overhead-rate-cap-and-political-activity": {
+  "seconds": 43.6,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "sfo-landing-fee-radar-reconciliation": {
+  "seconds": 46.7,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "sfo-security-office-cash-accountability": {
+  "seconds": 41.2,
+  "passages": 12,
   "audioStatus": "temporary-local"
  }
 }

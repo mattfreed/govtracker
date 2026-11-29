@@ -1,0 +1,7 @@
+fiscal_year_ending,measure,amount,unit,source
+2014,City funding in assessment selection table,1079852,USD,https://media.api.sf.gov/documents/City_and_County_of_San_Francisco_All_Ten_Selected_Organizations_Complied_With__iXTiJGs.pdf#page=5
+2014,Distinct exact-payee vouchers,32,count,https://data.sf.gov/resource/n9pm-xkyq.csv?%24where=fiscal_year%20in%20%28%272014%27%2C%272015%27%29%20and%20upper%28vendor%29%20like%20%27%25AFFIRMATIVE%20ACTION%25%27&%24limit=50000
+2014,Vouchers paid field from public supplier ledger,777956.6,USD,https://data.sf.gov/resource/n9pm-xkyq.csv?%24where=fiscal_year%20in%20%28%272014%27%2C%272015%27%29%20and%20upper%28vendor%29%20like%20%27%25AFFIRMATIVE%20ACTION%25%27&%24limit=50000
+2015,City funding in assessment selection table,609161,USD,https://media.api.sf.gov/documents/City_and_County_of_San_Francisco_All_10_Selected_Organizations_Complied_With_t_BPEj9nT.pdf#page=5
+2015,Distinct exact-payee vouchers,45,count,https://data.sf.gov/resource/n9pm-xkyq.csv?%24where=fiscal_year%20in%20%28%272014%27%2C%272015%27%29%20and%20upper%28vendor%29%20like%20%27%25AFFIRMATIVE%20ACTION%25%27&%24limit=50000
+2015,Vouchers paid field from public supplier ledger,1199288.5,USD,https://data.sf.gov/resource/n9pm-xkyq.csv?%24where=fiscal_year%20in%20%28%272014%27%2C%272015%27%29%20and%20upper%28vendor%29%20like%20%27%25AFFIRMATIVE%20ACTION%25%27&%24limit=50000
