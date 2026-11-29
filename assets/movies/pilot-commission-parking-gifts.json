@@ -1,1 +1,441 @@
-{"id": "pilot-commission-parking-gifts", "title": "Pilots gave their regulator free parking above two annual gift limits", "seconds": 47.1, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "f4a53c3f7dc4b0d0", "words": 141, "beats": [{"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "Who paid for the regulator’s parking?", "t0": 0.2, "t1": 1.89, "shot": "s0", "visual": {"type": "bignum", "value": "$4,000", "label": "state penalty"}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "The association represented all but one pilot licensed by the board.", "t0": 2.01, "t1": 5.6, "shot": "s1", "visual": {"type": "doc", "source": "audit", "kicker": "A regulated pilots’ association provided free parking", "text": "The pilots’ association", "mark": "The"}}, {"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "In 2006, free parking was worth about $2,292.", "t0": 5.72, "t1": 10.26, "shot": "s2", "visual": {"type": "bignum", "value": "$2,292", "label": "A regulated pilots’ association provided free parking"}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "The gift limit that year was $360.", "t0": 10.38, "t1": 13.08, "shot": "s3", "visual": {"type": "record", "source": "register", "layout": "table", "heading": "2006 parking gift", "context": "Historical gift limits", "rows": [{"label": "Gift value", "value": "About $2,292"}, {"label": "Annual limit", "value": "$360"}]}}, {"scene": "b", "kind": "bignum", "ref": ["suspicious[1]", "established[1]"], "text": "The next year, the parking was worth about $2,976.", "t0": 13.3, "t1": 17.88, "shot": "s4", "visual": {"type": "bignum", "value": "$2,976", "label": "The next year had a different gift limit"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "The limit rose to $390. The gifts still exceeded it.", "t0": 18.0, "t1": 22.03, "shot": "s5", "visual": {"type": "record", "source": "register", "layout": "table", "heading": "2007 parking gift", "context": "Historical gift limits", "rows": [{"label": "Gift value", "value": "About $2,976"}, {"label": "Annual limit", "value": "$390"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "In 2009 the auditor found both interests statements omitted the parking.", "t0": 22.15, "t1": 26.07, "shot": "s6", "visual": {"type": "doc", "source": "audit", "kicker": "The auditor referred the parking arrangement", "text": "The audit referral", "mark": "The"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The board said the practice had ended. The auditor referred it.", "t0": 26.19, "t1": 29.51, "shot": "s7", "visual": {"type": "doc", "source": "audit", "kicker": "The auditor referred the parking arrangement", "text": "Referral to the commission", "mark": "Referral"}}, {"scene": "b", "kind": "bignum", "ref": ["suspicious[3]", "established[3]"], "text": "Two gift violations brought a $4,000 penalty.", "t0": 29.63, "t1": 32.61, "shot": "s8", "visual": {"type": "bignum", "value": "$4,000", "label": "The state imposed a personal penalty"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The decision establishes no licensing favor in return.", "t0": 32.73, "t1": 35.8, "shot": "s9", "visual": {"type": "doc", "source": "register", "kicker": "The state imposed a personal penalty", "text": "Two annual gift limits", "mark": "Two"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[4]", "established[4]"], "text": "The 2011 follow-up records disclosure checks and ethics training.", "t0": 36.02, "t1": 39.59, "shot": "s10", "visual": {"type": "doc", "source": "closed", "kicker": "The auditor confirmed the parking recommendation was implemented", "text": "A checklist and ethics orientation", "mark": "A"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[4]", "established[4]"], "text": "In 2012 the auditor confirmed the parking recommendation was fully implemented.", "t0": 39.71, "t1": 43.82, "shot": "s11", "visual": {"type": "doc", "source": "closed", "kicker": "The auditor confirmed the parking recommendation was implemented", "text": "Parking recommendation fully implemented", "mark": "Parking"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 43.94, "t1": 46.16, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "A regulated pilots’ association provided free parking", "b": "The next year had a different gift limit", "o": "The auditor confirmed the parking recommendation was implemented"}, "look": "newsroom", "hook": "timeline"}
+{
+ "id": "pilot-commission-parking-gifts",
+ "title": "Pilots gave their regulator free parking above two annual gift limits",
+ "seconds": 46.0,
+ "voice": "elevenlabs:9PVP7ENhDskL0KYHAKtD",
+ "narrator": "Jerry B.",
+ "made": "2026-11-28",
+ "key": "ce7cc251bc925e5e",
+ "words": 141,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Who paid for the regulator’s parking?",
+   "t0": 0.2,
+   "t1": 2.12,
+   "shot": "s0",
+   "visual": {
+    "type": "bignum",
+    "value": "$4,000",
+    "label": "state penalty"
+   },
+   "wt": [
+    0.0,
+    0.22,
+    0.46,
+    0.59,
+    0.72,
+    1.28
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The association represented all but one pilot licensed by the board.",
+   "t0": 2.12,
+   "t1": 5.7,
+   "shot": "s1",
+   "visual": {
+    "type": "doc",
+    "source": "audit",
+    "kicker": "A regulated pilots’ association provided free parking",
+    "text": "The pilots’ association",
+    "mark": "The"
+   },
+   "wt": [
+    0.04,
+    0.2,
+    0.98,
+    1.55,
+    1.71,
+    1.92,
+    2.16,
+    2.57,
+    2.96,
+    3.12,
+    3.23
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "In 2006, free parking was worth about $2,292.",
+   "t0": 5.82,
+   "t1": 10.64,
+   "shot": "s2",
+   "visual": {
+    "type": "bignum",
+    "value": "$2,292",
+    "label": "A regulated pilots’ association provided free parking"
+   },
+   "wt": [
+    0.0,
+    0.17,
+    0.37,
+    0.79,
+    1.44,
+    1.73,
+    2.1,
+    2.24,
+    2.49,
+    2.77,
+    3.0,
+    3.41,
+    3.62,
+    3.92,
+    4.37
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The gift limit that year was $360.",
+   "t0": 10.76,
+   "t1": 13.29,
+   "shot": "s3",
+   "visual": {
+    "type": "record",
+    "source": "register",
+    "layout": "table",
+    "heading": "2006 parking gift",
+    "context": "Historical gift limits",
+    "rows": [
+     {
+      "label": "Gift value",
+      "value": "About $2,292"
+     },
+     {
+      "label": "Annual limit",
+      "value": "$360"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.38,
+    0.63,
+    0.83,
+    1.03,
+    1.21,
+    1.49,
+    1.78,
+    2.1
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The next year, the parking was worth about $2,976.",
+   "t0": 13.51,
+   "t1": 17.77,
+   "shot": "s4",
+   "visual": {
+    "type": "bignum",
+    "value": "$2,976",
+    "label": "The next year had a different gift limit"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.39,
+    0.82,
+    0.97,
+    1.33,
+    1.5,
+    1.77,
+    2.04,
+    2.27,
+    2.7,
+    2.93,
+    3.22,
+    3.84
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The limit rose to $390. The gifts still exceeded it.",
+   "t0": 17.89,
+   "t1": 21.77,
+   "shot": "s5",
+   "visual": {
+    "type": "record",
+    "source": "register",
+    "layout": "table",
+    "heading": "2007 parking gift",
+    "context": "Historical gift limits",
+    "rows": [
+     {
+      "label": "Gift value",
+      "value": "About $2,976"
+     },
+     {
+      "label": "Annual limit",
+      "value": "$390"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.45,
+    0.74,
+    0.86,
+    1.14,
+    1.46,
+    1.76,
+    2.59,
+    2.8,
+    3.09,
+    3.35,
+    3.78
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "In 2009 the auditor found both interests statements omitted the parking.",
+   "t0": 21.89,
+   "t1": 25.85,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "audit",
+    "kicker": "The auditor referred the parking arrangement",
+    "text": "The audit referral",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.34,
+    0.76,
+    1.07,
+    1.21,
+    1.61,
+    1.91,
+    2.18,
+    2.53,
+    3.01,
+    3.4,
+    3.52
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The board said the practice had ended. The auditor referred it.",
+   "t0": 25.97,
+   "t1": 28.98,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "audit",
+    "kicker": "The auditor referred the parking arrangement",
+    "text": "Referral to the commission",
+    "mark": "Referral"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.43,
+    0.59,
+    0.71,
+    1.14,
+    1.29,
+    1.97,
+    2.16,
+    2.56,
+    2.94
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "Two gift violations brought a $4,000 penalty.",
+   "t0": 29.1,
+   "t1": 31.88,
+   "shot": "s8",
+   "visual": {
+    "type": "bignum",
+    "value": "$4,000",
+    "label": "The state imposed a personal penalty"
+   },
+   "wt": [
+    0.0,
+    0.24,
+    0.45,
+    1.08,
+    1.33,
+    1.4,
+    1.63,
+    2.01,
+    2.35
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The decision establishes no licensing favor in return.",
+   "t0": 32.0,
+   "t1": 34.96,
+   "shot": "s9",
+   "visual": {
+    "type": "doc",
+    "source": "register",
+    "kicker": "The state imposed a personal penalty",
+    "text": "Two annual gift limits",
+    "mark": "Two"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.57,
+    1.26,
+    1.51,
+    2.04,
+    2.38,
+    2.48
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[4]",
+    "established[4]"
+   ],
+   "text": "The 2011 follow-up records disclosure checks and ethics training.",
+   "t0": 35.18,
+   "t1": 38.59,
+   "shot": "s10",
+   "visual": {
+    "type": "doc",
+    "source": "closed",
+    "kicker": "The auditor confirmed the parking recommendation was implemented",
+    "text": "A checklist and ethics orientation",
+    "mark": "A"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.47,
+    0.86,
+    1.42,
+    1.75,
+    2.29,
+    2.61,
+    2.74,
+    3.03
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[4]",
+    "established[4]"
+   ],
+   "text": "In 2012 the auditor confirmed the parking recommendation was fully implemented.",
+   "t0": 38.71,
+   "t1": 42.89,
+   "shot": "s11",
+   "visual": {
+    "type": "doc",
+    "source": "closed",
+    "kicker": "The auditor confirmed the parking recommendation was implemented",
+    "text": "Parking recommendation fully implemented",
+    "mark": "Parking"
+   },
+   "wt": [
+    0.0,
+    0.18,
+    0.5,
+    0.85,
+    0.99,
+    1.36,
+    1.86,
+    1.98,
+    2.35,
+    3.13,
+    3.31,
+    3.64
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 43.01,
+   "t1": 45.12,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.32,
+    0.63,
+    0.79,
+    1.03,
+    1.11,
+    1.21,
+    1.47,
+    1.75
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "A regulated pilots’ association provided free parking",
+  "b": "The next year had a different gift limit",
+  "o": "The auditor confirmed the parking recommendation was implemented"
+ },
+ "look": "newsroom",
+ "hook": "timeline"
+}

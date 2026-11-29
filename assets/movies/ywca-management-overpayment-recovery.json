@@ -1,1 +1,370 @@
-{"id": "ywca-management-overpayment-recovery", "title": "A housing project at 940 Powell recovered an overpayment from its manager", "seconds": 47.3, "voice": "tinyvoca:F2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "527c8b955b22478d", "words": 131, "beats": [{"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "At 940 Powell Street, an affordable housing project overpaid its affiliated manager.", "t0": 0.2, "t1": 5.82, "shot": "s0", "visual": {"type": "bignum", "value": "98", "label": "homes at 940 Powell Street"}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "The project identified $138,163 for payroll, benefits, bookkeeping and rent.", "t0": 5.94, "t1": 12.63, "shot": "s1", "visual": {"type": "record", "source": "orig", "layout": "table", "heading": "Management overcharge", "context": "June 2018", "rows": [{"label": "Project receivable", "value": "$138,163"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The first audit said the money was back by October 2018.", "t0": 12.85, "t1": 16.22, "shot": "s2", "visual": {"type": "doc", "source": "orig", "kicker": "The first audit said the balance had been paid by its issue date", "text": "First audit", "mark": "First"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "Later signed reports gave a different payment timeline.", "t0": 16.34, "t1": 19.07, "shot": "s3", "visual": {"type": "doc", "source": "orig", "kicker": "The first audit said the balance had been paid by its issue date", "text": "Payment timeline", "mark": "Payment"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "In 2019, the project reported receiving $117,440.", "t0": 19.19, "t1": 24.87, "shot": "s4", "visual": {"type": "record", "source": "early", "layout": "table", "heading": "First repayment", "context": "FY2019", "rows": [{"label": "Received", "value": "$117,440"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "It still showed $20,724 to collect.", "t0": 24.99, "t1": 28.69, "shot": "s5", "visual": {"type": "doc", "source": "early", "kicker": "During FY2019 the auditor reported $117,440 repaid", "text": "Remaining balance", "mark": "Remaining"}}, {"scene": "o", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "The following year, the project received the remaining $20,724.", "t0": 28.91, "t1": 34.01, "shot": "s6", "visual": {"type": "record", "source": "final", "layout": "table", "heading": "Remaining repayment", "context": "FY2020", "rows": [{"label": "Received", "value": "$20,724"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The project then owed the manager $35,870 for a separate set of operating costs.", "t0": 34.13, "t1": 40.04, "shot": "s7", "visual": {"type": "doc", "source": "final", "kicker": "The FY2020 audit confirms receipt of the remaining $20,724", "text": "Separate payable", "mark": "Separate"}}, {"scene": "o", "kind": "quote", "ref": ["suspicious[3]", "established[3]"], "text": "A dated cash ledger could explain the conflicting timing in the first audit.", "t0": 40.16, "t1": 43.8, "shot": "s8", "visual": {"type": "quote", "line": "Payment timing"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 43.92, "t1": 46.39, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "A nonprofit housing project overpaid its related management agent", "b": "The first audit said the balance had been paid by its issue date", "o": "The FY2020 audit confirms receipt of the remaining $20,724"}, "look": "newsroom", "hook": "person"}
+{
+ "id": "ywca-management-overpayment-recovery",
+ "title": "A housing project at 940 Powell recovered an overpayment from its manager",
+ "seconds": 42.3,
+ "voice": "elevenlabs:OUMCzFUTd0F4Q6lkLkco",
+ "narrator": "Roxy",
+ "tempo": 1.25,
+ "made": "2026-11-28",
+ "key": "744fba11b16e83b4",
+ "words": 131,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "At 940 Powell Street, an affordable housing project overpaid its affiliated manager.",
+   "t0": 0.2,
+   "t1": 4.62,
+   "shot": "s0",
+   "visual": {
+    "type": "bignum",
+    "value": "98",
+    "label": "homes at 940 Powell Street"
+   },
+   "wt": [
+    0.0,
+    0.18,
+    0.41,
+    0.69,
+    1.01,
+    1.35,
+    1.46,
+    1.91,
+    2.26,
+    2.7,
+    3.24,
+    3.37,
+    3.9
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The project identified $138,163 for payroll, benefits, bookkeeping and rent.",
+   "t0": 4.74,
+   "t1": 11.64,
+   "shot": "s1",
+   "visual": {
+    "type": "record",
+    "source": "orig",
+    "layout": "table",
+    "heading": "Management overcharge",
+    "context": "June 2018",
+    "rows": [
+     {
+      "label": "Project receivable",
+      "value": "$138,163"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.11,
+    0.51,
+    1.06,
+    1.26,
+    1.58,
+    2.03,
+    2.89,
+    3.13,
+    3.43,
+    4.0,
+    4.39,
+    4.56,
+    5.12,
+    5.75,
+    6.38,
+    6.59
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The first audit said the money was back by October 2018.",
+   "t0": 11.86,
+   "t1": 14.57,
+   "shot": "s2",
+   "visual": {
+    "type": "doc",
+    "source": "orig",
+    "kicker": "The first audit said the balance had been paid by its issue date",
+    "text": "First audit",
+    "mark": "First"
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.38,
+    0.63,
+    0.78,
+    0.85,
+    1.04,
+    1.16,
+    1.39,
+    1.53,
+    1.91,
+    2.18
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Later signed reports gave a different payment timeline.",
+   "t0": 14.69,
+   "t1": 17.11,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "orig",
+    "kicker": "The first audit said the balance had been paid by its issue date",
+    "text": "Payment timeline",
+    "mark": "Payment"
+   },
+   "wt": [
+    0.0,
+    0.32,
+    0.61,
+    1.01,
+    1.19,
+    1.24,
+    1.52,
+    1.86
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "In 2019, the project reported receiving $117,440.",
+   "t0": 17.23,
+   "t1": 22.1,
+   "shot": "s4",
+   "visual": {
+    "type": "record",
+    "source": "early",
+    "layout": "table",
+    "heading": "First repayment",
+    "context": "FY2019",
+    "rows": [
+     {
+      "label": "Received",
+      "value": "$117,440"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.41,
+    0.81,
+    0.88,
+    1.27,
+    1.62,
+    2.05,
+    2.23,
+    2.54,
+    3.01,
+    3.47,
+    3.71,
+    4.02,
+    4.3
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "It still showed $20,724 to collect.",
+   "t0": 22.22,
+   "t1": 25.54,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "early",
+    "kicker": "During FY2019 the auditor reported $117,440 repaid",
+    "text": "Remaining balance",
+    "mark": "Remaining"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.4,
+    0.62,
+    0.91,
+    1.34,
+    1.61,
+    1.9,
+    2.41,
+    2.77,
+    2.86
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The following year, the project received the remaining $20,724.",
+   "t0": 25.76,
+   "t1": 30.14,
+   "shot": "s6",
+   "visual": {
+    "type": "record",
+    "source": "final",
+    "layout": "table",
+    "heading": "Remaining repayment",
+    "context": "FY2020",
+    "rows": [
+     {
+      "label": "Received",
+      "value": "$20,724"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.51,
+    0.72,
+    0.82,
+    1.2,
+    1.53,
+    1.63,
+    2.0,
+    2.3,
+    2.74,
+    3.0,
+    3.31,
+    3.83
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The project then owed the manager $35,870 for a separate set of operating costs.",
+   "t0": 30.26,
+   "t1": 35.69,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "final",
+    "kicker": "The FY2020 audit confirms receipt of the remaining $20,724",
+    "text": "Separate payable",
+    "mark": "Separate"
+   },
+   "wt": [
+    0.0,
+    0.11,
+    0.51,
+    0.71,
+    0.92,
+    1.01,
+    1.4,
+    1.93,
+    2.32,
+    2.54,
+    2.83,
+    3.16,
+    3.53,
+    3.68,
+    3.74,
+    4.11,
+    4.37,
+    4.53,
+    4.96
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "quote",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "A dated cash ledger could explain the conflicting timing in the first audit.",
+   "t0": 35.81,
+   "t1": 39.17,
+   "shot": "s8",
+   "visual": {
+    "type": "quote",
+    "line": "Payment timing"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.46,
+    0.77,
+    1.06,
+    1.21,
+    1.55,
+    1.65,
+    2.16,
+    2.53,
+    2.6,
+    2.68,
+    2.96
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 39.29,
+   "t1": 41.37,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.33,
+    0.64,
+    0.77,
+    1.03,
+    1.11,
+    1.18,
+    1.42,
+    1.68
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "A nonprofit housing project overpaid its related management agent",
+  "b": "The first audit said the balance had been paid by its issue date",
+  "o": "The FY2020 audit confirms receipt of the remaining $20,724"
+ },
+ "look": "newsroom",
+ "hook": "person"
+}

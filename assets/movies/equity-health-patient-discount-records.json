@@ -1,1 +1,375 @@
-{"id": "equity-health-patient-discount-records", "title": "Six years of San Francisco clinic audits traced errors in patient discounts", "seconds": 41.6, "voice": "tinyvoca:F2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "8bf67febe9da85f6", "words": 116, "beats": [{"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "A San Francisco health center used family size and income to set patient discounts.", "t0": 0.2, "t1": 4.82, "shot": "s0", "visual": {"type": "bignum", "value": "6 of 30", "label": "Patient discount files with stale information"}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "Auditors found stale information in 6 of 30 files.", "t0": 4.94, "t1": 8.04, "shot": "s1", "visual": {"type": "record", "source": "rule", "layout": "table", "heading": "FY2020 billing test", "context": "Sample of 30 files", "rows": [{"label": "Stale records", "value": "6 of 30"}]}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "It led to errors in bills and patient balances.", "t0": 8.16, "t1": 10.88, "shot": "s2", "visual": {"type": "doc", "source": "rule", "kicker": "Six of 30 patient files had stale income or family-size information", "text": "Billing errors", "mark": "Billing"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "In 2021, 4 of 40 tested files received the wrong discount.", "t0": 11.1, "t1": 15.38, "shot": "s3", "visual": {"type": "doc", "source": "discount", "kicker": "Four discounts were wrong, and a separate billing review found write-offs", "text": "Incorrect discounts", "mark": "Incorrect"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "Payments were missing from the electronic record.", "t0": 15.5, "t1": 17.88, "shot": "s4", "visual": {"type": "doc", "source": "discount", "kicker": "Four discounts were wrong, and a separate billing review found write-offs", "text": "Missing entries", "mark": "Missing"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "Some accounts were written off. The audit gave no dollar total.", "t0": 18.0, "t1": 21.8, "shot": "s5", "visual": {"type": "doc", "source": "discount", "kicker": "Four discounts were wrong, and a separate billing review found write-offs", "text": "Accounts written off", "mark": "Accounts"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "After the records system changed, auditors could not see 27 of 40 files.", "t0": 21.92, "t1": 26.69, "shot": "s6", "visual": {"type": "record", "source": "migration", "layout": "table", "heading": "FY2023 record change", "context": "Sample of 40 files", "rows": [{"label": "Unavailable", "value": "27 of 40"}]}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "The same problem appeared in fourteen files the next year, then eight.", "t0": 26.81, "t1": 30.59, "shot": "s7", "visual": {"type": "record", "source": "eight", "layout": "table", "heading": "Later annual samples", "context": "40 files in each audit", "rows": [{"label": "FY2025 unavailable", "value": "8 of 40"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "In March 2026, the reporting year ended with no new findings.", "t0": 30.81, "t1": 35.13, "shot": "s8", "visual": {"type": "doc", "source": "resolved", "kicker": "The FY2026 auditor marked the discount finding resolved", "text": "New audit", "mark": "New"}}, {"scene": "o", "kind": "quote", "ref": ["suspicious[3]", "established[3]"], "text": "The auditor marked the previous discount finding resolved.", "t0": 35.25, "t1": 38.15, "shot": "s9", "visual": {"type": "quote", "line": "Finding resolved"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 38.27, "t1": 40.74, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "Six of 30 patient files had stale income or family-size information", "b": "Four discounts were wrong, and a separate billing review found write-offs", "o": "The FY2026 auditor marked the discount finding resolved"}, "look": "newsroom", "hook": "question"}
+{
+ "id": "equity-health-patient-discount-records",
+ "title": "Six years of San Francisco clinic audits traced errors in patient discounts",
+ "seconds": 46.4,
+ "voice": "elevenlabs:iPYqcpY8j8Ap4jUf28I3",
+ "narrator": "Michael",
+ "made": "2026-11-28",
+ "key": "d110ba1ca63f2f1a",
+ "words": 116,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "A San Francisco health center used family size and income to set patient discounts.",
+   "t0": 0.2,
+   "t1": 5.44,
+   "shot": "s0",
+   "visual": {
+    "type": "bignum",
+    "value": "6 of 30",
+    "label": "Patient discount files with stale information"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.41,
+    1.07,
+    1.33,
+    1.7,
+    2.0,
+    2.42,
+    2.78,
+    2.92,
+    3.64,
+    3.83,
+    4.14,
+    4.58
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Auditors found stale information in 6 of 30 files.",
+   "t0": 5.56,
+   "t1": 9.13,
+   "shot": "s1",
+   "visual": {
+    "type": "record",
+    "source": "rule",
+    "layout": "table",
+    "heading": "FY2020 billing test",
+    "context": "Sample of 30 files",
+    "rows": [
+     {
+      "label": "Stale records",
+      "value": "6 of 30"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.59,
+    0.92,
+    1.3,
+    1.94,
+    2.1,
+    2.47,
+    2.63,
+    2.97
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "It led to errors in bills and patient balances.",
+   "t0": 9.25,
+   "t1": 12.27,
+   "shot": "s2",
+   "visual": {
+    "type": "doc",
+    "source": "rule",
+    "kicker": "Six of 30 patient files had stale income or family-size information",
+    "text": "Billing errors",
+    "mark": "Billing"
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.41,
+    0.56,
+    1.0,
+    1.16,
+    1.67,
+    1.86,
+    2.29
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "In 2021, 4 of 40 tested files received the wrong discount.",
+   "t0": 12.49,
+   "t1": 17.52,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "discount",
+    "kicker": "Four discounts were wrong, and a separate billing review found write-offs",
+    "text": "Incorrect discounts",
+    "mark": "Incorrect"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.47,
+    1.66,
+    2.15,
+    2.36,
+    2.73,
+    3.19,
+    3.66,
+    4.09,
+    4.2,
+    4.5
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Payments were missing from the electronic record.",
+   "t0": 17.64,
+   "t1": 20.24,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "discount",
+    "kicker": "Four discounts were wrong, and a separate billing review found write-offs",
+    "text": "Missing entries",
+    "mark": "Missing"
+   },
+   "wt": [
+    0.0,
+    0.51,
+    0.72,
+    1.13,
+    1.32,
+    1.45,
+    2.15
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Some accounts were written off. The audit gave no dollar total.",
+   "t0": 20.36,
+   "t1": 25.03,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "discount",
+    "kicker": "Four discounts were wrong, and a separate billing review found write-offs",
+    "text": "Accounts written off",
+    "mark": "Accounts"
+   },
+   "wt": [
+    0.0,
+    0.28,
+    0.66,
+    0.84,
+    1.16,
+    2.21,
+    2.42,
+    2.75,
+    3.11,
+    3.79,
+    4.23
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "After the records system changed, auditors could not see 27 of 40 files.",
+   "t0": 25.15,
+   "t1": 30.06,
+   "shot": "s6",
+   "visual": {
+    "type": "record",
+    "source": "migration",
+    "layout": "table",
+    "heading": "FY2023 record change",
+    "context": "Sample of 40 files",
+    "rows": [
+     {
+      "label": "Unavailable",
+      "value": "27 of 40"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.31,
+    0.44,
+    0.81,
+    1.24,
+    1.85,
+    2.46,
+    2.67,
+    2.88,
+    3.16,
+    3.9,
+    4.02,
+    4.35
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The same problem appeared in fourteen files the next year, then eight.",
+   "t0": 30.18,
+   "t1": 34.71,
+   "shot": "s7",
+   "visual": {
+    "type": "record",
+    "source": "eight",
+    "layout": "table",
+    "heading": "Later annual samples",
+    "context": "40 files in each audit",
+    "rows": [
+     {
+      "label": "FY2025 unavailable",
+      "value": "8 of 40"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.18,
+    0.62,
+    1.05,
+    1.48,
+    1.6,
+    2.11,
+    2.6,
+    2.72,
+    2.97,
+    3.81,
+    4.11
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "In March 2026, the reporting year ended with no new findings.",
+   "t0": 34.93,
+   "t1": 39.37,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "resolved",
+    "kicker": "The FY2026 auditor marked the discount finding resolved",
+    "text": "New audit",
+    "mark": "New"
+   },
+   "wt": [
+    0.0,
+    0.17,
+    0.54,
+    0.88,
+    1.96,
+    2.12,
+    2.55,
+    2.76,
+    3.11,
+    3.34,
+    3.57,
+    3.76
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "quote",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The auditor marked the previous discount finding resolved.",
+   "t0": 39.49,
+   "t1": 42.71,
+   "shot": "s9",
+   "visual": {
+    "type": "quote",
+    "line": "Finding resolved"
+   },
+   "wt": [
+    0.0,
+    0.2,
+    0.65,
+    0.98,
+    1.12,
+    1.61,
+    2.1,
+    2.53
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 42.83,
+   "t1": 45.46,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.46,
+    0.92,
+    1.11,
+    1.41,
+    1.49,
+    1.6,
+    1.86,
+    2.17
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "Six of 30 patient files had stale income or family-size information",
+  "b": "Four discounts were wrong, and a separate billing review found write-offs",
+  "o": "The FY2026 auditor marked the discount finding resolved"
+ },
+ "look": "newsroom",
+ "hook": "question"
+}

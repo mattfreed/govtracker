@@ -1,1 +1,388 @@
-{"id": "meda-community-loan-fund-federal-schedule", "title": "MEDA omitted $340,000 from the preliminary federal schedule for its lending subsidiary", "seconds": 46.8, "voice": "tinyvoca:F2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "699cdf9cbaf9b89d", "words": 124, "beats": [{"scene": "p", "kind": "hook", "ref": ["suspicious[0]", "established[0]"], "text": "A Treasury award went to MEDA’s lending subsidiary in San Francisco.", "t0": 0.2, "t1": 4.16, "shot": "s0", "visual": {"type": "hook", "words": ["Which", "entity", "received", "the", "award?"], "sub": "The Treasury award went to MEDA’s lending subsidiary"}}, {"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "Treasury records a $400,000 obligation and outlay across the award period.", "t0": 4.28, "t1": 9.35, "shot": "s1", "visual": {"type": "bignum", "value": "$400,000", "label": "The Treasury award went to MEDA’s lending subsidiary"}}, {"scene": "b", "kind": "bignum", "ref": ["suspicious[1]", "established[1]"], "text": "The initial 2021 schedule omitted $340,000.", "t0": 9.57, "t1": 13.71, "shot": "s2", "visual": {"type": "bignum", "value": "$340,000", "label": "The preliminary federal schedule understated the expenditure"}}, {"scene": "b", "kind": "bignum", "ref": ["suspicious[1]", "established[1]"], "text": "The correctly reported annual expenditure was $381,901.", "t0": 13.83, "t1": 19.07, "shot": "s3", "visual": {"type": "bignum", "value": "$381,901", "label": "The preliminary federal schedule understated the expenditure"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "That implies an initial figure of $41,901.", "t0": 19.19, "t1": 23.26, "shot": "s4", "visual": {"type": "record", "source": "finding", "layout": "table", "heading": "Preliminary and corrected expenditure", "context": "Mission Economic Development Agency", "rows": [{"label": "Preliminary, implied", "value": "$41,901"}, {"label": "Corrected FY2021", "value": "$381,901"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The final schedule lists the corrected amount under the community lending program.", "t0": 23.38, "t1": 27.4, "shot": "s5", "visual": {"type": "doc", "source": "schedule", "kicker": "The corrected expenditure appears in the final schedule", "text": "FY2021 final schedule", "mark": "FY2021"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The report attributes the omission to turnover and delays in identifying eligible expenditures.", "t0": 27.52, "t1": 32.41, "shot": "s6", "visual": {"type": "doc", "source": "schedule", "kicker": "The corrected expenditure appears in the final schedule", "text": "Finance staff turnover", "mark": "Finance"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The reporting difference does not establish a cash loss.", "t0": 32.53, "t1": 35.47, "shot": "s7", "visual": {"type": "doc", "source": "schedule", "kicker": "The corrected expenditure appears in the final schedule", "text": "Reporting difference", "mark": "Reporting"}}, {"scene": "o", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "In 2022 the auditor found no similar issue.", "t0": 35.69, "t1": 38.76, "shot": "s8", "visual": {"type": "record", "source": "follow", "layout": "table", "heading": "FY2022 status", "context": "Mission Economic Development Agency", "rows": [{"label": "Similar issue", "value": "No similar issue"}, {"label": "Response", "value": "Training and compliance"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "Management described added capacity, training and a new compliance department.", "t0": 38.88, "t1": 43.3, "shot": "s9", "visual": {"type": "doc", "source": "follow", "kicker": "The subsequent auditor found no similar issue", "text": "Management response", "mark": "Management"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 43.42, "t1": 45.89, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "The Treasury award went to MEDA’s lending subsidiary", "b": "The preliminary federal schedule understated the expenditure", "o": "The subsequent auditor found no similar issue"}, "look": "midnight", "hook": "timeline"}
+{
+ "id": "meda-community-loan-fund-federal-schedule",
+ "title": "MEDA omitted $340,000 from the preliminary federal schedule for its lending subsidiary",
+ "seconds": 43.9,
+ "voice": "elevenlabs:9PVP7ENhDskL0KYHAKtD",
+ "narrator": "Jerry B.",
+ "made": "2026-11-28",
+ "key": "24b2c5a12937dcad",
+ "words": 124,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "hook",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "A Treasury award went to MEDA’s lending subsidiary in San Francisco.",
+   "t0": 0.2,
+   "t1": 3.74,
+   "shot": "s0",
+   "visual": {
+    "type": "hook",
+    "words": [
+     "Which",
+     "entity",
+     "received",
+     "the",
+     "award?"
+    ],
+    "sub": "The Treasury award went to MEDA’s lending subsidiary"
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.53,
+    0.89,
+    1.08,
+    1.22,
+    1.57,
+    1.9,
+    2.56,
+    2.66,
+    2.87
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Treasury records a $400,000 obligation and outlay across the award period.",
+   "t0": 3.86,
+   "t1": 8.54,
+   "shot": "s1",
+   "visual": {
+    "type": "bignum",
+    "value": "$400,000",
+    "label": "The Treasury award went to MEDA’s lending subsidiary"
+   },
+   "wt": [
+    0.0,
+    0.46,
+    0.81,
+    0.89,
+    1.12,
+    1.39,
+    1.78,
+    2.15,
+    2.87,
+    3.11,
+    3.49,
+    3.84,
+    3.95,
+    4.28
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The initial 2021 schedule omitted $340,000.",
+   "t0": 8.76,
+   "t1": 12.68,
+   "shot": "s2",
+   "visual": {
+    "type": "bignum",
+    "value": "$340,000",
+    "label": "The preliminary federal schedule understated the expenditure"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.5,
+    0.79,
+    1.28,
+    1.75,
+    2.09,
+    2.37,
+    2.72,
+    3.06,
+    3.45
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The correctly reported annual expenditure was $381,901.",
+   "t0": 12.8,
+   "t1": 17.91,
+   "shot": "s3",
+   "visual": {
+    "type": "bignum",
+    "value": "$381,901",
+    "label": "The preliminary federal schedule understated the expenditure"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.6,
+    1.03,
+    1.36,
+    2.16,
+    2.41,
+    2.68,
+    2.94,
+    3.46,
+    3.94,
+    4.18,
+    4.5,
+    4.7
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "That implies an initial figure of $41,901.",
+   "t0": 18.03,
+   "t1": 21.87,
+   "shot": "s4",
+   "visual": {
+    "type": "record",
+    "source": "finding",
+    "layout": "table",
+    "heading": "Preliminary and corrected expenditure",
+    "context": "Mission Economic Development Agency",
+    "rows": [
+     {
+      "label": "Preliminary, implied",
+      "value": "$41,901"
+     },
+     {
+      "label": "Corrected FY2021",
+      "value": "$381,901"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.2,
+    0.65,
+    0.76,
+    1.14,
+    1.48,
+    1.57,
+    2.18,
+    2.64,
+    2.88,
+    3.19,
+    3.38
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The final schedule lists the corrected amount under the community lending program.",
+   "t0": 21.99,
+   "t1": 25.65,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "schedule",
+    "kicker": "The corrected expenditure appears in the final schedule",
+    "text": "FY2021 final schedule",
+    "mark": "FY2021"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.46,
+    0.95,
+    1.18,
+    1.29,
+    1.75,
+    2.09,
+    2.29,
+    2.39,
+    2.84,
+    3.16
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The report attributes the omission to turnover and delays in identifying eligible expenditures.",
+   "t0": 25.77,
+   "t1": 30.57,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "schedule",
+    "kicker": "The corrected expenditure appears in the final schedule",
+    "text": "Finance staff turnover",
+    "mark": "Finance"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.51,
+    0.99,
+    1.15,
+    1.56,
+    1.67,
+    2.19,
+    2.32,
+    2.76,
+    2.89,
+    3.58,
+    4.06
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The reporting difference does not establish a cash loss.",
+   "t0": 30.69,
+   "t1": 33.54,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "schedule",
+    "kicker": "The corrected expenditure appears in the final schedule",
+    "text": "Reporting difference",
+    "mark": "Reporting"
+   },
+   "wt": [
+    0.0,
+    0.17,
+    0.62,
+    0.98,
+    1.23,
+    1.47,
+    2.01,
+    2.09,
+    2.43
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "In 2022 the auditor found no similar issue.",
+   "t0": 33.76,
+   "t1": 36.62,
+   "shot": "s8",
+   "visual": {
+    "type": "record",
+    "source": "follow",
+    "layout": "table",
+    "heading": "FY2022 status",
+    "context": "Mission Economic Development Agency",
+    "rows": [
+     {
+      "label": "Similar issue",
+      "value": "No similar issue"
+     },
+     {
+      "label": "Response",
+      "value": "Training and compliance"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.44,
+    1.0,
+    1.15,
+    1.53,
+    1.85,
+    2.06,
+    2.47
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "Management described added capacity, training and a new compliance department.",
+   "t0": 36.74,
+   "t1": 40.79,
+   "shot": "s9",
+   "visual": {
+    "type": "doc",
+    "source": "follow",
+    "kicker": "The subsequent auditor found no similar issue",
+    "text": "Management response",
+    "mark": "Management"
+   },
+   "wt": [
+    0.0,
+    0.44,
+    0.99,
+    1.21,
+    1.98,
+    2.5,
+    2.8,
+    2.88,
+    3.04,
+    3.58
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 40.91,
+   "t1": 43.02,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.32,
+    0.63,
+    0.79,
+    1.03,
+    1.11,
+    1.21,
+    1.47,
+    1.75
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "The Treasury award went to MEDA’s lending subsidiary",
+  "b": "The preliminary federal schedule understated the expenditure",
+  "o": "The subsequent auditor found no similar issue"
+ },
+ "look": "midnight",
+ "hook": "timeline"
+}

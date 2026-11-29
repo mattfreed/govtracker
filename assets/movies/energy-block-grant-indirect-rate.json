@@ -1,1 +1,410 @@
-{"id": "energy-block-grant-indirect-rate", "title": "San Francisco used a proposed overhead rate after a lower energy-grant rate was approved", "seconds": 44.6, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "785a3730ba2fba42", "words": 134, "beats": [{"scene": "p", "kind": "hook", "ref": ["suspicious[0]", "established[0]"], "text": "Two federal energy grant entries appeared in San Francisco’s 2012 filing.", "t0": 0.2, "t1": 4.52, "shot": "s0", "visual": {"type": "hook", "words": ["Two", "grant", "entries"], "sub": "The federal filing separates direct and pass-through energy funds"}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "One was direct. The other passed through an intermediary.", "t0": 4.64, "t1": 7.84, "shot": "s1", "visual": {"type": "doc", "source": "fac2012", "kicker": "The federal filing separates direct and pass-through energy funds", "text": "Two funding routes", "mark": "Two"}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "The finding applied to the row reporting $257,842 in spending.", "t0": 7.96, "t1": 13.23, "shot": "s2", "visual": {"type": "record", "source": "fac2012", "layout": "table", "heading": "Federal grant schedule", "context": "Two distinct rows", "rows": [{"label": "Direct grant", "value": "$2,581,279"}, {"label": "Flagged pass-through grant", "value": "$257,842"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The Environment department built its budget using a proposed overhead rate.", "t0": 13.45, "t1": 17.11, "shot": "s3", "visual": {"type": "doc", "source": "hearing2012", "kicker": "The proposed overhead rate exceeded the approved rate", "text": "Proposed rate", "mark": "Proposed"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "That rate determined the administrative costs it charged to the grant.", "t0": 17.23, "t1": 20.52, "shot": "s4", "visual": {"type": "doc", "source": "hearing2012", "kicker": "The proposed overhead rate exceeded the approved rate", "text": "Administrative costs", "mark": "Administrative"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "Its approved rate was lower. Its reimbursement claims used the higher proposal.", "t0": 20.64, "t1": 25.03, "shot": "s5", "visual": {"type": "doc", "source": "hearing2012", "kicker": "The proposed overhead rate exceeded the approved rate", "text": "Claims used proposal", "mark": "Claims"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "Auditors questioned costs without publishing the amount in their testimony.", "t0": 25.15, "t1": 28.57, "shot": "s6", "visual": {"type": "doc", "source": "hearing2012", "kicker": "The proposed overhead rate exceeded the approved rate", "text": "Questioned amount unknown", "mark": "Questioned"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The department told supervisors it had corrected the rate with its funder.", "t0": 28.79, "t1": 32.23, "shot": "s7", "visual": {"type": "doc", "source": "hearing2013", "kicker": "The next audit independently confirmed the change", "text": "Department response", "mark": "Department"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The independent auditor returned at the next annual hearing.", "t0": 32.35, "t1": 35.06, "shot": "s8", "visual": {"type": "doc", "source": "hearing2013", "kicker": "The next audit independently confirmed the change", "text": "Follow-up hearing", "mark": "Follow-up"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "It confirmed through additional testing that the department corrected the finding.", "t0": 35.18, "t1": 38.61, "shot": "s9", "visual": {"type": "doc", "source": "hearing2013", "kicker": "The next audit independently confirmed the change", "text": "Auditor verified correction", "mark": "Auditor"}}, {"scene": "o", "kind": "quote", "ref": ["suspicious[2]", "established[2]"], "text": "The hearings give no amount for a refund or an offset.", "t0": 38.73, "t1": 41.31, "shot": "s10", "visual": {"type": "quote", "line": "Cash outcome unknown"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 41.43, "t1": 43.65, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "The federal filing separates direct and pass-through energy funds", "b": "The proposed overhead rate exceeded the approved rate", "o": "The next audit independently confirmed the change"}, "look": "midnight", "hook": "person"}
+{
+ "id": "energy-block-grant-indirect-rate",
+ "title": "San Francisco used a proposed overhead rate after a lower energy-grant rate was approved",
+ "seconds": 46.0,
+ "voice": "elevenlabs:exurTFaGNF2gnRcPNH8I",
+ "narrator": "Phil",
+ "made": "2026-11-28",
+ "key": "82b81ea1479315af",
+ "words": 134,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "hook",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Two federal energy grant entries appeared in San Francisco’s 2012 filing.",
+   "t0": 0.2,
+   "t1": 4.09,
+   "shot": "s0",
+   "visual": {
+    "type": "hook",
+    "words": [
+     "Two",
+     "grant",
+     "entries"
+    ],
+    "sub": "The federal filing separates direct and pass-through energy funds"
+   },
+   "wt": [
+    0.0,
+    0.27,
+    0.62,
+    0.97,
+    1.25,
+    1.56,
+    1.89,
+    2.0,
+    2.19,
+    2.77,
+    3.08,
+    3.42
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "One was direct. The other passed through an intermediary.",
+   "t0": 4.21,
+   "t1": 7.25,
+   "shot": "s1",
+   "visual": {
+    "type": "doc",
+    "source": "fac2012",
+    "kicker": "The federal filing separates direct and pass-through energy funds",
+    "text": "Two funding routes",
+    "mark": "Two"
+   },
+   "wt": [
+    0.0,
+    0.21,
+    0.36,
+    0.94,
+    1.13,
+    1.37,
+    1.7,
+    1.93,
+    2.03
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The finding applied to the row reporting $257,842 in spending.",
+   "t0": 7.37,
+   "t1": 13.15,
+   "shot": "s2",
+   "visual": {
+    "type": "record",
+    "source": "fac2012",
+    "layout": "table",
+    "heading": "Federal grant schedule",
+    "context": "Two distinct rows",
+    "rows": [
+     {
+      "label": "Direct grant",
+      "value": "$2,581,279"
+     },
+     {
+      "label": "Flagged pass-through grant",
+      "value": "$257,842"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.47,
+    0.86,
+    0.96,
+    1.08,
+    1.49,
+    1.93,
+    2.16,
+    2.54,
+    3.17,
+    3.63,
+    3.85,
+    4.15,
+    4.61,
+    4.97,
+    5.1
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The Environment department built its budget using a proposed overhead rate.",
+   "t0": 13.37,
+   "t1": 17.16,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "hearing2012",
+    "kicker": "The proposed overhead rate exceeded the approved rate",
+    "text": "Proposed rate",
+    "mark": "Proposed"
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.57,
+    1.02,
+    1.33,
+    1.5,
+    1.92,
+    2.23,
+    2.31,
+    2.94,
+    3.44
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "That rate determined the administrative costs it charged to the grant.",
+   "t0": 17.28,
+   "t1": 20.62,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "hearing2012",
+    "kicker": "The proposed overhead rate exceeded the approved rate",
+    "text": "Administrative costs",
+    "mark": "Administrative"
+   },
+   "wt": [
+    0.0,
+    0.24,
+    0.46,
+    0.97,
+    1.08,
+    1.71,
+    2.14,
+    2.29,
+    2.66,
+    2.79,
+    2.91
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Its approved rate was lower. Its reimbursement claims used the higher proposal.",
+   "t0": 20.74,
+   "t1": 25.21,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "hearing2012",
+    "kicker": "The proposed overhead rate exceeded the approved rate",
+    "text": "Claims used proposal",
+    "mark": "Claims"
+   },
+   "wt": [
+    0.0,
+    0.18,
+    0.67,
+    0.89,
+    1.09,
+    1.84,
+    2.1,
+    2.75,
+    3.18,
+    3.44,
+    3.58,
+    3.9
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Auditors questioned costs without publishing the amount in their testimony.",
+   "t0": 25.33,
+   "t1": 28.93,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "hearing2012",
+    "kicker": "The proposed overhead rate exceeded the approved rate",
+    "text": "Questioned amount unknown",
+    "mark": "Questioned"
+   },
+   "wt": [
+    0.0,
+    0.53,
+    1.09,
+    1.5,
+    1.84,
+    2.29,
+    2.4,
+    2.7,
+    2.81,
+    2.98
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The department told supervisors it had corrected the rate with its funder.",
+   "t0": 29.15,
+   "t1": 33.13,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "hearing2013",
+    "kicker": "The next audit independently confirmed the change",
+    "text": "Department response",
+    "mark": "Department"
+   },
+   "wt": [
+    0.0,
+    0.2,
+    0.67,
+    0.95,
+    2.0,
+    2.22,
+    2.4,
+    2.89,
+    3.02,
+    3.2,
+    3.37,
+    3.52
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The independent auditor returned at the next annual hearing.",
+   "t0": 33.25,
+   "t1": 35.98,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "hearing2013",
+    "kicker": "The next audit independently confirmed the change",
+    "text": "Follow-up hearing",
+    "mark": "Follow-up"
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.71,
+    1.1,
+    1.49,
+    1.58,
+    1.68,
+    1.94,
+    2.35
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "It confirmed through additional testing that the department corrected the finding.",
+   "t0": 36.1,
+   "t1": 39.87,
+   "shot": "s9",
+   "visual": {
+    "type": "doc",
+    "source": "hearing2013",
+    "kicker": "The next audit independently confirmed the change",
+    "text": "Auditor verified correction",
+    "mark": "Auditor"
+   },
+   "wt": [
+    0.0,
+    0.18,
+    0.66,
+    0.88,
+    1.31,
+    1.75,
+    1.91,
+    2.03,
+    2.52,
+    2.97,
+    3.1
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "quote",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The hearings give no amount for a refund or an offset.",
+   "t0": 39.99,
+   "t1": 42.64,
+   "shot": "s10",
+   "visual": {
+    "type": "quote",
+    "line": "Cash outcome unknown"
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.49,
+    0.71,
+    0.88,
+    1.21,
+    1.36,
+    1.45,
+    1.9,
+    2.08,
+    2.2
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 42.76,
+   "t1": 45.13,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.32,
+    0.72,
+    0.94,
+    1.27,
+    1.38,
+    1.49,
+    1.76,
+    2.01
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "The federal filing separates direct and pass-through energy funds",
+  "b": "The proposed overhead rate exceeded the approved rate",
+  "o": "The next audit independently confirmed the change"
+ },
+ "look": "midnight",
+ "hook": "person"
+}

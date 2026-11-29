@@ -1,1 +1,439 @@
-{"id": "affordable-housing-partnership-transfer-tax-refunds", "title": "Two affordable housing partnerships received $2,392,426 in San Francisco tax refunds", "seconds": 46.2, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "d4bb5f1178c238ad", "words": 132, "beats": [{"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "San Francisco lowered the transfer tax on certain earlier affordable housing transactions.", "t0": 0.2, "t1": 5.1, "shot": "s0", "visual": {"type": "bignum", "value": "2023", "label": "Housing transfer tax ordinance"}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "Qualifying transfers dating back to January 2017 could receive the lower rate.", "t0": 5.22, "t1": 9.75, "shot": "s1", "visual": {"type": "doc", "source": "law", "kicker": "The City changed the tax treatment of certain earlier affordable-housing transfers", "text": "Earlier transfers", "mark": "Earlier"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "One housing partnership had paid $2,364,720 after its limited partners exited.", "t0": 9.97, "t1": 15.12, "shot": "s2", "visual": {"type": "record", "source": "initial", "layout": "table", "heading": "1166 Howard", "context": "Tax paid in 2021", "rows": [{"label": "Original payment", "value": "$2,364,720"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The new amount for 1166 Howard was $354,000.", "t0": 15.24, "t1": 20.33, "shot": "s3", "visual": {"type": "doc", "source": "initial", "kicker": "1166 Howard received $2,010,720 in March 2024", "text": "Revised tax", "mark": "Revised"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The partnership received the difference in March 2024.", "t0": 20.45, "t1": 23.59, "shot": "s4", "visual": {"type": "doc", "source": "initial", "kicker": "1166 Howard received $2,010,720 in March 2024", "text": "March refund", "mark": "March"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "Plaza Apartments separately received a $381,706 tax refund.", "t0": 23.71, "t1": 29.18, "shot": "s5", "visual": {"type": "record", "source": "confirm", "layout": "table", "heading": "Plaza Apartments", "context": "April 2024", "rows": [{"label": "Tax refund", "value": "$381,706"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "Its former partner reimbursed the remaining $79,031.", "t0": 29.3, "t1": 33.27, "shot": "s6", "visual": {"type": "doc", "source": "initial", "kicker": "Plaza Apartments received $381,706 from the tax refund and $79,031 from a former partner", "text": "Private reimbursement", "mark": "Private"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "The two public refunds totaled $2,392,426.", "t0": 33.39, "t1": 36.75, "shot": "s7", "visual": {"type": "record", "source": "confirm", "layout": "table", "heading": "Two public refunds", "context": "March and April 2024", "rows": [{"label": "Total", "value": "$2,392,426"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The same audit lists four other tax bills that were paid in 2024.", "t0": 36.97, "t1": 40.76, "shot": "s8", "visual": {"type": "doc", "source": "confirm", "kicker": "Other affiliated partnerships paid revised tax bills in 2024", "text": "Other bills", "mark": "Other"}}, {"scene": "o", "kind": "quote", "ref": ["suspicious[3]", "established[3]"], "text": "Those payments are separate from the refunds.", "t0": 40.88, "t1": 42.96, "shot": "s9", "visual": {"type": "quote", "line": "Separate transactions"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 43.08, "t1": 45.3, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "The City changed the tax treatment of certain earlier affordable-housing transfers", "b": "1166 Howard received $2,010,720 in March 2024", "o": "Other affiliated partnerships paid revised tax bills in 2024"}, "look": "newsroom", "hook": "contrast"}
+{
+ "id": "affordable-housing-partnership-transfer-tax-refunds",
+ "title": "Two affordable housing partnerships received $2,392,426 in San Francisco tax refunds",
+ "seconds": 60.6,
+ "voice": "elevenlabs:iPYqcpY8j8Ap4jUf28I3",
+ "narrator": "Michael",
+ "made": "2026-11-28",
+ "key": "ab4fbc9e9f0dbf8c",
+ "words": 132,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "San Francisco lowered the transfer tax on certain earlier affordable housing transactions.",
+   "t0": 0.2,
+   "t1": 5.63,
+   "shot": "s0",
+   "visual": {
+    "type": "bignum",
+    "value": "2023",
+    "label": "Housing transfer tax ordinance"
+   },
+   "wt": [
+    0.0,
+    0.34,
+    1.09,
+    1.46,
+    1.58,
+    2.08,
+    2.48,
+    2.65,
+    3.1,
+    3.61,
+    4.13,
+    4.53
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Qualifying transfers dating back to January 2017 could receive the lower rate.",
+   "t0": 5.75,
+   "t1": 11.23,
+   "shot": "s1",
+   "visual": {
+    "type": "doc",
+    "source": "law",
+    "kicker": "The City changed the tax treatment of certain earlier affordable-housing transfers",
+    "text": "Earlier transfers",
+    "mark": "Earlier"
+   },
+   "wt": [
+    0.0,
+    0.69,
+    1.32,
+    1.67,
+    1.9,
+    2.05,
+    2.59,
+    2.9,
+    3.98,
+    4.22,
+    4.68,
+    4.81,
+    5.14
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "One housing partnership had paid $2,364,720 after its limited partners exited.",
+   "t0": 11.45,
+   "t1": 17.58,
+   "shot": "s2",
+   "visual": {
+    "type": "record",
+    "source": "initial",
+    "layout": "table",
+    "heading": "1166 Howard",
+    "context": "Tax paid in 2021",
+    "rows": [
+     {
+      "label": "Original payment",
+      "value": "$2,364,720"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.29,
+    0.71,
+    1.28,
+    1.43,
+    1.77,
+    2.07,
+    2.39,
+    2.73,
+    3.06,
+    3.46,
+    4.14,
+    4.48,
+    4.68,
+    5.1,
+    5.6
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The new amount for 1166",
+   "t0": 17.7,
+   "t1": 22.62,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "initial",
+    "kicker": "1166 Howard received $2,010,720 in March 2024",
+    "text": "Revised tax",
+    "mark": "Revised"
+   },
+   "wt": [
+    0.0,
+    0.17,
+    0.4,
+    0.84,
+    1.07,
+    1.36,
+    1.94,
+    2.16,
+    2.62
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Howard was $354,000.",
+   "t0": 22.62,
+   "t1": 26.85,
+   "shot": "s3-continued",
+   "visual": {
+    "type": "doc",
+    "source": "initial",
+    "kicker": "1166 Howard received $2,010,720 in March 2024",
+    "text": "Revised tax",
+    "mark": "Revised"
+   },
+   "wt": [
+    0.04,
+    1.01,
+    1.27,
+    1.61,
+    2.07,
+    3.19,
+    3.69
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The partnership received the difference in March 2024.",
+   "t0": 26.97,
+   "t1": 30.31,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "initial",
+    "kicker": "1166 Howard received $2,010,720 in March 2024",
+    "text": "March refund",
+    "mark": "March"
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.82,
+    1.27,
+    1.39,
+    1.82,
+    1.97,
+    2.34,
+    2.64
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "Plaza Apartments separately received a",
+   "t0": 30.43,
+   "t1": 33.32,
+   "shot": "s5",
+   "visual": {
+    "type": "record",
+    "source": "confirm",
+    "layout": "table",
+    "heading": "Plaza Apartments",
+    "context": "April 2024",
+    "rows": [
+     {
+      "label": "Tax refund",
+      "value": "$381,706"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.62,
+    1.54,
+    2.15,
+    2.78
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "$381,706 tax refund.",
+   "t0": 33.32,
+   "t1": 39.33,
+   "shot": "s5-continued",
+   "visual": {
+    "type": "record",
+    "source": "confirm",
+    "layout": "table",
+    "heading": "Plaza Apartments",
+    "context": "April 2024",
+    "rows": [
+     {
+      "label": "Tax refund",
+      "value": "$381,706"
+     }
+    ]
+   },
+   "wt": [
+    0.04,
+    0.44,
+    0.91,
+    1.46,
+    2.47,
+    2.97,
+    3.77,
+    4.3,
+    5.02,
+    5.47
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "Its former partner reimbursed the remaining $79,031.",
+   "t0": 39.45,
+   "t1": 44.73,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "initial",
+    "kicker": "Plaza Apartments received $381,706 from the tax refund and $79,031 from a former partner",
+    "text": "Private reimbursement",
+    "mark": "Private"
+   },
+   "wt": [
+    0.0,
+    0.24,
+    0.64,
+    1.08,
+    1.82,
+    1.97,
+    2.47,
+    3.16,
+    4.02,
+    4.68
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The two public refunds totaled $2,392,426.",
+   "t0": 44.85,
+   "t1": 49.52,
+   "shot": "s7",
+   "visual": {
+    "type": "record",
+    "source": "confirm",
+    "layout": "table",
+    "heading": "Two public refunds",
+    "context": "March and April 2024",
+    "rows": [
+     {
+      "label": "Total",
+      "value": "$2,392,426"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.22,
+    0.7,
+    1.18,
+    1.82,
+    2.26,
+    2.56,
+    2.96,
+    3.34,
+    3.66,
+    4.07
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The same audit lists four other tax bills that were paid in 2024.",
+   "t0": 49.74,
+   "t1": 54.52,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "confirm",
+    "kicker": "Other affiliated partnerships paid revised tax bills in 2024",
+    "text": "Other bills",
+    "mark": "Other"
+   },
+   "wt": [
+    0.0,
+    0.23,
+    0.76,
+    1.52,
+    1.88,
+    2.2,
+    2.43,
+    2.75,
+    3.01,
+    3.14,
+    3.29,
+    3.6,
+    3.71,
+    4.07
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "quote",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "Those payments are separate from the refunds.",
+   "t0": 54.64,
+   "t1": 56.95,
+   "shot": "s9",
+   "visual": {
+    "type": "quote",
+    "line": "Separate transactions"
+   },
+   "wt": [
+    0.0,
+    0.34,
+    0.75,
+    0.94,
+    1.4,
+    1.56,
+    1.68
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 57.07,
+   "t1": 59.7,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.46,
+    0.92,
+    1.11,
+    1.41,
+    1.49,
+    1.6,
+    1.86,
+    2.17
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "The City changed the tax treatment of certain earlier affordable-housing transfers",
+  "b": "1166 Howard received $2,010,720 in March 2024",
+  "o": "Other affiliated partnerships paid revised tax bills in 2024"
+ },
+ "look": "newsroom",
+ "hook": "contrast"
+}

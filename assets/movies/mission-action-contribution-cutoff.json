@@ -1,1 +1,389 @@
-{"id": "mission-action-contribution-cutoff", "title": "Mission Action’s grant revenue moved into the wrong years in opposite directions", "seconds": 44.4, "voice": "tinyvoca:F2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "d1f09b8c60b9d87f", "words": 123, "beats": [{"scene": "p", "kind": "hook", "ref": ["suspicious[0]", "established[0]"], "text": "The question was when the nonprofit could count a contribution as revenue.", "t0": 0.2, "t1": 3.87, "shot": "s0", "visual": {"type": "hook", "words": ["When", "did", "the", "money", "count?"], "sub": "Unconditional support was recognized too late"}}, {"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "In fiscal year 2021, auditors proposed an increase of $251,174.", "t0": 3.99, "t1": 10.88, "shot": "s1", "visual": {"type": "bignum", "value": "$251,174", "label": "Unconditional support was recognized too late"}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "It included an unconditional payment and an omitted pledge.", "t0": 11.0, "t1": 14.04, "shot": "s2", "visual": {"type": "record", "source": "first", "layout": "table", "heading": "FY2021 contribution revenue", "context": "Dolores Street Community Services / Mission Action", "rows": [{"label": "Unconditional receipt", "value": "$195,674"}, {"label": "Omitted pledge", "value": "$55,500"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "Two years later, some contributions were recognized too early.", "t0": 14.26, "t1": 17.98, "shot": "s3", "visual": {"type": "doc", "source": "early", "kicker": "Conditional contributions recognized too soon", "text": "Conditions still applied", "mark": "Conditions"}}, {"scene": "b", "kind": "bignum", "ref": ["suspicious[1]", "established[1]"], "text": "The auditor proposed reducing revenue by $184,624.", "t0": 18.1, "t1": 23.36, "shot": "s4", "visual": {"type": "bignum", "value": "$184,624", "label": "Conditional contributions recognized too soon"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The next year the error ran in the other direction.", "t0": 23.48, "t1": 25.95, "shot": "s5", "visual": {"type": "doc", "source": "late", "kicker": "The timing error reversed direction the next year", "text": "Conditions met", "mark": "Conditions"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "The organization had left $913,791 in deferred revenue.", "t0": 26.07, "t1": 31.5, "shot": "s6", "visual": {"type": "record", "source": "late", "layout": "table", "heading": "Opposite directions", "context": "Dolores Street Community Services / Mission Action", "rows": [{"label": "FY2023", "value": "Too early"}, {"label": "FY2024", "value": "Too late"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The amounts belong to different years.", "t0": 31.62, "t1": 33.47, "shot": "s7", "visual": {"type": "doc", "source": "late", "kicker": "The timing error reversed direction the next year", "text": "Different reporting periods", "mark": "Different"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The fiscal year 2025 audit listed no current findings.", "t0": 33.69, "t1": 37.19, "shot": "s8", "visual": {"type": "doc", "source": "current", "kicker": "The FY2025 schedule recorded adoption", "text": "Current schedule", "mark": "Current"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The follow-up recommended continuing to check when grant conditions were met.", "t0": 37.31, "t1": 40.93, "shot": "s9", "visual": {"type": "doc", "source": "current", "kicker": "The FY2025 schedule recorded adoption", "text": "Grant conditions", "mark": "Grant"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 41.05, "t1": 43.52, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "Unconditional support was recognized too late", "b": "Conditional contributions recognized too soon", "o": "The FY2025 schedule recorded adoption"}, "look": "dossier", "hook": "document"}
+{
+ "id": "mission-action-contribution-cutoff",
+ "title": "Mission Action’s grant revenue moved into the wrong years in opposite directions",
+ "seconds": 43.2,
+ "voice": "elevenlabs:9PVP7ENhDskL0KYHAKtD",
+ "narrator": "Jerry B.",
+ "made": "2026-11-28",
+ "key": "c349cac6a1b8e511",
+ "words": 123,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "hook",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The question was when the nonprofit could count a contribution as revenue.",
+   "t0": 0.2,
+   "t1": 3.69,
+   "shot": "s0",
+   "visual": {
+    "type": "hook",
+    "words": [
+     "When",
+     "did",
+     "the",
+     "money",
+     "count?"
+    ],
+    "sub": "Unconditional support was recognized too late"
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.53,
+    0.85,
+    1.03,
+    1.13,
+    1.71,
+    1.87,
+    2.12,
+    2.19,
+    2.88,
+    3.03
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "In fiscal year 2021, auditors proposed an increase of $251,174.",
+   "t0": 3.81,
+   "t1": 10.43,
+   "shot": "s1",
+   "visual": {
+    "type": "bignum",
+    "value": "$251,174",
+    "label": "Unconditional support was recognized too late"
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.52,
+    0.72,
+    1.02,
+    1.96,
+    2.43,
+    2.9,
+    3.02,
+    3.44,
+    3.54,
+    3.79,
+    4.09,
+    4.66,
+    5.13,
+    5.32,
+    5.61,
+    6.19
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "It included an unconditional payment and an omitted pledge.",
+   "t0": 10.55,
+   "t1": 13.81,
+   "shot": "s2",
+   "visual": {
+    "type": "record",
+    "source": "first",
+    "layout": "table",
+    "heading": "FY2021 contribution revenue",
+    "context": "Dolores Street Community Services / Mission Action",
+    "rows": [
+     {
+      "label": "Unconditional receipt",
+      "value": "$195,674"
+     },
+     {
+      "label": "Omitted pledge",
+      "value": "$55,500"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.66,
+    0.8,
+    1.45,
+    1.9,
+    2.23,
+    2.36,
+    2.79
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Two years later, some contributions were recognized too early.",
+   "t0": 14.03,
+   "t1": 17.38,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "early",
+    "kicker": "Conditional contributions recognized too soon",
+    "text": "Conditions still applied",
+    "mark": "Conditions"
+   },
+   "wt": [
+    0.0,
+    0.18,
+    0.46,
+    1.06,
+    1.32,
+    2.01,
+    2.19,
+    2.79,
+    2.99
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The auditor proposed reducing revenue by $184,624.",
+   "t0": 17.5,
+   "t1": 23.08,
+   "shot": "s4",
+   "visual": {
+    "type": "bignum",
+    "value": "$184,624",
+    "label": "Conditional contributions recognized too soon"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.51,
+    0.96,
+    1.44,
+    1.88,
+    2.1,
+    2.3,
+    2.61,
+    3.21,
+    3.95,
+    4.27,
+    4.61,
+    5.16
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The next year the error ran in the other direction.",
+   "t0": 23.2,
+   "t1": 25.47,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "late",
+    "kicker": "The timing error reversed direction the next year",
+    "text": "Conditions met",
+    "mark": "Conditions"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.39,
+    0.61,
+    0.77,
+    1.06,
+    1.3,
+    1.39,
+    1.52,
+    1.73
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The organization had left $913,791 in deferred revenue.",
+   "t0": 25.59,
+   "t1": 30.91,
+   "shot": "s6",
+   "visual": {
+    "type": "record",
+    "source": "late",
+    "layout": "table",
+    "heading": "Opposite directions",
+    "context": "Dolores Street Community Services / Mission Action",
+    "rows": [
+     {
+      "label": "FY2023",
+      "value": "Too early"
+     },
+     {
+      "label": "FY2024",
+      "value": "Too late"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.83,
+    0.95,
+    1.22,
+    1.5,
+    1.85,
+    2.38,
+    2.85,
+    3.19,
+    3.51,
+    4.01,
+    4.38,
+    4.49,
+    4.9
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The amounts belong to different years.",
+   "t0": 31.03,
+   "t1": 32.79,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "late",
+    "kicker": "The timing error reversed direction the next year",
+    "text": "Different reporting periods",
+    "mark": "Different"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.55,
+    0.9,
+    1.0,
+    1.33
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The fiscal year 2025 audit listed no current findings.",
+   "t0": 33.01,
+   "t1": 36.45,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "current",
+    "kicker": "The FY2025 schedule recorded adoption",
+    "text": "Current schedule",
+    "mark": "Current"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.53,
+    0.73,
+    1.05,
+    1.7,
+    2.0,
+    2.39,
+    2.6,
+    2.91
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The follow-up recommended continuing to check when grant conditions were met.",
+   "t0": 36.57,
+   "t1": 40.06,
+   "shot": "s9",
+   "visual": {
+    "type": "doc",
+    "source": "current",
+    "kicker": "The FY2025 schedule recorded adoption",
+    "text": "Grant conditions",
+    "mark": "Grant"
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.63,
+    1.2,
+    1.75,
+    1.85,
+    2.15,
+    2.36,
+    2.63,
+    3.1,
+    3.27
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 40.18,
+   "t1": 42.29,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.32,
+    0.63,
+    0.79,
+    1.03,
+    1.11,
+    1.21,
+    1.47,
+    1.75
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "Unconditional support was recognized too late",
+  "b": "Conditional contributions recognized too soon",
+  "o": "The FY2025 schedule recorded adoption"
+ },
+ "look": "dossier",
+ "hook": "document"
+}

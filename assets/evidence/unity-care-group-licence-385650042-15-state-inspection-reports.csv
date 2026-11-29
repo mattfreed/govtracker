@@ -1,0 +1,16 @@
+report_date,facility_licence,state_report_type,state_report_download,verified_sha256
+2026-09-22,385650042,Facility evaluation report,https://www.ccld.dss.ca.gov/transparencyapi/api/FacilityReports?facNum=385650042&inx=18,e48db852f2998bd5dceb0ebf64ed9d9dc526df070640cc9b36014e3ef6fb541c
+2026-09-18,385650042,Facility evaluation report,https://www.ccld.dss.ca.gov/transparencyapi/api/FacilityReports?facNum=385650042&inx=17,fb77239f97a3a27a8e143f871c4887ee1b8ae728accc765b3fead26d84494b05
+2026-07-02,385650042,Facility evaluation report,https://www.ccld.dss.ca.gov/transparencyapi/api/FacilityReports?facNum=385650042&inx=15,8187c5996fd8ff17435f273d6ef520f512e766c837b6632fb13225fe0c9ee2b0
+2026-04-23,385650042,Complaint investigation report,https://www.ccld.dss.ca.gov/transparencyapi/api/FacilityReports?facNum=385650042&inx=14,600024e5d8f36b255bb6a6250f13c95cc2d8326003311894c97f0bd6bd3ffb99
+2025-11-18,385650042,Facility evaluation report,https://www.ccld.dss.ca.gov/transparencyapi/api/FacilityReports?facNum=385650042&inx=11,b0f8cd7398b9067994081a00d0d022171567a5943ef4764f238e37ba979dea06
+2025-10-16,385650042,Facility evaluation report,https://www.ccld.dss.ca.gov/transparencyapi/api/FacilityReports?facNum=385650042&inx=10,d84b42674e05483387ec470155d44de6e63cba48d2b67b40c33fbf9da8c0dda5
+2025-08-05,385650042,Facility evaluation report,https://www.ccld.dss.ca.gov/transparencyapi/api/FacilityReports?facNum=385650042&inx=9,f0a3812e7bca84fee1f7e6ab8e0840ac18dae5f380529006fd86588e81e32a08
+2024-12-13,385650042,Facility evaluation report,https://www.ccld.dss.ca.gov/transparencyapi/api/FacilityReports?facNum=385650042&inx=8,afd82f149e5cbd39818ba31b5f28213f537e4a7249bd113963338da684c11ff4
+2024-12-04,385650042,Facility evaluation report,https://www.ccld.dss.ca.gov/transparencyapi/api/FacilityReports?facNum=385650042&inx=7,6382ccd622552a5aca03baa534f0c0de878b470de503e2ee9dba02111091e463
+2023-08-16,385650042,Facility evaluation report,https://www.ccld.dss.ca.gov/transparencyapi/api/FacilityReports?facNum=385650042&inx=6,a45c2f2a0983c5d7bcdfd9cf66a033e2f4b5f7f461967d35858244fe5e44f619
+2023-01-06,385650042,Facility evaluation report,https://www.ccld.dss.ca.gov/transparencyapi/api/FacilityReports?facNum=385650042&inx=5,d7c4da0c8854407122e8f1015799e76f095e3e09b717d0c9fab0aa171f7328b0
+2022-09-27,385650042,Facility evaluation report,https://www.ccld.dss.ca.gov/transparencyapi/api/FacilityReports?facNum=385650042&inx=4,4692ef9399058c6e5df0005e59ddda878e64294aad660f229705d0c1232ee263
+2022-05-04,385650042,Complaint investigation report,https://www.ccld.dss.ca.gov/transparencyapi/api/FacilityReports?facNum=385650042&inx=1,a513808b3be9243efaadafda2c53282b0e61b8e53a3ddb305cfcea5503b7766e
+2022-03-24,385650042,Facility evaluation report,https://www.ccld.dss.ca.gov/transparencyapi/api/FacilityReports?facNum=385650042&inx=3,29256bcbdb2dfc9272c02147934e7a90ae4b41fa1a344db873a4dcc6dfb0a366
+2021-12-22,385650042,Complaint investigation report,https://www.ccld.dss.ca.gov/transparencyapi/api/FacilityReports?facNum=385650042&inx=0,823ef56aaff646998065d5e9464582c4fafb63cd90e977e1b4ffdd6b4b5d7e66

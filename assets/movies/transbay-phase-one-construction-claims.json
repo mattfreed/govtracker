@@ -1,1 +1,368 @@
-{"id": "transbay-phase-one-construction-claims", "title": "Transit center construction settlements followed a dispute over bids and change orders", "seconds": 43.5, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "37197a14ebaffabe", "words": 129, "beats": [{"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "The builder of San Francisco’s transit center sued the public authority in 2018.", "t0": 0.2, "t1": 4.79, "shot": "s0", "visual": {"type": "bignum", "value": "2018", "label": "Year the builder sued"}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "It alleged bidding delays and slow change orders, seeking at least $140 million.", "t0": 4.91, "t1": 10.06, "shot": "s1", "visual": {"type": "record", "source": "early", "layout": "table", "heading": "Construction lawsuit", "context": "2018 claim", "rows": [{"label": "Damages sought", "value": "At least $140 million"}]}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "The authority denied those allegations and filed its own claims.", "t0": 10.18, "t1": 13.32, "shot": "s2", "visual": {"type": "doc", "source": "early", "kicker": "The joint venture sued over claimed bidding delays and change-order handling", "text": "Counterclaims", "mark": "Counterclaims"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "The 2023 audit records a settlement payment of $25,152,752.", "t0": 13.54, "t1": 18.45, "shot": "s3", "visual": {"type": "record", "source": "paid", "layout": "table", "heading": "FY2023 audit", "context": "Reported payment", "rows": [{"label": "Payment", "value": "$25,152,752"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The audit does not allocate that payment among the contractors.", "t0": 18.57, "t1": 21.58, "shot": "s4", "visual": {"type": "doc", "source": "paid", "kicker": "The FY2023 audit says the authority paid $25,152,752", "text": "Payment detail", "mark": "Payment"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "The following audit reports about $40.7 million for final remaining claims.", "t0": 21.7, "t1": 26.37, "shot": "s5", "visual": {"type": "record", "source": "final", "layout": "table", "heading": "FY2024 audit", "context": "Final claims", "rows": [{"label": "Settlement", "value": "About $40.7 million"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The remaining causes of action were dismissed as Phase 1 construction formally closed.", "t0": 26.49, "t1": 30.77, "shot": "s6", "visual": {"type": "doc", "source": "final", "kicker": "The final-claims settlement is reported at about $40.7 million", "text": "Phase closed", "mark": "Phase"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "Both reports describe releases, but they do not reconcile the two figures.", "t0": 30.99, "t1": 35.07, "shot": "s7", "visual": {"type": "doc", "source": "board", "kicker": "The court file and public meeting identify which settlement needs reconciling", "text": "Settlement records", "mark": "Settlement"}}, {"scene": "o", "kind": "quote", "ref": ["suspicious[3]", "established[3]"], "text": "The 2024 audit and public court file identify which signed releases and payments should match.", "t0": 35.19, "t1": 40.23, "shot": "s8", "visual": {"type": "quote", "line": "Public court case"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 40.35, "t1": 42.57, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "The joint venture sued over claimed bidding delays and change-order handling", "b": "The FY2023 audit says the authority paid $25,152,752", "o": "The court file and public meeting identify which settlement needs reconciling"}, "look": "newsroom", "hook": "number"}
+{
+ "id": "transbay-phase-one-construction-claims",
+ "title": "Transit center construction settlements followed a dispute over bids and change orders",
+ "seconds": 53.5,
+ "voice": "elevenlabs:iPYqcpY8j8Ap4jUf28I3",
+ "narrator": "Michael",
+ "tempo": 1.014,
+ "made": "2026-11-28",
+ "key": "62e405a5b7709b7c",
+ "words": 129,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The builder of San Francisco’s transit center sued the public authority in 2018.",
+   "t0": 0.2,
+   "t1": 5.21,
+   "shot": "s0",
+   "visual": {
+    "type": "bignum",
+    "value": "2018",
+    "label": "Year the builder sued"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.46,
+    0.57,
+    0.79,
+    1.44,
+    1.86,
+    2.22,
+    2.55,
+    2.65,
+    2.99,
+    3.83,
+    4.03,
+    4.37
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "It alleged bidding delays and slow change orders, seeking at least $140 million.",
+   "t0": 5.33,
+   "t1": 12.19,
+   "shot": "s1",
+   "visual": {
+    "type": "record",
+    "source": "early",
+    "layout": "table",
+    "heading": "Construction lawsuit",
+    "context": "2018 claim",
+    "rows": [
+     {
+      "label": "Damages sought",
+      "value": "At least $140 million"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.71,
+    1.04,
+    1.6,
+    1.8,
+    2.19,
+    2.57,
+    3.41,
+    3.79,
+    3.91,
+    4.74,
+    5.01,
+    5.51,
+    5.88,
+    6.27
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The authority denied those allegations and filed its own claims.",
+   "t0": 12.31,
+   "t1": 16.71,
+   "shot": "s2",
+   "visual": {
+    "type": "doc",
+    "source": "early",
+    "kicker": "The joint venture sued over claimed bidding delays and change-order handling",
+    "text": "Counterclaims",
+    "mark": "Counterclaims"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.7,
+    1.23,
+    1.49,
+    2.49,
+    2.85,
+    3.31,
+    3.49,
+    3.75
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The 2023 audit records a settlement payment of $25,152,752.",
+   "t0": 16.93,
+   "t1": 23.15,
+   "shot": "s3",
+   "visual": {
+    "type": "record",
+    "source": "paid",
+    "layout": "table",
+    "heading": "FY2023 audit",
+    "context": "Reported payment",
+    "rows": [
+     {
+      "label": "Payment",
+      "value": "$25,152,752"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.21,
+    0.62,
+    1.24,
+    1.6,
+    2.05,
+    2.15,
+    2.6,
+    3.32,
+    3.52,
+    3.8,
+    4.67,
+    4.98,
+    5.27,
+    5.65
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The audit does not allocate that payment among the contractors.",
+   "t0": 23.27,
+   "t1": 26.61,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "paid",
+    "kicker": "The FY2023 audit says the authority paid $25,152,752",
+    "text": "Payment detail",
+    "mark": "Payment"
+   },
+   "wt": [
+    0.0,
+    0.17,
+    0.5,
+    0.72,
+    0.99,
+    1.55,
+    1.76,
+    2.18,
+    2.46,
+    2.57
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The following audit reports about $40.7 million for final remaining claims.",
+   "t0": 26.73,
+   "t1": 32.25,
+   "shot": "s5",
+   "visual": {
+    "type": "record",
+    "source": "final",
+    "layout": "table",
+    "heading": "FY2024 audit",
+    "context": "Final claims",
+    "rows": [
+     {
+      "label": "Settlement",
+      "value": "About $40.7 million"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.6,
+    0.89,
+    1.39,
+    1.7,
+    2.06,
+    2.39,
+    2.78,
+    3.23,
+    3.95,
+    4.17,
+    4.52,
+    4.94
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The remaining causes of action were dismissed as Phase 1 construction formally closed.",
+   "t0": 32.37,
+   "t1": 37.64,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "final",
+    "kicker": "The final-claims settlement is reported at about $40.7 million",
+    "text": "Phase closed",
+    "mark": "Phase"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.66,
+    1.14,
+    1.25,
+    1.61,
+    1.78,
+    2.33,
+    2.51,
+    3.07,
+    3.43,
+    4.1,
+    4.55
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "Both reports describe releases, but they do not reconcile the two figures.",
+   "t0": 37.86,
+   "t1": 42.98,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "board",
+    "kicker": "The court file and public meeting identify which settlement needs reconciling",
+    "text": "Settlement records",
+    "mark": "Settlement"
+   },
+   "wt": [
+    0.0,
+    0.36,
+    0.91,
+    1.48,
+    2.67,
+    2.87,
+    3.03,
+    3.2,
+    3.5,
+    4.18,
+    4.3,
+    4.55
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "quote",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The 2024 audit and public court file identify which signed releases and payments should match.",
+   "t0": 43.1,
+   "t1": 49.9,
+   "shot": "s8",
+   "visual": {
+    "type": "quote",
+    "line": "Public court case"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.52,
+    1.14,
+    1.53,
+    1.71,
+    2.14,
+    2.45,
+    3.15,
+    3.9,
+    4.28,
+    4.74,
+    5.25,
+    5.4,
+    6.05,
+    6.34
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 50.02,
+   "t1": 52.62,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.45,
+    0.91,
+    1.09,
+    1.39,
+    1.47,
+    1.57,
+    1.84,
+    2.14
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "The joint venture sued over claimed bidding delays and change-order handling",
+  "b": "The FY2023 audit says the authority paid $25,152,752",
+  "o": "The court file and public meeting identify which settlement needs reconciling"
+ },
+ "look": "newsroom",
+ "hook": "number"
+}

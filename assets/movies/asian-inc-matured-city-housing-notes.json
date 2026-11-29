@@ -1,1 +1,398 @@
-{"id": "asian-inc-matured-city-housing-notes", "title": "Seven expired City housing notes still appeared on ASIAN, Inc.’s books", "seconds": 49.2, "voice": "tinyvoca:F2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "243671da46353599", "words": 131, "beats": [{"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "This is an investigative lead. In 2016, a housing nonprofit was discussing expired City loans.", "t0": 0.2, "t1": 6.78, "shot": "s0", "visual": {"type": "bignum", "value": "$2,184,834", "label": "Seven housing notes"}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "Some notes could be forgiven or extended under their agreements.", "t0": 6.9, "t1": 10.06, "shot": "s1", "visual": {"type": "doc", "source": "finding", "kicker": "A prior audit finding led the housing nonprofit to discuss expired City loans", "text": "Loan terms", "mark": "Loan"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "Seven balances still appeared in the 2024 audit, totaling about $2.18 million.", "t0": 10.28, "t1": 16.12, "shot": "s2", "visual": {"type": "record", "source": "current2", "layout": "table", "heading": "Borrower accounts", "context": "Seven expired terms", "rows": [{"label": "Principal", "value": "$2,184,834"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "Five were described as potentially extendable. Two were described as forgivable.", "t0": 16.24, "t1": 21.05, "shot": "s3", "visual": {"type": "doc", "source": "current1", "kicker": "Seven balances were still on the borrower’s FY2024 books", "text": "Loan categories", "mark": "Loan"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The figures are principal on the borrower’s books.", "t0": 21.17, "t1": 23.52, "shot": "s4", "visual": {"type": "doc", "source": "current1", "kicker": "Seven balances were still on the borrower’s FY2024 books", "text": "Principal", "mark": "Principal"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "One note carried the same balance and interest rate, but two reported end dates.", "t0": 23.64, "t1": 28.13, "shot": "s5", "visual": {"type": "doc", "source": "old2", "kicker": "A $221,685 line has two reported end dates", "text": "End dates", "mark": "End"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "The 2016 report gave 1999. Later reports gave 1996.", "t0": 28.25, "t1": 33.81, "shot": "s6", "visual": {"type": "record", "source": "old2", "layout": "table", "heading": "Same $221,685 balance", "context": "Reported year the term ended", "rows": [{"label": "FY2016", "value": "1999"}, {"label": "FY2024", "value": "1996"}]}}, {"scene": "o", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "The City lists 28 income-restricted units at 421 Turk.", "t0": 34.03, "t1": 38.04, "shot": "s7", "visual": {"type": "record", "source": "city", "layout": "table", "heading": "City portfolio", "context": "Affordable housing units", "rows": [{"label": "421 Turk", "value": "28"}, {"label": "525 O’Farrell", "value": "26"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "It does not tie these seven balances to individual properties.", "t0": 38.16, "t1": 41.57, "shot": "s8", "visual": {"type": "doc", "source": "affiliates", "kicker": "The City portfolio identifies projects but does not attach balances to properties", "text": "City projects", "mark": "City"}}, {"scene": "o", "kind": "quote", "ref": ["suspicious[3]", "established[3]"], "text": "The signed notes would establish what the City actually agreed to collect or forgive.", "t0": 41.69, "t1": 45.87, "shot": "s9", "visual": {"type": "quote", "line": "Signed notes"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "A lead is a question, not an accusation.", "t0": 45.99, "t1": 48.33, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "A prior audit finding led the housing nonprofit to discuss expired City loans", "b": "Seven balances were still on the borrower’s FY2024 books", "o": "The City portfolio identifies projects but does not attach balances to properties"}, "look": "terminal", "hook": "document"}
+{
+ "id": "asian-inc-matured-city-housing-notes",
+ "title": "Seven expired City housing notes still appeared on ASIAN, Inc.’s books",
+ "seconds": 45.7,
+ "voice": "elevenlabs:9PVP7ENhDskL0KYHAKtD",
+ "narrator": "Jerry B.",
+ "made": "2026-11-28",
+ "key": "12e9a5eb8ca5a4c8",
+ "words": 131,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "This is an investigative lead. In 2016, a housing nonprofit was discussing expired City loans.",
+   "t0": 0.2,
+   "t1": 6.33,
+   "shot": "s0",
+   "visual": {
+    "type": "bignum",
+    "value": "$2,184,834",
+    "label": "Seven housing notes"
+   },
+   "wt": [
+    0.0,
+    0.21,
+    0.34,
+    0.46,
+    1.19,
+    1.78,
+    1.97,
+    2.27,
+    3.09,
+    3.23,
+    3.58,
+    4.16,
+    4.3,
+    4.87,
+    5.44,
+    5.72
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Some notes could be forgiven or extended under their agreements.",
+   "t0": 6.45,
+   "t1": 9.31,
+   "shot": "s1",
+   "visual": {
+    "type": "doc",
+    "source": "finding",
+    "kicker": "A prior audit finding led the housing nonprofit to discuss expired City loans",
+    "text": "Loan terms",
+    "mark": "Loan"
+   },
+   "wt": [
+    0.0,
+    0.3,
+    0.52,
+    0.67,
+    0.8,
+    1.26,
+    1.41,
+    1.89,
+    2.09,
+    2.29
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Seven balances still appeared in the 2024 audit, totaling about $2.18 million.",
+   "t0": 9.53,
+   "t1": 15.2,
+   "shot": "s2",
+   "visual": {
+    "type": "record",
+    "source": "current2",
+    "layout": "table",
+    "heading": "Borrower accounts",
+    "context": "Seven expired terms",
+    "rows": [
+     {
+      "label": "Principal",
+      "value": "$2,184,834"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.35,
+    0.82,
+    1.08,
+    1.44,
+    1.53,
+    1.63,
+    1.92,
+    2.45,
+    3.05,
+    3.5,
+    3.82,
+    4.07,
+    4.38,
+    4.64,
+    4.87,
+    5.23
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Five were described as potentially extendable. Two were described as forgivable.",
+   "t0": 15.32,
+   "t1": 19.42,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "current1",
+    "kicker": "Seven balances were still on the borrower’s FY2024 books",
+    "text": "Loan categories",
+    "mark": "Loan"
+   },
+   "wt": [
+    0.0,
+    0.27,
+    0.41,
+    0.85,
+    0.95,
+    1.51,
+    2.46,
+    2.69,
+    2.84,
+    3.39,
+    3.52
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The figures are principal on the borrower’s books.",
+   "t0": 19.54,
+   "t1": 21.66,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "current1",
+    "kicker": "Seven balances were still on the borrower’s FY2024 books",
+    "text": "Principal",
+    "mark": "Principal"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.48,
+    0.59,
+    1.06,
+    1.16,
+    1.28,
+    1.72
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "One note carried the same balance and interest rate, but two reported end dates.",
+   "t0": 21.78,
+   "t1": 25.75,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "old2",
+    "kicker": "A $221,685 line has two reported end dates",
+    "text": "End dates",
+    "mark": "End"
+   },
+   "wt": [
+    0.0,
+    0.24,
+    0.46,
+    0.74,
+    0.85,
+    1.13,
+    1.46,
+    1.58,
+    1.9,
+    2.57,
+    2.77,
+    3.01,
+    3.44,
+    3.59
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The 2016 report gave 1999. Later reports gave 1996.",
+   "t0": 25.87,
+   "t1": 30.94,
+   "shot": "s6",
+   "visual": {
+    "type": "record",
+    "source": "old2",
+    "layout": "table",
+    "heading": "Same $221,685 balance",
+    "context": "Reported year the term ended",
+    "rows": [
+     {
+      "label": "FY2016",
+      "value": "1999"
+     },
+     {
+      "label": "FY2024",
+      "value": "1996"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.45,
+    0.92,
+    1.29,
+    1.55,
+    1.98,
+    3.02,
+    3.34,
+    3.72,
+    3.96,
+    4.39
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The City lists 28 income-restricted units at 421 Turk.",
+   "t0": 31.16,
+   "t1": 34.93,
+   "shot": "s7",
+   "visual": {
+    "type": "record",
+    "source": "city",
+    "layout": "table",
+    "heading": "City portfolio",
+    "context": "Affordable housing units",
+    "rows": [
+     {
+      "label": "421 Turk",
+      "value": "28"
+     },
+     {
+      "label": "525 O’Farrell",
+      "value": "26"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.46,
+    0.68,
+    1.18,
+    2.0,
+    2.32,
+    2.43,
+    2.65,
+    2.91,
+    3.41
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "It does not tie these seven balances to individual properties.",
+   "t0": 35.05,
+   "t1": 38.14,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "affiliates",
+    "kicker": "The City portfolio identifies projects but does not attach balances to properties",
+    "text": "City projects",
+    "mark": "City"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.36,
+    0.54,
+    0.81,
+    1.01,
+    1.32,
+    1.81,
+    1.96,
+    2.5
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "quote",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The signed notes would establish what the City actually agreed to collect or forgive.",
+   "t0": 38.26,
+   "t1": 42.33,
+   "shot": "s9",
+   "visual": {
+    "type": "quote",
+    "line": "Signed notes"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.52,
+    0.76,
+    0.94,
+    1.47,
+    1.63,
+    1.76,
+    2.1,
+    2.56,
+    2.92,
+    3.04,
+    3.43,
+    3.56
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "A lead is a question, not an accusation.",
+   "t0": 42.45,
+   "t1": 44.8,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.38,
+    0.5,
+    0.58,
+    1.3,
+    1.53,
+    1.63
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "A prior audit finding led the housing nonprofit to discuss expired City loans",
+  "b": "Seven balances were still on the borrower’s FY2024 books",
+  "o": "The City portfolio identifies projects but does not attach balances to properties"
+ },
+ "look": "terminal",
+ "hook": "document"
+}

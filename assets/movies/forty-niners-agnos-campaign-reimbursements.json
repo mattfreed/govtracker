@@ -1,1 +1,383 @@
-{"id": "forty-niners-agnos-campaign-reimbursements", "title": "Fifteen names, one source behind contributions to the 1991 Agnos campaign", "seconds": 42.8, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "87cc35fb7d9fc3d0", "words": 123, "beats": [{"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "Fifteen people appeared as campaign donors. The state found a single source behind them.", "t0": 0.2, "t1": 4.9, "shot": "s0", "visual": {"type": "bignum", "value": "15", "label": "Individuals listed as donors"}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "The San Francisco Forty-Niners funded the contributions to the Agnos for Mayor committee.", "t0": 5.02, "t1": 9.4, "shot": "s1", "visual": {"type": "doc", "source": "official", "kicker": "The names on the campaign contributions", "text": "1991 contributions", "mark": "1991"}}, {"scene": "b", "kind": "bignum", "ref": ["suspicious[1]", "established[1]"], "text": "The state chair described $7,500 passing through the group.", "t0": 9.62, "t1": 13.55, "shot": "s2", "visual": {"type": "bignum", "value": "$7,500", "label": "The reimbursements crossed a second employer"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The names included team employees, spouses and security guards.", "t0": 13.67, "t1": 17.07, "shot": "s3", "visual": {"type": "doc", "source": "announcement", "kicker": "The reimbursements crossed a second employer", "text": "The contributors", "mark": "The"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "A security supervisor reimbursed six guards. The team’s finance officer reimbursed the supervisor.", "t0": 17.19, "t1": 22.86, "shot": "s4", "visual": {"type": "doc", "source": "announcement", "kicker": "The reimbursements crossed a second employer", "text": "The reimbursements", "mark": "The"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "The state counted 15 violations under each of two rules.", "t0": 22.98, "t1": 26.14, "shot": "s5", "visual": {"type": "record", "source": "official", "layout": "table", "heading": "Two statutory counts", "context": "1991 San Francisco mayoral campaign", "rows": [{"label": "Section 84301", "value": "15 counts"}, {"label": "Section 84302", "value": "15 counts"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "Those counts covered the same contributions.", "t0": 26.26, "t1": 28.42, "shot": "s6", "visual": {"type": "doc", "source": "official", "kicker": "Two rules applied to the same fifteen contributions", "text": "Two rules", "mark": "Two"}}, {"scene": "o", "kind": "bignum", "ref": ["suspicious[3]", "established[3]"], "text": "The state recorded a $60,000 administrative penalty.", "t0": 28.64, "t1": 31.98, "shot": "s7", "visual": {"type": "bignum", "value": "$60,000", "label": "The state recorded a $60,000 penalty"}}, {"scene": "o", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "The chair attributed half the assessment to the team and half to the finance officer.", "t0": 32.1, "t1": 36.07, "shot": "s8", "visual": {"type": "record", "source": "announcement", "layout": "table", "heading": "Announced assessment", "context": "1991 San Francisco mayoral campaign", "rows": [{"label": "Team", "value": "$30,000"}, {"label": "Finance officer", "value": "$30,000"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The decision does not find that the candidate knew about the reimbursements.", "t0": 36.19, "t1": 39.57, "shot": "s9", "visual": {"type": "doc", "source": "official", "kicker": "The state recorded a $60,000 penalty", "text": "Candidate knowledge", "mark": "Candidate"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 39.69, "t1": 41.91, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "The names on the campaign contributions", "b": "The reimbursements crossed a second employer", "o": "The state recorded a $60,000 penalty"}, "look": "newsroom", "hook": "question"}
+{
+ "id": "forty-niners-agnos-campaign-reimbursements",
+ "title": "Fifteen names, one source behind contributions to the 1991 Agnos campaign",
+ "seconds": 44.9,
+ "voice": "elevenlabs:exurTFaGNF2gnRcPNH8I",
+ "narrator": "Phil",
+ "made": "2026-11-28",
+ "key": "a1a736972398508c",
+ "words": 123,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Fifteen people appeared as campaign donors. The state found a single source behind them.",
+   "t0": 0.2,
+   "t1": 4.7,
+   "shot": "s0",
+   "visual": {
+    "type": "bignum",
+    "value": "15",
+    "label": "Individuals listed as donors"
+   },
+   "wt": [
+    0.0,
+    0.45,
+    0.76,
+    1.12,
+    1.25,
+    1.72,
+    2.54,
+    2.73,
+    3.05,
+    3.27,
+    3.36,
+    3.7,
+    4.01,
+    4.33
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The San Francisco Forty-Niners funded the contributions to the Agnos for Mayor committee.",
+   "t0": 4.82,
+   "t1": 9.66,
+   "shot": "s1",
+   "visual": {
+    "type": "doc",
+    "source": "official",
+    "kicker": "The names on the campaign contributions",
+    "text": "1991 contributions",
+    "mark": "1991"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.34,
+    0.84,
+    1.57,
+    1.93,
+    2.05,
+    2.81,
+    2.95,
+    3.12,
+    3.63,
+    3.8,
+    4.09
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The state chair described $7,500 passing through the group.",
+   "t0": 9.88,
+   "t1": 13.83,
+   "shot": "s2",
+   "visual": {
+    "type": "bignum",
+    "value": "$7,500",
+    "label": "The reimbursements crossed a second employer"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.46,
+    0.78,
+    1.26,
+    1.57,
+    1.96,
+    2.2,
+    2.47,
+    2.84,
+    3.23,
+    3.43,
+    3.54
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The names included team employees, spouses and security guards.",
+   "t0": 13.95,
+   "t1": 17.65,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "announcement",
+    "kicker": "The reimbursements crossed a second employer",
+    "text": "The contributors",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.4,
+    0.83,
+    1.14,
+    2.03,
+    2.64,
+    2.81,
+    3.26
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "A security supervisor reimbursed six guards. The team’s finance officer reimbursed the supervisor.",
+   "t0": 17.77,
+   "t1": 23.53,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "announcement",
+    "kicker": "The reimbursements crossed a second employer",
+    "text": "The reimbursements",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.11,
+    0.58,
+    1.17,
+    1.68,
+    1.98,
+    3.12,
+    3.29,
+    3.65,
+    4.1,
+    4.56,
+    5.03,
+    5.14
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The state counted 15 violations under each of two rules.",
+   "t0": 23.65,
+   "t1": 27.18,
+   "shot": "s5",
+   "visual": {
+    "type": "record",
+    "source": "official",
+    "layout": "table",
+    "heading": "Two statutory counts",
+    "context": "1991 San Francisco mayoral campaign",
+    "rows": [
+     {
+      "label": "Section 84301",
+      "value": "15 counts"
+     },
+     {
+      "label": "Section 84302",
+      "value": "15 counts"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.5,
+    0.94,
+    1.36,
+    2.05,
+    2.28,
+    2.48,
+    2.58,
+    2.81
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "Those counts covered the same contributions.",
+   "t0": 27.3,
+   "t1": 29.46,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "official",
+    "kicker": "Two rules applied to the same fifteen contributions",
+    "text": "Two rules",
+    "mark": "Two"
+   },
+   "wt": [
+    0.0,
+    0.24,
+    0.56,
+    0.84,
+    0.94,
+    1.16
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The state recorded a $60,000 administrative penalty.",
+   "t0": 29.68,
+   "t1": 33.17,
+   "shot": "s7",
+   "visual": {
+    "type": "bignum",
+    "value": "$60,000",
+    "label": "The state recorded a $60,000 penalty"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.53,
+    1.04,
+    1.18,
+    1.58,
+    1.98,
+    2.34,
+    2.98
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The chair attributed half the assessment to the team and half to the finance officer.",
+   "t0": 33.29,
+   "t1": 37.69,
+   "shot": "s8",
+   "visual": {
+    "type": "record",
+    "source": "announcement",
+    "layout": "table",
+    "heading": "Announced assessment",
+    "context": "1991 San Francisco mayoral campaign",
+    "rows": [
+     {
+      "label": "Team",
+      "value": "$30,000"
+     },
+     {
+      "label": "Finance officer",
+      "value": "$30,000"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.48,
+    1.04,
+    1.3,
+    1.41,
+    1.87,
+    2.0,
+    2.11,
+    2.76,
+    3.05,
+    3.29,
+    3.41,
+    3.52,
+    3.96
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The decision does not find that the candidate knew about the reimbursements.",
+   "t0": 37.81,
+   "t1": 41.5,
+   "shot": "s9",
+   "visual": {
+    "type": "doc",
+    "source": "official",
+    "kicker": "The state recorded a $60,000 penalty",
+    "text": "Candidate knowledge",
+    "mark": "Candidate"
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.61,
+    0.79,
+    0.98,
+    1.3,
+    1.45,
+    1.55,
+    2.09,
+    2.31,
+    2.54,
+    2.66
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 41.62,
+   "t1": 43.99,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.32,
+    0.72,
+    0.94,
+    1.27,
+    1.38,
+    1.49,
+    1.76,
+    2.01
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "The names on the campaign contributions",
+  "b": "The reimbursements crossed a second employer",
+  "o": "The state recorded a $60,000 penalty"
+ },
+ "look": "newsroom",
+ "hook": "question"
+}

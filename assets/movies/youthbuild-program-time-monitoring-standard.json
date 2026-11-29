@@ -1,1 +1,389 @@
-{"id": "youthbuild-program-time-monitoring-standard", "title": "A YouthBuild review and its grant notices described training time differently", "seconds": 42.9, "voice": "tinyvoca:F2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "7c763d57864ce1d1", "words": 123, "beats": [{"scene": "p", "kind": "hook", "ref": ["suspicious[0]", "established[0]"], "text": "How was this San Francisco training program supposed to count participants’ time?", "t0": 0.2, "t1": 4.35, "shot": "s0", "visual": {"type": "hook", "words": ["How", "were", "the", "hours", "counted?"], "sub": "The period-specific grant notices measure program time"}}, {"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "The funding notices applied the 50 percent education minimum to the program as a whole.", "t0": 4.47, "t1": 9.03, "shot": "s1", "visual": {"type": "bignum", "value": "50 percent education", "label": "The period-specific grant notices measure program time"}}, {"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "Workforce activities had a 40 percent minimum.", "t0": 9.15, "t1": 11.86, "shot": "s2", "visual": {"type": "bignum", "value": "40 percent workforce", "label": "The period-specific grant notices measure program time"}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "The remaining 10 percent allowed several uses.", "t0": 11.98, "t1": 14.52, "shot": "s3", "visual": {"type": "record", "source": "early", "layout": "table", "heading": "Grant activity minimums", "context": "San Francisco YouthBuild", "rows": [{"label": "Education", "value": "50 percent"}, {"label": "Workforce", "value": "40 percent"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "A monitoring finding requested a plan describing how enrolled participants would adhere to those percentages.", "t0": 14.74, "t1": 20.26, "shot": "s4", "visual": {"type": "doc", "source": "finding", "kicker": "The FY2023 monitoring finding requested a written plan", "text": "Finding 2023-001", "mark": "Finding"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The published finding gives no individual attendance figures.", "t0": 20.38, "t1": 23.61, "shot": "s5", "visual": {"type": "doc", "source": "finding", "kicker": "The FY2023 monitoring finding requested a written plan", "text": "Individual attendance", "mark": "Individual"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "Success Center disputed the finding and pointed to its weekly schedule.", "t0": 23.73, "t1": 27.33, "shot": "s6", "visual": {"type": "doc", "source": "response", "kicker": "Success Center disputed the monitoring interpretation", "text": "50/40/10 weekly schedule", "mark": "50/40/10"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "It said the staff interviewed during the visit did not know the model.", "t0": 27.45, "t1": 30.6, "shot": "s7", "visual": {"type": "doc", "source": "response", "kicker": "Success Center disputed the monitoring interpretation", "text": "Provider response", "mark": "Provider"}}, {"scene": "o", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "The next audit says the Labor Department closed all nine findings in July 2024.", "t0": 30.82, "t1": 35.85, "shot": "s8", "visual": {"type": "record", "source": "closure", "layout": "table", "heading": "Follow-up status", "context": "San Francisco YouthBuild", "rows": [{"label": "Closed", "value": "July 23, 2024"}, {"label": "Current findings", "value": "None"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The closing letter would show how the agency resolved the disagreement.", "t0": 35.97, "t1": 39.41, "shot": "s9", "visual": {"type": "doc", "source": "closure", "kicker": "All nine monitoring findings were later closed", "text": "Monitoring closeout", "mark": "Monitoring"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 39.53, "t1": 42.01, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "The period-specific grant notices measure program time", "b": "The FY2023 monitoring finding requested a written plan", "o": "All nine monitoring findings were later closed"}, "look": "newsroom", "hook": "timeline"}
+{
+ "id": "youthbuild-program-time-monitoring-standard",
+ "title": "A YouthBuild review and its grant notices described training time differently",
+ "seconds": 41.3,
+ "voice": "elevenlabs:9PVP7ENhDskL0KYHAKtD",
+ "narrator": "Jerry B.",
+ "made": "2026-11-28",
+ "key": "9aec3e029d108c2b",
+ "words": 123,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "hook",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "How was this San Francisco training program supposed to count participants’ time?",
+   "t0": 0.2,
+   "t1": 4.88,
+   "shot": "s0",
+   "visual": {
+    "type": "hook",
+    "words": [
+     "How",
+     "were",
+     "the",
+     "hours",
+     "counted?"
+    ],
+    "sub": "The period-specific grant notices measure program time"
+   },
+   "wt": [
+    0.0,
+    0.23,
+    0.41,
+    0.6,
+    0.82,
+    1.37,
+    1.71,
+    2.16,
+    2.54,
+    2.66,
+    2.92,
+    3.52
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The funding notices applied the 50 percent education minimum to the program as a whole.",
+   "t0": 4.88,
+   "t1": 9.39,
+   "shot": "s1",
+   "visual": {
+    "type": "bignum",
+    "value": "50 percent education",
+    "label": "The period-specific grant notices measure program time"
+   },
+   "wt": [
+    0.04,
+    0.21,
+    0.59,
+    1.02,
+    1.4,
+    1.53,
+    1.85,
+    2.25,
+    2.85,
+    3.23,
+    3.34,
+    3.44,
+    3.98,
+    4.1,
+    4.18
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Workforce activities had a 40 percent minimum.",
+   "t0": 9.51,
+   "t1": 11.98,
+   "shot": "s2",
+   "visual": {
+    "type": "bignum",
+    "value": "40 percent workforce",
+    "label": "The period-specific grant notices measure program time"
+   },
+   "wt": [
+    0.0,
+    0.52,
+    1.07,
+    1.25,
+    1.33,
+    1.64,
+    2.04
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The remaining 10 percent allowed several uses.",
+   "t0": 12.1,
+   "t1": 14.42,
+   "shot": "s3",
+   "visual": {
+    "type": "record",
+    "source": "early",
+    "layout": "table",
+    "heading": "Grant activity minimums",
+    "context": "San Francisco YouthBuild",
+    "rows": [
+     {
+      "label": "Education",
+      "value": "50 percent"
+     },
+     {
+      "label": "Workforce",
+      "value": "40 percent"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.57,
+    0.77,
+    1.16,
+    1.5,
+    1.87
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "A monitoring finding requested a plan describing how enrolled participants would adhere to those percentages.",
+   "t0": 14.64,
+   "t1": 20.06,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "finding",
+    "kicker": "The FY2023 monitoring finding requested a written plan",
+    "text": "Finding 2023-001",
+    "mark": "Finding"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.69,
+    1.08,
+    1.55,
+    1.66,
+    1.99,
+    2.6,
+    2.77,
+    3.17,
+    3.82,
+    4.01,
+    4.37,
+    4.49,
+    4.71
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The published finding gives no individual attendance figures.",
+   "t0": 20.18,
+   "t1": 22.95,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "finding",
+    "kicker": "The FY2023 monitoring finding requested a written plan",
+    "text": "Individual attendance",
+    "mark": "Individual"
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.48,
+    0.87,
+    1.14,
+    1.35,
+    1.91,
+    2.32
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "Success Center disputed the finding and pointed to its weekly schedule.",
+   "t0": 23.07,
+   "t1": 26.64,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "response",
+    "kicker": "Success Center disputed the monitoring interpretation",
+    "text": "50/40/10 weekly schedule",
+    "mark": "50/40/10"
+   },
+   "wt": [
+    0.0,
+    0.49,
+    0.78,
+    1.22,
+    1.35,
+    1.83,
+    2.07,
+    2.41,
+    2.56,
+    2.73,
+    3.09
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "It said the staff interviewed during the visit did not know the model.",
+   "t0": 26.76,
+   "t1": 29.86,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "response",
+    "kicker": "Success Center disputed the monitoring interpretation",
+    "text": "Provider response",
+    "mark": "Provider"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.33,
+    0.45,
+    0.81,
+    1.22,
+    1.5,
+    1.64,
+    1.99,
+    2.21,
+    2.42,
+    2.63,
+    2.74
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The next audit says the Labor Department closed all nine findings in July 2024.",
+   "t0": 30.08,
+   "t1": 34.77,
+   "shot": "s8",
+   "visual": {
+    "type": "record",
+    "source": "closure",
+    "layout": "table",
+    "heading": "Follow-up status",
+    "context": "San Francisco YouthBuild",
+    "rows": [
+     {
+      "label": "Closed",
+      "value": "July 23, 2024"
+     },
+     {
+      "label": "Current findings",
+      "value": "None"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.45,
+    0.74,
+    1.07,
+    1.19,
+    1.47,
+    1.94,
+    2.3,
+    2.51,
+    2.79,
+    3.25,
+    3.35,
+    3.76,
+    4.06
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The closing letter would show how the agency resolved the disagreement.",
+   "t0": 34.89,
+   "t1": 38.17,
+   "shot": "s9",
+   "visual": {
+    "type": "doc",
+    "source": "closure",
+    "kicker": "All nine monitoring findings were later closed",
+    "text": "Monitoring closeout",
+    "mark": "Monitoring"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.54,
+    0.79,
+    0.96,
+    1.2,
+    1.38,
+    1.53,
+    2.01,
+    2.5,
+    2.61
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 38.29,
+   "t1": 40.4,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.32,
+    0.63,
+    0.79,
+    1.03,
+    1.11,
+    1.21,
+    1.47,
+    1.75
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "The period-specific grant notices measure program time",
+  "b": "The FY2023 monitoring finding requested a written plan",
+  "o": "All nine monitoring findings were later closed"
+ },
+ "look": "newsroom",
+ "hook": "timeline"
+}

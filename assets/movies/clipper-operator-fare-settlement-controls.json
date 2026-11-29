@@ -1,1 +1,466 @@
-{"id": "clipper-operator-fare-settlement-controls", "title": "Clipper operators found differences between fare reports and bank deposits", "seconds": 48.0, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "d541e6ecfac0b26f", "words": 140, "beats": [{"scene": "p", "kind": "hook", "ref": ["suspicious[0]", "established[0]"], "text": "What happens when a fare report and a bank deposit disagree?", "t0": 0.2, "t1": 3.31, "shot": "s0", "visual": {"type": "hook", "words": ["Do", "the", "fares", "match?"], "sub": "Checks against bank deposits"}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "On May 6, the SamTrans board packet reported just that.", "t0": 3.43, "t1": 6.66, "shot": "s1", "visual": {"type": "record", "source": "may", "layout": "table", "heading": "Operator checks", "context": "Clipper operator fare and operating records", "rows": [{"label": "Fare statements", "value": "Differences reported"}, {"label": "Bank deposits", "value": "Operator comparison"}]}}, {"scene": "b", "kind": "bignum", "ref": ["suspicious[1]", "established[1]"], "text": "In June, the region authorized up to $3.1 million for legacy support.", "t0": 6.88, "t1": 11.38, "shot": "s2", "visual": {"type": "bignum", "value": "$3.1 million", "label": "Legacy support"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "By October, every operator had walked through the settlement process.", "t0": 11.5, "t1": 14.87, "shot": "s3", "visual": {"type": "doc", "source": "nov", "kicker": "What the financial close resolved", "text": "Walkthroughs complete", "mark": "Walkthroughs"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "The new system processed $33.5 million in October fares.", "t0": 14.99, "t1": 19.07, "shot": "s4", "visual": {"type": "record", "source": "octvolume", "layout": "table", "heading": "October fare revenue", "context": "Clipper operator fare and operating records", "rows": [{"label": "All Clipper systems", "value": "$45.3 million"}, {"label": "Clipper 2.0", "value": "$33.5 million"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The year-end audit work was complete. The unresolved dollars were never specified.", "t0": 19.19, "t1": 23.61, "shot": "s5", "visual": {"type": "doc", "source": "nov", "kicker": "What the financial close resolved", "text": "The published denominator", "mark": "The"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "On November 16, some transactions still lacked settlement dates.", "t0": 23.73, "t1": 27.36, "shot": "s6", "visual": {"type": "record", "source": "issues", "layout": "table", "heading": "Settlement work", "context": "Clipper operator fare and operating records", "rows": [{"label": "Year-end audit", "value": "Complete"}, {"label": "Settlement dates", "value": "Some missing"}, {"label": "Apportionment rules", "value": "Under review"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "In November the board voted to move the operating assumption back six months.", "t0": 27.48, "t1": 31.21, "shot": "s7", "visual": {"type": "doc", "source": "budget", "kicker": "The approved budget bridge", "text": "Budget vote", "mark": "Budget"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "The old system gained $4.7 million in the budget.", "t0": 31.33, "t1": 34.67, "shot": "s8", "visual": {"type": "record", "source": "budget", "layout": "table", "heading": "Budget change by system", "context": "Clipper operator fare and operating records", "rows": [{"label": "Legacy operations", "value": "+$4.7 million"}, {"label": "New operations", "value": "−$5.0 million"}]}}, {"scene": "b", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "The revised operating budget fell by $0.8 million overall.", "t0": 34.79, "t1": 38.81, "shot": "s9", "visual": {"type": "record", "source": "budget", "layout": "table", "heading": "Other changes and total", "context": "Clipper operator fare and operating records", "rows": [{"label": "Payment services", "value": "+$0.1 million"}, {"label": "Miscellaneous", "value": "−$0.6 million"}, {"label": "Net operating change", "value": "−$0.8 million"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[4]", "established[4]"], "text": "Golden Gate still reported problems. Operator deposits and contractor credits are the records to check.", "t0": 39.03, "t1": 44.75, "shot": "s10", "visual": {"type": "doc", "source": "golden", "kicker": "What remained on November 20", "text": "Match the operator deposits", "mark": "Match"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 44.87, "t1": 47.09, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "Checks against bank deposits", "b": "An extension with a ceiling", "o": "What remained on November 20"}, "look": "midnight", "hook": "person"}
+{
+ "id": "clipper-operator-fare-settlement-controls",
+ "title": "Clipper operators found differences between fare reports and bank deposits",
+ "seconds": 49.9,
+ "voice": "elevenlabs:exurTFaGNF2gnRcPNH8I",
+ "narrator": "Phil",
+ "made": "2026-11-28",
+ "key": "4cec2eabfdaf7335",
+ "words": 140,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "hook",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "What happens when a fare report and a bank deposit disagree?",
+   "t0": 0.2,
+   "t1": 3.77,
+   "shot": "s0",
+   "visual": {
+    "type": "hook",
+    "words": [
+     "Do",
+     "the",
+     "fares",
+     "match?"
+    ],
+    "sub": "Checks against bank deposits"
+   },
+   "wt": [
+    0.0,
+    0.22,
+    0.56,
+    0.71,
+    0.79,
+    1.06,
+    1.41,
+    1.51,
+    1.58,
+    1.81,
+    2.28
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "On May 6, the SamTrans board packet reported just that.",
+   "t0": 3.77,
+   "t1": 7.46,
+   "shot": "s1",
+   "visual": {
+    "type": "record",
+    "source": "may",
+    "layout": "table",
+    "heading": "Operator checks",
+    "context": "Clipper operator fare and operating records",
+    "rows": [
+     {
+      "label": "Fare statements",
+      "value": "Differences reported"
+     },
+     {
+      "label": "Bank deposits",
+      "value": "Operator comparison"
+     }
+    ]
+   },
+   "wt": [
+    0.04,
+    0.27,
+    0.52,
+    1.2,
+    1.36,
+    1.94,
+    2.26,
+    2.63,
+    3.07,
+    3.34
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "In June, the region authorized up to $3.1 million for legacy support.",
+   "t0": 7.68,
+   "t1": 12.07,
+   "shot": "s2",
+   "visual": {
+    "type": "bignum",
+    "value": "$3.1 million",
+    "label": "Legacy support"
+   },
+   "wt": [
+    0.0,
+    0.2,
+    0.72,
+    0.89,
+    1.21,
+    1.66,
+    1.78,
+    1.91,
+    2.19,
+    2.45,
+    2.63,
+    2.95,
+    3.3,
+    3.46,
+    3.88
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "By October, every operator had walked through the settlement process.",
+   "t0": 12.19,
+   "t1": 16.14,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "nov",
+    "kicker": "What the financial close resolved",
+    "text": "Walkthroughs complete",
+    "mark": "Walkthroughs"
+   },
+   "wt": [
+    0.0,
+    0.21,
+    1.02,
+    1.37,
+    1.9,
+    2.06,
+    2.38,
+    2.61,
+    2.71,
+    3.14
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The new system processed $33.5 million in October fares.",
+   "t0": 16.26,
+   "t1": 20.32,
+   "shot": "s4",
+   "visual": {
+    "type": "record",
+    "source": "octvolume",
+    "layout": "table",
+    "heading": "October fare revenue",
+    "context": "Clipper operator fare and operating records",
+    "rows": [
+     {
+      "label": "All Clipper systems",
+      "value": "$45.3 million"
+     },
+     {
+      "label": "Clipper 2.0",
+      "value": "$33.5 million"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.32,
+    0.68,
+    1.2,
+    1.77,
+    2.04,
+    2.3,
+    2.61,
+    2.98,
+    3.1,
+    3.56
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The year-end audit work was complete. The unresolved dollars were never specified.",
+   "t0": 20.44,
+   "t1": 24.73,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "nov",
+    "kicker": "What the financial close resolved",
+    "text": "The published denominator",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.56,
+    0.83,
+    1.05,
+    1.21,
+    2.07,
+    2.27,
+    2.8,
+    3.2,
+    3.38,
+    3.64
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "On November 16, some transactions still lacked settlement dates.",
+   "t0": 24.85,
+   "t1": 28.63,
+   "shot": "s6",
+   "visual": {
+    "type": "record",
+    "source": "issues",
+    "layout": "table",
+    "heading": "Settlement work",
+    "context": "Clipper operator fare and operating records",
+    "rows": [
+     {
+      "label": "Year-end audit",
+      "value": "Complete"
+     },
+     {
+      "label": "Settlement dates",
+      "value": "Some missing"
+     },
+     {
+      "label": "Apportionment rules",
+      "value": "Under review"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.5,
+    1.34,
+    1.58,
+    2.19,
+    2.45,
+    2.72,
+    3.14
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "In November the board voted to move the operating assumption back six months.",
+   "t0": 28.75,
+   "t1": 32.69,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "budget",
+    "kicker": "The approved budget bridge",
+    "text": "Budget vote",
+    "mark": "Budget"
+   },
+   "wt": [
+    0.0,
+    0.19,
+    0.69,
+    0.81,
+    1.11,
+    1.4,
+    1.51,
+    1.74,
+    1.88,
+    2.39,
+    2.85,
+    3.17,
+    3.49
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The old system gained $4.7 million in the budget.",
+   "t0": 32.81,
+   "t1": 36.01,
+   "shot": "s8",
+   "visual": {
+    "type": "record",
+    "source": "budget",
+    "layout": "table",
+    "heading": "Budget change by system",
+    "context": "Clipper operator fare and operating records",
+    "rows": [
+     {
+      "label": "Legacy operations",
+      "value": "+$4.7 million"
+     },
+     {
+      "label": "New operations",
+      "value": "−$5.0 million"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.38,
+    0.79,
+    1.08,
+    1.34,
+    1.59,
+    1.88,
+    2.2,
+    2.54,
+    2.64,
+    2.74
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The revised operating budget fell by $0.8 million overall.",
+   "t0": 36.13,
+   "t1": 40.33,
+   "shot": "s9",
+   "visual": {
+    "type": "record",
+    "source": "budget",
+    "layout": "table",
+    "heading": "Other changes and total",
+    "context": "Clipper operator fare and operating records",
+    "rows": [
+     {
+      "label": "Payment services",
+      "value": "+$0.1 million"
+     },
+     {
+      "label": "Miscellaneous",
+      "value": "−$0.6 million"
+     },
+     {
+      "label": "Net operating change",
+      "value": "−$0.8 million"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.62,
+    1.06,
+    1.46,
+    1.72,
+    1.9,
+    2.26,
+    2.51,
+    2.73,
+    3.07,
+    3.41
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[4]",
+    "established[4]"
+   ],
+   "text": "Golden Gate still reported problems. Operator deposits and contractor credits are the records to check.",
+   "t0": 40.55,
+   "t1": 46.53,
+   "shot": "s10",
+   "visual": {
+    "type": "doc",
+    "source": "golden",
+    "kicker": "What remained on November 20",
+    "text": "Match the operator deposits",
+    "mark": "Match"
+   },
+   "wt": [
+    0.0,
+    0.34,
+    0.57,
+    0.85,
+    1.28,
+    2.55,
+    3.04,
+    3.6,
+    3.79,
+    4.36,
+    4.72,
+    4.89,
+    5.03,
+    5.41,
+    5.55
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 46.65,
+   "t1": 49.02,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.32,
+    0.72,
+    0.94,
+    1.27,
+    1.38,
+    1.49,
+    1.76,
+    2.01
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "Checks against bank deposits",
+  "b": "An extension with a ceiling",
+  "o": "What remained on November 20"
+ },
+ "look": "midnight",
+ "hook": "person"
+}

@@ -1,1 +1,392 @@
-{"id": "integral-studies-loan-reconciliation-records", "title": "Loan notices were missing from every file in a 123-file test", "seconds": 43.2, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "ae0f9a4ea3a7edf6", "words": 124, "beats": [{"scene": "p", "kind": "hook", "ref": ["suspicious[0]", "established[0]"], "text": "Auditors asked for the borrower notices in 123 federal loan files.", "t0": 0.2, "t1": 4.53, "shot": "s0", "visual": {"type": "hook", "words": ["The", "borrower", "test"], "sub": "Auditors could not verify the borrower notices", "source": "notices"}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "None of the 123 files had a notice available for the test.", "t0": 4.65, "t1": 8.39, "shot": "s1", "visual": {"type": "record", "source": "notices", "layout": "table", "heading": "Borrower notices", "context": "FY2019 Direct Loan sample", "rows": [{"label": "Tested", "value": "123"}, {"label": "Notice unavailable", "value": "123"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The auditors also needed monthly records matching federal cash draws to loan disbursements.", "t0": 8.61, "t1": 13.27, "shot": "s2", "visual": {"type": "doc", "source": "cash", "kicker": "Monthly cash documents were also missing", "text": "The cash check", "mark": "The"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "They could not obtain the statements for July 2018 through June 2019.", "t0": 13.39, "t1": 17.27, "shot": "s3", "visual": {"type": "record", "source": "cash", "layout": "table", "heading": "Monthly statements", "context": "FY2019", "rows": [{"label": "First month", "value": "July 2018"}, {"label": "Last month", "value": "June 2019"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The federal department closed the FY2019 findings. The next notice test found no exceptions.", "t0": 17.39, "t1": 23.31, "shot": "s4", "visual": {"type": "doc", "source": "decision", "kicker": "The two controls had different outcomes", "text": "The federal decision", "mark": "The"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "Monthly cash records were missing again, for August 2019 through January 2020.", "t0": 23.43, "t1": 28.31, "shot": "s5", "visual": {"type": "record", "source": "repeat", "layout": "table", "heading": "Monthly statements", "context": "FY2020 repeat finding", "rows": [{"label": "First month", "value": "August 2019"}, {"label": "Last month", "value": "January 2020"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The institute said its monthly process normally balanced.", "t0": 28.43, "t1": 31.29, "shot": "s6", "visual": {"type": "doc", "source": "response", "kicker": "The two controls had different outcomes", "text": "The institute’s response", "mark": "The"}}, {"scene": "o", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "The following summary ends at finding 2020-008.", "t0": 31.51, "t1": 34.14, "shot": "s7", "visual": {"type": "record", "source": "summary", "layout": "table", "heading": "FY2021 prior-finding list", "context": "Summary of FY2020 findings", "rows": [{"label": "Last listed", "value": "2020-008"}, {"label": "Repeat cash finding", "value": "2020-009"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The detailed follow-up also stops there. A separate decision for 2020-009 remains unverified.", "t0": 34.26, "t1": 39.98, "shot": "s8", "visual": {"type": "doc", "source": "detail", "kicker": "The next resolution list stops one finding early", "text": "The outstanding record", "mark": "The"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 40.1, "t1": 42.32, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "Auditors could not verify the borrower notices", "b": "Monthly cash documents were also missing", "o": "The next resolution list stops one finding early"}, "look": "kinetic", "hook": "person"}
+{
+ "id": "integral-studies-loan-reconciliation-records",
+ "title": "Loan notices were missing from every file in a 123-file test",
+ "seconds": 47.0,
+ "voice": "elevenlabs:exurTFaGNF2gnRcPNH8I",
+ "narrator": "Phil",
+ "made": "2026-11-28",
+ "key": "cf44e6fb086a881f",
+ "words": 124,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "hook",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Auditors asked for the borrower notices in 123 federal loan files.",
+   "t0": 0.2,
+   "t1": 4.83,
+   "shot": "s0",
+   "visual": {
+    "type": "hook",
+    "words": [
+     "The",
+     "borrower",
+     "test"
+    ],
+    "sub": "Auditors could not verify the borrower notices",
+    "source": "notices"
+   },
+   "wt": [
+    0.0,
+    0.47,
+    0.81,
+    0.96,
+    1.09,
+    1.55,
+    2.01,
+    2.18,
+    2.36,
+    2.64,
+    3.18,
+    3.55,
+    3.8
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "None of the 123 files had a notice available for the test.",
+   "t0": 4.95,
+   "t1": 8.68,
+   "shot": "s1",
+   "visual": {
+    "type": "record",
+    "source": "notices",
+    "layout": "table",
+    "heading": "Borrower notices",
+    "context": "FY2019 Direct Loan sample",
+    "rows": [
+     {
+      "label": "Tested",
+      "value": "123"
+     },
+     {
+      "label": "Notice unavailable",
+      "value": "123"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.24,
+    0.35,
+    0.49,
+    0.65,
+    0.92,
+    1.46,
+    1.94,
+    2.1,
+    2.19,
+    2.5,
+    2.97,
+    3.12,
+    3.24
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The auditors also needed monthly records matching federal cash draws to loan disbursements.",
+   "t0": 8.9,
+   "t1": 13.6,
+   "shot": "s2",
+   "visual": {
+    "type": "doc",
+    "source": "cash",
+    "kicker": "Monthly cash documents were also missing",
+    "text": "The cash check",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.64,
+    0.94,
+    1.24,
+    1.57,
+    1.95,
+    2.37,
+    2.75,
+    3.15,
+    3.53,
+    3.68,
+    3.93
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "They could not obtain the statements for July 2018 through June 2019.",
+   "t0": 13.72,
+   "t1": 18.42,
+   "shot": "s3",
+   "visual": {
+    "type": "record",
+    "source": "cash",
+    "layout": "table",
+    "heading": "Monthly statements",
+    "context": "FY2019",
+    "rows": [
+     {
+      "label": "First month",
+      "value": "July 2018"
+     },
+     {
+      "label": "Last month",
+      "value": "June 2019"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.17,
+    0.39,
+    0.58,
+    0.94,
+    1.04,
+    1.47,
+    1.63,
+    1.97,
+    2.26,
+    3.06,
+    3.36,
+    3.65,
+    3.96
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The federal department closed the FY2019 findings. The next notice test found no exceptions.",
+   "t0": 18.54,
+   "t1": 24.79,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "decision",
+    "kicker": "The two controls had different outcomes",
+    "text": "The federal decision",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.47,
+    0.93,
+    1.28,
+    1.4,
+    1.77,
+    1.97,
+    2.26,
+    2.65,
+    3.83,
+    4.01,
+    4.3,
+    4.6,
+    4.93,
+    5.2,
+    5.36
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "Monthly cash records were missing again, for August 2019 through January 2020.",
+   "t0": 24.91,
+   "t1": 30.97,
+   "shot": "s5",
+   "visual": {
+    "type": "record",
+    "source": "repeat",
+    "layout": "table",
+    "heading": "Monthly statements",
+    "context": "FY2020 repeat finding",
+    "rows": [
+     {
+      "label": "First month",
+      "value": "August 2019"
+     },
+     {
+      "label": "Last month",
+      "value": "January 2020"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.42,
+    0.8,
+    1.19,
+    1.38,
+    1.73,
+    2.73,
+    2.96,
+    3.27,
+    3.52,
+    4.52,
+    4.87,
+    5.42,
+    5.71
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The institute said its monthly process normally balanced.",
+   "t0": 31.09,
+   "t1": 34.2,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "response",
+    "kicker": "The two controls had different outcomes",
+    "text": "The institute’s response",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.64,
+    0.85,
+    1.03,
+    1.39,
+    1.9,
+    2.27
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The following summary ends at finding 2020-008.",
+   "t0": 34.42,
+   "t1": 37.22,
+   "shot": "s7",
+   "visual": {
+    "type": "record",
+    "source": "summary",
+    "layout": "table",
+    "heading": "FY2021 prior-finding list",
+    "context": "Summary of FY2020 findings",
+    "rows": [
+     {
+      "label": "Last listed",
+      "value": "2020-008"
+     },
+     {
+      "label": "Repeat cash finding",
+      "value": "2020-009"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.17,
+    0.62,
+    0.99,
+    1.23,
+    1.36,
+    1.73,
+    2.07
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The detailed follow-up also stops there. A separate decision for 2020-009 remains unverified.",
+   "t0": 37.34,
+   "t1": 43.59,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "detail",
+    "kicker": "The next resolution list stops one finding early",
+    "text": "The outstanding record",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.21,
+    0.64,
+    1.15,
+    1.51,
+    1.85,
+    2.82,
+    3.01,
+    3.34,
+    3.79,
+    3.94,
+    4.24,
+    4.81,
+    5.21
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 43.71,
+   "t1": 46.08,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.32,
+    0.72,
+    0.94,
+    1.27,
+    1.38,
+    1.49,
+    1.76,
+    2.01
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "Auditors could not verify the borrower notices",
+  "b": "Monthly cash documents were also missing",
+  "o": "The next resolution list stops one finding early"
+ },
+ "look": "kinetic",
+ "hook": "person"
+}

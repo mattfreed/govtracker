@@ -1,1 +1,400 @@
-{"id": "international-hotel-affiliate-payroll", "title": "Three audits trace an International Hotel payroll charge to the wrong affiliate", "seconds": 40.1, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "9358da664999f7a5", "words": 127, "beats": [{"scene": "p", "kind": "hook", "ref": ["suspicious[0]", "established[0]"], "text": "At the International Hotel, three annual audits tell the story of one payroll error.", "t0": 0.2, "t1": 4.67, "shot": "s0", "visual": {"type": "hook", "words": ["Who", "paid", "the", "payroll?"], "sub": "The project and its payroll arrangements"}}, {"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "The building has 105 affordable senior homes on Kearny Street in San Francisco.", "t0": 4.79, "t1": 9.48, "shot": "s1", "visual": {"type": "bignum", "value": "105", "label": "Affordable senior homes"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "The first audit says payroll was charged to the wrong affiliate.", "t0": 9.7, "t1": 12.76, "shot": "s2", "visual": {"type": "record", "layout": "table", "source": "initial", "heading": "Affiliate payroll", "context": "Audit records", "rows": [{"label": "Audit", "value": "FY2016"}, {"label": "Charged", "value": "$4,553"}]}}, {"scene": "b", "kind": "bignum", "ref": ["suspicious[1]", "established[1]"], "text": "The amount recorded in 2016 was $4,553.", "t0": 12.88, "t1": 17.18, "shot": "s3", "visual": {"type": "bignum", "value": "$4,553", "label": "The first audit recorded the affiliate charge"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "That audit said the affiliate was later repaid.", "t0": 17.3, "t1": 19.59, "shot": "s4", "visual": {"type": "doc", "source": "initial", "kicker": "The first audit recorded the affiliate charge", "text": "FY2016 disclosure", "mark": "FY2016"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "A year later, the audit still carried a balance.", "t0": 19.71, "t1": 22.19, "shot": "s5", "visual": {"type": "record", "source": "interim", "layout": "table", "heading": "Comparative balance", "context": "International Hotel Senior Housing, Inc.", "rows": [{"label": "FY2016", "value": "$4,553"}, {"label": "FY2017", "value": "$4,533"}]}}, {"scene": "b", "kind": "bignum", "ref": ["suspicious[2]", "established[2]"], "text": "It showed $4,533 due and described repayment as pending.", "t0": 22.31, "t1": 26.92, "shot": "s6", "visual": {"type": "bignum", "value": "$4,533", "label": "The next filing carried a balance"}}, {"scene": "o", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "By the end of 2018 the balance was zero.", "t0": 27.14, "t1": 29.53, "shot": "s7", "visual": {"type": "record", "source": "closing", "layout": "table", "heading": "Affiliate payable", "context": "International Hotel Senior Housing, Inc.", "rows": [{"label": "FY2017", "value": "$4,533"}, {"label": "FY2018", "value": "$0"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The later note confirms reimbursement but leaves the twenty-dollar difference unexplained.", "t0": 29.65, "t1": 33.83, "shot": "s8", "visual": {"type": "doc", "source": "closing", "kicker": "By FY2018 the affiliate line was zero", "text": "Reimbursement reported", "mark": "Reimbursement"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The records do not identify a loss to the City or to HUD.", "t0": 33.95, "t1": 36.89, "shot": "s9", "visual": {"type": "doc", "source": "closing", "kicker": "By FY2018 the affiliate line was zero", "text": "Funding source unknown", "mark": "Funding"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 37.01, "t1": 39.23, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "The project and its payroll arrangements", "b": "The first audit recorded the affiliate charge", "o": "By FY2018 the affiliate line was zero"}, "look": "dossier", "hook": "number"}
+{
+ "id": "international-hotel-affiliate-payroll",
+ "title": "Three audits trace an International Hotel payroll charge to the wrong affiliate",
+ "seconds": 50.1,
+ "voice": "elevenlabs:iPYqcpY8j8Ap4jUf28I3",
+ "narrator": "Michael",
+ "made": "2026-11-28",
+ "key": "ef9941fee018977c",
+ "words": 127,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "hook",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "At the International Hotel, three annual audits tell the story of one payroll error.",
+   "t0": 0.2,
+   "t1": 5.85,
+   "shot": "s0",
+   "visual": {
+    "type": "hook",
+    "words": [
+     "Who",
+     "paid",
+     "the",
+     "payroll?"
+    ],
+    "sub": "The project and its payroll arrangements"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.28,
+    0.91,
+    1.98,
+    2.46,
+    2.97,
+    3.39,
+    3.67,
+    3.79,
+    4.28,
+    4.46,
+    4.73,
+    5.25
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The building has 105 affordable senior homes on Kearny Street in San Francisco.",
+   "t0": 5.97,
+   "t1": 11.12,
+   "shot": "s1",
+   "visual": {
+    "type": "bignum",
+    "value": "105",
+    "label": "Affordable senior homes"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.58,
+    0.87,
+    1.14,
+    1.55,
+    2.01,
+    2.56,
+    2.97,
+    3.44,
+    3.59,
+    3.91,
+    4.19,
+    4.3,
+    4.49
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The first audit says payroll was charged to the wrong affiliate.",
+   "t0": 11.34,
+   "t1": 14.69,
+   "shot": "s2",
+   "visual": {
+    "type": "record",
+    "layout": "table",
+    "source": "initial",
+    "heading": "Affiliate payroll",
+    "context": "Audit records",
+    "rows": [
+     {
+      "label": "Audit",
+      "value": "FY2016"
+     },
+     {
+      "label": "Charged",
+      "value": "$4,553"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.49,
+    0.78,
+    1.06,
+    1.53,
+    1.75,
+    2.3,
+    2.44,
+    2.54,
+    2.86
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The amount recorded in 2016 was $4,553.",
+   "t0": 14.81,
+   "t1": 20.57,
+   "shot": "s3",
+   "visual": {
+    "type": "bignum",
+    "value": "$4,553",
+    "label": "The first audit recorded the affiliate charge"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.52,
+    1.04,
+    1.16,
+    1.49,
+    2.58,
+    2.84,
+    3.16,
+    3.68,
+    3.98,
+    4.35,
+    5.15
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "That audit said the affiliate was later repaid.",
+   "t0": 20.69,
+   "t1": 23.58,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "initial",
+    "kicker": "The first audit recorded the affiliate charge",
+    "text": "FY2016 disclosure",
+    "mark": "FY2016"
+   },
+   "wt": [
+    0.0,
+    0.37,
+    0.77,
+    1.07,
+    1.2,
+    1.71,
+    1.92,
+    2.25
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "A year later, the audit still carried a balance.",
+   "t0": 23.7,
+   "t1": 27.02,
+   "shot": "s5",
+   "visual": {
+    "type": "record",
+    "source": "interim",
+    "layout": "table",
+    "heading": "Comparative balance",
+    "context": "International Hotel Senior Housing, Inc.",
+    "rows": [
+     {
+      "label": "FY2016",
+      "value": "$4,553"
+     },
+     {
+      "label": "FY2017",
+      "value": "$4,533"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.18,
+    0.51,
+    1.3,
+    1.5,
+    1.89,
+    2.3,
+    2.68,
+    2.76
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "It showed $4,533 due and described repayment as pending.",
+   "t0": 27.14,
+   "t1": 33.33,
+   "shot": "s6",
+   "visual": {
+    "type": "bignum",
+    "value": "$4,533",
+    "label": "The next filing carried a balance"
+   },
+   "wt": [
+    0.0,
+    0.19,
+    0.57,
+    0.91,
+    1.41,
+    1.74,
+    2.16,
+    2.88,
+    3.3,
+    3.9,
+    4.24,
+    4.84,
+    5.48,
+    5.7
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "By the end of 2018 the balance was zero.",
+   "t0": 33.55,
+   "t1": 36.66,
+   "shot": "s7",
+   "visual": {
+    "type": "record",
+    "source": "closing",
+    "layout": "table",
+    "heading": "Affiliate payable",
+    "context": "International Hotel Senior Housing, Inc.",
+    "rows": [
+     {
+      "label": "FY2017",
+      "value": "$4,533"
+     },
+     {
+      "label": "FY2018",
+      "value": "$0"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.21,
+    0.36,
+    0.58,
+    0.72,
+    1.15,
+    1.91,
+    2.05,
+    2.45,
+    2.63
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The later note confirms reimbursement but leaves the twenty-dollar difference unexplained.",
+   "t0": 36.78,
+   "t1": 42.44,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "closing",
+    "kicker": "By FY2018 the affiliate line was zero",
+    "text": "Reimbursement reported",
+    "mark": "Reimbursement"
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.48,
+    0.74,
+    1.39,
+    2.53,
+    2.76,
+    3.18,
+    3.3,
+    3.86,
+    4.79
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The records do not identify a loss to the City or to HUD.",
+   "t0": 42.56,
+   "t1": 46.49,
+   "shot": "s9",
+   "visual": {
+    "type": "doc",
+    "source": "closing",
+    "kicker": "By FY2018 the affiliate line was zero",
+    "text": "Funding source unknown",
+    "mark": "Funding"
+   },
+   "wt": [
+    0.0,
+    0.18,
+    0.65,
+    0.86,
+    1.12,
+    1.7,
+    1.79,
+    2.18,
+    2.34,
+    2.47,
+    3.02,
+    3.36,
+    3.53
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 46.61,
+   "t1": 49.24,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.46,
+    0.92,
+    1.11,
+    1.41,
+    1.49,
+    1.6,
+    1.86,
+    2.17
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "The project and its payroll arrangements",
+  "b": "The first audit recorded the affiliate charge",
+  "o": "By FY2018 the affiliate line was zero"
+ },
+ "look": "dossier",
+ "hook": "number"
+}

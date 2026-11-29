@@ -1,1 +1,421 @@
-{"id": "octavia-court-project-accounts-and-reserves", "title": "Octavia Court missed reserve deposits and later withdrew more than HUD approved", "seconds": 47.8, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "a7d2379bd0965a39", "words": 134, "beats": [{"scene": "p", "kind": "hook", "ref": ["suspicious[0]", "established[0]"], "text": "One month of payroll appeared twice in Octavia Court’s accounts.", "t0": 0.2, "t1": 3.29, "shot": "s0", "visual": {"type": "hook", "words": ["Duplicate", "posting"], "sub": "A duplicate payroll entry and late deposits appeared in the same housing audit"}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "The 2016 audit also identified $7,614 in late reserve deposits.", "t0": 3.41, "t1": 9.07, "shot": "s1", "visual": {"type": "doc", "source": "early", "kicker": "A duplicate payroll entry and late deposits appeared in the same housing audit", "text": "Reserve deposits", "mark": "Reserve"}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "The missing deposits were made, and the property set up automatic transfers.", "t0": 9.19, "t1": 13.08, "shot": "s2", "visual": {"type": "record", "source": "fund", "layout": "table", "heading": "Reserve deposits", "context": "FY2016 audit", "rows": [{"label": "Late deposits", "value": "$7,614"}, {"label": "Later action", "value": "Automatic transfers"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "In the following two years, the accounts understated net loss.", "t0": 13.3, "t1": 16.52, "shot": "s3", "visual": {"type": "doc", "source": "early", "kicker": "The accounts understated net loss in the next two years", "text": "Net loss understated", "mark": "Net"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "The adjustments were approximately $12,000 and $15,000 in successive years.", "t0": 16.64, "t1": 21.83, "shot": "s4", "visual": {"type": "record", "source": "year3", "layout": "table", "heading": "FY2018 net loss", "context": "Financial statement finding", "rows": [{"label": "Understatement", "value": "$15,000"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The 2019 follow-up said financial reporting controls had improved.", "t0": 21.95, "t1": 25.71, "shot": "s5", "visual": {"type": "doc", "source": "early", "kicker": "The accounts understated net loss in the next two years", "text": "Financial controls", "mark": "Financial"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "A later withdrawal exceeded the amount approved by federal housing officials.", "t0": 25.83, "t1": 29.66, "shot": "s6", "visual": {"type": "doc", "source": "draw", "kicker": "A later reserve withdrawal exceeded the approved amount", "text": "Withdrawal approval", "mark": "Withdrawal"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "The excess was approximately $300.", "t0": 29.78, "t1": 32.28, "shot": "s7", "visual": {"type": "record", "source": "draw", "layout": "table", "heading": "Reserve withdrawal", "context": "FY2019", "rows": [{"label": "Beyond approval", "value": "$300"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "Separately, the project had not followed the required procurement process for its audit.", "t0": 32.4, "t1": 36.71, "shot": "s8", "visual": {"type": "doc", "source": "draw", "kicker": "A later reserve withdrawal exceeded the approved amount", "text": "Audit procurement", "mark": "Audit"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "Octavia Court funded the excess amount in early 2021.", "t0": 36.93, "t1": 40.27, "shot": "s9", "visual": {"type": "doc", "source": "repay", "kicker": "The project funded the difference and procured audit services", "text": "Amount funded", "mark": "Amount"}}, {"scene": "o", "kind": "quote", "ref": ["suspicious[3]", "established[3]"], "text": "The organization also completed the audit procurement process in late 2020.", "t0": 40.39, "t1": 44.6, "shot": "s10", "visual": {"type": "quote", "line": "Procurement completed"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 44.72, "t1": 46.94, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "A duplicate payroll entry and late deposits appeared in the same housing audit", "b": "The accounts understated net loss in the next two years", "o": "The project funded the difference and procured audit services"}, "look": "flow", "hook": "number"}
+{
+ "id": "octavia-court-project-accounts-and-reserves",
+ "title": "Octavia Court missed reserve deposits and later withdrew more than HUD approved",
+ "seconds": 47.2,
+ "voice": "elevenlabs:9PVP7ENhDskL0KYHAKtD",
+ "narrator": "Jerry B.",
+ "made": "2026-11-28",
+ "key": "bfd7fb651f408e77",
+ "words": 134,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "hook",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "One month of payroll appeared twice in Octavia Court’s accounts.",
+   "t0": 0.2,
+   "t1": 3.33,
+   "shot": "s0",
+   "visual": {
+    "type": "hook",
+    "words": [
+     "Duplicate",
+     "posting"
+    ],
+    "sub": "A duplicate payroll entry and late deposits appeared in the same housing audit"
+   },
+   "wt": [
+    0.0,
+    0.23,
+    0.46,
+    0.56,
+    0.99,
+    1.32,
+    1.73,
+    1.86,
+    2.37,
+    2.65
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The 2016 audit also identified $7,614 in late reserve deposits.",
+   "t0": 3.45,
+   "t1": 9.02,
+   "shot": "s1",
+   "visual": {
+    "type": "doc",
+    "source": "early",
+    "kicker": "A duplicate payroll entry and late deposits appeared in the same housing audit",
+    "text": "Reserve deposits",
+    "mark": "Reserve"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.44,
+    0.93,
+    1.21,
+    1.52,
+    2.15,
+    2.47,
+    2.9,
+    3.16,
+    3.46,
+    3.92,
+    4.29,
+    4.42,
+    4.63,
+    4.98
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The missing deposits were made, and the property set up automatic transfers.",
+   "t0": 9.14,
+   "t1": 12.95,
+   "shot": "s2",
+   "visual": {
+    "type": "record",
+    "source": "fund",
+    "layout": "table",
+    "heading": "Reserve deposits",
+    "context": "FY2016 audit",
+    "rows": [
+     {
+      "label": "Late deposits",
+      "value": "$7,614"
+     },
+     {
+      "label": "Later action",
+      "value": "Automatic transfers"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.44,
+    0.92,
+    1.09,
+    1.56,
+    1.75,
+    1.86,
+    2.32,
+    2.55,
+    2.7,
+    3.19
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "In the following two years, the accounts understated net loss.",
+   "t0": 13.17,
+   "t1": 16.43,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "early",
+    "kicker": "The accounts understated net loss in the next two years",
+    "text": "Net loss understated",
+    "mark": "Net"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.25,
+    0.66,
+    0.92,
+    1.47,
+    1.64,
+    2.03,
+    2.63,
+    2.84
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The adjustments were approximately $12,000 and $15,000 in successive years.",
+   "t0": 16.55,
+   "t1": 21.6,
+   "shot": "s4",
+   "visual": {
+    "type": "record",
+    "source": "year3",
+    "layout": "table",
+    "heading": "FY2018 net loss",
+    "context": "Financial statement finding",
+    "rows": [
+     {
+      "label": "Understatement",
+      "value": "$15,000"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.65,
+    0.8,
+    1.49,
+    1.83,
+    2.22,
+    2.59,
+    2.73,
+    3.2,
+    3.57,
+    3.95,
+    4.07,
+    4.64
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The 2019 follow-up said financial reporting controls had improved.",
+   "t0": 21.72,
+   "t1": 25.48,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "early",
+    "kicker": "The accounts understated net loss in the next two years",
+    "text": "Financial controls",
+    "mark": "Financial"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.45,
+    0.92,
+    1.45,
+    1.64,
+    2.17,
+    2.58,
+    3.07,
+    3.19
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "A later withdrawal exceeded the amount approved by federal housing officials.",
+   "t0": 25.6,
+   "t1": 29.16,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "draw",
+    "kicker": "A later reserve withdrawal exceeded the approved amount",
+    "text": "Withdrawal approval",
+    "mark": "Withdrawal"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.42,
+    0.93,
+    1.34,
+    1.48,
+    1.79,
+    2.16,
+    2.33,
+    2.7,
+    3.03
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The excess was approximately $300.",
+   "t0": 29.28,
+   "t1": 31.8,
+   "shot": "s7",
+   "visual": {
+    "type": "record",
+    "source": "draw",
+    "layout": "table",
+    "heading": "Reserve withdrawal",
+    "context": "FY2019",
+    "rows": [
+     {
+      "label": "Beyond approval",
+      "value": "$300"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.18,
+    0.59,
+    0.74,
+    1.46,
+    1.76,
+    2.07
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "Separately, the project had not followed the required procurement process for its audit.",
+   "t0": 31.92,
+   "t1": 36.18,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "draw",
+    "kicker": "A later reserve withdrawal exceeded the approved amount",
+    "text": "Audit procurement",
+    "mark": "Audit"
+   },
+   "wt": [
+    0.0,
+    0.8,
+    0.95,
+    1.33,
+    1.5,
+    1.73,
+    2.08,
+    2.21,
+    2.65,
+    3.15,
+    3.62,
+    3.8,
+    3.95
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "Octavia Court funded the excess amount in early 2021.",
+   "t0": 36.4,
+   "t1": 39.89,
+   "shot": "s9",
+   "visual": {
+    "type": "doc",
+    "source": "repay",
+    "kicker": "The project funded the difference and procured audit services",
+    "text": "Amount funded",
+    "mark": "Amount"
+   },
+   "wt": [
+    0.0,
+    0.64,
+    0.94,
+    1.25,
+    1.41,
+    1.8,
+    2.15,
+    2.28,
+    2.55,
+    2.84
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "quote",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The organization also completed the audit procurement process in late 2020.",
+   "t0": 40.01,
+   "t1": 44.03,
+   "shot": "s10",
+   "visual": {
+    "type": "quote",
+    "line": "Procurement completed"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.84,
+    1.14,
+    1.57,
+    1.7,
+    1.95,
+    2.44,
+    2.94,
+    3.1,
+    3.32,
+    3.62
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 44.15,
+   "t1": 46.27,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.32,
+    0.63,
+    0.79,
+    1.03,
+    1.11,
+    1.21,
+    1.47,
+    1.75
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "A duplicate payroll entry and late deposits appeared in the same housing audit",
+  "b": "The accounts understated net loss in the next two years",
+  "o": "The project funded the difference and procured audit services"
+ },
+ "look": "flow",
+ "hook": "number"
+}

@@ -1,1 +1,362 @@
-{"id": "mendelsohn-house-meal-reimbursement", "title": "An affordable-housing affiliate returned $127,097 in meal charges to Mendelsohn House", "seconds": 44.8, "voice": "tinyvoca:F2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "cf1ff66b89ee6e8d", "words": 126, "beats": [{"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "When a meal program stopped, TODCO stepped in to feed residents of Mendelsohn House.", "t0": 0.2, "t1": 4.9, "shot": "s0", "visual": {"type": "bignum", "value": "$127,097", "label": "reimbursement"}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "The building has 189 affordable homes on Folsom Street.", "t0": 5.02, "t1": 8.75, "shot": "s1", "visual": {"type": "doc", "source": "meal", "kicker": "A third-party meal program ended during the pandemic", "text": "Affordable housing", "mark": "Affordable"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The project recorded $113,532 in meal expenses in fiscal 2020.", "t0": 8.97, "t1": 15.21, "shot": "s2", "visual": {"type": "doc", "source": "charges", "kicker": "The project charged two years of meal expenses", "text": "Meal expenses", "mark": "Meal"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "It recorded another $13,565 the next year.", "t0": 15.33, "t1": 19.67, "shot": "s3", "visual": {"type": "record", "source": "charges", "layout": "table", "heading": "Meal expense", "context": "Two fiscal years", "rows": [{"label": "FY2020", "value": "$113,532"}, {"label": "FY2021", "value": "$13,565"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The project had reimbursed the affiliate, but its HUD agreement did not allow that expense.", "t0": 19.79, "t1": 24.46, "shot": "s4", "visual": {"type": "doc", "source": "refund", "kicker": "The HUD agreement did not permit the reimbursement and TODCO returned $127,097", "text": "Agreement", "mark": "Agreement"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "TODCO returned $127,097 to the project.", "t0": 24.58, "t1": 29.17, "shot": "s5", "visual": {"type": "record", "source": "ledger", "layout": "table", "heading": "Project refund", "context": "Account 7105", "rows": [{"label": "Amount", "value": "$127,097"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The refund shows up as other income in the project’s accounts.", "t0": 29.29, "t1": 32.36, "shot": "s6", "visual": {"type": "doc", "source": "refund", "kicker": "The HUD agreement did not permit the reimbursement and TODCO returned $127,097", "text": "Other income", "mark": "Other"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "A second signed report dates that same return to 2021.", "t0": 32.58, "t1": 36.11, "shot": "s7", "visual": {"type": "doc", "source": "follow", "kicker": "The following year’s signed report dates the return to 2021", "text": "Repayment year", "mark": "Repayment"}}, {"scene": "o", "kind": "quote", "ref": ["suspicious[3]", "established[3]"], "text": "The reports say the residents received meals. The dispute concerned which account could pay.", "t0": 36.23, "t1": 41.27, "shot": "s8", "visual": {"type": "quote", "line": "Project accounts"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 41.39, "t1": 43.86, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "A third-party meal program ended during the pandemic", "b": "The project charged two years of meal expenses", "o": "The following year’s signed report dates the return to 2021"}, "look": "dossier", "hook": "number"}
+{
+ "id": "mendelsohn-house-meal-reimbursement",
+ "title": "An affordable-housing affiliate returned $127,097 in meal charges to Mendelsohn House",
+ "seconds": 40.2,
+ "voice": "elevenlabs:OtHu0lbpdNTqJVqaxDtR",
+ "narrator": "Maven",
+ "made": "2026-11-28",
+ "key": "15ca861645d03751",
+ "words": 126,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "When a meal program stopped, TODCO stepped in to feed residents of Mendelsohn House.",
+   "t0": 0.2,
+   "t1": 4.45,
+   "shot": "s0",
+   "visual": {
+    "type": "bignum",
+    "value": "$127,097",
+    "label": "reimbursement"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.21,
+    0.43,
+    0.86,
+    1.56,
+    2.1,
+    2.44,
+    2.59,
+    2.7,
+    2.92,
+    3.32,
+    3.43,
+    3.87
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The building has 189 affordable homes on Folsom Street.",
+   "t0": 4.64,
+   "t1": 7.9,
+   "shot": "s1",
+   "visual": {
+    "type": "doc",
+    "source": "meal",
+    "kicker": "A third-party meal program ended during the pandemic",
+    "text": "Affordable housing",
+    "mark": "Affordable"
+   },
+   "wt": [
+    0.0,
+    0.11,
+    0.46,
+    0.63,
+    0.81,
+    1.09,
+    1.72,
+    2.19,
+    2.47,
+    2.59,
+    2.99
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The project recorded $113,532 in meal expenses in fiscal 2020.",
+   "t0": 8.19,
+   "t1": 14.05,
+   "shot": "s2",
+   "visual": {
+    "type": "doc",
+    "source": "charges",
+    "kicker": "The project charged two years of meal expenses",
+    "text": "Meal expenses",
+    "mark": "Meal"
+   },
+   "wt": [
+    0.0,
+    0.09,
+    0.44,
+    0.81,
+    0.97,
+    1.24,
+    1.64,
+    2.08,
+    2.32,
+    2.54,
+    2.99,
+    3.73,
+    3.92,
+    4.14,
+    4.77,
+    4.91,
+    5.27,
+    5.54
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "It recorded another $13,565 the next year.",
+   "t0": 14.24,
+   "t1": 17.9,
+   "shot": "s3",
+   "visual": {
+    "type": "record",
+    "source": "charges",
+    "layout": "table",
+    "heading": "Meal expense",
+    "context": "Two fiscal years",
+    "rows": [
+     {
+      "label": "FY2020",
+      "value": "$113,532"
+     },
+     {
+      "label": "FY2021",
+      "value": "$13,565"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.11,
+    0.5,
+    0.82,
+    1.27,
+    1.66,
+    1.9,
+    2.15,
+    2.7,
+    3.02,
+    3.13,
+    3.36
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The project had reimbursed the affiliate, but its HUD agreement did not allow that expense.",
+   "t0": 18.09,
+   "t1": 22.41,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "refund",
+    "kicker": "The HUD agreement did not permit the reimbursement and TODCO returned $127,097",
+    "text": "Agreement",
+    "mark": "Agreement"
+   },
+   "wt": [
+    0.0,
+    0.11,
+    0.48,
+    0.61,
+    1.08,
+    1.19,
+    2.0,
+    2.18,
+    2.35,
+    2.56,
+    3.01,
+    3.17,
+    3.33,
+    3.55,
+    3.73
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "TODCO returned $127,097 to the project.",
+   "t0": 22.6,
+   "t1": 26.57,
+   "shot": "s5",
+   "visual": {
+    "type": "record",
+    "source": "ledger",
+    "layout": "table",
+    "heading": "Project refund",
+    "context": "Account 7105",
+    "rows": [
+     {
+      "label": "Amount",
+      "value": "$127,097"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.59,
+    0.98,
+    1.15,
+    1.41,
+    1.93,
+    2.37,
+    2.92,
+    3.23,
+    3.33,
+    3.42
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The refund shows up as other income in the project’s accounts.",
+   "t0": 26.76,
+   "t1": 29.53,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "refund",
+    "kicker": "The HUD agreement did not permit the reimbursement and TODCO returned $127,097",
+    "text": "Other income",
+    "mark": "Other"
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.5,
+    0.77,
+    0.91,
+    1.02,
+    1.27,
+    1.56,
+    1.64,
+    1.73,
+    2.15
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "A second signed report dates that same return to 2021.",
+   "t0": 29.82,
+   "t1": 32.78,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "follow",
+    "kicker": "The following year’s signed report dates the return to 2021",
+    "text": "Repayment year",
+    "mark": "Repayment"
+   },
+   "wt": [
+    0.0,
+    0.11,
+    0.39,
+    0.62,
+    1.0,
+    1.27,
+    1.47,
+    1.72,
+    2.05,
+    2.14,
+    2.41
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "quote",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The reports say the residents received meals. The dispute concerned which account could pay.",
+   "t0": 32.97,
+   "t1": 37.01,
+   "shot": "s8",
+   "visual": {
+    "type": "quote",
+    "line": "Project accounts"
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.48,
+    0.64,
+    0.76,
+    1.13,
+    1.48,
+    2.13,
+    2.32,
+    2.72,
+    3.09,
+    3.29,
+    3.57,
+    3.72
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 37.2,
+   "t1": 39.34,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.31,
+    0.65,
+    0.8,
+    1.06,
+    1.17,
+    1.26,
+    1.5,
+    1.76
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "A third-party meal program ended during the pandemic",
+  "b": "The project charged two years of meal expenses",
+  "o": "The following year’s signed report dates the return to 2021"
+ },
+ "look": "dossier",
+ "hook": "number"
+}

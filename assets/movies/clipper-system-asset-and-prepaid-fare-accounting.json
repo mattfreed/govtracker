@@ -1,1 +1,378 @@
-{"id": "clipper-system-asset-and-prepaid-fare-accounting", "title": "MTC corrected two Clipper accounts for its system and riders’ prepaid fares", "seconds": 41.7, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "8253be227a0d53c7", "words": 125, "beats": [{"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "In 2016, the regional transit commission took on new obligations for Clipper.", "t0": 0.2, "t1": 4.47, "shot": "s0", "visual": {"type": "bignum", "value": "2016", "label": "Clipper operating agreement"}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "It had treated the system as a service to transit operators.", "t0": 4.59, "t1": 7.65, "shot": "s1", "visual": {"type": "doc", "source": "sums", "kicker": "A February 2016 agreement changed the commission’s obligations for the fare system", "text": "Accounting approach", "mark": "Accounting"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "In 2022, the commission corrected the value of its license and equipment.", "t0": 7.87, "t1": 11.87, "shot": "s2", "visual": {"type": "doc", "source": "rule", "kicker": "The FY2022 audit added $53,194,059 to the opening capital asset balance", "text": "Capital asset correction", "mark": "Capital"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "The entry added more than $53 million to opening assets.", "t0": 11.99, "t1": 15.68, "shot": "s3", "visual": {"type": "record", "source": "sums", "layout": "table", "heading": "Enterprise fund", "context": "Net book value added", "rows": [{"label": "Capital assets", "value": "$53,194,059"}]}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "A separate correction concerned more than $120 million on unused fare cards.", "t0": 15.8, "t1": 20.53, "shot": "s4", "visual": {"type": "record", "source": "fund", "layout": "table", "heading": "Fiduciary fund", "context": "Opening balance correction", "rows": [{"label": "Unused fares", "value": "$120,481,998"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The commission owes a distribution when a rider travels or requests a refund.", "t0": 20.65, "t1": 24.44, "shot": "s5", "visual": {"type": "doc", "source": "fund", "kicker": "A separate $120,481,998 correction concerned unused value on riders’ cards", "text": "When payment is due", "mark": "When"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The amount moved between accounting categories within the custodial fund.", "t0": 24.56, "t1": 27.95, "shot": "s6", "visual": {"type": "doc", "source": "fund", "kicker": "A separate $120,481,998 correction concerned unused value on riders’ cards", "text": "Fiduciary fund", "mark": "Fiduciary"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The audit reported no reduction in riders’ balances.", "t0": 28.07, "t1": 31.0, "shot": "s7", "visual": {"type": "doc", "source": "fund", "kicker": "A separate $120,481,998 correction concerned unused value on riders’ cards", "text": "Card balances", "mark": "Card"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The 2023 follow-up marked the accounting finding resolved.", "t0": 31.22, "t1": 34.43, "shot": "s8", "visual": {"type": "doc", "source": "next", "kicker": "The 2023 signed follow-up marked the reporting finding resolved", "text": "Audit outcome", "mark": "Audit"}}, {"scene": "o", "kind": "quote", "ref": ["suspicious[3]", "established[3]"], "text": "The two corrections concern different funds and cannot be added as missing cash.", "t0": 34.55, "t1": 38.43, "shot": "s9", "visual": {"type": "quote", "line": "Separate funds"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 38.55, "t1": 40.77, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "A February 2016 agreement changed the commission’s obligations for the fare system", "b": "The FY2022 audit added $53,194,059 to the opening capital asset balance", "o": "The 2023 signed follow-up marked the reporting finding resolved"}, "look": "kinetic", "hook": "timeline"}
+{
+ "id": "clipper-system-asset-and-prepaid-fare-accounting",
+ "title": "MTC corrected two Clipper accounts for its system and riders’ prepaid fares",
+ "seconds": 41.1,
+ "voice": "elevenlabs:9PVP7ENhDskL0KYHAKtD",
+ "narrator": "Jerry B.",
+ "made": "2026-11-28",
+ "key": "c755ef0c1e29201f",
+ "words": 125,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "In 2016, the regional transit commission took on new obligations for Clipper.",
+   "t0": 0.2,
+   "t1": 4.69,
+   "shot": "s0",
+   "visual": {
+    "type": "bignum",
+    "value": "2016",
+    "label": "Clipper operating agreement"
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.48,
+    1.25,
+    1.4,
+    1.79,
+    2.16,
+    2.62,
+    2.88,
+    3.07,
+    3.28,
+    3.94,
+    4.08
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "It had treated the system as a service to transit operators.",
+   "t0": 4.81,
+   "t1": 7.66,
+   "shot": "s1",
+   "visual": {
+    "type": "doc",
+    "source": "sums",
+    "kicker": "A February 2016 agreement changed the commission’s obligations for the fare system",
+    "text": "Accounting approach",
+    "mark": "Accounting"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.25,
+    0.59,
+    0.71,
+    1.11,
+    1.25,
+    1.35,
+    1.73,
+    1.85,
+    2.25
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "In 2022, the commission corrected the value of its license and equipment.",
+   "t0": 7.88,
+   "t1": 11.9,
+   "shot": "s2",
+   "visual": {
+    "type": "doc",
+    "source": "rule",
+    "kicker": "The FY2022 audit added $53,194,059 to the opening capital asset balance",
+    "text": "Capital asset correction",
+    "mark": "Capital"
+   },
+   "wt": [
+    0.0,
+    0.17,
+    0.46,
+    1.27,
+    1.42,
+    1.87,
+    2.31,
+    2.45,
+    2.78,
+    2.88,
+    3.05,
+    3.46,
+    3.58
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The entry added more than $53 million to opening assets.",
+   "t0": 12.02,
+   "t1": 15.58,
+   "shot": "s3",
+   "visual": {
+    "type": "record",
+    "source": "sums",
+    "layout": "table",
+    "heading": "Enterprise fund",
+    "context": "Net book value added",
+    "rows": [
+     {
+      "label": "Capital assets",
+      "value": "$53,194,059"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.47,
+    0.76,
+    0.92,
+    1.11,
+    1.8,
+    2.19,
+    2.55,
+    2.7,
+    3.06
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "A separate correction concerned more than $120 million on unused fare cards.",
+   "t0": 15.7,
+   "t1": 20.37,
+   "shot": "s4",
+   "visual": {
+    "type": "record",
+    "source": "fund",
+    "layout": "table",
+    "heading": "Fiduciary fund",
+    "context": "Opening balance correction",
+    "rows": [
+     {
+      "label": "Unused fares",
+      "value": "$120,481,998"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.49,
+    0.97,
+    1.41,
+    1.58,
+    1.79,
+    1.99,
+    2.28,
+    2.59,
+    2.93,
+    3.32,
+    3.54,
+    3.97,
+    4.21
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The commission owes a distribution when a rider travels or requests a refund.",
+   "t0": 20.49,
+   "t1": 24.3,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "fund",
+    "kicker": "A separate $120,481,998 correction concerned unused value on riders’ cards",
+    "text": "When payment is due",
+    "mark": "When"
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.56,
+    0.74,
+    0.83,
+    1.48,
+    1.65,
+    1.77,
+    2.08,
+    2.64,
+    2.86,
+    3.26,
+    3.35
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The amount moved between accounting categories within the custodial fund.",
+   "t0": 24.42,
+   "t1": 27.79,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "fund",
+    "kicker": "A separate $120,481,998 correction concerned unused value on riders’ cards",
+    "text": "Fiduciary fund",
+    "mark": "Fiduciary"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.49,
+    0.71,
+    1.03,
+    1.44,
+    2.02,
+    2.28,
+    2.38,
+    2.95
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The audit reported no reduction in riders’ balances.",
+   "t0": 27.91,
+   "t1": 30.54,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "fund",
+    "kicker": "A separate $120,481,998 correction concerned unused value on riders’ cards",
+    "text": "Card balances",
+    "mark": "Card"
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.41,
+    0.85,
+    1.04,
+    1.55,
+    1.69,
+    2.05
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The 2023 follow-up marked the accounting finding resolved.",
+   "t0": 30.76,
+   "t1": 34.16,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "next",
+    "kicker": "The 2023 signed follow-up marked the reporting finding resolved",
+    "text": "Audit outcome",
+    "mark": "Audit"
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.44,
+    0.99,
+    1.56,
+    1.82,
+    1.95,
+    2.43,
+    2.83
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "quote",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The two corrections concern different funds and cannot be added as missing cash.",
+   "t0": 34.28,
+   "t1": 37.95,
+   "shot": "s9",
+   "visual": {
+    "type": "quote",
+    "line": "Separate funds"
+   },
+   "wt": [
+    0.0,
+    0.1,
+    0.31,
+    0.84,
+    1.26,
+    1.58,
+    1.91,
+    2.03,
+    2.37,
+    2.54,
+    2.81,
+    2.95,
+    3.25
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 38.07,
+   "t1": 40.19,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.32,
+    0.63,
+    0.79,
+    1.03,
+    1.11,
+    1.21,
+    1.47,
+    1.75
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "A February 2016 agreement changed the commission’s obligations for the fare system",
+  "b": "The FY2022 audit added $53,194,059 to the opening capital asset balance",
+  "o": "The 2023 signed follow-up marked the reporting finding resolved"
+ },
+ "look": "kinetic",
+ "hook": "timeline"
+}

@@ -1,1 +1,379 @@
-{"id": "five-keys-connectivity-device-inventory", "title": "Five Keys’ $237,246 connectivity grant had incomplete device assignments", "seconds": 43.2, "voice": "tinyvoca:F2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "61a3b1c94ea6e18e", "words": 118, "beats": [{"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "In 2021, Five Keys applied for laptops, hotspots and internet service.", "t0": 0.2, "t1": 5.14, "shot": "s0", "visual": {"type": "record", "source": "awards", "layout": "table", "heading": "Application total", "context": "Requested", "rows": [{"label": "Funding", "value": "$237,245.97"}]}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "All six requests from the San Francisco school were funded.", "t0": 5.26, "t1": 8.54, "shot": "s1", "visual": {"type": "doc", "source": "form", "kicker": "A San Francisco charter school application requested $237,245.97 for internet access and computers", "text": "Funded requests", "mark": "Funded"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "Annual spending came to $237,246.", "t0": 8.76, "t1": 13.1, "shot": "s2", "visual": {"type": "record", "source": "expend", "layout": "table", "heading": "Program spending", "context": "FY2025", "rows": [{"label": "Expenditures", "value": "$237,246"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "Its inventory did not say who held some of the equipment.", "t0": 13.22, "t1": 16.05, "shot": "s3", "visual": {"type": "doc", "source": "expend", "kicker": "Five Keys recorded $237,246 in federal spending and the auditor found missing assignment records", "text": "Missing assignment details", "mark": "Missing"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "In its 2025 test, the auditor found the equipment was present and in program use.", "t0": 16.17, "t1": 21.25, "shot": "s4", "visual": {"type": "record", "source": "inventory", "layout": "table", "heading": "Equipment verified", "context": "Audit test", "rows": [{"label": "Equipment", "value": "In use"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "It identified no missing devices and questioned no costs.", "t0": 21.37, "t1": 24.55, "shot": "s5", "visual": {"type": "doc", "source": "inventory", "kicker": "The auditor found the sampled equipment in use and questioned no costs", "text": "Audit outcome", "mark": "Audit"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "A separate review found errors in the original federal spending schedule.", "t0": 24.67, "t1": 28.37, "shot": "s6", "visual": {"type": "doc", "source": "inventory", "kicker": "The auditor found the sampled equipment in use and questioned no costs", "text": "Separate reporting issue", "mark": "Separate"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "Five Keys reported additional reviews over federally funded assets.", "t0": 28.59, "t1": 32.35, "shot": "s7", "visual": {"type": "doc", "source": "follow", "kicker": "Five Keys reported changing its inventory controls and planned staff training", "text": "Inventory changes", "mark": "Inventory"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "It planned training for staff who report federal grants.", "t0": 32.47, "t1": 35.28, "shot": "s8", "visual": {"type": "doc", "source": "follow", "kicker": "Five Keys reported changing its inventory controls and planned staff training", "text": "Training", "mark": "Training"}}, {"scene": "o", "kind": "quote", "ref": ["suspicious[3]", "established[3]"], "text": "The auditor recommended checking device assignments against the inventory regularly.", "t0": 35.4, "t1": 39.75, "shot": "s9", "visual": {"type": "quote", "line": "Inventory reconciliation"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 39.87, "t1": 42.34, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "A San Francisco charter school application requested $237,245.97 for internet access and computers", "b": "Five Keys recorded $237,246 in federal spending and the auditor found missing assignment records", "o": "Five Keys reported changing its inventory controls and planned staff training"}, "look": "newsroom", "hook": "person"}
+{
+ "id": "five-keys-connectivity-device-inventory",
+ "title": "Five Keys’ $237,246 connectivity grant had incomplete device assignments",
+ "seconds": 43.2,
+ "voice": "elevenlabs:exurTFaGNF2gnRcPNH8I",
+ "narrator": "Phil",
+ "made": "2026-11-28",
+ "key": "4d8c11a6486abced",
+ "words": 118,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "In 2021, Five Keys applied for laptops, hotspots and internet service.",
+   "t0": 0.2,
+   "t1": 5.45,
+   "shot": "s0",
+   "visual": {
+    "type": "record",
+    "source": "awards",
+    "layout": "table",
+    "heading": "Application total",
+    "context": "Requested",
+    "rows": [
+     {
+      "label": "Funding",
+      "value": "$237,245.97"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.43,
+    1.43,
+    1.77,
+    2.04,
+    2.36,
+    2.52,
+    3.46,
+    4.1,
+    4.31,
+    4.75
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "All six requests from the San Francisco school were funded.",
+   "t0": 5.57,
+   "t1": 8.72,
+   "shot": "s1",
+   "visual": {
+    "type": "doc",
+    "source": "form",
+    "kicker": "A San Francisco charter school application requested $237,245.97 for internet access and computers",
+    "text": "Funded requests",
+    "mark": "Funded"
+   },
+   "wt": [
+    0.0,
+    0.27,
+    0.54,
+    0.98,
+    1.15,
+    1.26,
+    1.47,
+    1.96,
+    2.27,
+    2.45
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Annual spending came to $237,246.",
+   "t0": 8.94,
+   "t1": 13.26,
+   "shot": "s2",
+   "visual": {
+    "type": "record",
+    "source": "expend",
+    "layout": "table",
+    "heading": "Program spending",
+    "context": "FY2025",
+    "rows": [
+     {
+      "label": "Expenditures",
+      "value": "$237,246"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.41,
+    0.88,
+    1.1,
+    1.22,
+    1.4,
+    1.65,
+    2.24,
+    2.64,
+    2.79,
+    3.02,
+    3.56
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Its inventory did not say who held some of the equipment.",
+   "t0": 13.38,
+   "t1": 16.11,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "expend",
+    "kicker": "Five Keys recorded $237,246 in federal spending and the auditor found missing assignment records",
+    "text": "Missing assignment details",
+    "mark": "Missing"
+   },
+   "wt": [
+    0.0,
+    0.27,
+    0.85,
+    0.99,
+    1.14,
+    1.32,
+    1.5,
+    1.76,
+    1.94,
+    2.02,
+    2.14
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "In its 2025 test, the auditor found the equipment was present and in program use.",
+   "t0": 16.23,
+   "t1": 21.52,
+   "shot": "s4",
+   "visual": {
+    "type": "record",
+    "source": "inventory",
+    "layout": "table",
+    "heading": "Equipment verified",
+    "context": "Audit test",
+    "rows": [
+     {
+      "label": "Equipment",
+      "value": "In use"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.33,
+    0.65,
+    1.16,
+    1.98,
+    2.16,
+    2.59,
+    2.82,
+    2.93,
+    3.34,
+    3.49,
+    4.03,
+    4.28,
+    4.41,
+    4.91
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "It identified no missing devices and questioned no costs.",
+   "t0": 21.64,
+   "t1": 24.75,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "inventory",
+    "kicker": "The auditor found the sampled equipment in use and questioned no costs",
+    "text": "Audit outcome",
+    "mark": "Audit"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.73,
+    0.9,
+    1.19,
+    1.68,
+    1.84,
+    2.28,
+    2.46
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "A separate review found errors in the original federal spending schedule.",
+   "t0": 24.87,
+   "t1": 28.24,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "inventory",
+    "kicker": "The auditor found the sampled equipment in use and questioned no costs",
+    "text": "Separate reporting issue",
+    "mark": "Separate"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.54,
+    0.91,
+    1.21,
+    1.59,
+    1.7,
+    1.81,
+    2.24,
+    2.58,
+    2.95
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "Five Keys reported additional reviews over federally funded assets.",
+   "t0": 28.46,
+   "t1": 32.64,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "follow",
+    "kicker": "Five Keys reported changing its inventory controls and planned staff training",
+    "text": "Inventory changes",
+    "mark": "Inventory"
+   },
+   "wt": [
+    0.0,
+    0.37,
+    0.76,
+    1.21,
+    1.71,
+    2.21,
+    2.48,
+    2.96,
+    3.33
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "It planned training for staff who report federal grants.",
+   "t0": 32.76,
+   "t1": 35.44,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "follow",
+    "kicker": "Five Keys reported changing its inventory controls and planned staff training",
+    "text": "Training",
+    "mark": "Training"
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.49,
+    0.81,
+    0.96,
+    1.36,
+    1.51,
+    1.86,
+    2.2
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "quote",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The auditor recommended checking device assignments against the inventory regularly.",
+   "t0": 35.56,
+   "t1": 39.84,
+   "shot": "s9",
+   "visual": {
+    "type": "quote",
+    "line": "Inventory reconciliation"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.59,
+    1.1,
+    1.5,
+    1.86,
+    2.38,
+    2.68,
+    2.81,
+    3.45
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 39.96,
+   "t1": 42.32,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.32,
+    0.72,
+    0.94,
+    1.27,
+    1.38,
+    1.49,
+    1.76,
+    2.01
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "A San Francisco charter school application requested $237,245.97 for internet access and computers",
+  "b": "Five Keys recorded $237,246 in federal spending and the auditor found missing assignment records",
+  "o": "Five Keys reported changing its inventory controls and planned staff training"
+ },
+ "look": "newsroom",
+ "hook": "person"
+}

@@ -1,1 +1,426 @@
-{"id": "pier-41-ferry-rent-revenue-allocation", "title": "Pier 41 ferry rent relied on fares and passenger counts the audit could not reconcile", "seconds": 44.3, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "15e015b2be4c6d75", "words": 131, "beats": [{"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "At Pier 41, the fare you paid and where you boarded both mattered.", "t0": 0.2, "t1": 3.7, "shot": "s0", "visual": {"type": "bignum", "value": "$1,850,973", "label": "rent received"}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "Blue and Gold reported $22,041,616 in gross receipts.", "t0": 3.82, "t1": 7.61, "shot": "s1", "visual": {"type": "doc", "source": "audit", "kicker": "The Port’s rent depended on where passengers boarded", "text": "Three years of reported gross receipts", "mark": "Three"}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "The Port received $1,850,973 in total rent.", "t0": 7.73, "t1": 11.16, "shot": "s2", "visual": {"type": "record", "source": "detail", "layout": "table", "heading": "Rent already paid", "context": "Pier 41 lease", "rows": [{"label": "Minimum", "value": "$1,033,032"}, {"label": "Percentage", "value": "$817,941"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "Auditors found Clipper fares missing from one calculation.", "t0": 11.38, "t1": 14.22, "shot": "s3", "visual": {"type": "doc", "source": "detail", "kicker": "One method could push the calculation in opposite directions", "text": "Alameda and Oakland fares", "mark": "Alameda"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "Some passenger counts also included people who never used Pier 41.", "t0": 14.34, "t1": 18.09, "shot": "s4", "visual": {"type": "doc", "source": "detail", "kicker": "One method could push the calculation in opposite directions", "text": "Boardings at other landings", "mark": "Boardings"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "Those errors could move reported receipts in opposite directions.", "t0": 18.21, "t1": 21.39, "shot": "s5", "visual": {"type": "record", "source": "detail", "layout": "table", "heading": "Two directions", "context": "Pier 41 lease", "rows": [{"label": "Fares", "value": "Omitted Clipper amounts"}, {"label": "Passengers", "value": "Other stops counted"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The operator said a public transit agency collected the Clipper money directly.", "t0": 21.51, "t1": 25.37, "shot": "s6", "visual": {"type": "doc", "source": "tenant", "kicker": "The operator disputed how the lease treated public ferry fares", "text": "Operator’s response", "mark": "Operator’s"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "On the Tiburon route, the operator used two-thirds of single-ride revenue for Pier 41.", "t0": 25.49, "t1": 30.47, "shot": "s7", "visual": {"type": "doc", "source": "detail", "kicker": "The audit found other weaknesses in the rent calculation", "text": "Tiburon allocation", "mark": "Tiburon"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The audit also questioned food sales and checks on retail sublessees.", "t0": 30.59, "t1": 34.3, "shot": "s8", "visual": {"type": "doc", "source": "detail", "kicker": "The audit found other weaknesses in the rent calculation", "text": "Food sales and retail reporting", "mark": "Food"}}, {"scene": "o", "kind": "record", "ref": ["suspicious[4]", "established[4]"], "text": "The Port agreed to review all 36 months.", "t0": 34.52, "t1": 36.88, "shot": "s9", "visual": {"type": "record", "source": "port", "layout": "table", "heading": "Port reply", "context": "Pier 41 lease", "rows": [{"label": "Months", "value": "36 audit months"}, {"label": "Rent", "value": "If additional rent was due"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[4]", "established[4]"], "text": "The missing record is a calculation showing rent owed, a credit, or neither.", "t0": 37.0, "t1": 41.02, "shot": "s10", "visual": {"type": "doc", "source": "port", "kicker": "The Port agreed to verify the accounting before collecting", "text": "Request the final reconciliation", "mark": "Request"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 41.14, "t1": 43.36, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "The Port’s rent depended on where passengers boarded", "b": "One method could push the calculation in opposite directions", "o": "The Port agreed to verify the accounting before collecting"}, "look": "midnight", "hook": "question"}
+{
+ "id": "pier-41-ferry-rent-revenue-allocation",
+ "title": "Pier 41 ferry rent relied on fares and passenger counts the audit could not reconcile",
+ "seconds": 55.1,
+ "voice": "elevenlabs:iPYqcpY8j8Ap4jUf28I3",
+ "narrator": "Michael",
+ "made": "2026-11-28",
+ "key": "9ea902372ec224d8",
+ "words": 131,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "At Pier 41, the fare you paid and where you boarded both mattered.",
+   "t0": 0.2,
+   "t1": 5.53,
+   "shot": "s0",
+   "visual": {
+    "type": "bignum",
+    "value": "$1,850,973",
+    "label": "rent received"
+   },
+   "wt": [
+    0.0,
+    0.25,
+    0.68,
+    1.83,
+    2.06,
+    2.48,
+    2.71,
+    3.13,
+    3.25,
+    3.47,
+    3.65,
+    4.1,
+    4.79
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Blue and Gold reported $22,041,616 in gross receipts.",
+   "t0": 5.65,
+   "t1": 10.11,
+   "shot": "s1",
+   "visual": {
+    "type": "doc",
+    "source": "audit",
+    "kicker": "The Port’s rent depended on where passengers boarded",
+    "text": "Three years of reported gross receipts",
+    "mark": "Three"
+   },
+   "wt": [
+    0.0,
+    0.25,
+    0.39,
+    0.74,
+    1.19,
+    1.47,
+    2.22,
+    2.67,
+    3.3,
+    3.52,
+    3.84
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The Port received $1,850,973 in total rent.",
+   "t0": 10.23,
+   "t1": 15.16,
+   "shot": "s2",
+   "visual": {
+    "type": "record",
+    "source": "detail",
+    "layout": "table",
+    "heading": "Rent already paid",
+    "context": "Pier 41 lease",
+    "rows": [
+     {
+      "label": "Minimum",
+      "value": "$1,033,032"
+     },
+     {
+      "label": "Percentage",
+      "value": "$817,941"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.48,
+    1.0,
+    1.34,
+    1.7,
+    2.11,
+    2.49,
+    2.88,
+    3.94,
+    4.19,
+    4.57
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Auditors found Clipper fares missing from one calculation.",
+   "t0": 15.38,
+   "t1": 18.83,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "detail",
+    "kicker": "One method could push the calculation in opposite directions",
+    "text": "Alameda and Oakland fares",
+    "mark": "Alameda"
+   },
+   "wt": [
+    0.0,
+    0.6,
+    0.97,
+    1.31,
+    1.68,
+    2.07,
+    2.34,
+    2.63
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Some passenger counts also included people who never used Pier 41.",
+   "t0": 18.95,
+   "t1": 23.67,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "detail",
+    "kicker": "One method could push the calculation in opposite directions",
+    "text": "Boardings at other landings",
+    "mark": "Boardings"
+   },
+   "wt": [
+    0.0,
+    0.35,
+    0.89,
+    1.28,
+    1.73,
+    2.19,
+    2.51,
+    2.76,
+    3.17,
+    3.59,
+    3.92
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Those errors could move reported receipts in opposite directions.",
+   "t0": 23.79,
+   "t1": 27.6,
+   "shot": "s5",
+   "visual": {
+    "type": "record",
+    "source": "detail",
+    "layout": "table",
+    "heading": "Two directions",
+    "context": "Pier 41 lease",
+    "rows": [
+     {
+      "label": "Fares",
+      "value": "Omitted Clipper amounts"
+     },
+     {
+      "label": "Passengers",
+      "value": "Other stops counted"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.41,
+    0.87,
+    1.1,
+    1.39,
+    1.91,
+    2.4,
+    2.59,
+    3.09
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The operator said a public transit agency collected the Clipper money directly.",
+   "t0": 27.72,
+   "t1": 32.66,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "tenant",
+    "kicker": "The operator disputed how the lease treated public ferry fares",
+    "text": "Operator’s response",
+    "mark": "Operator’s"
+   },
+   "wt": [
+    0.0,
+    0.18,
+    0.77,
+    1.24,
+    1.34,
+    1.7,
+    2.19,
+    3.07,
+    3.54,
+    3.65,
+    4.04,
+    4.32
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "On the Tiburon route, the operator used two-thirds of single-ride revenue for Pier 41.",
+   "t0": 32.78,
+   "t1": 38.91,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "detail",
+    "kicker": "The audit found other weaknesses in the rent calculation",
+    "text": "Tiburon allocation",
+    "mark": "Tiburon"
+   },
+   "wt": [
+    0.0,
+    0.17,
+    0.29,
+    0.85,
+    1.51,
+    1.68,
+    2.2,
+    2.52,
+    3.34,
+    3.47,
+    4.03,
+    4.76,
+    5.0,
+    5.42
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The audit also questioned food sales and checks on retail sublessees.",
+   "t0": 39.03,
+   "t1": 43.4,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "detail",
+    "kicker": "The audit found other weaknesses in the rent calculation",
+    "text": "Food sales and retail reporting",
+    "mark": "Food"
+   },
+   "wt": [
+    0.0,
+    0.18,
+    0.53,
+    0.96,
+    1.52,
+    1.83,
+    2.27,
+    2.42,
+    2.83,
+    3.01,
+    3.48
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "record",
+   "ref": [
+    "suspicious[4]",
+    "established[4]"
+   ],
+   "text": "The Port agreed to review all 36 months.",
+   "t0": 43.62,
+   "t1": 46.94,
+   "shot": "s9",
+   "visual": {
+    "type": "record",
+    "source": "port",
+    "layout": "table",
+    "heading": "Port reply",
+    "context": "Pier 41 lease",
+    "rows": [
+     {
+      "label": "Months",
+      "value": "36 audit months"
+     },
+     {
+      "label": "Rent",
+      "value": "If additional rent was due"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.17,
+    0.57,
+    0.98,
+    1.09,
+    1.53,
+    1.89,
+    2.81
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[4]",
+    "established[4]"
+   ],
+   "text": "The missing record is a calculation showing rent owed, a credit, or neither.",
+   "t0": 47.06,
+   "t1": 51.42,
+   "shot": "s10",
+   "visual": {
+    "type": "doc",
+    "source": "port",
+    "kicker": "The Port agreed to verify the accounting before collecting",
+    "text": "Request the final reconciliation",
+    "mark": "Request"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.5,
+    0.85,
+    0.97,
+    1.06,
+    1.76,
+    2.15,
+    2.46,
+    3.02,
+    3.18,
+    3.71,
+    3.96
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 51.54,
+   "t1": 54.17,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.46,
+    0.92,
+    1.11,
+    1.41,
+    1.49,
+    1.6,
+    1.86,
+    2.17
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "The Port’s rent depended on where passengers boarded",
+  "b": "One method could push the calculation in opposite directions",
+  "o": "The Port agreed to verify the accounting before collecting"
+ },
+ "look": "midnight",
+ "hook": "question"
+}

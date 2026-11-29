@@ -1,1 +1,388 @@
-{"id": "international-hotel-community-space-fees", "title": "International Hotel collected $6,206 on overdue community-space fees", "seconds": 42.5, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "fb56b2c4a4ec4c0d", "words": 129, "beats": [{"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "Manilatown Heritage Foundation shared space in San Francisco’s International Hotel.", "t0": 0.2, "t1": 4.84, "shot": "s0", "visual": {"type": "bignum", "value": "$6,206", "label": "Reported fee repayments"}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "The housing project said maintenance payments had been late since March 2012.", "t0": 4.96, "t1": 8.82, "shot": "s1", "visual": {"type": "doc", "source": "property", "kicker": "The nonprofit housing project shared space under a maintenance agreement", "text": "Late fees", "mark": "Late"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "A 2014 plan started payments at $100 a month.", "t0": 9.04, "t1": 12.46, "shot": "s2", "visual": {"type": "record", "source": "arrears", "layout": "table", "heading": "2014 repayment plan", "context": "Monthly payment", "rows": [{"label": "Monthly", "value": "$100"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The monthly amount would rise by $50 every two months.", "t0": 12.58, "t1": 15.71, "shot": "s3", "visual": {"type": "doc", "source": "arrears", "kicker": "A 2014 agreement set monthly payments on the outstanding balance", "text": "Scheduled increase", "mark": "Scheduled"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "The project received $3,579 toward the balance in 2015.", "t0": 15.83, "t1": 21.12, "shot": "s4", "visual": {"type": "record", "source": "arrears", "layout": "table", "heading": "2015 collection", "context": "Historical receivable", "rows": [{"label": "Paid", "value": "$3,579"}]}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "It received another $2,627 in 2016.", "t0": 21.24, "t1": 25.42, "shot": "s5", "visual": {"type": "record", "source": "arrears", "layout": "table", "heading": "2016 collection", "context": "Historical receivable", "rows": [{"label": "Paid", "value": "$2,627"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The two payments totaled $6,206 toward the earlier balance.", "t0": 25.54, "t1": 29.91, "shot": "s6", "visual": {"type": "doc", "source": "arrears", "kicker": "The nonprofit received $3,579 in 2015 and $2,627 in 2016 on the arrears", "text": "Repayments", "mark": "Repayments"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The space agreement was later renewed through 2029.", "t0": 30.13, "t1": 33.06, "shot": "s7", "visual": {"type": "doc", "source": "renewed", "kicker": "The use agreement continued but later fee income does not show final payoff", "text": "Renewal", "mark": "Renewal"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The fees covered a share of expenses at the center.", "t0": 33.18, "t1": 35.6, "shot": "s8", "visual": {"type": "doc", "source": "renewed", "kicker": "The use agreement continued but later fee income does not show final payoff", "text": "Shared expenses", "mark": "Shared"}}, {"scene": "o", "kind": "quote", "ref": ["suspicious[3]", "established[3]"], "text": "The new annual fees do not establish when the old balance was paid off.", "t0": 35.72, "t1": 39.21, "shot": "s9", "visual": {"type": "quote", "line": "Historical balance"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 39.33, "t1": 41.55, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "The nonprofit housing project shared space under a maintenance agreement", "b": "A 2014 agreement set monthly payments on the outstanding balance", "o": "The use agreement continued but later fee income does not show final payoff"}, "look": "dossier", "hook": "number"}
+{
+ "id": "international-hotel-community-space-fees",
+ "title": "International Hotel collected $6,206 on overdue community-space fees",
+ "seconds": 44.0,
+ "voice": "elevenlabs:exurTFaGNF2gnRcPNH8I",
+ "narrator": "Phil",
+ "made": "2026-11-28",
+ "key": "8547fab581da375a",
+ "words": 129,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Manilatown Heritage Foundation shared space in San Francisco’s International Hotel.",
+   "t0": 0.2,
+   "t1": 5.03,
+   "shot": "s0",
+   "visual": {
+    "type": "bignum",
+    "value": "$6,206",
+    "label": "Reported fee repayments"
+   },
+   "wt": [
+    0.0,
+    0.84,
+    1.25,
+    1.82,
+    2.11,
+    2.5,
+    2.63,
+    2.86,
+    3.47,
+    4.08
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The housing project said maintenance payments had been late since March 2012.",
+   "t0": 5.15,
+   "t1": 9.43,
+   "shot": "s1",
+   "visual": {
+    "type": "doc",
+    "source": "property",
+    "kicker": "The nonprofit housing project shared space under a maintenance agreement",
+    "text": "Late fees",
+    "mark": "Late"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.49,
+    0.9,
+    1.18,
+    1.62,
+    2.05,
+    2.19,
+    2.4,
+    2.65,
+    2.93,
+    3.23,
+    3.53
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "A 2014 plan started payments at $100 a month.",
+   "t0": 9.65,
+   "t1": 13.26,
+   "shot": "s2",
+   "visual": {
+    "type": "record",
+    "source": "arrears",
+    "layout": "table",
+    "heading": "2014 repayment plan",
+    "context": "Monthly payment",
+    "rows": [
+     {
+      "label": "Monthly",
+      "value": "$100"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.42,
+    0.83,
+    1.25,
+    1.58,
+    2.0,
+    2.15,
+    2.36,
+    2.62,
+    2.93,
+    3.0
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The monthly amount would rise by $50 every two months.",
+   "t0": 13.38,
+   "t1": 16.53,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "arrears",
+    "kicker": "A 2014 agreement set monthly payments on the outstanding balance",
+    "text": "Scheduled increase",
+    "mark": "Scheduled"
+   },
+   "wt": [
+    0.0,
+    0.21,
+    0.56,
+    0.92,
+    1.11,
+    1.36,
+    1.54,
+    1.85,
+    2.23,
+    2.5,
+    2.69
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The project received $3,579 toward the balance in 2015.",
+   "t0": 16.65,
+   "t1": 21.83,
+   "shot": "s4",
+   "visual": {
+    "type": "record",
+    "source": "arrears",
+    "layout": "table",
+    "heading": "2015 collection",
+    "context": "Historical receivable",
+    "rows": [
+     {
+      "label": "Paid",
+      "value": "$3,579"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.61,
+    1.04,
+    1.35,
+    1.87,
+    2.17,
+    2.49,
+    3.02,
+    3.42,
+    3.69,
+    3.82,
+    4.23,
+    4.33,
+    4.62
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "It received another $2,627 in 2016.",
+   "t0": 21.95,
+   "t1": 26.46,
+   "shot": "s5",
+   "visual": {
+    "type": "record",
+    "source": "arrears",
+    "layout": "table",
+    "heading": "2016 collection",
+    "context": "Historical receivable",
+    "rows": [
+     {
+      "label": "Paid",
+      "value": "$2,627"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.17,
+    0.63,
+    0.99,
+    1.21,
+    1.62,
+    1.84,
+    2.18,
+    2.73,
+    3.14,
+    3.28,
+    3.58
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The two payments totaled $6,206 toward the earlier balance.",
+   "t0": 26.58,
+   "t1": 30.97,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "arrears",
+    "kicker": "The nonprofit received $3,579 in 2015 and $2,627 in 2016 on the arrears",
+    "text": "Repayments",
+    "mark": "Repayments"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.35,
+    0.77,
+    1.15,
+    1.42,
+    1.82,
+    2.04,
+    2.33,
+    2.58,
+    2.97,
+    3.19,
+    3.31,
+    3.65
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The space agreement was later renewed through 2029.",
+   "t0": 31.19,
+   "t1": 34.22,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "renewed",
+    "kicker": "The use agreement continued but later fee income does not show final payoff",
+    "text": "Renewal",
+    "mark": "Renewal"
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.45,
+    0.83,
+    0.99,
+    1.28,
+    1.65,
+    1.9,
+    2.22
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The fees covered a share of expenses at the center.",
+   "t0": 34.34,
+   "t1": 36.98,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "renewed",
+    "kicker": "The use agreement continued but later fee income does not show final payoff",
+    "text": "Shared expenses",
+    "mark": "Shared"
+   },
+   "wt": [
+    0.0,
+    0.21,
+    0.5,
+    0.8,
+    0.88,
+    1.11,
+    1.22,
+    1.78,
+    1.89,
+    2.02
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "quote",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The new annual fees do not establish when the old balance was paid off.",
+   "t0": 37.1,
+   "t1": 40.64,
+   "shot": "s9",
+   "visual": {
+    "type": "quote",
+    "line": "Historical balance"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.3,
+    0.65,
+    1.01,
+    1.15,
+    1.32,
+    1.96,
+    2.16,
+    2.28,
+    2.47,
+    2.8,
+    2.94,
+    3.21
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 40.76,
+   "t1": 43.13,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.32,
+    0.72,
+    0.94,
+    1.27,
+    1.38,
+    1.49,
+    1.76,
+    2.01
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "The nonprofit housing project shared space under a maintenance agreement",
+  "b": "A 2014 agreement set monthly payments on the outstanding balance",
+  "o": "The use agreement continued but later fee income does not show final payoff"
+ },
+ "look": "dossier",
+ "hook": "number"
+}

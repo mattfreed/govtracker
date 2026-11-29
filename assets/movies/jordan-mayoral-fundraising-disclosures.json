@@ -1,1 +1,404 @@
-{"id": "jordan-mayoral-fundraising-disclosures", "title": "Cashier’s checks and reimbursed donors in Frank Jordan’s mayoral fundraising", "seconds": 52.2, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "f7be08472923da3c", "words": 144, "beats": [{"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "At a 1991 mayoral fundraiser, a volunteer bought a ten-seat table.", "t0": 0.2, "t1": 4.48, "shot": "s0", "visual": {"type": "bignum", "value": "10", "label": "Jordan fundraiser"}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "Eight friends and relatives appeared on his cashier’s checks. The state assessed $13,600.", "t0": 4.6, "t1": 10.42, "shot": "s1", "visual": {"type": "record", "source": "barry", "layout": "table", "heading": "Fundraiser checks", "context": "1991 campaign", "rows": [{"label": "Penalty", "value": "$13,600"}]}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "A separate case brought a $35,000 penalty against Frank Jordan, his committee and its treasurer.", "t0": 10.64, "t1": 16.29, "shot": "s2", "visual": {"type": "record", "source": "committee", "layout": "table", "heading": "Committee decision", "context": "1996 enforcement", "rows": [{"label": "Penalty", "value": "$35,000"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The records left out contributor information and delayed disclosure of payments and debts.", "t0": 16.41, "t1": 20.61, "shot": "s3", "visual": {"type": "doc", "source": "committee", "kicker": "The candidate and committee had their own 1991 reporting case", "text": "Committee disclosures", "mark": "Committee"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "In 1992, a developer’s company check was attributed to four people.", "t0": 20.73, "t1": 24.86, "shot": "s4", "visual": {"type": "doc", "source": "townsend", "kicker": "A developer’s company check was attributed to four people after the election", "text": "Company check", "mark": "Company"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "The state assessed $6,000. Its decision identifies no development approval in exchange.", "t0": 24.98, "t1": 30.63, "shot": "s5", "visual": {"type": "record", "source": "townsend", "layout": "table", "heading": "Company check", "context": "Attributed to four people", "rows": [{"label": "Penalty", "value": "$6,000"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "In 1995, four separate decisions traced concealed contributions to Jordan’s re-election campaign.", "t0": 30.75, "t1": 36.42, "shot": "s6", "visual": {"type": "doc", "source": "brooks", "kicker": "Separate re-election cases identified concealed donors and reimbursements", "text": "Re-election", "mark": "Re-election"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "One company reimbursed employees and other people for six contributions.", "t0": 36.54, "t1": 40.26, "shot": "s7", "visual": {"type": "doc", "source": "brooks", "kicker": "Separate re-election cases identified concealed donors and reimbursements", "text": "Reimbursements", "mark": "Reimbursements"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[4]", "established[4]"], "text": "Two more decisions concerned $250 cash contributions.", "t0": 40.48, "t1": 44.27, "shot": "s8", "visual": {"type": "doc", "source": "jeanpierre", "kicker": "Two other state decisions concerned cash contributions", "text": "Cash contributions", "mark": "Cash"}}, {"scene": "o", "kind": "quote", "ref": ["suspicious[4]", "established[4]"], "text": "The state identified who gave or received them, but did not match them as the same payments.", "t0": 44.39, "t1": 48.99, "shot": "s9", "visual": {"type": "quote", "line": "Cash records"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 49.11, "t1": 51.33, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "Cashier’s checks and intermediary contributions in the 1991 race", "b": "The candidate and committee had their own 1991 reporting case", "o": "Two other state decisions concerned cash contributions"}, "look": "newsroom", "hook": "question"}
+{
+ "id": "jordan-mayoral-fundraising-disclosures",
+ "title": "Cashier’s checks and reimbursed donors in Frank Jordan’s mayoral fundraising",
+ "seconds": 57.3,
+ "voice": "elevenlabs:iPYqcpY8j8Ap4jUf28I3",
+ "narrator": "Michael",
+ "tempo": 1.12,
+ "made": "2026-11-28",
+ "key": "1ae0e7a2d097dcfe",
+ "words": 144,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "At a 1991 mayoral fundraiser, a volunteer bought a ten-seat table.",
+   "t0": 0.2,
+   "t1": 4.98,
+   "shot": "s0",
+   "visual": {
+    "type": "bignum",
+    "value": "10",
+    "label": "Jordan fundraiser"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.23,
+    0.66,
+    1.22,
+    1.73,
+    2.74,
+    2.85,
+    3.49,
+    3.72,
+    3.79,
+    4.35
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Eight friends and relatives appeared on his cashier’s checks. The state assessed $13,600.",
+   "t0": 5.1,
+   "t1": 12.08,
+   "shot": "s1",
+   "visual": {
+    "type": "record",
+    "source": "barry",
+    "layout": "table",
+    "heading": "Fundraiser checks",
+    "context": "1991 campaign",
+    "rows": [
+     {
+      "label": "Penalty",
+      "value": "$13,600"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.29,
+    0.71,
+    0.84,
+    1.31,
+    1.69,
+    1.77,
+    1.9,
+    2.49,
+    3.45,
+    3.63,
+    3.93,
+    4.44,
+    4.98,
+    5.56,
+    6.04,
+    6.42
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "A separate case brought a $35,000 penalty against Frank Jordan, his committee and its treasurer.",
+   "t0": 12.3,
+   "t1": 18.95,
+   "shot": "s2",
+   "visual": {
+    "type": "record",
+    "source": "committee",
+    "layout": "table",
+    "heading": "Committee decision",
+    "context": "1996 enforcement",
+    "rows": [
+     {
+      "label": "Penalty",
+      "value": "$35,000"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.57,
+    0.96,
+    1.18,
+    1.27,
+    1.92,
+    2.39,
+    2.75,
+    3.53,
+    3.94,
+    4.23,
+    5.07,
+    5.28,
+    5.81,
+    6.07,
+    6.2
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The records left out contributor information and delayed disclosure of payments and debts.",
+   "t0": 19.07,
+   "t1": 23.7,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "committee",
+    "kicker": "The candidate and committee had their own 1991 reporting case",
+    "text": "Committee disclosures",
+    "mark": "Committee"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.56,
+    0.79,
+    0.96,
+    1.52,
+    2.22,
+    2.6,
+    2.96,
+    3.57,
+    3.68,
+    4.08,
+    4.21
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "In 1992, a developer’s company check was attributed to four people.",
+   "t0": 23.82,
+   "t1": 27.93,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "townsend",
+    "kicker": "A developer’s company check was attributed to four people after the election",
+    "text": "Company check",
+    "mark": "Company"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.52,
+    1.4,
+    1.53,
+    2.05,
+    2.38,
+    2.69,
+    2.85,
+    3.32,
+    3.46,
+    3.74
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The state assessed $6,000. Its decision identifies no development approval in exchange.",
+   "t0": 28.05,
+   "t1": 34.05,
+   "shot": "s5",
+   "visual": {
+    "type": "record",
+    "source": "townsend",
+    "layout": "table",
+    "heading": "Company check",
+    "context": "Attributed to four people",
+    "rows": [
+     {
+      "label": "Penalty",
+      "value": "$6,000"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.18,
+    0.59,
+    1.08,
+    1.4,
+    1.77,
+    2.74,
+    2.99,
+    3.46,
+    4.08,
+    4.39,
+    4.82,
+    5.2,
+    5.31
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "In 1995, four separate decisions traced concealed contributions to Jordan’s re-election campaign.",
+   "t0": 34.17,
+   "t1": 40.29,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "brooks",
+    "kicker": "Separate re-election cases identified concealed donors and reimbursements",
+    "text": "Re-election",
+    "mark": "Re-election"
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.47,
+    1.51,
+    2.14,
+    2.58,
+    3.12,
+    3.49,
+    3.95,
+    4.6,
+    4.72,
+    5.09,
+    5.56
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "One company reimbursed employees and other people for six contributions.",
+   "t0": 40.41,
+   "t1": 44.78,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "brooks",
+    "kicker": "Separate re-election cases identified concealed donors and reimbursements",
+    "text": "Reimbursements",
+    "mark": "Reimbursements"
+   },
+   "wt": [
+    0.0,
+    0.23,
+    0.63,
+    1.22,
+    1.89,
+    2.08,
+    2.33,
+    2.7,
+    2.94,
+    3.5
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[4]",
+    "established[4]"
+   ],
+   "text": "Two more decisions concerned $250 cash contributions.",
+   "t0": 45.0,
+   "t1": 48.62,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "jeanpierre",
+    "kicker": "Two other state decisions concerned cash contributions",
+    "text": "Cash contributions",
+    "mark": "Cash"
+   },
+   "wt": [
+    0.0,
+    0.25,
+    0.48,
+    0.99,
+    1.38,
+    1.61,
+    1.88,
+    2.17,
+    2.52,
+    2.86
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "quote",
+   "ref": [
+    "suspicious[4]",
+    "established[4]"
+   ],
+   "text": "The state identified who gave or received them, but did not match them as the same payments.",
+   "t0": 48.74,
+   "t1": 53.9,
+   "shot": "s9",
+   "visual": {
+    "type": "quote",
+    "line": "Cash records"
+   },
+   "wt": [
+    0.0,
+    0.17,
+    0.55,
+    1.2,
+    1.49,
+    1.85,
+    2.04,
+    2.48,
+    3.08,
+    3.24,
+    3.38,
+    3.56,
+    3.84,
+    4.0,
+    4.12,
+    4.23,
+    4.59
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 54.02,
+   "t1": 56.38,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.41,
+    0.82,
+    0.99,
+    1.26,
+    1.33,
+    1.43,
+    1.66,
+    1.93
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "Cashier’s checks and intermediary contributions in the 1991 race",
+  "b": "The candidate and committee had their own 1991 reporting case",
+  "o": "Two other state decisions concerned cash contributions"
+ },
+ "look": "newsroom",
+ "hook": "question"
+}

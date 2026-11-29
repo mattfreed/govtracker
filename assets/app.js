@@ -39,8 +39,9 @@
       return s && !/KQED|Chronicle|Examiner|San Francisco Standard|Mission Local|Bay City News/i.test(s.publisher || '');
     });
     const findings = records.filter(row => row.tier === 'OFFICIAL' && primary(row));
-    const finding = /(?:audit(?:or)?s?|inspector general|commission|hearing officer|jury|court|district|controller|department|review|investigators?) (?:also |later |specifically )?(?:found|identified|determined|concluded|ordered|approved|questioned|reported|recommended|documented)|finding [A-Z0-9]*[-–][0-9]+/i;
-    return findings.find(row => finding.test(row.text)) || findings[0] || records[0];
+    const documented = findings.filter(row => !/^(?:the )?(?:prosecutors?|plaintiffs?|complainants?|the complaint) (?:allege[ds]?|claim(?:ed|s)?|contend(?:ed|s)?)/i.test(row.text));
+    const finding = /(?:audit(?:or)?s?|inspector general|commission|hearing officer|jury|court(?: of appeal)?|district|controller|department|review|investigators?) (?:also |later |specifically )?(?:found|identified|determined|concluded|ordered|approved|questioned|reported|recommended|documented|described|reversed|dismissed|affirmed)|finding [A-Z0-9]*[-–][0-9]+/i;
+    return documented.find(row => finding.test(row.text)) || documented[0] || findings[0] || records[0];
   }
 
   function findingLabel(c) {
@@ -51,13 +52,37 @@
     const title = source?.title || '';
     const by = source?.publisher || '';
     if (/inspector general/i.test(by + ' ' + title)) return 'Inspector general report';
-    if (/audit|auditor/i.test(title) || /state auditor|independent audit/i.test(by)) return 'Audit record';
-    if (/stipulat|signed order|decision and order|adopted order/i.test(title)) return 'Administrative order';
-    if (/judgment|trial findings|appellate opinion|court order/i.test(title)) return 'Court record';
+    if (/complaint|indictment|charging announcement|charges filed/i.test(title) && !/decision|judgment|settlement|dismissal/i.test(title)) return 'Complaint or charging record';
+    if (/judgment|trial findings|appellate opinion|court order/i.test(title) || /court of appeal|district court|supreme court/i.test(by)) return 'Court record';
+    if (/stipulat|signed order|decision and order|adopted order|default decision|administrative penalty/i.test(title)) return 'Administrative order';
+    if (/whistleblower/i.test(by) && /report|investigation/i.test(title)) return 'Whistleblower program report';
+    if (/audit|auditor/i.test(title) || /auditor|audit clearinghouse|single audit|independent.{0,16}audit/i.test(by)) return 'Audit record';
     if (/resolution|ordinance/i.test(title)) return 'Legislative record';
-    return 'Documents and figures';
+    if (/budget and legislative analyst|budget analyst/i.test(by)) return 'Legislative analyst report';
+    if (/DataSF|open data/i.test(by) || /\bCSV\b|dataset|data export/i.test(title)) return 'Published data';
+    if (/financial report|financial statements|certified.{0,12}budget/i.test(title)) return 'Financial report';
+    if (/monitoring|compliance review/i.test(title)) return 'Monitoring report';
+    if (/staff report|commission minutes|board minutes|meeting minutes/i.test(title)) return 'Meeting record';
+    if (/settlement agreement|consent decree/i.test(title)) return 'Settlement record';
+    if (/disclosure|campaign filing|form 700|form 460/i.test(title)) return 'Disclosure filing';
+    return 'Published source record';
   }
-  window.FDFindings = { label: findingLabel, evidence: officialEvidence };
+  function findingAttribution(c) {
+    switch (findingLabel(c)) {
+      case 'Published data':
+        return 'The publisher supplied the underlying records. SF Money Trail selected the records shown here and is responsible for its comparisons and calculations.';
+      case 'Complaint or charging record':
+        return 'The filing identifies who made the allegations. The outcome below reports any later decision SF Money Trail could verify.';
+      case 'Court record':
+        return 'The linked court record gives the court’s decision or account of the evidence. SF Money Trail traces the outcome in the records below.';
+      case 'Audit record':
+      case 'Inspector general report':
+        return 'The cited audit or oversight record identifies who reviewed the issue and what they reported. SF Money Trail is responsible for comparisons with other records.';
+      default:
+        return 'The citations identify what each source documents. SF Money Trail is responsible for comparisons it draws across records.';
+    }
+  }
+  window.FDFindings = { label: findingLabel, evidence: officialEvidence, attribution: findingAttribution };
 
   function evidenceSummary(c, refs) {
     const proven = c.tier === 'PROVEN';
@@ -73,7 +98,7 @@
     return `<section class="case-finding" aria-label="Finding and follow-up"><h2>${proven ? 'What was proven?' : 'What do the official records establish?'}</h2>
       <p>${esc(row.text)} ${refs(row.sourceIds)}</p>
       ${publishers.length ? `<p class="small muted"><b>Source of this record</b> · ${esc(publishers.join(' · '))}</p>` : ''}
-      ${proven ? '' : '<p class="small">The citations identify what each source documents. SF Money Trail is responsible for comparisons it draws across records.</p>'}
+      ${proven ? '' : '<p class="small">' + esc(findingAttribution(c)) + '</p>'}
       <h3>Latest documented outcome</h3><p>${esc(status)} ${refs(c.proof?.latestSourceIds || statusRow?.sourceIds)}</p>
       ${dated ? `<details><summary>Latest dated entry · ${esc(fmtDate(dated.date))}</summary><p>${esc(dated.text)} ${refs(dated.sourceIds)}</p></details>` : ''}
       <h3>Investigation status</h3><p>${followup ? esc(followup.text) + ' ' + refs(followup.sourceIds) : 'SF Money Trail has not verified a currently open investigation into this specific finding.'}</p>
@@ -518,6 +543,9 @@
         <section class="section"><h2>Arts Commission grant audit recommendations</h2><p><a href="assets/data/comparison-downloads/arts-commission-grant-audit-recommendations.csv" download>Review all 12 grant audit recommendations (CSV)</a>. The follow-up identifies seven open recommendations and five closed recommendations.</p></section>
         <section class="section"><h2>Women’s Policy Summit spending</h2><p><a href="assets/data/comparison-downloads/womens-policy-summit-waiver-contract-and-vouchers.csv" download>Compare the waiver, contract and paid vouchers (CSV)</a>. The ten rows identify the authorization dates, contract ceilings and four payment allocations.</p></section>
         <section class="section"><h2>Three Laguna Honda materials payments</h2><p><a href="assets/data/comparison-downloads/laguna-honda-three-material-payment-registers.csv" download>Compare purchase orders and voucher records (CSV)</a>. The three rows identify fiscal years, payee spellings, amounts and payment routes in the public registers.</p></section>
+        <section class="section"><h2>Public Works project closeout balances</h2><p><a href="assets/data/comparison-downloads/public-works-closeout-job-balances.csv" download>Compare the department’s ten job balances (CSV)</a>. The audit lists each job’s budget, spending, commitments and remaining balance. The signed ordinance records the fire-bond transfer separately.</p></section>
+        <section class="section"><h2>Mitchell construction bidding judgment</h2><p><a href="assets/data/comparison-downloads/mitchell-federal-case-dispositions.csv" download>Compare the verdict, judgment and appeal dispositions (CSV)</a>. The six entries link to the civil court record and distinguish the successful due-process claim from the rejected free-speech claim.</p></section>
+        <section class="section"><h2>Fourth Street Bridge reimbursement</h2><p><a href="assets/data/comparison-downloads/fourth-street-bridge-financial-reconciliation.csv" download>Compare the settlement, eligible costs and warrant (CSV)</a>. The nine rows trace project delays and the bridge reimbursement to the original audit, grant record and stamped warrant.</p></section>
         <section class="section"><h2>Historical campaign audits</h2><p>The <a href="assets/data/comparison-downloads/historical-election-audit-source-register.csv" download>historical election audit source register (CSV)</a> links 354 Ethics Commission publications across 23 election categories and 93 directly linked PDFs. Each of the 447 source rows includes a content hash.</p></section>
         <section class="section"><h2>2018 campaign audits</h2><p>The <a href="assets/data/comparison-downloads/ethics-2018-campaign-audit-register.csv" download>25-committee audit register (CSV)</a> links each committee to the Ethics Commission’s report or closure notice. The review matched 34,683 unique campaign transaction records to the archived filings.</p></section>
         <section class="section"><h2>Campaign donor late-fee checks</h2><p>For each of three donors, the <a href="assets/data/comparison-downloads/building-owner-donor-fee-payments.csv" download>campaign fee register (CSV)</a> pairs the reported contribution with the separate check the committee issued for that donor’s late fee.</p></section>

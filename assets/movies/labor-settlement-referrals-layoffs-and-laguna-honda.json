@@ -1,1 +1,426 @@
-{"id": "labor-settlement-referrals-layoffs-and-laguna-honda", "title": "Two SF labor settlements covered three employment claims", "seconds": 46.7, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "995a6bf0a6e153e5", "words": 133, "beats": [{"scene": "p", "kind": "hook", "ref": ["suspicious[0]", "established[0]"], "text": "This is an investigative lead about two San Francisco labor settlements.", "t0": 0.2, "t1": 3.96, "shot": "s0", "visual": {"type": "hook", "words": ["Two", "labor", "settlements"], "sub": "Two unions filed distinct charges about layoffs"}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "Two unions filed separate layoff charges on the same day in May 2026.", "t0": 4.08, "t1": 8.15, "shot": "s1", "visual": {"type": "record", "source": "layoffs", "layout": "table", "heading": "May 4, 2026", "context": "Layoff charges", "rows": [{"label": "Union", "value": "IFPTE Local 21"}, {"label": "Union", "value": "SEIU Local 1021"}]}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "One settlement also covered a 2025 dispute over staffing at Laguna Honda Hospital.", "t0": 8.37, "t1": 13.1, "shot": "s2", "visual": {"type": "record", "source": "hospital", "layout": "table", "heading": "Laguna Honda Hospital", "context": "2025 charge", "rows": [{"label": "Claim", "value": "SF-CE-2299-M"}, {"label": "Union", "value": "SEIU Local 1021"}]}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "The City authorized $181,306 for both of that union’s claims together.", "t0": 13.22, "t1": 18.7, "shot": "s3", "visual": {"type": "record", "source": "hospital", "layout": "table", "heading": "Local 1021 settlement", "context": "Labor claims and settlement oversight", "rows": [{"label": "Staffing charge", "value": "SF-CE-2299-M"}, {"label": "Layoff charge", "value": "SF-CE-2399-M"}, {"label": "Combined", "value": "$181,306"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "Both resolutions moved to Budget and Finance before the August recess.", "t0": 18.82, "t1": 22.53, "shot": "s4", "visual": {"type": "doc", "source": "votes", "kicker": "The Board used its published rule to move both settlements before recess", "text": "Committee referral", "mark": "Committee"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "On July 28, supervisors approved both resolutions.", "t0": 22.65, "t1": 26.2, "shot": "s5", "visual": {"type": "doc", "source": "votes", "kicker": "The Board used its published rule to move both settlements before recess", "text": "Ten affirmative votes", "mark": "Ten"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The committee reported its recommendations publicly after a closed legal session.", "t0": 26.42, "t1": 30.3, "shot": "s6", "visual": {"type": "doc", "source": "hearing", "kicker": "Public records show two authorizations and three disputes", "text": "The public report", "mark": "The"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The City authorized another $201,174 for the other union’s charge.", "t0": 30.42, "t1": 35.78, "shot": "s7", "visual": {"type": "doc", "source": "hearing", "kicker": "Public records show two authorizations and three disputes", "text": "The second authorization", "mark": "The"}}, {"scene": "o", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "Together the resolutions authorized $382,480.", "t0": 35.9, "t1": 40.38, "shot": "s8", "visual": {"type": "record", "source": "layoffs", "layout": "table", "heading": "Authorized across both resolutions", "context": "Labor claims and settlement oversight", "rows": [{"label": "Local 21", "value": "$201,174"}, {"label": "Local 1021", "value": "$181,306"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "Public payment records would show how the money was distributed.", "t0": 40.5, "t1": 43.33, "shot": "s9", "visual": {"type": "doc", "source": "hearing", "kicker": "Public records show two authorizations and three disputes", "text": "Records to reconcile", "mark": "Records"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "A lead is a question, not an accusation.", "t0": 43.45, "t1": 45.82, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "Two unions filed distinct charges about layoffs", "b": "One settlement also covered a hospital staffing charge", "o": "Public records show two authorizations and three disputes"}, "look": "kinetic", "hook": "timeline"}
+{
+ "id": "labor-settlement-referrals-layoffs-and-laguna-honda",
+ "title": "Two SF labor settlements covered three employment claims",
+ "seconds": 49.9,
+ "voice": "elevenlabs:iPYqcpY8j8Ap4jUf28I3",
+ "narrator": "Michael",
+ "tempo": 1.152,
+ "made": "2026-11-28",
+ "key": "819f44a2cbec5d70",
+ "words": 133,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "hook",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "This is an investigative lead about two San Francisco labor settlements.",
+   "t0": 0.2,
+   "t1": 4.29,
+   "shot": "s0",
+   "visual": {
+    "type": "hook",
+    "words": [
+     "Two",
+     "labor",
+     "settlements"
+    ],
+    "sub": "Two unions filed distinct charges about layoffs"
+   },
+   "wt": [
+    0.0,
+    0.38,
+    0.57,
+    0.66,
+    1.29,
+    1.87,
+    2.18,
+    2.5,
+    2.74,
+    3.28,
+    3.54
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Two unions filed separate layoff charges on the same day in May 2026.",
+   "t0": 4.41,
+   "t1": 8.86,
+   "shot": "s1",
+   "visual": {
+    "type": "record",
+    "source": "layoffs",
+    "layout": "table",
+    "heading": "May 4, 2026",
+    "context": "Layoff charges",
+    "rows": [
+     {
+      "label": "Union",
+      "value": "IFPTE Local 21"
+     },
+     {
+      "label": "Union",
+      "value": "SEIU Local 1021"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.29,
+    0.67,
+    1.0,
+    1.35,
+    1.69,
+    2.06,
+    2.15,
+    2.25,
+    2.55,
+    2.81,
+    2.93,
+    3.45,
+    3.75
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "One settlement also covered a 2025 dispute over staffing at Laguna Honda Hospital.",
+   "t0": 9.08,
+   "t1": 14.09,
+   "shot": "s2",
+   "visual": {
+    "type": "record",
+    "source": "hospital",
+    "layout": "table",
+    "heading": "Laguna Honda Hospital",
+    "context": "2025 charge",
+    "rows": [
+     {
+      "label": "Claim",
+      "value": "SF-CE-2299-M"
+     },
+     {
+      "label": "Union",
+      "value": "SEIU Local 1021"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.25,
+    0.68,
+    1.06,
+    1.36,
+    1.44,
+    1.77,
+    2.35,
+    2.96,
+    3.24,
+    3.68,
+    3.79,
+    4.23,
+    4.57
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The City authorized $181,306 for both of that union’s claims together.",
+   "t0": 14.21,
+   "t1": 21.08,
+   "shot": "s3",
+   "visual": {
+    "type": "record",
+    "source": "hospital",
+    "layout": "table",
+    "heading": "Local 1021 settlement",
+    "context": "Labor claims and settlement oversight",
+    "rows": [
+     {
+      "label": "Staffing charge",
+      "value": "SF-CE-2299-M"
+     },
+     {
+      "label": "Layoff charge",
+      "value": "SF-CE-2399-M"
+     },
+     {
+      "label": "Combined",
+      "value": "$181,306"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.43,
+    1.04,
+    1.33,
+    1.85,
+    2.39,
+    3.13,
+    3.5,
+    3.95,
+    4.32,
+    5.08,
+    5.27,
+    5.52,
+    5.6,
+    5.78,
+    6.12,
+    6.44
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "Both resolutions moved to Budget and Finance before the August recess.",
+   "t0": 21.2,
+   "t1": 24.7,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "votes",
+    "kicker": "The Board used its published rule to move both settlements before recess",
+    "text": "Committee referral",
+    "mark": "Committee"
+   },
+   "wt": [
+    0.0,
+    0.34,
+    0.98,
+    1.29,
+    1.37,
+    1.66,
+    1.76,
+    2.17,
+    2.44,
+    2.57,
+    2.95
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "On July 28, supervisors approved both resolutions.",
+   "t0": 24.82,
+   "t1": 27.94,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "votes",
+    "kicker": "The Board used its published rule to move both settlements before recess",
+    "text": "Ten affirmative votes",
+    "mark": "Ten"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.44,
+    1.17,
+    1.73,
+    2.13,
+    2.41
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The committee reported its recommendations publicly after a closed legal session.",
+   "t0": 28.16,
+   "t1": 32.33,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "hearing",
+    "kicker": "Public records show two authorizations and three disputes",
+    "text": "The public report",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.53,
+    0.98,
+    1.14,
+    1.85,
+    2.64,
+    2.94,
+    3.0,
+    3.47,
+    3.77
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The City authorized another $201,174 for the other union’s charge.",
+   "t0": 32.45,
+   "t1": 38.65,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "hearing",
+    "kicker": "Public records show two authorizations and three disputes",
+    "text": "The second authorization",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.19,
+    0.54,
+    1.09,
+    1.39,
+    1.66,
+    2.03,
+    2.34,
+    2.85,
+    3.11,
+    3.53,
+    4.02,
+    4.8,
+    4.95,
+    5.08,
+    5.31,
+    5.73
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "Together the resolutions authorized $382,480.",
+   "t0": 38.77,
+   "t1": 43.74,
+   "shot": "s8",
+   "visual": {
+    "type": "record",
+    "source": "layoffs",
+    "layout": "table",
+    "heading": "Authorized across both resolutions",
+    "context": "Labor claims and settlement oversight",
+    "rows": [
+     {
+      "label": "Local 21",
+      "value": "$201,174"
+     },
+     {
+      "label": "Local 1021",
+      "value": "$181,306"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.43,
+    0.55,
+    1.14,
+    1.67,
+    1.97,
+    2.39,
+    2.99,
+    3.51,
+    3.81,
+    4.2,
+    4.46
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "Public payment records would show how the money was distributed.",
+   "t0": 43.86,
+   "t1": 46.69,
+   "shot": "s9",
+   "visual": {
+    "type": "doc",
+    "source": "hearing",
+    "kicker": "Public records show two authorizations and three disputes",
+    "text": "Records to reconcile",
+    "mark": "Records"
+   },
+   "wt": [
+    0.0,
+    0.33,
+    0.66,
+    1.05,
+    1.24,
+    1.59,
+    1.72,
+    1.82,
+    2.04,
+    2.2
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "A lead is a question, not an accusation.",
+   "t0": 46.81,
+   "t1": 48.99,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.32,
+    0.42,
+    0.49,
+    1.23,
+    1.42,
+    1.51
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "Two unions filed distinct charges about layoffs",
+  "b": "One settlement also covered a hospital staffing charge",
+  "o": "Public records show two authorizations and three disputes"
+ },
+ "look": "kinetic",
+ "hook": "timeline"
+}

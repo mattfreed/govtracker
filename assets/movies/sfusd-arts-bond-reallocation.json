@@ -1,1 +1,500 @@
-{"id": "sfusd-arts-bond-reallocation", "title": "Where the $100 million for San Francisco’s proposed arts school went", "seconds": 62.2, "voice": "tinyvoca:F2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "cd48f65325730ded", "words": 176, "beats": [{"scene": "b", "kind": "bignum", "ref": ["suspicious[1]", "established[1]"], "text": "What happened to the $100 million for San Francisco’s proposed arts school?", "t0": 0.2, "t1": 4.64, "shot": "s0", "visual": {"type": "bignum", "value": "$100 million", "label": "Bond allocation"}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "The 2003 bond required enough funding to finish before the Board could issue bonds for the project.", "t0": 4.86, "t1": 10.2, "shot": "s1", "visual": {"type": "doc", "source": "first", "kicker": "Two $15 million measures had different conditions", "text": "A funding condition", "mark": "A"}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "In 2006, a second measure allowed an alternative site.", "t0": 10.32, "t1": 14.16, "shot": "s2", "visual": {"type": "doc", "source": "first", "kicker": "Two $15 million measures had different conditions", "text": "An alternative site", "mark": "An"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "In 2016, voters authorized up to $100 million for the arts center.", "t0": 14.38, "t1": 19.19, "shot": "s3", "visual": {"type": "doc", "source": "legal", "kicker": "The 2016 ballot authorized up to $100 million", "text": "What voters authorized", "mark": "What"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The voter guide recorded concerns about the funding gap before the election.", "t0": 19.31, "t1": 23.24, "shot": "s4", "visual": {"type": "doc", "source": "legal", "kicker": "The 2016 ballot authorized up to $100 million", "text": "The election debate", "mark": "The"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "In 2021, staff put the projected cost at $400 million.", "t0": 23.36, "t1": 27.67, "shot": "s5", "visual": {"type": "record", "source": "assessment", "layout": "table", "heading": "Project estimate", "context": "School bonds and capital planning", "rows": [{"label": "2016 ceiling", "value": "$100 million"}, {"label": "Projected project cost", "value": "$400 million"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "Staff traced $5.6 million in design work to older earthquake aid.", "t0": 27.79, "t1": 32.32, "shot": "s6", "visual": {"type": "doc", "source": "hearing", "kicker": "Staff traced design work to an older funding source", "text": "Who funded the design", "mark": "Who"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "Staff told the Board the 2016 arts allocation was still unspent.", "t0": 32.44, "t1": 36.4, "shot": "s7", "visual": {"type": "doc", "source": "hearing", "kicker": "Staff traced design work to an older funding source", "text": "Which funds remained", "mark": "Which"}}, {"scene": "o", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "The Board approved $40 million for Buena Vista Horace Mann and $20 million for southeast facilities.", "t0": 36.62, "t1": 42.92, "shot": "s8", "visual": {"type": "record", "source": "schedule", "layout": "table", "heading": "Three approved destinations", "context": "School bonds and capital planning", "rows": [{"label": "Buena Vista Horace Mann", "value": "$40 million"}, {"label": "Southeast facilities", "value": "$20 million"}, {"label": "Mission Bay", "value": "$15 million"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "Mission Bay received a $15 million allocation. Schoolyards received $14 million.", "t0": 43.04, "t1": 49.28, "shot": "s9", "visual": {"type": "doc", "source": "final", "kicker": "The Board approved six uses for the full $100 million", "text": "Mission Bay and schoolyards", "mark": "Mission"}}, {"scene": "o", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "Site security and air cleaners accounted for the remaining allocations.", "t0": 49.4, "t1": 53.1, "shot": "s10", "visual": {"type": "record", "source": "schedule", "layout": "table", "heading": "Other approved destinations", "context": "School bonds and capital planning", "rows": [{"label": "Schoolyards", "value": "$14 million"}, {"label": "Security", "value": "$10 million"}, {"label": "Air cleaners", "value": "$1 million"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The six approvals account for the full amount. Invoices would show what each project actually spent.", "t0": 53.22, "t1": 58.72, "shot": "s11", "visual": {"type": "doc", "source": "final", "kicker": "The Board approved six uses for the full $100 million", "text": "From approvals to payments", "mark": "From"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 58.84, "t1": 61.32, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "Two $15 million measures had different conditions", "b": "The 2016 ballot authorized up to $100 million", "o": "The Board approved six uses for the full $100 million"}, "look": "flow", "hook": "person"}
+{
+ "id": "sfusd-arts-bond-reallocation",
+ "title": "Where the $100 million for San Francisco’s proposed arts school went",
+ "seconds": 54.0,
+ "voice": "elevenlabs:OtHu0lbpdNTqJVqaxDtR",
+ "narrator": "Maven",
+ "made": "2026-11-28",
+ "key": "af66db360a79dd5a",
+ "words": 176,
+ "beats": [
+  {
+   "scene": "b",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "What happened to the $100 million for San Francisco’s proposed arts school?",
+   "t0": 0.2,
+   "t1": 3.96,
+   "shot": "s0",
+   "visual": {
+    "type": "bignum",
+    "value": "$100 million",
+    "label": "Bond allocation"
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.53,
+    0.63,
+    0.75,
+    0.91,
+    1.15,
+    1.45,
+    1.83,
+    1.99,
+    2.18,
+    2.81,
+    3.19,
+    3.41
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The 2003 bond required enough funding to finish before the Board could issue bonds for the project.",
+   "t0": 4.18,
+   "t1": 8.83,
+   "shot": "s1",
+   "visual": {
+    "type": "doc",
+    "source": "first",
+    "kicker": "Two $15 million measures had different conditions",
+    "text": "A funding condition",
+    "mark": "A"
+   },
+   "wt": [
+    0.0,
+    0.09,
+    0.26,
+    0.58,
+    0.84,
+    1.16,
+    1.56,
+    1.79,
+    2.15,
+    2.24,
+    2.6,
+    2.87,
+    2.97,
+    3.23,
+    3.39,
+    3.65,
+    3.9,
+    4.01,
+    4.1
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "In 2006, a second measure allowed an alternative site.",
+   "t0": 8.95,
+   "t1": 11.88,
+   "shot": "s2",
+   "visual": {
+    "type": "doc",
+    "source": "first",
+    "kicker": "Two $15 million measures had different conditions",
+    "text": "An alternative site",
+    "mark": "An"
+   },
+   "wt": [
+    0.0,
+    0.11,
+    0.26,
+    0.6,
+    1.07,
+    1.2,
+    1.5,
+    1.79,
+    2.08,
+    2.18,
+    2.65
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "In 2016, voters authorized up to $100 million for the arts center.",
+   "t0": 12.1,
+   "t1": 16.48,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "legal",
+    "kicker": "The 2016 ballot authorized up to $100 million",
+    "text": "What voters authorized",
+    "mark": "What"
+   },
+   "wt": [
+    0.0,
+    0.11,
+    0.38,
+    1.4,
+    1.77,
+    2.24,
+    2.36,
+    2.5,
+    2.68,
+    2.93,
+    3.26,
+    3.58,
+    3.71,
+    3.82,
+    4.04
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The voter guide recorded concerns about the funding gap before the election.",
+   "t0": 16.6,
+   "t1": 19.76,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "legal",
+    "kicker": "The 2016 ballot authorized up to $100 million",
+    "text": "The election debate",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.1,
+    0.37,
+    0.59,
+    0.97,
+    1.39,
+    1.58,
+    1.68,
+    2.01,
+    2.27,
+    2.57,
+    2.67
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "In 2021, staff put the projected cost at $400 million.",
+   "t0": 19.88,
+   "t1": 23.62,
+   "shot": "s5",
+   "visual": {
+    "type": "record",
+    "source": "assessment",
+    "layout": "table",
+    "heading": "Project estimate",
+    "context": "School bonds and capital planning",
+    "rows": [
+     {
+      "label": "2016 ceiling",
+      "value": "$100 million"
+     },
+     {
+      "label": "Projected project cost",
+      "value": "$400 million"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.11,
+    0.36,
+    1.01,
+    1.33,
+    1.48,
+    1.58,
+    2.03,
+    2.39,
+    2.51,
+    2.72,
+    2.96,
+    3.22
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "Staff traced $5.6 million in design work to older earthquake aid.",
+   "t0": 23.74,
+   "t1": 27.59,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "hearing",
+    "kicker": "Staff traced design work to an older funding source",
+    "text": "Who funded the design",
+    "mark": "Who"
+   },
+   "wt": [
+    0.0,
+    0.39,
+    0.72,
+    1.01,
+    1.26,
+    1.5,
+    1.77,
+    2.09,
+    2.18,
+    2.51,
+    2.75,
+    2.88,
+    3.12,
+    3.55
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "Staff told the Board the 2016 arts allocation was still unspent.",
+   "t0": 27.71,
+   "t1": 31.04,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "hearing",
+    "kicker": "Staff traced design work to an older funding source",
+    "text": "Which funds remained",
+    "mark": "Which"
+   },
+   "wt": [
+    0.0,
+    0.35,
+    0.51,
+    0.62,
+    0.89,
+    0.99,
+    1.27,
+    1.7,
+    1.92,
+    2.52,
+    2.65,
+    2.91
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The Board approved $40 million for Buena Vista Horace Mann and $20 million for southeast facilities.",
+   "t0": 31.26,
+   "t1": 36.69,
+   "shot": "s8",
+   "visual": {
+    "type": "record",
+    "source": "schedule",
+    "layout": "table",
+    "heading": "Three approved destinations",
+    "context": "School bonds and capital planning",
+    "rows": [
+     {
+      "label": "Buena Vista Horace Mann",
+      "value": "$40 million"
+     },
+     {
+      "label": "Southeast facilities",
+      "value": "$20 million"
+     },
+     {
+      "label": "Mission Bay",
+      "value": "$15 million"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.11,
+    0.31,
+    0.67,
+    0.99,
+    1.28,
+    1.62,
+    1.77,
+    2.01,
+    2.31,
+    2.6,
+    3.18,
+    3.41,
+    3.67,
+    3.94,
+    4.22,
+    4.34,
+    4.73
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "Mission Bay received a $15 million allocation. Schoolyards received $14 million.",
+   "t0": 36.81,
+   "t1": 42.19,
+   "shot": "s9",
+   "visual": {
+    "type": "doc",
+    "source": "final",
+    "kicker": "The Board approved six uses for the full $100 million",
+    "text": "Mission Bay and schoolyards",
+    "mark": "Mission"
+   },
+   "wt": [
+    0.0,
+    0.33,
+    0.57,
+    0.91,
+    1.0,
+    1.43,
+    1.75,
+    2.08,
+    3.14,
+    3.72,
+    4.1,
+    4.53,
+    4.83
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "Site security and air cleaners accounted for the remaining allocations.",
+   "t0": 42.31,
+   "t1": 46.04,
+   "shot": "s10",
+   "visual": {
+    "type": "record",
+    "source": "schedule",
+    "layout": "table",
+    "heading": "Other approved destinations",
+    "context": "School bonds and capital planning",
+    "rows": [
+     {
+      "label": "Schoolyards",
+      "value": "$14 million"
+     },
+     {
+      "label": "Security",
+      "value": "$10 million"
+     },
+     {
+      "label": "Air cleaners",
+      "value": "$1 million"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.33,
+    0.91,
+    1.06,
+    1.27,
+    1.72,
+    2.22,
+    2.35,
+    2.47,
+    2.86
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The six approvals account for the full amount. Invoices would show what each project actually spent.",
+   "t0": 46.16,
+   "t1": 50.86,
+   "shot": "s11",
+   "visual": {
+    "type": "doc",
+    "source": "final",
+    "kicker": "The Board approved six uses for the full $100 million",
+    "text": "From approvals to payments",
+    "mark": "From"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.36,
+    0.8,
+    1.07,
+    1.18,
+    1.29,
+    1.5,
+    2.21,
+    2.81,
+    2.97,
+    3.27,
+    3.48,
+    3.68,
+    4.09,
+    4.41
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 50.98,
+   "t1": 53.12,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.31,
+    0.65,
+    0.8,
+    1.06,
+    1.17,
+    1.26,
+    1.5,
+    1.76
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "Two $15 million measures had different conditions",
+  "b": "The 2016 ballot authorized up to $100 million",
+  "o": "The Board approved six uses for the full $100 million"
+ },
+ "look": "flow",
+ "hook": "person"
+}

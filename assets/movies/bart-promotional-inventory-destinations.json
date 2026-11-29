@@ -1,1 +1,386 @@
-{"id": "bart-promotional-inventory-destinations", "title": "BART recorded a sale of 61 promotional items but could not trace their use", "seconds": 44.5, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "2f48208291e53d51", "words": 120, "beats": [{"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "BART recorded a sale of 61 promotional items.", "t0": 0.2, "t1": 2.98, "shot": "s0", "visual": {"type": "bignum", "value": "61", "label": "promotional items"}}, {"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "The December purchase came to $1,151 with tax.", "t0": 3.1, "t1": 7.11, "shot": "s1", "visual": {"type": "bignum", "value": "$1,151", "label": "The sale was recorded, but the distribution was not"}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "It included shirts, hoodies, and ten bibs and onesies.", "t0": 7.23, "t1": 10.32, "shot": "s2", "visual": {"type": "record", "source": "report", "layout": "table", "heading": "December purchase", "context": "BART promotional items", "rows": [{"label": "Merchandise", "value": "$1,044"}, {"label": "Tax", "value": "$107"}, {"label": "Total", "value": "$1,151"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "Five other March orders covered 63 items. Size alone was not unusual.", "t0": 10.54, "t1": 15.3, "shot": "s3", "visual": {"type": "doc", "source": "report", "kicker": "The original order was not unique in size", "text": "March comparison", "mark": "March"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "In April 2023 the inspector found no documented purpose for the order.", "t0": 15.42, "t1": 19.51, "shot": "s4", "visual": {"type": "doc", "source": "report", "kicker": "Investigators could not say where the items went", "text": "Inspector’s finding", "mark": "Inspector’s"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "One employee suggested an executive supply. No recipient was verified.", "t0": 19.63, "t1": 24.02, "shot": "s5", "visual": {"type": "doc", "source": "report", "kicker": "Investigators could not say where the items went", "text": "Purpose unverified", "mark": "Purpose"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "For June 2023, management proposed recording the event on every purchase.", "t0": 24.14, "t1": 28.38, "shot": "s6", "visual": {"type": "doc", "source": "report", "kicker": "Management accepted a change at purchase, declined the distribution log", "text": "Proposed charge form", "mark": "Proposed"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "It argued that tracking inexpensive items after distribution would cost too much.", "t0": 28.5, "t1": 32.52, "shot": "s7", "visual": {"type": "record", "source": "report", "layout": "table", "heading": "Distribution records", "context": "BART promotional items", "rows": [{"label": "Management", "value": "Event and purpose"}, {"label": "Inspector", "value": "Distribution log"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[4]", "established[4]"], "text": "In November 2026, the distribution recommendation was still not accepted.", "t0": 32.74, "t1": 36.97, "shot": "s8", "visual": {"type": "doc", "source": "status", "kicker": "The later register still lists the recommendation as not accepted", "text": "November 2026 status", "mark": "November"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[4]", "established[4]"], "text": "The public record establishes a tracking gap. It identifies no theft.", "t0": 37.09, "t1": 41.21, "shot": "s9", "visual": {"type": "doc", "source": "status", "kicker": "The later register still lists the recommendation as not accepted", "text": "Destination unresolved", "mark": "Destination"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 41.33, "t1": 43.55, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "The sale was recorded, but the distribution was not", "b": "The original order was not unique in size", "o": "The later register still lists the recommendation as not accepted"}, "look": "newsroom", "hook": "question"}
+{
+ "id": "bart-promotional-inventory-destinations",
+ "title": "BART recorded a sale of 61 promotional items but could not trace their use",
+ "seconds": 43.6,
+ "voice": "elevenlabs:9PVP7ENhDskL0KYHAKtD",
+ "narrator": "Jerry B.",
+ "made": "2026-11-28",
+ "key": "97f260661a018b6c",
+ "words": 120,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "BART recorded a sale of 61 promotional items.",
+   "t0": 0.2,
+   "t1": 2.88,
+   "shot": "s0",
+   "visual": {
+    "type": "bignum",
+    "value": "61",
+    "label": "promotional items"
+   },
+   "wt": [
+    0.0,
+    0.26,
+    0.68,
+    0.77,
+    1.06,
+    1.18,
+    1.72,
+    2.28
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The December purchase came to $1,151 with tax.",
+   "t0": 3.0,
+   "t1": 6.86,
+   "shot": "s1",
+   "visual": {
+    "type": "bignum",
+    "value": "$1,151",
+    "label": "The sale was recorded, but the distribution was not"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.58,
+    0.99,
+    1.22,
+    1.36,
+    1.57,
+    2.01,
+    2.2,
+    2.47,
+    2.98,
+    3.3,
+    3.45
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "It included shirts, hoodies, and ten bibs and onesies.",
+   "t0": 6.98,
+   "t1": 10.02,
+   "shot": "s2",
+   "visual": {
+    "type": "record",
+    "source": "report",
+    "layout": "table",
+    "heading": "December purchase",
+    "context": "BART promotional items",
+    "rows": [
+     {
+      "label": "Merchandise",
+      "value": "$1,044"
+     },
+     {
+      "label": "Tax",
+      "value": "$107"
+     },
+     {
+      "label": "Total",
+      "value": "$1,151"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.58,
+    1.09,
+    1.6,
+    1.84,
+    2.14,
+    2.42,
+    2.56
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Five other March orders covered 63 items. Size alone was not unusual.",
+   "t0": 10.24,
+   "t1": 14.41,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "report",
+    "kicker": "The original order was not unique in size",
+    "text": "March comparison",
+    "mark": "March"
+   },
+   "wt": [
+    0.0,
+    0.29,
+    0.53,
+    0.81,
+    1.11,
+    1.41,
+    2.0,
+    2.6,
+    2.94,
+    3.28,
+    3.43,
+    3.63
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "In April 2023 the inspector found no documented purpose for the order.",
+   "t0": 14.53,
+   "t1": 18.59,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "report",
+    "kicker": "Investigators could not say where the items went",
+    "text": "Inspector’s finding",
+    "mark": "Inspector’s"
+   },
+   "wt": [
+    0.0,
+    0.17,
+    0.46,
+    0.76,
+    1.4,
+    1.54,
+    2.09,
+    2.36,
+    2.57,
+    3.13,
+    3.49,
+    3.63,
+    3.78
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "One employee suggested an executive supply. No recipient was verified.",
+   "t0": 18.71,
+   "t1": 22.92,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "report",
+    "kicker": "Investigators could not say where the items went",
+    "text": "Purpose unverified",
+    "mark": "Purpose"
+   },
+   "wt": [
+    0.0,
+    0.21,
+    0.67,
+    1.18,
+    1.29,
+    1.8,
+    2.72,
+    2.94,
+    3.44,
+    3.59
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "For June 2023, management proposed recording the event on every purchase.",
+   "t0": 23.04,
+   "t1": 27.5,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "report",
+    "kicker": "Management accepted a change at purchase, declined the distribution log",
+    "text": "Proposed charge form",
+    "mark": "Proposed"
+   },
+   "wt": [
+    0.0,
+    0.19,
+    0.46,
+    0.75,
+    1.71,
+    2.17,
+    2.6,
+    3.02,
+    3.15,
+    3.47,
+    3.67,
+    3.99
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "It argued that tracking inexpensive items after distribution would cost too much.",
+   "t0": 27.62,
+   "t1": 31.57,
+   "shot": "s7",
+   "visual": {
+    "type": "record",
+    "source": "report",
+    "layout": "table",
+    "heading": "Distribution records",
+    "context": "BART promotional items",
+    "rows": [
+     {
+      "label": "Management",
+      "value": "Event and purpose"
+     },
+     {
+      "label": "Inspector",
+      "value": "Distribution log"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.47,
+    0.59,
+    0.98,
+    1.64,
+    1.95,
+    2.22,
+    2.88,
+    3.07,
+    3.36,
+    3.58
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[4]",
+    "established[4]"
+   ],
+   "text": "In November 2026, the distribution recommendation was still not accepted.",
+   "t0": 31.79,
+   "t1": 36.45,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "status",
+    "kicker": "The later register still lists the recommendation as not accepted",
+    "text": "November 2026 status",
+    "mark": "November"
+   },
+   "wt": [
+    0.0,
+    0.17,
+    0.63,
+    0.92,
+    1.82,
+    1.98,
+    2.66,
+    3.44,
+    3.6,
+    3.92,
+    4.1
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[4]",
+    "established[4]"
+   ],
+   "text": "The public record establishes a tracking gap. It identifies no theft.",
+   "t0": 36.57,
+   "t1": 40.48,
+   "shot": "s9",
+   "visual": {
+    "type": "doc",
+    "source": "status",
+    "kicker": "The later register still lists the recommendation as not accepted",
+    "text": "Destination unresolved",
+    "mark": "Destination"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.5,
+    0.83,
+    1.42,
+    1.51,
+    1.9,
+    2.51,
+    2.7,
+    3.38,
+    3.57
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 40.6,
+   "t1": 42.72,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.32,
+    0.63,
+    0.79,
+    1.03,
+    1.11,
+    1.21,
+    1.47,
+    1.75
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "The sale was recorded, but the distribution was not",
+  "b": "The original order was not unique in size",
+  "o": "The later register still lists the recommendation as not accepted"
+ },
+ "look": "newsroom",
+ "hook": "question"
+}

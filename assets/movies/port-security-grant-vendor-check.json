@@ -1,1 +1,468 @@
-{"id": "port-security-grant-vendor-check", "title": "The Port could not document its vendor check. Auditors found no suspension or debarment.", "seconds": 52.7, "voice": "tinyvoca:F2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "a408005f24c00e84", "words": 151, "beats": [{"scene": "p", "kind": "hook", "ref": ["suspicious[0]", "established[0]"], "text": "The Port of San Francisco had a $698,625 federal security grant.", "t0": 0.2, "t1": 6.42, "shot": "s0", "visual": {"type": "hook", "words": ["Federal", "grant"], "sub": "The City approved a $698,625 grant for two purposes"}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "The City approved funding for training, exercises and fencing.", "t0": 6.54, "t1": 9.77, "shot": "s1", "visual": {"type": "doc", "source": "resolution", "kicker": "The City approved a $698,625 grant for two purposes", "text": "Two purposes", "mark": "Two"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "In fiscal 2015 auditors tested one of two contracts.", "t0": 9.99, "t1": 13.37, "shot": "s2", "visual": {"type": "record", "source": "sample", "layout": "table", "heading": "Audit sample", "context": "Port security procurement", "rows": [{"label": "Contracts available", "value": "2"}, {"label": "Contracts tested", "value": "1"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The file lacked evidence of an eligibility check before the contract was signed.", "t0": 13.49, "t1": 17.61, "shot": "s3", "visual": {"type": "doc", "source": "sample", "kicker": "The tested contract file lacked a dated eligibility check", "text": "Eligibility check", "mark": "Eligibility"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The auditors checked the federal list themselves. They found no suspension or debarment.", "t0": 17.73, "t1": 22.66, "shot": "s4", "visual": {"type": "doc", "source": "sample", "kicker": "The tested contract file lacked a dated eligibility check", "text": "Auditor check", "mark": "Auditor"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "They questioned no costs.", "t0": 22.78, "t1": 24.22, "shot": "s5", "visual": {"type": "doc", "source": "sample", "kicker": "The tested contract file lacked a dated eligibility check", "text": "No questioned costs", "mark": "No"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The original audit dates a federal closure letter to September 2015.", "t0": 24.34, "t1": 28.31, "shot": "s6", "visual": {"type": "doc", "source": "originalclose", "kicker": "The reports agree on closure but differ on the year", "text": "Original audit", "mark": "Original"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "The following report gives the same month and day in 2016.", "t0": 28.43, "t1": 31.91, "shot": "s7", "visual": {"type": "record", "source": "next", "layout": "table", "heading": "Federal closure letter", "context": "Two audit summaries", "rows": [{"label": "Original audit", "value": "September 23, 2015"}, {"label": "Next audit", "value": "September 23, 2016"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "Both reports say the issue was closed.", "t0": 32.03, "t1": 34.13, "shot": "s8", "visual": {"type": "doc", "source": "originalclose", "kicker": "The reports agree on closure but differ on the year", "text": "Closure", "mark": "Closure"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "In 2017 a federal transaction reduced the award by about $188,877.", "t0": 34.35, "t1": 41.25, "shot": "s9", "visual": {"type": "doc", "source": "transactions", "kicker": "The federal award subsequently decreased", "text": "Federal obligation", "mark": "Federal"}}, {"scene": "o", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "The net obligation was $509,748.", "t0": 41.37, "t1": 45.53, "shot": "s10", "visual": {"type": "record", "source": "fed", "layout": "table", "heading": "Federal obligation", "context": "Whole dollars", "rows": [{"label": "Initial", "value": "$698,625"}, {"label": "Final", "value": "$509,748"}]}}, {"scene": "o", "kind": "quote", "ref": ["suspicious[3]", "established[3]"], "text": "The federal award record does not tie that reduction to the vendor check.", "t0": 45.65, "t1": 49.16, "shot": "s11", "visual": {"type": "quote", "line": "Reason undisclosed"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 49.28, "t1": 51.76, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "The City approved a $698,625 grant for two purposes", "b": "The tested contract file lacked a dated eligibility check", "o": "The federal award subsequently decreased"}, "look": "midnight", "hook": "question"}
+{
+ "id": "port-security-grant-vendor-check",
+ "title": "The Port could not document its vendor check. Auditors found no suspension or debarment.",
+ "seconds": 52.5,
+ "voice": "elevenlabs:OUMCzFUTd0F4Q6lkLkco",
+ "narrator": "Roxy",
+ "tempo": 1.093,
+ "made": "2026-11-28",
+ "key": "6a2066cc32f61a52",
+ "words": 151,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "hook",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The Port of San Francisco had a $698,625 federal security grant.",
+   "t0": 0.2,
+   "t1": 6.09,
+   "shot": "s0",
+   "visual": {
+    "type": "hook",
+    "words": [
+     "Federal",
+     "grant"
+    ],
+    "sub": "The City approved a $698,625 grant for two purposes"
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.33,
+    0.41,
+    0.62,
+    1.19,
+    1.34,
+    1.41,
+    1.67,
+    2.02,
+    2.56,
+    3.07,
+    3.3,
+    3.59,
+    4.19,
+    4.6,
+    4.98,
+    5.46
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The City approved funding for training, exercises and fencing.",
+   "t0": 6.21,
+   "t1": 9.66,
+   "shot": "s1",
+   "visual": {
+    "type": "doc",
+    "source": "resolution",
+    "kicker": "The City approved a $698,625 grant for two purposes",
+    "text": "Two purposes",
+    "mark": "Two"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.42,
+    0.85,
+    1.23,
+    1.38,
+    1.9,
+    2.69,
+    2.87
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "In fiscal 2015 auditors tested one of two contracts.",
+   "t0": 9.88,
+   "t1": 13.31,
+   "shot": "s2",
+   "visual": {
+    "type": "record",
+    "source": "sample",
+    "layout": "table",
+    "heading": "Audit sample",
+    "context": "Port security procurement",
+    "rows": [
+     {
+      "label": "Contracts available",
+      "value": "2"
+     },
+     {
+      "label": "Contracts tested",
+      "value": "1"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.51,
+    0.79,
+    1.27,
+    1.77,
+    2.17,
+    2.33,
+    2.43,
+    2.64
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The file lacked evidence of an eligibility check before the contract was signed.",
+   "t0": 13.43,
+   "t1": 17.45,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "sample",
+    "kicker": "The tested contract file lacked a dated eligibility check",
+    "text": "Eligibility check",
+    "mark": "Eligibility"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.48,
+    0.81,
+    1.26,
+    1.37,
+    1.49,
+    2.14,
+    2.45,
+    2.72,
+    2.82,
+    3.34,
+    3.49
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The auditors checked the federal list themselves. They found no suspension or debarment.",
+   "t0": 17.57,
+   "t1": 22.65,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "sample",
+    "kicker": "The tested contract file lacked a dated eligibility check",
+    "text": "Auditor check",
+    "mark": "Auditor"
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.67,
+    0.95,
+    1.06,
+    1.4,
+    1.65,
+    2.76,
+    2.99,
+    3.25,
+    3.42,
+    4.15,
+    4.34
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "They questioned no costs.",
+   "t0": 22.77,
+   "t1": 24.06,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "sample",
+    "kicker": "The tested contract file lacked a dated eligibility check",
+    "text": "No questioned costs",
+    "mark": "No"
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.58,
+    0.76
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The original audit dates a federal closure letter to September 2015.",
+   "t0": 24.18,
+   "t1": 28.1,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "originalclose",
+    "kicker": "The reports agree on closure but differ on the year",
+    "text": "Original audit",
+    "mark": "Original"
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.55,
+    0.87,
+    1.12,
+    1.2,
+    1.55,
+    1.94,
+    2.23,
+    2.35,
+    2.87,
+    3.26
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The following report gives the same month and day in 2016.",
+   "t0": 28.22,
+   "t1": 31.85,
+   "shot": "s7",
+   "visual": {
+    "type": "record",
+    "source": "next",
+    "layout": "table",
+    "heading": "Federal closure letter",
+    "context": "Two audit summaries",
+    "rows": [
+     {
+      "label": "Original audit",
+      "value": "September 23, 2015"
+     },
+     {
+      "label": "Next audit",
+      "value": "September 23, 2016"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.56,
+    0.96,
+    1.22,
+    1.32,
+    1.62,
+    1.94,
+    2.13,
+    2.45,
+    2.58,
+    2.95
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "Both reports say the issue was closed.",
+   "t0": 31.97,
+   "t1": 34.02,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "originalclose",
+    "kicker": "The reports agree on closure but differ on the year",
+    "text": "Closure",
+    "mark": "Closure"
+   },
+   "wt": [
+    0.0,
+    0.27,
+    0.67,
+    0.88,
+    1.0,
+    1.29,
+    1.42
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "In 2017 a federal transaction reduced the award by about $188,877.",
+   "t0": 34.24,
+   "t1": 41.11,
+   "shot": "s9",
+   "visual": {
+    "type": "doc",
+    "source": "transactions",
+    "kicker": "The federal award subsequently decreased",
+    "text": "Federal obligation",
+    "mark": "Federal"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.46,
+    0.98,
+    1.06,
+    1.39,
+    2.07,
+    2.44,
+    2.55,
+    2.98,
+    3.14,
+    3.45,
+    3.65,
+    4.0,
+    4.48,
+    5.0,
+    5.25,
+    5.6,
+    6.27
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The net obligation was $509,748.",
+   "t0": 41.23,
+   "t1": 45.45,
+   "shot": "s10",
+   "visual": {
+    "type": "record",
+    "source": "fed",
+    "layout": "table",
+    "heading": "Federal obligation",
+    "context": "Whole dollars",
+    "rows": [
+     {
+      "label": "Initial",
+      "value": "$698,625"
+     },
+     {
+      "label": "Final",
+      "value": "$509,748"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.34,
+    0.91,
+    1.1,
+    1.43,
+    1.8,
+    2.06,
+    2.47,
+    2.76,
+    3.09,
+    3.61
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "quote",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The federal award record does not tie that reduction to the vendor check.",
+   "t0": 45.57,
+   "t1": 49.06,
+   "shot": "s11",
+   "visual": {
+    "type": "quote",
+    "line": "Reason undisclosed"
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.48,
+    0.85,
+    1.22,
+    1.44,
+    1.63,
+    1.9,
+    2.08,
+    2.58,
+    2.7,
+    2.78,
+    3.11
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 49.18,
+   "t1": 51.58,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.38,
+    0.74,
+    0.89,
+    1.18,
+    1.27,
+    1.35,
+    1.63,
+    1.93
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "The City approved a $698,625 grant for two purposes",
+  "b": "The tested contract file lacked a dated eligibility check",
+  "o": "The federal award subsequently decreased"
+ },
+ "look": "midnight",
+ "hook": "question"
+}

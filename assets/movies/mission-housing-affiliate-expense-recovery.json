@@ -1,1 +1,400 @@
-{"id": "mission-housing-affiliate-expense-recovery", "title": "A housing project recovered $7,700 paid under its affiliate’s similar name", "seconds": 45.0, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "45680fc657317795", "words": 136, "beats": [{"scene": "p", "kind": "hook", "ref": ["suspicious[0]", "established[0]"], "text": "Two San Francisco housing projects had nearly identical names.", "t0": 0.2, "t1": 3.68, "shot": "s0", "visual": {"type": "hook", "words": ["Separate", "housing", "projects"], "sub": "One housing project paid $7,700 of an affiliate’s expenses"}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "One ran 50 senior apartments and the other ran 30.", "t0": 3.8, "t1": 6.76, "shot": "s1", "visual": {"type": "record", "source": "site", "layout": "table", "heading": "Rental housing", "context": "Property IV", "rows": [{"label": "Units", "value": "50"}]}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "Staff at one project paid $7,700 of the other project’s costs.", "t0": 6.98, "t1": 11.7, "shot": "s2", "visual": {"type": "record", "source": "bill", "layout": "table", "heading": "Affiliate expense", "context": "Wrong project", "rows": [{"label": "Payment", "value": "$7,700"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "Its June 2017 accounts showed an amount due from the affiliate.", "t0": 11.82, "t1": 15.15, "shot": "s3", "visual": {"type": "doc", "source": "bill", "kicker": "Management said the similar project names led to the error", "text": "Affiliate receivable", "mark": "Affiliate"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "Management reported that all the money was back by September 27.", "t0": 15.27, "t1": 18.82, "shot": "s4", "visual": {"type": "doc", "source": "bill", "kicker": "Management recorded repayment by September 27 and the next audit confirmed it", "text": "Full recovery", "mark": "Full"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The following audit confirmed the full $7,700 was collected.", "t0": 18.94, "t1": 23.09, "shot": "s5", "visual": {"type": "doc", "source": "bill", "kicker": "Management recorded repayment by September 27 and the next audit confirmed it", "text": "Confirmed repayment", "mark": "Confirmed"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The same audit also confirmed a separate $1,547 deposit into a restricted account.", "t0": 23.31, "t1": 29.32, "shot": "s6", "visual": {"type": "doc", "source": "closed", "kicker": "Two missed deposits concerned different accounts at the two projects", "text": "First deposit", "mark": "First"}}, {"scene": "o", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "The other project made its own $2,776 deposit in December 2017.", "t0": 29.44, "t1": 35.15, "shot": "s7", "visual": {"type": "record", "source": "deposit", "layout": "table", "heading": "Properties III", "context": "Restricted deposit", "rows": [{"label": "Deposit", "value": "$2,776"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "These transfers were separate from the payment made under the wrong name.", "t0": 35.27, "t1": 38.42, "shot": "s8", "visual": {"type": "doc", "source": "closed", "kicker": "Two missed deposits concerned different accounts at the two projects", "text": "Different transactions", "mark": "Different"}}, {"scene": "o", "kind": "quote", "ref": ["suspicious[3]", "established[3]"], "text": "The next audit marked the second project’s deposit finding cleared.", "t0": 38.54, "t1": 41.79, "shot": "s9", "visual": {"type": "quote", "line": "Housing accounts"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 41.91, "t1": 44.13, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "One housing project paid $7,700 of an affiliate’s expenses", "b": "Management said the similar project names led to the error", "o": "Two missed deposits concerned different accounts at the two projects"}, "look": "terminal", "hook": "question"}
+{
+ "id": "mission-housing-affiliate-expense-recovery",
+ "title": "A housing project recovered $7,700 paid under its affiliate’s similar name",
+ "seconds": 47.6,
+ "voice": "elevenlabs:iPYqcpY8j8Ap4jUf28I3",
+ "narrator": "Michael",
+ "tempo": 1.184,
+ "made": "2026-11-28",
+ "key": "c1427a3c00cd4b7d",
+ "words": 136,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "hook",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Two San Francisco housing projects had nearly identical names.",
+   "t0": 0.2,
+   "t1": 3.74,
+   "shot": "s0",
+   "visual": {
+    "type": "hook",
+    "words": [
+     "Separate",
+     "housing",
+     "projects"
+    ],
+    "sub": "One housing project paid $7,700 of an affiliate’s expenses"
+   },
+   "wt": [
+    0.0,
+    0.41,
+    0.62,
+    1.11,
+    1.46,
+    2.03,
+    2.25,
+    2.57,
+    3.08
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "One ran 50 senior apartments and the other ran 30.",
+   "t0": 3.86,
+   "t1": 6.5,
+   "shot": "s1",
+   "visual": {
+    "type": "record",
+    "source": "site",
+    "layout": "table",
+    "heading": "Rental housing",
+    "context": "Property IV",
+    "rows": [
+     {
+      "label": "Units",
+      "value": "50"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.21,
+    0.44,
+    0.76,
+    1.08,
+    1.52,
+    1.64,
+    1.74,
+    1.97,
+    2.24
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Staff at one project paid $7,700 of the other project’s costs.",
+   "t0": 6.72,
+   "t1": 12.11,
+   "shot": "s2",
+   "visual": {
+    "type": "record",
+    "source": "bill",
+    "layout": "table",
+    "heading": "Affiliate expense",
+    "context": "Wrong project",
+    "rows": [
+     {
+      "label": "Payment",
+      "value": "$7,700"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.49,
+    0.63,
+    0.85,
+    1.28,
+    1.58,
+    1.89,
+    2.35,
+    2.71,
+    3.01,
+    3.85,
+    4.04,
+    4.18,
+    4.38,
+    4.83
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Its June 2017 accounts showed an amount due from the affiliate.",
+   "t0": 12.23,
+   "t1": 16.09,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "bill",
+    "kicker": "Management said the similar project names led to the error",
+    "text": "Affiliate receivable",
+    "mark": "Affiliate"
+   },
+   "wt": [
+    0.0,
+    0.36,
+    0.78,
+    1.1,
+    1.51,
+    2.25,
+    2.52,
+    2.6,
+    2.95,
+    3.17,
+    3.33,
+    3.45
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "Management reported that all the money was back by September 27.",
+   "t0": 16.21,
+   "t1": 19.59,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "bill",
+    "kicker": "Management recorded repayment by September 27 and the next audit confirmed it",
+    "text": "Full recovery",
+    "mark": "Full"
+   },
+   "wt": [
+    0.0,
+    0.57,
+    1.01,
+    1.17,
+    1.36,
+    1.46,
+    1.66,
+    1.81,
+    2.07,
+    2.22,
+    2.65
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The following audit confirmed the full $7,700 was collected.",
+   "t0": 19.71,
+   "t1": 24.38,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "bill",
+    "kicker": "Management recorded repayment by September 27 and the next audit confirmed it",
+    "text": "Confirmed repayment",
+    "mark": "Confirmed"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.59,
+    0.9,
+    1.39,
+    1.52,
+    1.9,
+    2.21,
+    2.63,
+    2.93,
+    3.19,
+    3.94,
+    4.15
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The same audit also confirmed a separate $1,547 deposit into a restricted account.",
+   "t0": 24.6,
+   "t1": 31.46,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "closed",
+    "kicker": "Two missed deposits concerned different accounts at the two projects",
+    "text": "First deposit",
+    "mark": "First"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.51,
+    0.89,
+    1.23,
+    1.67,
+    1.77,
+    2.16,
+    2.43,
+    2.83,
+    3.09,
+    3.61,
+    4.38,
+    4.73,
+    5.57,
+    5.86,
+    5.94,
+    6.43
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The other project made its own $2,776 deposit in December 2017.",
+   "t0": 31.58,
+   "t1": 37.21,
+   "shot": "s7",
+   "visual": {
+    "type": "record",
+    "source": "deposit",
+    "layout": "table",
+    "heading": "Properties III",
+    "context": "Restricted deposit",
+    "rows": [
+     {
+      "label": "Deposit",
+      "value": "$2,776"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.36,
+    0.73,
+    0.92,
+    1.09,
+    1.33,
+    1.55,
+    1.93,
+    2.16,
+    2.5,
+    3.08,
+    3.38,
+    4.16,
+    4.31,
+    4.75,
+    5.02
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "These transfers were separate from the payment made under the wrong name.",
+   "t0": 37.33,
+   "t1": 40.89,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "closed",
+    "kicker": "Two missed deposits concerned different accounts at the two projects",
+    "text": "Different transactions",
+    "mark": "Different"
+   },
+   "wt": [
+    0.0,
+    0.44,
+    1.08,
+    1.25,
+    1.6,
+    1.74,
+    1.85,
+    2.27,
+    2.56,
+    2.72,
+    2.82,
+    3.16
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "quote",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The next audit marked the second project’s deposit finding cleared.",
+   "t0": 41.01,
+   "t1": 44.39,
+   "shot": "s9",
+   "visual": {
+    "type": "quote",
+    "line": "Housing accounts"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.49,
+    0.83,
+    1.13,
+    1.29,
+    1.63,
+    2.06,
+    2.5,
+    2.95
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 44.51,
+   "t1": 46.74,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.39,
+    0.78,
+    0.94,
+    1.19,
+    1.26,
+    1.35,
+    1.57,
+    1.83
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "One housing project paid $7,700 of an affiliate’s expenses",
+  "b": "Management said the similar project names led to the error",
+  "o": "Two missed deposits concerned different accounts at the two projects"
+ },
+ "look": "terminal",
+ "hook": "question"
+}

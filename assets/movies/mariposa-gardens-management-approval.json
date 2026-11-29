@@ -1,1 +1,379 @@
-{"id": "mariposa-gardens-management-approval", "title": "Mariposa Gardens could not show HUD approved its $39,423 management fee", "seconds": 42.3, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "26fe0705a94f938c", "words": 126, "beats": [{"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "A new owner acquired 63 family apartments at Mariposa Gardens in 2020.", "t0": 0.2, "t1": 4.84, "shot": "s0", "visual": {"type": "bignum", "value": "63", "label": "Family apartments at Mariposa Gardens"}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "The city identified Mission Housing as sponsor and Caritas as manager.", "t0": 4.96, "t1": 8.64, "shot": "s1", "visual": {"type": "doc", "source": "owner", "kicker": "A new project company acquired the 63-unit family housing property", "text": "Project roles", "mark": "Project"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "Caritas was the sponsor’s wholly owned management company.", "t0": 8.86, "t1": 11.64, "shot": "s2", "visual": {"type": "doc", "source": "fee", "kicker": "The sponsor’s management company earned $39,423 in property management fees", "text": "Property manager", "mark": "Property"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "Its property management fees totaled $39,423.", "t0": 11.76, "t1": 16.09, "shot": "s3", "visual": {"type": "record", "source": "fee", "layout": "table", "heading": "Management fees", "context": "2020 audit", "rows": [{"label": "Property management", "value": "$39,423"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The owner could not show the federal approval for those fees.", "t0": 16.21, "t1": 19.07, "shot": "s4", "visual": {"type": "doc", "source": "fee", "kicker": "The sponsor’s management company earned $39,423 in property management fees", "text": "Approval missing", "mark": "Approval"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The auditors questioned the entire management fee and said it could be disallowed.", "t0": 19.19, "t1": 22.98, "shot": "s5", "visual": {"type": "doc", "source": "finding", "kicker": "The owner said an approval form had been submitted", "text": "Questioned costs", "mark": "Questioned"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "The owner reported submitting Form 9839-B and waiting for a decision.", "t0": 23.1, "t1": 27.8, "shot": "s6", "visual": {"type": "record", "source": "finding", "layout": "table", "heading": "Approval status", "context": "Owner’s response", "rows": [{"label": "Form", "value": "9839-B"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "A 2022 city directory still named Caritas as manager.", "t0": 28.02, "t1": 31.54, "shot": "s7", "visual": {"type": "doc", "source": "directory", "kicker": "The city subsequently confirmed the manager and approved a different transaction", "text": "Later records", "mark": "Later"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The city approved a separate refinancing for building improvements.", "t0": 31.66, "t1": 34.85, "shot": "s8", "visual": {"type": "doc", "source": "directory", "kicker": "The city subsequently confirmed the manager and approved a different transaction", "text": "Refinancing", "mark": "Refinancing"}}, {"scene": "o", "kind": "quote", "ref": ["suspicious[3]", "established[3]"], "text": "The federal decision on the earlier fees would show whether any money had to be returned.", "t0": 34.97, "t1": 39.04, "shot": "s9", "visual": {"type": "quote", "line": "Federal decision"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 39.16, "t1": 41.38, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "A new project company acquired the 63-unit family housing property", "b": "The sponsor’s management company earned $39,423 in property management fees", "o": "The city subsequently confirmed the manager and approved a different transaction"}, "look": "newsroom", "hook": "person"}
+{
+ "id": "mariposa-gardens-management-approval",
+ "title": "Mariposa Gardens could not show HUD approved its $39,423 management fee",
+ "seconds": 54.2,
+ "voice": "elevenlabs:iPYqcpY8j8Ap4jUf28I3",
+ "narrator": "Michael",
+ "made": "2026-11-28",
+ "key": "017a0eb86ad16385",
+ "words": 126,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "A new owner acquired 63 family apartments at Mariposa Gardens in 2020.",
+   "t0": 0.2,
+   "t1": 5.73,
+   "shot": "s0",
+   "visual": {
+    "type": "bignum",
+    "value": "63",
+    "label": "Family apartments at Mariposa Gardens"
+   },
+   "wt": [
+    0.0,
+    0.19,
+    0.45,
+    0.78,
+    1.35,
+    2.36,
+    2.77,
+    3.26,
+    3.35,
+    3.94,
+    4.55,
+    4.76,
+    5.12
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The city identified Mission Housing as sponsor and Caritas as manager.",
+   "t0": 5.85,
+   "t1": 10.64,
+   "shot": "s1",
+   "visual": {
+    "type": "doc",
+    "source": "owner",
+    "kicker": "A new project company acquired the 63-unit family housing property",
+    "text": "Project roles",
+    "mark": "Project"
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.48,
+    1.13,
+    1.47,
+    1.86,
+    1.99,
+    2.98,
+    3.23,
+    4.05,
+    4.29
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Caritas was the sponsor’s wholly owned management company.",
+   "t0": 10.86,
+   "t1": 14.21,
+   "shot": "s2",
+   "visual": {
+    "type": "doc",
+    "source": "fee",
+    "kicker": "The sponsor’s management company earned $39,423 in property management fees",
+    "text": "Property manager",
+    "mark": "Property"
+   },
+   "wt": [
+    0.0,
+    0.7,
+    0.9,
+    1.0,
+    1.71,
+    2.19,
+    2.44,
+    2.91
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Its property management fees totaled $39,423.",
+   "t0": 14.33,
+   "t1": 20.56,
+   "shot": "s3",
+   "visual": {
+    "type": "record",
+    "source": "fee",
+    "layout": "table",
+    "heading": "Management fees",
+    "context": "2020 audit",
+    "rows": [
+     {
+      "label": "Property management",
+      "value": "$39,423"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.25,
+    0.72,
+    1.23,
+    1.67,
+    2.16,
+    2.91,
+    3.86,
+    4.26,
+    4.86,
+    5.57
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The owner could not show the federal approval for those fees.",
+   "t0": 20.68,
+   "t1": 24.04,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "fee",
+    "kicker": "The sponsor’s management company earned $39,423 in property management fees",
+    "text": "Approval missing",
+    "mark": "Approval"
+   },
+   "wt": [
+    0.0,
+    0.21,
+    0.51,
+    0.73,
+    0.95,
+    1.3,
+    1.44,
+    1.84,
+    2.35,
+    2.5,
+    2.8
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The auditors questioned the entire management fee and said it could be disallowed.",
+   "t0": 24.16,
+   "t1": 28.85,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "finding",
+    "kicker": "The owner said an approval form had been submitted",
+    "text": "Questioned costs",
+    "mark": "Questioned"
+   },
+   "wt": [
+    0.0,
+    0.18,
+    0.7,
+    1.2,
+    1.32,
+    1.82,
+    2.32,
+    2.98,
+    3.29,
+    3.5,
+    3.61,
+    3.85,
+    4.0
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The owner reported submitting Form 9839-B and waiting for a decision.",
+   "t0": 28.97,
+   "t1": 35.42,
+   "shot": "s6",
+   "visual": {
+    "type": "record",
+    "source": "finding",
+    "layout": "table",
+    "heading": "Approval status",
+    "context": "Owner’s response",
+    "rows": [
+     {
+      "label": "Form",
+      "value": "9839-B"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.21,
+    0.5,
+    1.02,
+    1.53,
+    2.08,
+    2.39,
+    2.93,
+    3.22,
+    3.67,
+    5.07,
+    5.31,
+    5.64,
+    5.78,
+    5.85
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "A 2022 city directory still named Caritas as manager.",
+   "t0": 35.64,
+   "t1": 40.36,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "directory",
+    "kicker": "The city subsequently confirmed the manager and approved a different transaction",
+    "text": "Later records",
+    "mark": "Later"
+   },
+   "wt": [
+    0.0,
+    0.22,
+    0.69,
+    1.57,
+    1.9,
+    2.87,
+    3.21,
+    3.5,
+    4.09,
+    4.27
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The city approved a separate refinancing for building improvements.",
+   "t0": 40.48,
+   "t1": 44.38,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "directory",
+    "kicker": "The city subsequently confirmed the manager and approved a different transaction",
+    "text": "Refinancing",
+    "mark": "Refinancing"
+   },
+   "wt": [
+    0.0,
+    0.19,
+    0.55,
+    1.22,
+    1.39,
+    1.87,
+    2.7,
+    2.85,
+    3.19
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "quote",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The federal decision on the earlier fees would show whether any money had to be returned.",
+   "t0": 44.5,
+   "t1": 50.52,
+   "shot": "s9",
+   "visual": {
+    "type": "quote",
+    "line": "Federal decision"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.59,
+    1.14,
+    1.27,
+    1.43,
+    1.96,
+    2.97,
+    3.23,
+    3.53,
+    3.95,
+    4.33,
+    4.99,
+    5.2,
+    5.28,
+    5.44
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 50.64,
+   "t1": 53.28,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.46,
+    0.92,
+    1.11,
+    1.41,
+    1.49,
+    1.6,
+    1.86,
+    2.17
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "A new project company acquired the 63-unit family housing property",
+  "b": "The sponsor’s management company earned $39,423 in property management fees",
+  "o": "The city subsequently confirmed the manager and approved a different transaction"
+ },
+ "look": "newsroom",
+ "hook": "person"
+}

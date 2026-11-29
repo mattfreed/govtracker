@@ -1,1 +1,373 @@
-{"id": "bart-station-closing-pay-adjustments", "title": "BART’s closing-shift pay rule and the entries supervisors could not explain", "seconds": 45.6, "voice": "tinyvoca:F2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "fb92bf50a2c6803b", "words": 115, "beats": [{"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "A closing BART station agent could leave with full pay after the last train and passengers left.", "t0": 0.2, "t1": 5.17, "shot": "s0", "visual": {"type": "bignum", "value": "52", "label": "station closing pay entries"}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "The station had to be secured. Payroll automatically allowed 30 minutes.", "t0": 5.29, "t1": 9.84, "shot": "s1", "visual": {"type": "doc", "source": "contract", "kicker": "The labor agreement let closing agents leave a secured station", "text": "Station safety", "mark": "Station"}}, {"scene": "b", "kind": "bignum", "ref": ["suspicious[1]", "established[1]"], "text": "Investigators found 52 entries longer than that standard.", "t0": 10.06, "t1": 13.46, "shot": "s2", "visual": {"type": "bignum", "value": "52", "label": "Investigators found 52 entries exceeding the system standard"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "They ranged from 45 minutes to five hours.", "t0": 13.58, "t1": 16.15, "shot": "s3", "visual": {"type": "record", "source": "audit", "layout": "table", "heading": "Recorded durations", "context": "BART closing shifts", "rows": [{"label": "Shortest", "value": "45 minutes"}, {"label": "Longest", "value": "Five hours"}]}}, {"scene": "b", "kind": "bignum", "ref": ["suspicious[1]", "established[1]"], "text": "The estimated salary and benefits came to $6,286.", "t0": 16.27, "t1": 20.93, "shot": "s4", "visual": {"type": "bignum", "value": "$6,286", "label": "Investigators found 52 entries exceeding the system standard"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "Another 20 adjustments had unclear supervisor explanations.", "t0": 21.05, "t1": 24.51, "shot": "s5", "visual": {"type": "doc", "source": "audit", "kicker": "The report’s two hour counts disagree", "text": "Manual adjustments", "mark": "Manual"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "The summary said 36 hours. The detailed finding said 37.", "t0": 24.63, "t1": 29.07, "shot": "s6", "visual": {"type": "record", "source": "audit", "layout": "table", "heading": "Same 20 entries", "context": "BART closing shifts", "rows": [{"label": "Summary", "value": "36 hours"}, {"label": "Detailed finding", "value": "37 hours"}]}}, {"scene": "b", "kind": "bignum", "ref": ["suspicious[2]", "established[2]"], "text": "Both passages gave the same $2,766 estimate for those entries.", "t0": 29.19, "t1": 34.43, "shot": "s7", "visual": {"type": "bignum", "value": "$2,766", "label": "The report’s two hour counts disagree"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "BART gave supervisors written guidance on exceptions beyond 30 minutes.", "t0": 34.65, "t1": 38.65, "shot": "s8", "visual": {"type": "doc", "source": "closure", "kicker": "BART issued written guidance and supervisor reminders", "text": "Supervisor guidance", "mark": "Supervisor"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The inspector general marked both recommendations implemented.", "t0": 38.77, "t1": 42.12, "shot": "s9", "visual": {"type": "doc", "source": "closure", "kicker": "BART issued written guidance and supervisor reminders", "text": "Implementation", "mark": "Implementation"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 42.24, "t1": 44.72, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "The labor agreement let closing agents leave a secured station", "b": "Investigators found 52 entries exceeding the system standard", "o": "BART issued written guidance and supervisor reminders"}, "look": "midnight", "hook": "number"}
+{
+ "id": "bart-station-closing-pay-adjustments",
+ "title": "BART’s closing-shift pay rule and the entries supervisors could not explain",
+ "seconds": 50.4,
+ "voice": "elevenlabs:OUMCzFUTd0F4Q6lkLkco",
+ "narrator": "Roxy",
+ "made": "2026-11-28",
+ "key": "77b459ae94b9b4ec",
+ "words": 115,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "A closing BART station agent could leave with full pay after the last train and passengers left.",
+   "t0": 0.2,
+   "t1": 6.0,
+   "shot": "s0",
+   "visual": {
+    "type": "bignum",
+    "value": "52",
+    "label": "station closing pay entries"
+   },
+   "wt": [
+    0.0,
+    0.18,
+    0.73,
+    1.11,
+    1.6,
+    1.97,
+    2.19,
+    2.46,
+    2.67,
+    2.98,
+    3.38,
+    3.66,
+    3.78,
+    4.12,
+    4.51,
+    4.67,
+    5.34
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The station had to be secured. Payroll automatically allowed 30 minutes.",
+   "t0": 6.12,
+   "t1": 10.84,
+   "shot": "s1",
+   "visual": {
+    "type": "doc",
+    "source": "contract",
+    "kicker": "The labor agreement let closing agents leave a secured station",
+    "text": "Station safety",
+    "mark": "Station"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.6,
+    0.81,
+    0.91,
+    1.06,
+    2.14,
+    2.76,
+    3.46,
+    3.82,
+    4.17
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Investigators found 52 entries longer than that standard.",
+   "t0": 11.06,
+   "t1": 14.76,
+   "shot": "s2",
+   "visual": {
+    "type": "bignum",
+    "value": "52",
+    "label": "Investigators found 52 entries exceeding the system standard"
+   },
+   "wt": [
+    0.0,
+    0.86,
+    1.14,
+    1.76,
+    2.2,
+    2.61,
+    2.79,
+    3.02
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "They ranged from 45 minutes to five hours.",
+   "t0": 14.88,
+   "t1": 17.84,
+   "shot": "s3",
+   "visual": {
+    "type": "record",
+    "source": "audit",
+    "layout": "table",
+    "heading": "Recorded durations",
+    "context": "BART closing shifts",
+    "rows": [
+     {
+      "label": "Shortest",
+      "value": "45 minutes"
+     },
+     {
+      "label": "Longest",
+      "value": "Five hours"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.23,
+    0.57,
+    0.8,
+    1.44,
+    1.83,
+    2.01,
+    2.37
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The estimated salary and benefits came to $6,286.",
+   "t0": 17.96,
+   "t1": 23.13,
+   "shot": "s4",
+   "visual": {
+    "type": "bignum",
+    "value": "$6,286",
+    "label": "Investigators found 52 entries exceeding the system standard"
+   },
+   "wt": [
+    0.0,
+    0.2,
+    0.8,
+    1.34,
+    1.48,
+    2.07,
+    2.33,
+    2.45,
+    2.74,
+    3.26,
+    3.48,
+    3.84,
+    4.48
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "Another 20 adjustments had unclear supervisor explanations.",
+   "t0": 23.25,
+   "t1": 27.35,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "audit",
+    "kicker": "The report’s two hour counts disagree",
+    "text": "Manual adjustments",
+    "mark": "Manual"
+   },
+   "wt": [
+    0.0,
+    0.48,
+    0.82,
+    1.5,
+    1.77,
+    2.34,
+    3.07
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The summary said 36 hours. The detailed finding said 37.",
+   "t0": 27.47,
+   "t1": 32.48,
+   "shot": "s6",
+   "visual": {
+    "type": "record",
+    "source": "audit",
+    "layout": "table",
+    "heading": "Same 20 entries",
+    "context": "BART closing shifts",
+    "rows": [
+     {
+      "label": "Summary",
+      "value": "36 hours"
+     },
+     {
+      "label": "Detailed finding",
+      "value": "37 hours"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.59,
+    0.87,
+    1.51,
+    2.7,
+    2.9,
+    3.43,
+    3.9,
+    4.16
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "Both passages gave the same $2,766 estimate for those entries.",
+   "t0": 32.6,
+   "t1": 38.46,
+   "shot": "s7",
+   "visual": {
+    "type": "bignum",
+    "value": "$2,766",
+    "label": "The report’s two hour counts disagree"
+   },
+   "wt": [
+    0.0,
+    0.41,
+    1.01,
+    1.25,
+    1.37,
+    1.69,
+    1.95,
+    2.4,
+    2.69,
+    3.08,
+    3.82,
+    4.27,
+    4.73,
+    4.87,
+    5.16
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "BART gave supervisors written guidance on exceptions beyond 30 minutes.",
+   "t0": 38.68,
+   "t1": 43.15,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "closure",
+    "kicker": "BART issued written guidance and supervisor reminders",
+    "text": "Supervisor guidance",
+    "mark": "Supervisor"
+   },
+   "wt": [
+    0.0,
+    0.41,
+    0.66,
+    1.43,
+    1.79,
+    2.3,
+    2.44,
+    3.09,
+    3.54,
+    3.93
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The inspector general marked both recommendations implemented.",
+   "t0": 43.27,
+   "t1": 46.8,
+   "shot": "s9",
+   "visual": {
+    "type": "doc",
+    "source": "closure",
+    "kicker": "BART issued written guidance and supervisor reminders",
+    "text": "Implementation",
+    "mark": "Implementation"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.65,
+    1.06,
+    1.41,
+    1.74,
+    2.72
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 46.92,
+   "t1": 49.53,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.41,
+    0.8,
+    0.97,
+    1.29,
+    1.39,
+    1.48,
+    1.78,
+    2.11
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "The labor agreement let closing agents leave a secured station",
+  "b": "Investigators found 52 entries exceeding the system standard",
+  "o": "BART issued written guidance and supervisor reminders"
+ },
+ "look": "midnight",
+ "hook": "number"
+}

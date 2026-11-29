@@ -1082,10 +1082,8 @@
   "passages": 39
  },
  "school-district-high-risk-three-times": {
-  "seconds": 173.9,
-  "passages": 38,
-  "audioStatus": "mixed-narration",
-  "narrator": "Michael and temporary local narration"
+  "seconds": 178.6,
+  "passages": 38
  },
  "scoot-subcontractor-permit-penalty": {
   "seconds": 93.3,
@@ -1232,10 +1230,8 @@
   "passages": 13
  },
  "sfo-runway-grant-reimbursement": {
-  "seconds": 66.7,
-  "passages": 14,
-  "audioStatus": "mixed-narration",
-  "narrator": "Phil and temporary local narration"
+  "seconds": 68.3,
+  "passages": 14
  },
  "sfo-terminal-three-retail-holdover-and-rent": {
   "seconds": 40.7,
@@ -1710,10 +1706,8 @@
   "passages": 12
  },
  "app-driver-wage-settlement": {
-  "seconds": 56.6,
-  "passages": 13,
-  "audioStatus": "mixed-narration",
-  "narrator": "Maven and temporary local narration"
+  "seconds": 57.1,
+  "passages": 13
  },
  "yerba-buena-gardens-management-false-claims": {
   "seconds": 56.9,
@@ -1924,19 +1918,16 @@
   "passages": 13
  },
  "covid-relief-grant-period-extensions": {
-  "seconds": 42.9,
-  "passages": 13,
-  "audioStatus": "temporary-local"
+  "seconds": 40.3,
+  "passages": 13
  },
  "juvenile-probation-foster-care-underclaim": {
-  "seconds": 50.4,
-  "passages": 13,
-  "audioStatus": "temporary-local"
+  "seconds": 49.9,
+  "passages": 13
  },
  "port-security-grant-vendor-check": {
-  "seconds": 52.7,
-  "passages": 13,
-  "audioStatus": "temporary-local"
+  "seconds": 52.5,
+  "passages": 13
  },
  "sffd-extractor-installation-purchase-orders": {
   "seconds": 45.3,
@@ -1951,29 +1942,24 @@
   "passages": 12
  },
  "thirteen-unreported-federal-subawards": {
-  "seconds": 45.5,
-  "passages": 14,
-  "audioStatus": "temporary-local"
+  "seconds": 54.8,
+  "passages": 14
  },
  "aging-and-workforce-subaward-notices": {
-  "seconds": 45.1,
-  "passages": 12,
-  "audioStatus": "temporary-local"
+  "seconds": 42.3,
+  "passages": 12
  },
  "child-support-blanket-contract-vendor-checks": {
-  "seconds": 41.7,
-  "passages": 12,
-  "audioStatus": "temporary-local"
+  "seconds": 47.9,
+  "passages": 12
  },
  "energy-block-grant-indirect-rate": {
-  "seconds": 44.6,
-  "passages": 12,
-  "audioStatus": "temporary-local"
+  "seconds": 46.0,
+  "passages": 12
  },
  "federal-health-subrecipient-monitoring": {
-  "seconds": 51.3,
-  "passages": 12,
-  "audioStatus": "temporary-local"
+  "seconds": 55.6,
+  "passages": 12
  },
  "fireboat-station-budget-and-completion": {
   "seconds": 52.3,
@@ -1984,9 +1970,8 @@
   "passages": 14
  },
  "port-land-improvements-and-retired-assets": {
-  "seconds": 49.5,
-  "passages": 12,
-  "audioStatus": "temporary-local"
+  "seconds": 53.9,
+  "passages": 12
  },
  "redevelopment-winddown-finance-staff": {
   "seconds": 43.2,
@@ -1998,14 +1983,12 @@
   "audioStatus": "temporary-local"
  },
  "calworks-discharge-report-negative-counts": {
-  "seconds": 45.5,
-  "passages": 12,
-  "audioStatus": "temporary-local"
+  "seconds": 49.0,
+  "passages": 12
  },
  "foster-care-grant-monitoring-and-overhead": {
-  "seconds": 46.2,
-  "passages": 12,
-  "audioStatus": "temporary-local"
+  "seconds": 47.5,
+  "passages": 12
  },
  "muni-rebuilt-motor-inventory": {
   "seconds": 45.2,
@@ -2021,19 +2004,16 @@
   "audioStatus": "temporary-local"
  },
  "city-college-education-funds-public-vote": {
-  "seconds": 43.8,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 40.2,
+  "passages": 11
  },
  "safe-sound-federal-grant-costs": {
-  "seconds": 41.0,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 40.8,
+  "passages": 11
  },
  "ywca-commercial-rent-assignment": {
-  "seconds": 45.3,
-  "passages": 12,
-  "audioStatus": "temporary-local"
+  "seconds": 45.2,
+  "passages": 12
  },
  "city-college-appropriations-limit-carryforward": {
   "seconds": 47.2,
@@ -2041,29 +2021,24 @@
   "audioStatus": "temporary-local"
  },
  "city-college-self-insurance-fund-transfer": {
-  "seconds": 43.4,
-  "passages": 13,
-  "audioStatus": "temporary-local"
+  "seconds": 45.7,
+  "passages": 13
  },
  "city-college-student-aid-return-deadlines": {
-  "seconds": 47.3,
-  "passages": 12,
-  "audioStatus": "temporary-local"
+  "seconds": 44.1,
+  "passages": 12
  },
  "working-solutions-development-grant-timekeeping": {
-  "seconds": 42.0,
-  "passages": 13,
-  "audioStatus": "temporary-local"
+  "seconds": 46.8,
+  "passages": 13
  },
  "art-institute-accounting-conversion-close": {
-  "seconds": 41.8,
-  "passages": 12,
-  "audioStatus": "temporary-local"
+  "seconds": 41.7,
+  "passages": 12
  },
  "art-institute-borrower-status-and-notices": {
-  "seconds": 60.0,
-  "passages": 15,
-  "audioStatus": "temporary-local"
+  "seconds": 68.3,
+  "passages": 15
  },
  "art-institute-federal-loan-reconciliation": {
   "seconds": 45.0,
@@ -2071,24 +2046,20 @@
   "audioStatus": "temporary-local"
  },
  "art-institute-landlord-affiliate-pledge": {
-  "seconds": 51.1,
-  "passages": 13,
-  "audioStatus": "temporary-local"
+  "seconds": 55.0,
+  "passages": 13
  },
  "city-college-career-and-foster-grant-time-records": {
-  "seconds": 44.6,
-  "passages": 12,
-  "audioStatus": "temporary-local"
+  "seconds": 49.7,
+  "passages": 12
  },
  "city-college-grant-and-asset-closeout": {
-  "seconds": 63.8,
-  "passages": 15,
-  "audioStatus": "temporary-local"
+  "seconds": 58.3,
+  "passages": 15
  },
  "city-college-student-support-service-samples": {
-  "seconds": 40.6,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 41.6,
+  "passages": 11
  },
  "sf-art-institute-work-study-payroll": {
   "seconds": 49.4,
@@ -2096,63 +2067,52 @@
   "audioStatus": "temporary-local"
  },
  "crocker-amazon-senior-housing-reserve": {
-  "seconds": 44.0,
-  "passages": 12,
-  "audioStatus": "temporary-local"
+  "seconds": 47.8,
+  "passages": 12
  },
  "garvey-coop-bookkeeping-and-accruals": {
-  "seconds": 51.3,
-  "passages": 13,
-  "audioStatus": "temporary-local"
+  "seconds": 50.9,
+  "passages": 13
  },
  "integral-studies-late-federal-aid-returns": {
-  "seconds": 45.3,
-  "passages": 10,
-  "audioStatus": "temporary-local"
+  "seconds": 47.6,
+  "passages": 10
  },
  "integral-studies-loan-costs-and-aid-limits": {
-  "seconds": 50.5,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 54.5,
+  "passages": 11
  },
  "integral-studies-loan-reconciliation-records": {
-  "seconds": 43.2,
-  "passages": 10,
-  "audioStatus": "temporary-local"
+  "seconds": 47.0,
+  "passages": 10
  },
  "integral-studies-swap-valuation-restatement": {
-  "seconds": 46.3,
-  "passages": 10,
-  "audioStatus": "temporary-local"
+  "seconds": 43.2,
+  "passages": 10
  },
  "integral-studies-unclaimed-student-aid-checks": {
-  "seconds": 47.6,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 41.9,
+  "passages": 11
  },
  "integral-studies-work-study-payroll-returns": {
-  "seconds": 51.8,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 56.7,
+  "passages": 11
  },
  "integral-studies-year-end-financial-reconciliations": {
-  "seconds": 43.7,
-  "passages": 10,
-  "audioStatus": "temporary-local"
+  "seconds": 43.6,
+  "passages": 10
  },
  "mtc-subrecipient-audit-decision-delays": {
   "seconds": 44.0,
   "passages": 12
  },
  "octavia-court-management-fees": {
-  "seconds": 47.8,
-  "passages": 12,
-  "audioStatus": "temporary-local"
+  "seconds": 49.7,
+  "passages": 12
  },
  "octavia-court-project-accounts-and-reserves": {
-  "seconds": 47.8,
-  "passages": 12,
-  "audioStatus": "temporary-local"
+  "seconds": 47.2,
+  "passages": 12
  },
  "sfha-capital-grant-draw-timing": {
   "seconds": 50.5,
@@ -2184,19 +2144,16 @@
   "audioStatus": "temporary-local"
  },
  "california-college-arts-financial-close-and-late-audit": {
-  "seconds": 43.8,
-  "passages": 10,
-  "audioStatus": "temporary-local"
+  "seconds": 60.4,
+  "passages": 14
  },
  "california-college-arts-monthly-loan-reconciliations": {
-  "seconds": 43.3,
-  "passages": 10,
-  "audioStatus": "temporary-local"
+  "seconds": 40.2,
+  "passages": 10
  },
  "california-college-arts-one-semester-loan": {
-  "seconds": 47.7,
-  "passages": 10,
-  "audioStatus": "temporary-local"
+  "seconds": 44.9,
+  "passages": 10
  },
  "california-college-arts-relief-purchase-quotes": {
   "seconds": 40.6,
@@ -2204,24 +2161,20 @@
   "audioStatus": "temporary-local"
  },
  "california-college-arts-withdrawn-student-aid": {
-  "seconds": 42.5,
-  "passages": 10,
-  "audioStatus": "temporary-local"
+  "seconds": 45.0,
+  "passages": 10
  },
  "kelsey-civic-center-financing-and-completion": {
-  "seconds": 64.5,
-  "passages": 15,
-  "audioStatus": "temporary-local"
+  "seconds": 61.1,
+  "passages": 15
  },
  "salvation-army-food-audit-restatements": {
-  "seconds": 48.1,
-  "passages": 12,
-  "audioStatus": "temporary-local"
+  "seconds": 53.2,
+  "passages": 12
  },
  "salvation-army-food-eligibility-records": {
-  "seconds": 45.5,
-  "passages": 12,
-  "audioStatus": "temporary-local"
+  "seconds": 47.9,
+  "passages": 12
  },
  "sfha-capital-asset-disposals": {
   "seconds": 45.1,
@@ -2248,14 +2201,12 @@
   "passages": 12
  },
  "dolores-street-shelter-grant-omissions": {
-  "seconds": 40.3,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 42.3,
+  "passages": 11
  },
  "equity-health-patient-discount-records": {
-  "seconds": 41.6,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 46.4,
+  "passages": 11
  },
  "glide-federal-contract-and-billing-review": {
   "seconds": 40.9,
@@ -2263,38 +2214,32 @@
   "audioStatus": "temporary-local"
  },
  "institute-on-aging-medicaid-grant-restatements": {
-  "seconds": 41.7,
-  "passages": 12,
-  "audioStatus": "temporary-local"
+  "seconds": 42.9,
+  "passages": 12
  },
  "jcyc-preschool-private-tuition-timing": {
-  "seconds": 43.5,
-  "passages": 13,
-  "audioStatus": "temporary-local"
+  "seconds": 40.2,
+  "passages": 13
  },
  "mission-action-city-improvements-restatement": {
-  "seconds": 41.8,
-  "passages": 12,
-  "audioStatus": "temporary-local"
+  "seconds": 40.1,
+  "passages": 12
  },
  "mission-action-contribution-cutoff": {
-  "seconds": 44.4,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 43.2,
+  "passages": 11
  },
  "mission-housing-senior-reserve-arrears": {
-  "seconds": 44.9,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 47.6,
+  "passages": 11
  },
  "potrero-yard-housing-schedule-and-first-milestone": {
   "seconds": 58.1,
   "passages": 13
  },
  "progress-foundation-project-reserve-restorations": {
-  "seconds": 41.5,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 40.2,
+  "passages": 11
  },
  "sf-campus-patient-credit-investigation": {
   "seconds": 40.2,
@@ -2305,47 +2250,40 @@
   "passages": 12
  },
  "sf-community-health-center-patient-discounts": {
-  "seconds": 43.7,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 45.6,
+  "passages": 11
  },
  "bayview-city-cost-settlement-collections": {
   "seconds": 53.6,
   "passages": 12
  },
  "mariposa-gardens-management-approval": {
-  "seconds": 42.3,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 54.2,
+  "passages": 11
  },
  "mtc-transit-contract-prevailing-wage-clauses": {
   "seconds": 43.1,
   "passages": 11
  },
  "usf-withdrawn-student-aid-returns": {
-  "seconds": 46.5,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 49.0,
+  "passages": 11
  },
  "youthbuild-program-time-monitoring-standard": {
-  "seconds": 42.9,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 41.3,
+  "passages": 11
  },
  "affordable-housing-partnership-transfer-tax-refunds": {
-  "seconds": 46.2,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 60.6,
+  "passages": 13
  },
  "city-contract-selection-barriers-2003": {
-  "seconds": 48.9,
-  "passages": 13,
-  "audioStatus": "temporary-local"
+  "seconds": 53.6,
+  "passages": 13
  },
  "el-dorado-rehabilitation-completion-dates": {
-  "seconds": 49.2,
-  "passages": 12,
-  "audioStatus": "temporary-local"
+  "seconds": 43.1,
+  "passages": 12
  },
  "golden-gate-university-work-study-waiver": {
   "seconds": 40.8,
@@ -2361,14 +2299,12 @@
   "passages": 12
  },
  "international-hotel-affiliate-payroll": {
-  "seconds": 40.1,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 50.1,
+  "passages": 11
  },
  "meda-community-loan-fund-federal-schedule": {
-  "seconds": 46.8,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 43.9,
+  "passages": 11
  },
  "self-help-employee-retirement-contribution-delays": {
   "seconds": 44.8,
@@ -2376,85 +2312,71 @@
  },
  "transbay-millennium-tower-defense-cost-recovery": {
   "seconds": 42.8,
-  "passages": 10,
-  "audioStatus": "temporary-local"
+  "passages": 10
  },
  "transbay-phase-one-construction-claims": {
-  "seconds": 43.5,
-  "passages": 10,
-  "audioStatus": "temporary-local"
+  "seconds": 53.5,
+  "passages": 10
  },
  "wharf-retail-and-restaurant-rent-adjustments": {
-  "seconds": 44.4,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 41.8,
+  "passages": 11
  },
  "bart-measure-rr-campaign-disclosures": {
   "seconds": 50.3,
   "passages": 12
  },
  "brown-mayoral-donor-sources": {
-  "seconds": 49.7,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 49.3,
+  "passages": 11
  },
  "construction-firm-opposing-airport-ballot-measures": {
   "seconds": 51.1,
   "passages": 12
  },
  "forty-niners-agnos-campaign-reimbursements": {
-  "seconds": 42.8,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 44.9,
+  "passages": 11
  },
  "jordan-mayoral-fundraising-disclosures": {
-  "seconds": 52.2,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 57.3,
+  "passages": 11
  },
  "two-committees-and-anti-leno-ad-funders": {
   "seconds": 51.6,
   "passages": 11
  },
  "ywca-management-overpayment-recovery": {
-  "seconds": 47.3,
-  "passages": 10,
-  "audioStatus": "temporary-local"
+  "seconds": 42.3,
+  "passages": 10
  },
  "agnos-property-disclosures-and-proposition-r-mailing": {
-  "seconds": 43.6,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 49.3,
+  "passages": 11
  },
  "airport-shuttle-campaign-payments": {
-  "seconds": 44.0,
-  "passages": 10,
-  "audioStatus": "temporary-local"
+  "seconds": 40.2,
+  "passages": 10
  },
  "archway-mayoral-donation-reimbursements": {
-  "seconds": 45.6,
-  "passages": 10,
-  "audioStatus": "temporary-local"
+  "seconds": 47.3,
+  "passages": 10
  },
  "castagnola-conditional-rent-settlement": {
-  "seconds": 54.2,
-  "passages": 13,
-  "audioStatus": "temporary-local"
+  "seconds": 54.6,
+  "passages": 13
  },
  "hsieh-mayoral-donation-intermediaries": {
-  "seconds": 48.6,
-  "passages": 10,
-  "audioStatus": "temporary-local"
+  "seconds": 49.5,
+  "passages": 10
  },
  "muni-outsourced-engineering-scope-and-awards": {
-  "seconds": 40.9,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 42.7,
+  "passages": 11
  },
  "pier-41-ferry-rent-revenue-allocation": {
-  "seconds": 44.3,
-  "passages": 12,
-  "audioStatus": "temporary-local"
+  "seconds": 55.1,
+  "passages": 12
  },
  "serco-parking-meter-contractor-campaign-contributions": {
   "seconds": 52.5,
@@ -2469,47 +2391,40 @@
   "passages": 11
  },
  "buena-vista-terrace-replacement-reserves": {
-  "seconds": 45.6,
-  "passages": 10,
-  "audioStatus": "temporary-local"
+  "seconds": 44.7,
+  "passages": 10
  },
  "coleman-housing-subsidy-and-reserve-delay": {
-  "seconds": 46.0,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 45.3,
+  "passages": 11
  },
  "ebart-train-parts-customs-storage-and-delivery": {
-  "seconds": 48.4,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 47.7,
+  "passages": 11
  },
  "fine-arts-museums-director-disclosures": {
-  "seconds": 50.6,
-  "passages": 12,
-  "audioStatus": "temporary-local"
+  "seconds": 49.1,
+  "passages": 12
  },
  "geary-senior-housing-debt-forgiveness": {
   "seconds": 47.3,
   "passages": 10
  },
  "mendelsohn-house-meal-reimbursement": {
-  "seconds": 44.8,
-  "passages": 10,
-  "audioStatus": "temporary-local"
+  "seconds": 40.2,
+  "passages": 10
  },
  "mission-bay-bond-underwriter-meal-disclosures": {
-  "seconds": 45.1,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 48.8,
+  "passages": 11
  },
  "permitsf-issuance-counts-and-processing-times": {
   "seconds": 57.9,
   "passages": 11
  },
  "pilot-commission-parking-gifts": {
-  "seconds": 47.1,
-  "passages": 13,
-  "audioStatus": "temporary-local"
+  "seconds": 46.0,
+  "passages": 13
  },
  "bart-subconsultant-additions-and-manager-requests": {
   "seconds": 47.4,
@@ -2524,9 +2439,8 @@
   "passages": 12
  },
  "pilot-board-training-and-clinic-contracts": {
-  "seconds": 52.0,
-  "passages": 13,
-  "audioStatus": "temporary-local"
+  "seconds": 59.0,
+  "passages": 13
  },
  "presidio-graduate-student-aid-refunds": {
   "seconds": 41.9,
@@ -2534,27 +2448,24 @@
   "audioStatus": "temporary-local"
  },
  "sfpuc-capital-scheduling-consultants": {
-  "seconds": 42.5,
-  "passages": 12,
-  "audioStatus": "temporary-local"
+  "seconds": 40.3,
+  "passages": 12
  },
  "academy-of-sciences-grant-overhead": {
   "seconds": 41.9,
   "passages": 11
  },
  "bart-promotional-inventory-destinations": {
-  "seconds": 44.5,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 43.6,
+  "passages": 11
  },
  "bart-retiree-property-return-checklists": {
   "seconds": 49.9,
   "passages": 11
  },
  "bart-station-closing-pay-adjustments": {
-  "seconds": 45.6,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 50.4,
+  "passages": 11
  },
  "conservatory-student-loan-disbursements": {
   "seconds": 40.7,
@@ -2570,9 +2481,8 @@
   "passages": 11
  },
  "st-peters-place-replacement-reserve": {
-  "seconds": 42.1,
-  "passages": 10,
-  "audioStatus": "temporary-local"
+  "seconds": 41.7,
+  "passages": 10
  },
  "air-district-federal-highway-overcharge": {
   "seconds": 44.4,
@@ -2591,9 +2501,8 @@
   "passages": 13
  },
  "city-employee-grievance-settlement-times": {
-  "seconds": 52.0,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 46.8,
+  "passages": 11
  },
  "city-wireless-plan-settlement": {
   "seconds": 40.9,
@@ -2612,9 +2521,8 @@
   "passages": 12
  },
  "international-hotel-community-space-fees": {
-  "seconds": 42.5,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 44.0,
+  "passages": 11
  },
  "mtc-core-capacity-grant-reports": {
   "seconds": 42.9,
@@ -2625,9 +2533,8 @@
   "passages": 12
  },
  "walgreens-opioid-settlement-recipients": {
-  "seconds": 51.7,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 55.7,
+  "passages": 11
  },
  "west-portal-school-modernization-bid-protest": {
   "seconds": 42.3,
@@ -2644,8 +2551,7 @@
  },
  "five-keys-connectivity-device-inventory": {
   "seconds": 43.2,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "passages": 11
  },
  "guadalupe-school-boiler-rebid-timeline": {
   "seconds": 52.0,
@@ -2672,19 +2578,16 @@
   "passages": 12
  },
  "mission-housing-affiliate-expense-recovery": {
-  "seconds": 45.0,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 47.6,
+  "passages": 11
  },
  "mission-prep-unclaimed-bank-account": {
-  "seconds": 41.5,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 40.2,
+  "passages": 11
  },
  "stationary-engineers-apprenticeship-contribution-settlement": {
-  "seconds": 47.6,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 51.1,
+  "passages": 11
  },
  "sunnydale-school-office-bid-tabulation": {
   "seconds": 63.4,
@@ -2695,19 +2598,16 @@
   "passages": 11
  },
  "academy-of-art-settlement-and-491-post": {
-  "seconds": 55.9,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 49.8,
+  "passages": 11
  },
  "glide-housing-rent-receivable-writeoffs": {
-  "seconds": 40.6,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 41.7,
+  "passages": 11
  },
  "hotel-des-arts-room-use-exchange": {
-  "seconds": 51.0,
-  "passages": 12,
-  "audioStatus": "temporary-local"
+  "seconds": 65.3,
+  "passages": 13
  },
  "larkin-street-donor-restriction-balances": {
   "seconds": 47.9,
@@ -2722,14 +2622,12 @@
   "passages": 13
  },
  "academy-of-art-priority-permit-review": {
-  "seconds": 49.7,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 52.9,
+  "passages": 11
  },
  "clipper-system-asset-and-prepaid-fare-accounting": {
-  "seconds": 41.7,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 41.1,
+  "passages": 11
  },
  "court-city-payroll-contract-and-reconciliation": {
   "seconds": 47.1,
@@ -2768,28 +2666,24 @@
   "passages": 11
  },
  "sf-community-health-center-billing-delays": {
-  "seconds": 42.3,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 42.2,
+  "passages": 11
  },
  "townsend-office-legalization-and-lobbying": {
-  "seconds": 46.7,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 49.0,
+  "passages": 11
  },
  "families-first-davis-billing-settlement": {
   "seconds": 55.1,
   "passages": 10
  },
  "formula-retail-bargaining-waiver-and-lobbying": {
-  "seconds": 43.4,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 49.5,
+  "passages": 11
  },
  "residential-hotel-extension-decisions": {
-  "seconds": 49.6,
-  "passages": 12,
-  "audioStatus": "temporary-local"
+  "seconds": 47.3,
+  "passages": 12
  },
  "sfusd-school-construction-certification-closures": {
   "seconds": 63.3,
@@ -2800,28 +2694,24 @@
   "passages": 12
  },
  "asian-inc-matured-city-housing-notes": {
-  "seconds": 49.2,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 45.7,
+  "passages": 11
  },
  "gateway-development-fees-and-workforce-agreement": {
-  "seconds": 44.1,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 48.2,
+  "passages": 11
  },
  "sfusd-school-plan-review-times": {
   "seconds": 54.7,
   "passages": 13
  },
  "sfusd-arts-bond-reallocation": {
-  "seconds": 62.2,
-  "passages": 13,
-  "audioStatus": "temporary-local"
+  "seconds": 54.0,
+  "passages": 13
  },
  "sfusd-earthquake-duplicate-benefits": {
-  "seconds": 51.0,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 55.8,
+  "passages": 11
  },
  "sfusd-surplus-school-property-dispositions": {
   "seconds": 59.4,
@@ -2836,9 +2726,8 @@
   "passages": 13
  },
  "cash-aid-reporting-and-sanction-notices": {
-  "seconds": 47.3,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 58.4,
+  "passages": 11
  },
  "highway-grant-certified-payroll-files": {
   "seconds": 41.9,
@@ -2849,9 +2738,8 @@
   "passages": 13
  },
  "sfusd-senior-exemption-audit": {
-  "seconds": 48.7,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 55.1,
+  "passages": 11
  },
  "building-owner-campaign-donor-late-fees": {
   "seconds": 45.3,
@@ -2870,9 +2758,8 @@
   "passages": 11
  },
  "airport-revenue-diversion-and-airline-repayment": {
-  "seconds": 50.8,
-  "passages": 12,
-  "audioStatus": "temporary-local"
+  "seconds": 56.0,
+  "passages": 12
  },
  "campaign-audit-2018-two-closures": {
   "seconds": 47.1,
@@ -3092,9 +2979,8 @@
   "passages": 11
  },
  "clipper-operator-fare-settlement-controls": {
-  "seconds": 48.0,
-  "passages": 12,
-  "audioStatus": "temporary-local"
+  "seconds": 49.9,
+  "passages": 12
  },
  "mayoral-campaign-ballot-video": {
   "seconds": 48.9,
@@ -3179,9 +3065,8 @@
   "audioStatus": "temporary-local"
  },
  "labor-settlement-referrals-layoffs-and-laguna-honda": {
-  "seconds": 46.7,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 49.9,
+  "passages": 11
  },
  "sf-wastewater-arrears-credits-and-state-closeout": {
   "seconds": 54.4,
@@ -3193,9 +3078,8 @@
   "audioStatus": "temporary-local"
  },
  "golden-gate-fare-recovery-after-fare-increases": {
-  "seconds": 63.9,
-  "passages": 13,
-  "audioStatus": "temporary-local"
+  "seconds": 63.2,
+  "passages": 13
  },
  "infill-housing-grant-site-reallocation": {
   "seconds": 55.9,
@@ -3207,8 +3091,7 @@
  },
  "city-college-restricted-funds-reported-as-available": {
   "seconds": 56.4,
-  "passages": 13,
-  "audioStatus": "temporary-local"
+  "passages": 13
  },
  "electric-charger-checklist-and-harrison-permits": {
   "seconds": 51.5,
@@ -3233,9 +3116,8 @@
   "passages": 12
  },
  "laguna-honda-rebuild-changes-and-final-payment": {
-  "seconds": 49.9,
-  "passages": 12,
-  "audioStatus": "temporary-local"
+  "seconds": 55.5,
+  "passages": 12
  },
  "laguna-honda-transfers-and-wrongful-death-claim": {
   "seconds": 51.9,
@@ -3251,9 +3133,8 @@
   "audioStatus": "temporary-local"
  },
  "laguna-honda-patient-gift-fund-and-accounting": {
-  "seconds": 51.7,
-  "passages": 11,
-  "audioStatus": "temporary-local"
+  "seconds": 53.4,
+  "passages": 11
  },
  "sunol-water-project-change-order-pricing": {
   "seconds": 61.4,
@@ -3278,5 +3159,19 @@
  "laguna-honda-three-material-payments": {
   "seconds": 40.2,
   "passages": 9
+ },
+ "public-works-fireboat-transfer-and-project-closeout": {
+  "seconds": 48.6,
+  "passages": 12
+ },
+ "fourth-street-bridge-delay-and-reimbursement": {
+  "seconds": 40.2,
+  "passages": 9,
+  "audioStatus": "temporary-local"
+ },
+ "mitchell-puc-contractor-bid-exclusion": {
+  "seconds": 40.8,
+  "passages": 10,
+  "audioStatus": "temporary-local"
  }
 }

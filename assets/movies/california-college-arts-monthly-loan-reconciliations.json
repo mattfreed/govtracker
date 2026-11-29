@@ -1,1 +1,393 @@
-{"id": "california-college-arts-monthly-loan-reconciliations", "title": "The art college performed eight of twelve required loan reconciliations", "seconds": 43.3, "voice": "tinyvoca:F2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "6bd3a751b1405896", "words": 121, "beats": [{"scene": "p", "kind": "hook", "ref": ["suspicious[0]", "established[0]"], "text": "Auditors asked a California art college to show its monthly Direct Loan checks.", "t0": 0.2, "t1": 4.5, "shot": "s0", "visual": {"type": "hook", "words": ["The", "monthly", "records"], "sub": "Four monthly checks were missing", "source": "cash"}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "The college said it completed 8 of 12.", "t0": 4.62, "t1": 6.94, "shot": "s1", "visual": {"type": "record", "source": "cash", "layout": "table", "heading": "Monthly reconciliations", "context": "FY2022 monthly checks", "rows": [{"label": "Required", "value": "12"}, {"label": "Completed", "value": "8"}, {"label": "Missing", "value": "4"}]}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "The audit tied the gap to a change in staff responsibilities. It questioned no costs.", "t0": 7.06, "t1": 12.25, "shot": "s2", "visual": {"type": "record", "layout": "table", "source": "cash", "heading": "Direct Loan checks", "context": "Monthly reconciliations", "rows": [{"label": "Completed", "value": "8 of 12"}, {"label": "Missing", "value": "4 of 12"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "In FY2020, a different problem affected the annual Pell report.", "t0": 12.47, "t1": 16.85, "shot": "s3", "visual": {"type": "doc", "source": "pell", "kicker": "A prior federal form had repeated a prior-year amount", "text": "The earlier Pell report", "mark": "The"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "The college reported the prior year’s spending. No excess federal money was drawn.", "t0": 16.97, "t1": 21.86, "shot": "s4", "visual": {"type": "record", "source": "pell", "layout": "table", "heading": "Annual Pell form", "context": "FY2020 reporting", "rows": [{"label": "Reported year", "value": "FY2019"}, {"label": "Excess draws", "value": "None"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The FY2017 work-study report also had adjustments after the deadline.", "t0": 21.98, "t1": 26.74, "shot": "s5", "visual": {"type": "doc", "source": "work", "kicker": "The earlier work-study report was revised after the deadline", "text": "Work-study reporting", "mark": "Work-study"}}, {"scene": "o", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "For February 2022, the college introduced a revised reconciliation process.", "t0": 26.96, "t1": 31.98, "shot": "s6", "visual": {"type": "record", "source": "follow", "layout": "table", "heading": "Monthly check", "context": "Revised process", "rows": [{"label": "Reconciliation", "value": "February 2022"}, {"label": "Performed", "value": "March 2022"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "A finance manager prepared the records and shared the results with other teams.", "t0": 32.1, "t1": 36.06, "shot": "s7", "visual": {"type": "doc", "source": "follow", "kicker": "The college reassigned preparation and review", "text": "Who checked the records", "mark": "Who"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The later report did not identify a repayment for the 4 missing months.", "t0": 36.18, "t1": 39.81, "shot": "s8", "visual": {"type": "doc", "source": "follow", "kicker": "The college reassigned preparation and review", "text": "The outstanding records", "mark": "The"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 39.93, "t1": 42.4, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "Four monthly checks were missing", "b": "A prior federal form had repeated a prior-year amount", "o": "The college reassigned preparation and review"}, "look": "midnight", "hook": "contrast"}
+{
+ "id": "california-college-arts-monthly-loan-reconciliations",
+ "title": "The art college performed eight of twelve required loan reconciliations",
+ "seconds": 40.2,
+ "voice": "elevenlabs:OtHu0lbpdNTqJVqaxDtR",
+ "narrator": "Maven",
+ "made": "2026-11-28",
+ "key": "39218d151232d102",
+ "words": 121,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "hook",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Auditors asked a California art college to show its monthly Direct Loan checks.",
+   "t0": 0.2,
+   "t1": 3.97,
+   "shot": "s0",
+   "visual": {
+    "type": "hook",
+    "words": [
+     "The",
+     "monthly",
+     "records"
+    ],
+    "sub": "Four monthly checks were missing",
+    "source": "cash"
+   },
+   "wt": [
+    0.0,
+    0.53,
+    0.8,
+    0.87,
+    1.44,
+    1.62,
+    2.0,
+    2.09,
+    2.27,
+    2.43,
+    2.76,
+    3.06,
+    3.28
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The college said it completed 8 of 12.",
+   "t0": 4.33,
+   "t1": 6.1,
+   "shot": "s1",
+   "visual": {
+    "type": "record",
+    "source": "cash",
+    "layout": "table",
+    "heading": "Monthly reconciliations",
+    "context": "FY2022 monthly checks",
+    "rows": [
+     {
+      "label": "Required",
+      "value": "12"
+     },
+     {
+      "label": "Completed",
+      "value": "8"
+     },
+     {
+      "label": "Missing",
+      "value": "4"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.11,
+    0.42,
+    0.57,
+    0.64,
+    1.05,
+    1.22,
+    1.32
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The audit tied the gap to a change in staff responsibilities. It questioned no costs.",
+   "t0": 6.46,
+   "t1": 10.83,
+   "shot": "s2",
+   "visual": {
+    "type": "record",
+    "layout": "table",
+    "source": "cash",
+    "heading": "Direct Loan checks",
+    "context": "Monthly reconciliations",
+    "rows": [
+     {
+      "label": "Completed",
+      "value": "8 of 12"
+     },
+     {
+      "label": "Missing",
+      "value": "4 of 12"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.43,
+    0.66,
+    0.77,
+    1.05,
+    1.17,
+    1.24,
+    1.55,
+    1.65,
+    1.92,
+    2.98,
+    3.12,
+    3.52,
+    3.72
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "In FY2020, a different problem affected the annual Pell report.",
+   "t0": 11.29,
+   "t1": 14.93,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "pell",
+    "kicker": "A prior federal form had repeated a prior-year amount",
+    "text": "The earlier Pell report",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.19,
+    0.59,
+    0.77,
+    1.03,
+    1.44,
+    1.55,
+    1.88,
+    2.24,
+    2.64,
+    2.76,
+    3.07,
+    3.29
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The college reported the prior year’s spending. No excess federal money was drawn.",
+   "t0": 15.29,
+   "t1": 19.21,
+   "shot": "s4",
+   "visual": {
+    "type": "record",
+    "source": "pell",
+    "layout": "table",
+    "heading": "Annual Pell form",
+    "context": "FY2020 reporting",
+    "rows": [
+     {
+      "label": "Reported year",
+      "value": "FY2019"
+     },
+     {
+      "label": "Excess draws",
+      "value": "None"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.11,
+    0.41,
+    0.76,
+    0.85,
+    1.16,
+    1.38,
+    2.3,
+    2.52,
+    2.87,
+    3.2,
+    3.4,
+    3.53
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The FY2017 work-study report also had adjustments after the deadline.",
+   "t0": 19.57,
+   "t1": 24.38,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "work",
+    "kicker": "The earlier work-study report was revised after the deadline",
+    "text": "Work-study reporting",
+    "mark": "Work-study"
+   },
+   "wt": [
+    0.0,
+    0.1,
+    0.49,
+    0.7,
+    1.02,
+    1.67,
+    2.26,
+    2.98,
+    3.37,
+    3.51,
+    4.02,
+    4.23,
+    4.33
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "For February 2022, the college introduced a revised reconciliation process.",
+   "t0": 24.84,
+   "t1": 29.31,
+   "shot": "s6",
+   "visual": {
+    "type": "record",
+    "source": "follow",
+    "layout": "table",
+    "heading": "Monthly check",
+    "context": "Revised process",
+    "rows": [
+     {
+      "label": "Reconciliation",
+      "value": "February 2022"
+     },
+     {
+      "label": "Performed",
+      "value": "March 2022"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.57,
+    0.81,
+    1.72,
+    1.85,
+    2.17,
+    2.61,
+    2.7,
+    3.1,
+    3.81
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "A finance manager prepared the records and shared the results with other teams.",
+   "t0": 29.67,
+   "t1": 33.08,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "follow",
+    "kicker": "The college reassigned preparation and review",
+    "text": "Who checked the records",
+    "mark": "Who"
+   },
+   "wt": [
+    0.0,
+    0.1,
+    0.53,
+    0.89,
+    1.22,
+    1.33,
+    1.68,
+    1.81,
+    2.06,
+    2.17,
+    2.53,
+    2.68,
+    2.89
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The later report did not identify a repayment for the 4 missing months.",
+   "t0": 33.44,
+   "t1": 36.8,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "follow",
+    "kicker": "The college reassigned preparation and review",
+    "text": "The outstanding records",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.43,
+    0.77,
+    0.92,
+    1.09,
+    1.56,
+    1.64,
+    2.1,
+    2.23,
+    2.34,
+    2.55,
+    2.86
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 37.16,
+   "t1": 39.3,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.31,
+    0.65,
+    0.8,
+    1.06,
+    1.17,
+    1.26,
+    1.5,
+    1.76
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "Four monthly checks were missing",
+  "b": "A prior federal form had repeated a prior-year amount",
+  "o": "The college reassigned preparation and review"
+ },
+ "look": "midnight",
+ "hook": "contrast"
+}
