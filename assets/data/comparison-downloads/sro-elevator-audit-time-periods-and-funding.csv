@@ -1,0 +1,12 @@
+measure,time_period,unit,value,denominator_if_applicable,original
+Buildings with an elevator-related notice,Jan 2018–Apr 2024,buildings,77,225,https://media.api.sf.gov/documents/Citywide_SRO_Elevator_Audit_Report_11.13.26.pdf#page=16
+Four or more notices,Jan 2018–Apr 2024,buildings,10,77,https://media.api.sf.gov/documents/Citywide_SRO_Elevator_Audit_Report_11.13.26.pdf#page=16
+City-funded among repeat buildings,Jan 2018–Apr 2024,buildings,7,10,https://media.api.sf.gov/documents/Citywide_SRO_Elevator_Audit_Report_11.13.26.pdf#page=16
+311 elevator complaints related to SROs,Jan 2018–Dec 2023,complaints,271,,https://media.api.sf.gov/documents/Citywide_SRO_Elevator_Audit_Report_11.13.26.pdf#page=17
+Expired permits in SROs,Dec 2023,elevators,217,,https://media.api.sf.gov/documents/Citywide_SRO_Elevator_Audit_Report_11.13.26.pdf#page=20
+Expired permits in SROs,Jun 2024,elevators,219,,https://media.api.sf.gov/documents/Citywide_SRO_Elevator_Audit_Report_11.13.26.pdf#page=21
+Program appropriation,FY2022–23,USD,10000000,,https://media.api.sf.gov/documents/Citywide_SRO_Elevator_Audit_Report_11.13.26.pdf#page=24
+"Disbursed, approximate",Early Mar 2026,USD,9200000,,https://media.api.sf.gov/documents/Citywide_SRO_Elevator_Audit_Report_11.13.26.pdf#page=24
+Buildings selected in HSH portfolio,Early Mar 2026,buildings,27,52,https://media.api.sf.gov/documents/Citywide_SRO_Elevator_Audit_Report_11.13.26.pdf#page=24
+Identified SROs with an elevator,2026 audit reconciliation,buildings,225,527,https://media.api.sf.gov/documents/Citywide_SRO_Elevator_Audit_Report_11.13.26.pdf#page=27
+Elevators across those buildings,2026 audit reconciliation,elevators,309,,https://media.api.sf.gov/documents/Citywide_SRO_Elevator_Audit_Report_11.13.26.pdf#page=27

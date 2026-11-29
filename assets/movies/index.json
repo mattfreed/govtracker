@@ -3525,5 +3525,20 @@
   "seconds": 60.0,
   "passages": 13,
   "audioStatus": "temporary-local"
+ },
+ "rapid-rehousing-move-in-and-three-year-outcomes": {
+  "seconds": 60.3,
+  "passages": 13,
+  "audioStatus": "temporary-local"
+ },
+ "sro-elevator-outages-permits-and-repair-funding": {
+  "seconds": 43.2,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "street-cleanliness-survey-coverage-and-results": {
+  "seconds": 49.8,
+  "passages": 12,
+  "audioStatus": "temporary-local"
  }
 }

@@ -1,0 +1,22 @@
+population_or_period,measure,value,unit,primary_source
+FY2023–24,contract budget,26362368,USD,https://media.api.sf.gov/documents/RRH_Assessment_Final_Report.pdf#page=40
+FY2023–24,contract expenditure,20517433,USD,https://media.api.sf.gov/documents/RRH_Assessment_Final_Report.pdf#page=40
+FY2024–25,contract budget,27010766,USD,https://media.api.sf.gov/documents/RRH_Assessment_Final_Report.pdf#page=40
+FY2024–25,contract expenditure,22345351,USD,https://media.api.sf.gov/documents/RRH_Assessment_Final_Report.pdf#page=40
+FY24 and FY25,contract budget,53373134,USD,https://media.api.sf.gov/documents/RRH_Assessment_Final_Report.pdf#page=40
+FY24 and FY25,contract expenditure,42862784,USD,https://media.api.sf.gov/documents/RRH_Assessment_Final_Report.pdf#page=40
+FY24 and FY25 referral queue,added to queue,2000,households,https://media.api.sf.gov/documents/RRH_Assessment_Final_Report.pdf#page=12
+FY24 and FY25 referral queue,received program referral,1266,households,https://media.api.sf.gov/documents/RRH_Assessment_Final_Report.pdf#page=12
+FY24 and FY25 referral queue,mean wait from queue to referral among referred,3,months,https://media.api.sf.gov/documents/RRH_Assessment_Final_Report.pdf#page=12
+active enrollment FY24 and FY25,moved in,1162,households,https://media.api.sf.gov/documents/RRH_Assessment_Final_Report.pdf#page=14
+active enrollment FY24 and FY25,active enrollments,1328,households,https://media.api.sf.gov/documents/RRH_Assessment_Final_Report.pdf#page=19
+active enrollment FY24 and FY25,share moved in; rounded,88,percent,https://media.api.sf.gov/documents/RRH_Assessment_Final_Report.pdf#page=19
+active enrollment FY24 and FY25,mean wait from enrollment to move-in among moved households,3,months,https://media.api.sf.gov/documents/RRH_Assessment_Final_Report.pdf#page=19
+FY22 and FY23 move-in cohorts,sustained subsidized housing,25,percent of observed cohort,https://media.api.sf.gov/documents/RRH_Assessment_Final_Report.pdf#page=33
+FY22 and FY23 move-in cohorts,sustained unsubsidized housing,26,percent of observed cohort,https://media.api.sf.gov/documents/RRH_Assessment_Final_Report.pdf#page=33
+FY22 and FY23 move-in cohorts,no exit destination and no returns data; excluded,36,households,https://media.api.sf.gov/documents/RRH_Assessment_Final_Report.pdf#page=33
+FY22 and FY23 move-in cohorts,report’s rounded share of full cohort excluded,6,percent,https://media.api.sf.gov/documents/RRH_Assessment_Final_Report.pdf#page=33
+FY22 and FY23 move-in cohorts,exited to homelessness,15,percent of observed cohort,https://media.api.sf.gov/documents/RRH_Assessment_Final_Report.pdf#page=34
+FY22 and FY23 move-in cohorts,exited to housing and subsequently re-entered local homelessness system,34,percent of observed cohort,https://media.api.sf.gov/documents/RRH_Assessment_Final_Report.pdf#page=34
+FY27 to September 30 2026,queue to move-in median,157,days,https://media.api.sf.gov/documents/Agenda_Item_8_Directors_Report_KNM6xYX.pdf#page=47
+FY26 comparison,queue to move-in median,162,days,https://media.api.sf.gov/documents/Agenda_Item_8_Directors_Report_KNM6xYX.pdf#page=47
