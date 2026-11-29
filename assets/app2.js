@@ -387,7 +387,7 @@
     if (finding) {
       evidenceDetails.push(c.tier === 'PROVEN' ? '## What was proven?' : '## What the official records establish', '', finding.text + ' ' + ref(finding.sourceIds), '');
       const issuer = window.FDFindings.sources(c, finding)[0];
-      if (issuer?.publisher) evidenceDetails.push('Source of this record · ' + issuer.publisher + ' ' + ref([issuer.id]), '');
+      if (issuer?.publisher) evidenceDetails.push('Source of this record · ' + window.FDFindings.publisher(issuer) + ' ' + ref([issuer.id]), '');
       if (c.tier === 'OFFICIAL') evidenceDetails.push(window.FDFindings.attribution(c), '');
       const outcome = window.FDFindings.outcome(c);
       if (outcome.text) evidenceDetails.push('## Latest documented outcome', '', outcome.text + ' ' + ref(outcome.sourceIds), '');

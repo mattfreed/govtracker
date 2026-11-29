@@ -1,0 +1,4 @@
+date,district,count_type,yes,no,valid_votes,undervotes,overvotes,worksheet,original_source
+2026-11-10,Countywide,Election Day,21979,16585,38564,4663,10,Sheet61,https://www.sfelections.org/results/20261103/data/20261110/dsov.xlsx
+2026-11-10,Countywide,Vote by Mail,185426,101289,286715,21107,76,Sheet61,https://www.sfelections.org/results/20261103/data/20261110/dsov.xlsx
+2026-11-10,Countywide,Countywide - Total,207405,117874,325279,25770,86,Sheet61,https://www.sfelections.org/results/20261103/data/20261110/dsov.xlsx

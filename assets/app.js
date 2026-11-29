@@ -62,9 +62,16 @@
     if (/inspector general/i.test(by + ' ' + title)) return 'Inspector general report';
     if (/civil grand jury/i.test(by)) return 'Civil grand jury report';
     if (/executed plea agreement|signed plea agreement|plea and sentencing/i.test(title)) return 'Plea record';
-    if (/complaint|indictment|charging announcement|charges filed/i.test(title) && !/decision|judgment|settlement|dismissal/i.test(title)) return 'Complaint or charging record';
+    if (/signed settlement and proposed judgment/i.test(title)) return 'Proposed settlement';
+    if (/prosecutor grant (?:application|report)/i.test(title) && /plea|dismissal/i.test(title)) return 'Prosecutor’s disposition report';
+    if (/court.stamped complaint|civil complaint|complaint for damages/i.test(title)) return 'Civil complaint';
+    if (/criminal complaint|indictment|charging announcement|charges filed/i.test(title) && !/decision|judgment|settlement|dismissal/i.test(title)) return 'Complaint or charging record';
     if (/judgment|trial findings|appellate opinion|court order/i.test(title) || /court of appeal|district court|supreme court/i.test(by)) return 'Court record';
-    if (/stipulat|signed order|decision and order|adopted order|default decision|administrative penalty/i.test(title)) return 'Administrative order';
+    if (/stipulat|(?:signed|executed|final ethics|adopted|final) order|decision and order|default decision|administrative penalty|findings of fact.{0,6}conclusions of law/i.test(title)) return 'Administrative order';
+    if (/ethics commission/i.test(by) && /signed decisions|order in complaint/i.test(title)) return 'Administrative order';
+    if (/public utilities commission public register/i.test(by) && /advice letter/i.test(title)) return 'Company regulatory filing';
+    if (/project labor agreement|ATU.{0,18} agreement|police officers’ association agreement/i.test(title)) return 'Labor agreement';
+    if (/state controller/i.test(by) && /final report/i.test(title) && /findings? [0-9]/i.test(title)) return 'Audit record';
     if (/whistleblower/i.test(by) && /report|investigation/i.test(title)) return 'Whistleblower program report';
     if (/audit|auditor|finding\s+\d{4}[-–]\d{2,}/i.test(title) || /auditor|audit clearinghouse|single audit|independent.{0,16}audit/i.test(by)) return 'Audit record';
     if (/administrative code section|revenue and taxation code section|charter section|official ballot text|proposition .{0,6}title and summary/i.test(title)) return 'Law or ballot text';
@@ -93,6 +100,14 @@
     switch (findingLabel(c)) {
       case 'Published data':
         return 'The publisher supplied the underlying records. SF Money Trail selected the records shown here and is responsible for its comparisons and calculations.';
+      case 'Proposed settlement':
+        return 'The parties signed the proposed terms and submitted them for court approval. The outcome below identifies the latest hearing or ruling the case could verify.';
+      case 'Company regulatory filing':
+        return 'The company submitted these figures to the regulator. The case traces any corrections and the regulator’s decision.';
+      case 'Labor agreement':
+        return 'The agency and the union agreed to the cited terms. The case identifies the period covered and compares those terms with the available records.';
+      case 'Civil complaint':
+        return 'The plaintiffs made the allegations in the cited complaint. The outcome below identifies any court decision or settlement the case could verify.';
       case 'Complaint or charging record':
         return 'The filing identifies who made the allegations. The outcome below reports any later decision SF Money Trail could verify.';
       case 'Court record':
@@ -139,7 +154,11 @@
     const dated = timeline.filter(row => row.date && row.date <= c.asOf && row.sourceIds?.length).sort((a,b) => b.date.localeCompare(a.date))[0];
     return {text: c.status, dated};
   }
-  window.FDFindings = {label: findingLabel, evidence: officialEvidence, sources: findingSources, attribution: findingAttribution, outcome: findingOutcome};
+  function findingPublisher(source) {
+    const names = {'sf-controller': 'San Francisco Controller’s Office', 'sf-inspector-general': 'San Francisco Office of the Inspector General', 'sf-civil-grand-jury': 'San Francisco Civil Grand Jury'};
+    return names[source?.publisher] || source?.publisher || '';
+  }
+  window.FDFindings = {label: findingLabel, evidence: officialEvidence, sources: findingSources, publisher: findingPublisher, attribution: findingAttribution, outcome: findingOutcome};
 
   function evidenceSummary(c, refs) {
     const proven = c.tier === 'PROVEN';
@@ -151,7 +170,7 @@
     const followup = c.investigationStatus;
     return `<section class="case-finding" aria-label="Finding and follow-up"><h2>${proven ? 'What was proven?' : 'What do the official records establish?'}</h2>
       <p>${esc(row.text)} ${refs(row.sourceIds)}</p>
-      ${records[0]?.publisher ? `<p class="small muted"><b>Source of this record</b> · ${esc(records[0].publisher)} ${refs([records[0].id])}</p>` : ''}
+      ${records[0]?.publisher ? `<p class="small muted"><b>Source of this record</b> · ${esc(findingPublisher(records[0]))} ${refs([records[0].id])}</p>` : ''}
       ${proven ? '' : '<p class="small">' + esc(findingAttribution(c)) + '</p>'}
       <h3>Latest documented outcome</h3><p>${esc(outcome.text)} ${refs(outcome.sourceIds)}</p>
       ${outcome.dated ? `<p class="small"><b>Latest dated record · ${esc(fmtDate(outcome.dated.date))}</b><br>${esc(outcome.dated.text)} ${refs(outcome.dated.sourceIds)}</p>` : ''}
@@ -619,6 +638,7 @@
         <section class="section"><h2>Cleveland Elementary classroom construction</h2><p><a href="assets/data/comparison-downloads/sfusd-cleveland-school-construction-records.csv" download>Check the bid, change orders and field records (CSV)</a>. The 23 rows compare the permanent classroom contract, grouting charges and state inspection entries.</p></section>
         <section class="section"><h2>Police union lobbying disclosures</h2><p><a href="assets/evidence/police-union-lobbying-2014-record-crosswalk.csv" download>Compare six original records on the contacts, votes and settlements (CSV)</a>.</p></section>
         <section class="section"><h2>Parkmerced contribution disclosure</h2><p><a href="assets/evidence/parkmerced-intermediary-six-filings.csv" download>Check four campaign reports and two lobbyist filings (CSV)</a>.</p></section>
+        <section class="section"><h2>Aptos schoolyard bidding and equipment</h2><p><a href="assets/data/comparison-downloads/sfusd-aptos-yard-contracts.csv" download>Compare the schoolyard bids, awards and equipment records (CSV)</a>. The 17 rows distinguish district contract changes, bid openings, asset instructions and the separate City appropriation.</p></section>
         <section class="section"><h2>Historical campaign audits</h2><p>The <a href="assets/data/comparison-downloads/historical-election-audit-source-register.csv" download>historical election audit source register (CSV)</a> links 354 Ethics Commission publications across 23 election categories and 93 directly linked PDFs. Each of the 447 source rows includes a content hash.</p></section>
         <section class="section"><h2>2018 campaign audits</h2><p>The <a href="assets/data/comparison-downloads/ethics-2018-campaign-audit-register.csv" download>25-committee audit register (CSV)</a> links each committee to the Ethics Commission’s report or closure notice. The review matched 34,683 unique campaign transaction records to the archived filings.</p></section>
         <section class="section"><h2>Campaign donor late-fee checks</h2><p>For each of three donors, the <a href="assets/data/comparison-downloads/building-owner-donor-fee-payments.csv" download>campaign fee register (CSV)</a> pairs the reported contribution with the separate check the committee issued for that donor’s late fee.</p></section>
