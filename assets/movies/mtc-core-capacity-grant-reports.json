@@ -1,1 +1,373 @@
-{"id": "mtc-core-capacity-grant-reports", "title": "MTC missed two annual reporting deadlines on its $1 million transit study", "seconds": 40.6, "voice": "tinyvoca:F2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "13b91f37ace3e117", "words": 118, "beats": [{"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "The Metropolitan Transportation Commission received $1 million to study transit capacity.", "t0": 0.2, "t1": 5.53, "shot": "s0", "visual": {"type": "record", "source": "study", "layout": "table", "heading": "Planning award", "context": "Regional transit study", "rows": [{"label": "2014 grant", "value": "$1 million"}]}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "The grant covered planning for trips to major job centers.", "t0": 5.65, "t1": 8.72, "shot": "s1", "visual": {"type": "doc", "source": "study", "kicker": "The regional commission received a $1 million transit planning grant", "text": "Study purpose", "mark": "Study"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "One annual budget and program plan was due 60 days before year end.", "t0": 8.94, "t1": 13.01, "shot": "s2", "visual": {"type": "record", "source": "first", "layout": "table", "heading": "Annual plan", "context": "Required advance notice", "rows": [{"label": "Due before year-end", "value": "60 days"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "In 2016, the plan had not been prepared or submitted by that deadline.", "t0": 13.13, "t1": 17.35, "shot": "s3", "visual": {"type": "doc", "source": "first", "kicker": "A required annual plan was missing in FY2016", "text": "First missed report", "mark": "First"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "In 2017 the same reporting problem happened again.", "t0": 17.47, "t1": 20.53, "shot": "s4", "visual": {"type": "doc", "source": "recur", "kicker": "The problem recurred the following year despite the first corrective plan", "text": "Repeat finding", "mark": "Repeat"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The first corrective plan had failed to get the report in on time.", "t0": 20.65, "t1": 23.93, "shot": "s5", "visual": {"type": "doc", "source": "recur", "kicker": "The problem recurred the following year despite the first corrective plan", "text": "Corrective plan", "mark": "Corrective"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The auditor questioned no costs in either year.", "t0": 24.05, "t1": 26.49, "shot": "s6", "visual": {"type": "doc", "source": "recur", "kicker": "The problem recurred the following year despite the first corrective plan", "text": "Audit outcome", "mark": "Audit"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "In February 2018, the commission reported that the project was complete.", "t0": 26.71, "t1": 30.75, "shot": "s7", "visual": {"type": "doc", "source": "complete", "kicker": "The project was completed and both findings were later marked closed", "text": "Project completed", "mark": "Project"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "Its next audit schedule marked both findings closed.", "t0": 30.87, "t1": 33.7, "shot": "s8", "visual": {"type": "doc", "source": "complete", "kicker": "The project was completed and both findings were later marked closed", "text": "Findings closed", "mark": "Findings"}}, {"scene": "o", "kind": "quote", "ref": ["suspicious[3]", "established[3]"], "text": "The commission still expected the federal grant closeout to follow.", "t0": 33.82, "t1": 37.15, "shot": "s9", "visual": {"type": "quote", "line": "Grant closeout"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 37.27, "t1": 39.74, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "The regional commission received a $1 million transit planning grant", "b": "A required annual plan was missing in FY2016", "o": "The project was completed and both findings were later marked closed"}, "look": "newsroom", "hook": "number"}
+{
+ "id": "mtc-core-capacity-grant-reports",
+ "title": "MTC missed two annual reporting deadlines on its $1 million transit study",
+ "seconds": 42.9,
+ "voice": "elevenlabs:OUMCzFUTd0F4Q6lkLkco",
+ "narrator": "Roxy",
+ "made": "2026-11-28",
+ "key": "40bb58c9dab505b8",
+ "words": 118,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The Metropolitan Transportation Commission received $1 million to study transit capacity.",
+   "t0": 0.2,
+   "t1": 5.73,
+   "shot": "s0",
+   "visual": {
+    "type": "record",
+    "source": "study",
+    "layout": "table",
+    "heading": "Planning award",
+    "context": "Regional transit study",
+    "rows": [
+     {
+      "label": "2014 grant",
+      "value": "$1 million"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.87,
+    1.7,
+    2.19,
+    2.64,
+    2.91,
+    3.32,
+    3.77,
+    3.9,
+    4.26,
+    4.74
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The grant covered planning for trips to major job centers.",
+   "t0": 5.85,
+   "t1": 9.0,
+   "shot": "s1",
+   "visual": {
+    "type": "doc",
+    "source": "study",
+    "kicker": "The regional commission received a $1 million transit planning grant",
+    "text": "Study purpose",
+    "mark": "Study"
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.49,
+    0.86,
+    1.31,
+    1.45,
+    1.79,
+    1.91,
+    2.26,
+    2.59
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "One annual budget and program plan was due 60 days before year end.",
+   "t0": 9.22,
+   "t1": 13.58,
+   "shot": "s2",
+   "visual": {
+    "type": "record",
+    "source": "first",
+    "layout": "table",
+    "heading": "Annual plan",
+    "context": "Required advance notice",
+    "rows": [
+     {
+      "label": "Due before year-end",
+      "value": "60 days"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.3,
+    0.72,
+    1.13,
+    1.26,
+    1.73,
+    2.12,
+    2.31,
+    2.55,
+    2.99,
+    3.31,
+    3.72,
+    4.02
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "In 2016, the plan had not been prepared or submitted by that deadline.",
+   "t0": 13.7,
+   "t1": 17.9,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "first",
+    "kicker": "A required annual plan was missing in FY2016",
+    "text": "First missed report",
+    "mark": "First"
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.51,
+    1.06,
+    1.15,
+    1.46,
+    1.61,
+    1.8,
+    1.99,
+    2.51,
+    2.7,
+    3.17,
+    3.34,
+    3.56
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "In 2017 the same reporting problem happened again.",
+   "t0": 18.02,
+   "t1": 21.24,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "recur",
+    "kicker": "The problem recurred the following year despite the first corrective plan",
+    "text": "Repeat finding",
+    "mark": "Repeat"
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.5,
+    1.07,
+    1.17,
+    1.43,
+    1.93,
+    2.36,
+    2.76
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The first corrective plan had failed to get the report in on time.",
+   "t0": 21.36,
+   "t1": 24.95,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "recur",
+    "kicker": "The problem recurred the following year despite the first corrective plan",
+    "text": "Corrective plan",
+    "mark": "Corrective"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.47,
+    0.97,
+    1.36,
+    1.53,
+    1.83,
+    1.92,
+    2.11,
+    2.23,
+    2.67,
+    2.88,
+    3.06
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The auditor questioned no costs in either year.",
+   "t0": 25.07,
+   "t1": 27.82,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "recur",
+    "kicker": "The problem recurred the following year despite the first corrective plan",
+    "text": "Audit outcome",
+    "mark": "Audit"
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.61,
+    1.15,
+    1.35,
+    1.84,
+    2.03,
+    2.35
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "In February 2018, the commission reported that the project was complete.",
+   "t0": 28.04,
+   "t1": 32.24,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "complete",
+    "kicker": "The project was completed and both findings were later marked closed",
+    "text": "Project completed",
+    "mark": "Project"
+   },
+   "wt": [
+    0.0,
+    0.18,
+    0.7,
+    1.04,
+    1.56,
+    1.68,
+    2.14,
+    2.62,
+    2.78,
+    2.9,
+    3.37,
+    3.54
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "Its next audit schedule marked both findings closed.",
+   "t0": 32.36,
+   "t1": 35.57,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "complete",
+    "kicker": "The project was completed and both findings were later marked closed",
+    "text": "Findings closed",
+    "mark": "Findings"
+   },
+   "wt": [
+    0.0,
+    0.26,
+    0.57,
+    0.91,
+    1.36,
+    1.69,
+    2.0,
+    2.56
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "quote",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The commission still expected the federal grant closeout to follow.",
+   "t0": 35.69,
+   "t1": 39.26,
+   "shot": "s9",
+   "visual": {
+    "type": "quote",
+    "line": "Grant closeout"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.65,
+    0.96,
+    1.46,
+    1.58,
+    1.99,
+    2.35,
+    2.9,
+    3.02
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 39.38,
+   "t1": 41.99,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.41,
+    0.8,
+    0.97,
+    1.29,
+    1.39,
+    1.48,
+    1.78,
+    2.11
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "The regional commission received a $1 million transit planning grant",
+  "b": "A required annual plan was missing in FY2016",
+  "o": "The project was completed and both findings were later marked closed"
+ },
+ "look": "newsroom",
+ "hook": "number"
+}

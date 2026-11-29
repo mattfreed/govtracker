@@ -1,1 +1,405 @@
-{"id": "cornerstone-contractor-contributions", "title": "A contractor executive’s $500 in donations crossed a City contract vote", "seconds": 45.9, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "a69d924b8178cf9c", "words": 134, "beats": [{"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "San Francisco approved a technology agreement with a $12 million ceiling.", "t0": 0.2, "t1": 4.62, "shot": "s0", "visual": {"type": "bignum", "value": "$12 million", "label": "Technology agreement ceiling"}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "All 11 supervisors voted for it, including London Breed.", "t0": 4.74, "t1": 8.12, "shot": "s1", "visual": {"type": "record", "source": "vote", "layout": "table", "heading": "Technology agreement", "context": "Board approval", "rows": [{"label": "Ceiling", "value": "$12 million"}, {"label": "Supervisors", "value": "11"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "Ethics identified $500 from the contractor’s executive to Breed’s supervisor campaign.", "t0": 8.34, "t1": 13.29, "shot": "s2", "visual": {"type": "doc", "source": "audit", "kicker": "Ethics counted $500 but the first contribution precedes the recorded receipt", "text": "Contractor contributions", "mark": "Contractor"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "The first $100 preceded the Clerk’s recorded receipt of the proposal by four days.", "t0": 13.41, "t1": 18.13, "shot": "s3", "visual": {"type": "record", "source": "timing", "layout": "table", "heading": "First contribution", "context": "Legislative receipt", "rows": [{"label": "Contribution", "value": "April 21"}, {"label": "Received", "value": "April 25"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The other $400 followed the vote and fell within the restricted period.", "t0": 18.25, "t1": 22.17, "shot": "s4", "visual": {"type": "doc", "source": "audit", "kicker": "Ethics counted $500 but the first contribution precedes the recorded receipt", "text": "Later contributions", "mark": "Later"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The campaign reported a $500 reversal under the same name and employer.", "t0": 22.29, "t1": 26.47, "shot": "s5", "visual": {"type": "doc", "source": "filed", "kicker": "A later filing reported a $500 reversal under the same name", "text": "Reported reversal", "mark": "Reported"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The committee described the acceptance as unintentional.", "t0": 26.59, "t1": 29.24, "shot": "s6", "visual": {"type": "doc", "source": "filed", "kicker": "A later filing reported a $500 reversal under the same name", "text": "Committee response", "mark": "Committee"}}, {"scene": "o", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "Two City datasets agree on about $8.06 million after the 2017 migration.", "t0": 29.46, "t1": 34.9, "shot": "s7", "visual": {"type": "record", "source": "contract", "layout": "table", "heading": "Contract payments", "context": "City supplier register", "rows": [{"label": "Paid", "value": "$8,063,063.39"}, {"label": "Voucher lines", "value": "121"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The 121 identified voucher lines cover three fiscal years.", "t0": 35.02, "t1": 38.84, "shot": "s8", "visual": {"type": "doc", "source": "contract", "kicker": "Two City datasets agree on $8,063,063.39 paid under the contract", "text": "Voucher lines", "mark": "Voucher"}}, {"scene": "o", "kind": "quote", "ref": ["suspicious[3]", "established[3]"], "text": "The original submission date would resolve the timing of the first contribution.", "t0": 38.96, "t1": 42.68, "shot": "s9", "visual": {"type": "quote", "line": "Submission date"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 42.8, "t1": 45.02, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "The contractor notice and the campaign filing name the same executive", "b": "Ethics counted $500 but the first contribution precedes the recorded receipt", "o": "Two City datasets agree on $8,063,063.39 paid under the contract"}, "look": "map", "hook": "person"}
+{
+ "id": "cornerstone-contractor-contributions",
+ "title": "A contractor executive’s $500 in donations crossed a City contract vote",
+ "seconds": 47.5,
+ "voice": "elevenlabs:exurTFaGNF2gnRcPNH8I",
+ "narrator": "Phil",
+ "made": "2026-11-28",
+ "key": "b43da525878c6b0f",
+ "words": 134,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "San Francisco approved a technology agreement with a $12 million ceiling.",
+   "t0": 0.2,
+   "t1": 4.48,
+   "shot": "s0",
+   "visual": {
+    "type": "bignum",
+    "value": "$12 million",
+    "label": "Technology agreement ceiling"
+   },
+   "wt": [
+    0.0,
+    0.28,
+    0.81,
+    1.26,
+    1.35,
+    1.88,
+    2.61,
+    2.83,
+    2.91,
+    3.3,
+    3.59,
+    3.88
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "All 11 supervisors voted for it, including London Breed.",
+   "t0": 4.6,
+   "t1": 7.87,
+   "shot": "s1",
+   "visual": {
+    "type": "record",
+    "source": "vote",
+    "layout": "table",
+    "heading": "Technology agreement",
+    "context": "Board approval",
+    "rows": [
+     {
+      "label": "Ceiling",
+      "value": "$12 million"
+     },
+     {
+      "label": "Supervisors",
+      "value": "11"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.29,
+    0.63,
+    1.26,
+    1.58,
+    1.79,
+    2.01,
+    2.51,
+    2.84
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Ethics identified $500 from the contractor’s executive to Breed’s supervisor campaign.",
+   "t0": 8.09,
+   "t1": 13.36,
+   "shot": "s2",
+   "visual": {
+    "type": "doc",
+    "source": "audit",
+    "kicker": "Ethics counted $500 but the first contribution precedes the recorded receipt",
+    "text": "Contractor contributions",
+    "mark": "Contractor"
+   },
+   "wt": [
+    0.0,
+    0.41,
+    0.98,
+    1.24,
+    1.49,
+    1.89,
+    2.05,
+    2.15,
+    2.78,
+    3.37,
+    3.51,
+    3.86,
+    4.44
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The first $100 preceded the Clerk’s recorded receipt of the proposal by four days.",
+   "t0": 13.48,
+   "t1": 18.37,
+   "shot": "s3",
+   "visual": {
+    "type": "record",
+    "source": "timing",
+    "layout": "table",
+    "heading": "First contribution",
+    "context": "Legislative receipt",
+    "rows": [
+     {
+      "label": "Contribution",
+      "value": "April 21"
+     },
+     {
+      "label": "Received",
+      "value": "April 25"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.43,
+    0.61,
+    0.87,
+    1.23,
+    1.69,
+    1.82,
+    2.16,
+    2.62,
+    2.99,
+    3.09,
+    3.19,
+    3.7,
+    3.89,
+    4.16
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The other $400 followed the vote and fell within the restricted period.",
+   "t0": 18.49,
+   "t1": 22.92,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "audit",
+    "kicker": "Ethics counted $500 but the first contribution precedes the recorded receipt",
+    "text": "Later contributions",
+    "mark": "Later"
+   },
+   "wt": [
+    0.0,
+    0.18,
+    0.46,
+    0.67,
+    0.93,
+    1.35,
+    1.76,
+    1.87,
+    2.52,
+    2.85,
+    3.15,
+    3.43,
+    3.55,
+    4.02
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The campaign reported a $500 reversal under the same name and employer.",
+   "t0": 23.04,
+   "t1": 27.36,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "filed",
+    "kicker": "A later filing reported a $500 reversal under the same name",
+    "text": "Reported reversal",
+    "mark": "Reported"
+   },
+   "wt": [
+    0.0,
+    0.2,
+    0.67,
+    1.08,
+    1.18,
+    1.46,
+    1.73,
+    2.09,
+    2.59,
+    2.81,
+    2.93,
+    3.24,
+    3.5,
+    3.6
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The committee described the acceptance as unintentional.",
+   "t0": 27.48,
+   "t1": 30.52,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "filed",
+    "kicker": "A later filing reported a $500 reversal under the same name",
+    "text": "Committee response",
+    "mark": "Committee"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.5,
+    0.93,
+    1.03,
+    1.67,
+    1.97
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "Two City datasets agree on about $8.06 million after the 2017 migration.",
+   "t0": 30.74,
+   "t1": 36.47,
+   "shot": "s7",
+   "visual": {
+    "type": "record",
+    "source": "contract",
+    "layout": "table",
+    "heading": "Contract payments",
+    "context": "City supplier register",
+    "rows": [
+     {
+      "label": "Paid",
+      "value": "$8,063,063.39"
+     },
+     {
+      "label": "Voucher lines",
+      "value": "121"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.25,
+    0.56,
+    1.1,
+    1.36,
+    1.46,
+    1.72,
+    1.97,
+    2.24,
+    2.57,
+    2.91,
+    3.3,
+    3.7,
+    3.95,
+    4.06,
+    4.37,
+    4.83
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The 121 identified voucher lines cover three fiscal years.",
+   "t0": 36.59,
+   "t1": 40.39,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "contract",
+    "kicker": "Two City datasets agree on $8,063,063.39 paid under the contract",
+    "text": "Voucher lines",
+    "mark": "Voucher"
+   },
+   "wt": [
+    0.0,
+    0.18,
+    0.35,
+    0.6,
+    1.11,
+    1.65,
+    2.0,
+    2.3,
+    2.6,
+    2.94,
+    3.35
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "quote",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The original submission date would resolve the timing of the first contribution.",
+   "t0": 40.51,
+   "t1": 44.12,
+   "shot": "s9",
+   "visual": {
+    "type": "quote",
+    "line": "Submission date"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.52,
+    0.97,
+    1.22,
+    1.43,
+    1.85,
+    1.98,
+    2.4,
+    2.48,
+    2.61,
+    2.88
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 44.24,
+   "t1": 46.61,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.32,
+    0.72,
+    0.94,
+    1.27,
+    1.38,
+    1.49,
+    1.76,
+    2.01
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "The contractor notice and the campaign filing name the same executive",
+  "b": "Ethics counted $500 but the first contribution precedes the recorded receipt",
+  "o": "Two City datasets agree on $8,063,063.39 paid under the contract"
+ },
+ "look": "map",
+ "hook": "person"
+}

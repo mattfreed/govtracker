@@ -1,1 +1,424 @@
-{"id": "bayview-city-cost-settlement-collections", "title": "Bayview owed the City $1.46 million after a three-year pause in repayments", "seconds": 45.5, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "7ef2274c48e36f26", "words": 137, "beats": [{"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "San Francisco disallowed $1,735,753 in costs after auditing three programs.", "t0": 0.2, "t1": 5.79, "shot": "s0", "visual": {"type": "bignum", "value": "$1,735,753", "label": "Costs the City disallowed"}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "The underlying program years ran from 2009 through 2013.", "t0": 5.91, "t1": 9.68, "shot": "s1", "visual": {"type": "doc", "source": "audit16", "kicker": "City audits disallowed costs across three programs", "text": "FY2009 through FY2013", "mark": "FY2009"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "Bayview’s early repayments came out of its city service payments.", "t0": 9.9, "t1": 12.89, "shot": "s2", "visual": {"type": "doc", "source": "audit16", "kicker": "The collection agreement depended on continued City funding", "text": "FY2016 settlement note", "mark": "FY2016"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The agreement tied future collection to continued city funding.", "t0": 13.01, "t1": 15.94, "shot": "s3", "visual": {"type": "doc", "source": "audit16", "kicker": "The collection agreement depended on continued City funding", "text": "Collection condition", "mark": "Collection"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "The audits report no payments during fiscal years 2018, 2019 or 2020.", "t0": 16.06, "t1": 20.71, "shot": "s4", "visual": {"type": "record", "source": "audit20", "layout": "table", "heading": "Years with no repayments", "context": "Bayview Hunters Point Foundation for Community Improvement", "rows": [{"label": "FY2018", "value": "No payments"}, {"label": "FY2019", "value": "No payments"}, {"label": "FY2020", "value": "No payments"}]}}, {"scene": "b", "kind": "bignum", "ref": ["suspicious[2]", "established[2]"], "text": "Two versions of the earlier payment baseline differ by $14,000.", "t0": 20.83, "t1": 24.73, "shot": "s5", "visual": {"type": "bignum", "value": "$14,000", "label": "The audit recorded a three-year repayment pause"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "Repayments resumed in December 2020.", "t0": 24.85, "t1": 27.15, "shot": "s6", "visual": {"type": "doc", "source": "audit21", "kicker": "Repayments resumed and the remaining balance was disclosed", "text": "December 2020", "mark": "December"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "The balance at the end of June 2021 was $1,456,653.", "t0": 27.27, "t1": 31.49, "shot": "s7", "visual": {"type": "record", "source": "audit21", "layout": "table", "heading": "FY2021 account", "context": "Bayview Hunters Point Foundation for Community Improvement", "rows": [{"label": "Paid in fiscal year", "value": "$109,100"}, {"label": "June 30 balance", "value": "$1,456,653"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "A later payment total covers a longer period and overlaps the earlier figure.", "t0": 31.61, "t1": 35.59, "shot": "s8", "visual": {"type": "doc", "source": "audit21", "kicker": "Repayments resumed and the remaining balance was disclosed", "text": "Payment windows", "mark": "Payment"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[4]", "established[4]"], "text": "A later city contract approval does not give the current balance.", "t0": 35.81, "t1": 39.0, "shot": "s9", "visual": {"type": "doc", "source": "navfinal", "kicker": "A later contract approval does not settle the historical receivable", "text": "November 2026", "mark": "November"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[4]", "established[4]"], "text": "The city’s receivable ledger would show the subsequent collections.", "t0": 39.12, "t1": 42.25, "shot": "s10", "visual": {"type": "doc", "source": "navfinal", "kicker": "A later contract approval does not settle the historical receivable", "text": "City receivable ledger", "mark": "City"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 42.37, "t1": 44.59, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "City audits disallowed costs across three programs", "b": "The collection agreement depended on continued City funding", "o": "A later contract approval does not settle the historical receivable"}, "look": "midnight", "hook": "document"}
+{
+ "id": "bayview-city-cost-settlement-collections",
+ "title": "Bayview owed the City $1.46 million after a three-year pause in repayments",
+ "seconds": 53.6,
+ "voice": "elevenlabs:OUMCzFUTd0F4Q6lkLkco",
+ "narrator": "Roxy",
+ "made": "2026-11-28",
+ "key": "da90e010ee008d8a",
+ "words": 137,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "San Francisco disallowed $1,735,753 in costs after auditing three programs.",
+   "t0": 0.2,
+   "t1": 6.32,
+   "shot": "s0",
+   "visual": {
+    "type": "bignum",
+    "value": "$1,735,753",
+    "label": "Costs the City disallowed"
+   },
+   "wt": [
+    0.0,
+    0.35,
+    1.0,
+    1.6,
+    1.89,
+    2.11,
+    2.44,
+    2.8,
+    3.17,
+    3.57,
+    3.71,
+    4.2,
+    4.53,
+    5.01,
+    5.31
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The underlying program years ran from 2009 through 2013.",
+   "t0": 6.44,
+   "t1": 11.04,
+   "shot": "s1",
+   "visual": {
+    "type": "doc",
+    "source": "audit16",
+    "kicker": "City audits disallowed costs across three programs",
+    "text": "FY2009 through FY2013",
+    "mark": "FY2009"
+   },
+   "wt": [
+    0.0,
+    0.19,
+    0.76,
+    1.3,
+    1.71,
+    2.02,
+    2.27,
+    2.47,
+    2.9,
+    3.24,
+    3.5,
+    3.89
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Bayview’s early repayments came out of its city service payments.",
+   "t0": 11.26,
+   "t1": 14.99,
+   "shot": "s2",
+   "visual": {
+    "type": "doc",
+    "source": "audit16",
+    "kicker": "The collection agreement depended on continued City funding",
+    "text": "FY2016 settlement note",
+    "mark": "FY2016"
+   },
+   "wt": [
+    0.0,
+    0.61,
+    0.96,
+    1.65,
+    1.9,
+    2.06,
+    2.16,
+    2.34,
+    2.69,
+    3.09
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The agreement tied future collection to continued city funding.",
+   "t0": 15.11,
+   "t1": 18.74,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "audit16",
+    "kicker": "The collection agreement depended on continued City funding",
+    "text": "Collection condition",
+    "mark": "Collection"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.63,
+    1.0,
+    1.38,
+    1.95,
+    2.11,
+    2.7,
+    3.04
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The audits report no payments during fiscal years 2018, 2019 or 2020.",
+   "t0": 18.86,
+   "t1": 25.32,
+   "shot": "s4",
+   "visual": {
+    "type": "record",
+    "source": "audit20",
+    "layout": "table",
+    "heading": "Years with no repayments",
+    "context": "Bayview Hunters Point Foundation for Community Improvement",
+    "rows": [
+     {
+      "label": "FY2018",
+      "value": "No payments"
+     },
+     {
+      "label": "FY2019",
+      "value": "No payments"
+     },
+     {
+      "label": "FY2020",
+      "value": "No payments"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.18,
+    0.57,
+    1.0,
+    1.24,
+    1.8,
+    2.1,
+    2.57,
+    2.87,
+    3.22,
+    4.33,
+    4.71,
+    5.42,
+    5.64,
+    5.99
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "Two versions of the earlier payment baseline differ by $14,000.",
+   "t0": 25.44,
+   "t1": 30.0,
+   "shot": "s5",
+   "visual": {
+    "type": "bignum",
+    "value": "$14,000",
+    "label": "The audit recorded a three-year repayment pause"
+   },
+   "wt": [
+    0.0,
+    0.29,
+    0.85,
+    0.99,
+    1.13,
+    1.55,
+    1.95,
+    2.5,
+    2.81,
+    3.0,
+    3.52,
+    3.95
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "Repayments resumed in December 2020.",
+   "t0": 30.12,
+   "t1": 32.58,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "audit21",
+    "kicker": "Repayments resumed and the remaining balance was disclosed",
+    "text": "December 2020",
+    "mark": "December"
+   },
+   "wt": [
+    0.0,
+    0.64,
+    1.07,
+    1.16,
+    1.63,
+    1.99
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The balance at the end of June 2021 was $1,456,653.",
+   "t0": 32.7,
+   "t1": 37.76,
+   "shot": "s7",
+   "visual": {
+    "type": "record",
+    "source": "audit21",
+    "layout": "table",
+    "heading": "FY2021 account",
+    "context": "Bayview Hunters Point Foundation for Community Improvement",
+    "rows": [
+     {
+      "label": "Paid in fiscal year",
+      "value": "$109,100"
+     },
+     {
+      "label": "June 30 balance",
+      "value": "$1,456,653"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.62,
+    0.73,
+    0.87,
+    1.06,
+    1.17,
+    1.52,
+    1.87,
+    2.49,
+    2.67,
+    2.99,
+    3.23,
+    3.58,
+    3.96,
+    4.39
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "A later payment total covers a longer period and overlaps the earlier figure.",
+   "t0": 37.88,
+   "t1": 42.34,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "audit21",
+    "kicker": "Repayments resumed and the remaining balance was disclosed",
+    "text": "Payment windows",
+    "mark": "Payment"
+   },
+   "wt": [
+    0.0,
+    0.17,
+    0.51,
+    0.94,
+    1.3,
+    1.66,
+    1.75,
+    2.13,
+    2.57,
+    2.76,
+    3.41,
+    3.54,
+    3.99
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[4]",
+    "established[4]"
+   ],
+   "text": "A later city contract approval does not give the current balance.",
+   "t0": 42.56,
+   "t1": 46.31,
+   "shot": "s9",
+   "visual": {
+    "type": "doc",
+    "source": "navfinal",
+    "kicker": "A later contract approval does not settle the historical receivable",
+    "text": "November 2026",
+    "mark": "November"
+   },
+   "wt": [
+    0.0,
+    0.18,
+    0.56,
+    0.87,
+    1.38,
+    1.88,
+    2.12,
+    2.35,
+    2.59,
+    2.69,
+    3.07
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[4]",
+    "established[4]"
+   ],
+   "text": "The city’s receivable ledger would show the subsequent collections.",
+   "t0": 46.43,
+   "t1": 49.92,
+   "shot": "s10",
+   "visual": {
+    "type": "doc",
+    "source": "navfinal",
+    "kicker": "A later contract approval does not settle the historical receivable",
+    "text": "City receivable ledger",
+    "mark": "City"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.52,
+    1.14,
+    1.55,
+    1.71,
+    1.93,
+    2.02,
+    2.61
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 50.04,
+   "t1": 52.65,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.41,
+    0.8,
+    0.97,
+    1.29,
+    1.39,
+    1.48,
+    1.78,
+    2.11
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "City audits disallowed costs across three programs",
+  "b": "The collection agreement depended on continued City funding",
+  "o": "A later contract approval does not settle the historical receivable"
+ },
+ "look": "midnight",
+ "hook": "document"
+}

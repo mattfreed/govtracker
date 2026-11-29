@@ -1,1 +1,407 @@
-{"id": "hetch-hetchy-reliability-transition-refund", "title": "Hetch Hetchy prepaid its outgoing grid provider. Did the December refund arrive?", "seconds": 46.1, "voice": "tinyvoca:F2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "0710bbfdf160ce55", "words": 126, "beats": [{"scene": "p", "kind": "hook", "ref": ["suspicious[0]", "established[0]"], "text": "This is an investigative lead. Did the grid provider refund the City?", "t0": 0.2, "t1": 4.4, "shot": "s0", "visual": {"type": "hook", "words": ["Continuous", "reliability", "coverage"], "sub": "An expiring service and a mandatory deadline"}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "San Francisco signed in January to join the first transition group.", "t0": 4.52, "t1": 8.32, "shot": "s1", "visual": {"type": "doc", "source": "contract", "kicker": "An expiring service and a mandatory deadline", "text": "January 2019", "mark": "January"}}, {"scene": "b", "kind": "bignum", "ref": ["suspicious[1]", "established[1]"], "text": "The utilities commission approved the agreement 64 days later.", "t0": 8.54, "t1": 12.15, "shot": "s2", "visual": {"type": "bignum", "value": "64 days", "label": "Local approvals followed the signature"}}, {"scene": "b", "kind": "bignum", "ref": ["suspicious[1]", "established[1]"], "text": "The Board gave its approval 197 days after signature.", "t0": 12.27, "t1": 16.14, "shot": "s3", "visual": {"type": "bignum", "value": "197 days", "label": "Local approvals followed the signature"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "For five months the providers would have different jobs.", "t0": 16.26, "t1": 19.07, "shot": "s4", "visual": {"type": "record", "source": "analysis", "layout": "table", "heading": "Five months", "context": "Hetch Hetchy Water and Power", "rows": [{"label": "CAISO", "value": "Grid coordination"}, {"label": "Peak", "value": "Analysis tool"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "One coordinated the grid. The other supplied a tool the new provider still needed.", "t0": 19.19, "t1": 23.94, "shot": "s5", "visual": {"type": "doc", "source": "analysis", "kicker": "Five months with different duties", "text": "Parallel service", "mark": "Parallel"}}, {"scene": "b", "kind": "bignum", "ref": ["suspicious[2]", "established[2]"], "text": "City staff expected a December refund of $7,500.", "t0": 24.06, "t1": 28.3, "shot": "s6", "visual": {"type": "bignum", "value": "$7,500", "label": "Five months with different duties"}}, {"scene": "o", "kind": "bignum", "ref": ["suspicious[3]", "established[3]"], "text": "The voucher register confirms the $90,000 annual payment to Peak.", "t0": 28.52, "t1": 32.46, "shot": "s7", "visual": {"type": "bignum", "value": "$90,000", "label": "The ledger confirms the prepayment; the refund remains unverified"}}, {"scene": "o", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "The two fiscal years together show $180,000 paid.", "t0": 32.58, "t1": 36.3, "shot": "s8", "visual": {"type": "record", "source": "vouchers", "layout": "table", "heading": "Peak vouchers", "context": "Hetch Hetchy Water and Power", "rows": [{"label": "FY2018", "value": "$90,000"}, {"label": "FY2019", "value": "$90,000"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "Neither contract record identifies the expected credit. A receipt or accounting offset would settle that question.", "t0": 36.42, "t1": 42.73, "shot": "s9", "visual": {"type": "doc", "source": "vouchers", "kicker": "The ledger confirms the prepayment; the refund remains unverified", "text": "Refund receipt outstanding", "mark": "Refund"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "A lead is a question, not an accusation.", "t0": 42.85, "t1": 45.19, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "An expiring service and a mandatory deadline", "b": "Local approvals followed the signature", "o": "The ledger confirms the prepayment; the refund remains unverified"}, "look": "flow", "hook": "contrast"}
+{
+ "id": "hetch-hetchy-reliability-transition-refund",
+ "title": "Hetch Hetchy prepaid its outgoing grid provider. Did the December refund arrive?",
+ "seconds": 48.8,
+ "voice": "elevenlabs:OUMCzFUTd0F4Q6lkLkco",
+ "narrator": "Roxy",
+ "made": "2026-11-28",
+ "key": "f7eca24944e365b0",
+ "words": 126,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "hook",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "This is an investigative lead. Did the grid provider refund the City?",
+   "t0": 0.2,
+   "t1": 4.45,
+   "shot": "s0",
+   "visual": {
+    "type": "hook",
+    "words": [
+     "Continuous",
+     "reliability",
+     "coverage"
+    ],
+    "sub": "An expiring service and a mandatory deadline"
+   },
+   "wt": [
+    0.0,
+    0.2,
+    0.35,
+    0.48,
+    1.21,
+    1.88,
+    2.08,
+    2.18,
+    2.42,
+    2.89,
+    3.3,
+    3.42
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "San Francisco signed in January to join the first transition group.",
+   "t0": 4.45,
+   "t1": 8.14,
+   "shot": "s1",
+   "visual": {
+    "type": "doc",
+    "source": "contract",
+    "kicker": "An expiring service and a mandatory deadline",
+    "text": "January 2019",
+    "mark": "January"
+   },
+   "wt": [
+    0.04,
+    0.35,
+    0.95,
+    1.31,
+    1.42,
+    1.98,
+    2.1,
+    2.34,
+    2.43,
+    2.73,
+    3.33
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The utilities commission approved the agreement 64 days later.",
+   "t0": 8.36,
+   "t1": 12.24,
+   "shot": "s2",
+   "visual": {
+    "type": "bignum",
+    "value": "64 days",
+    "label": "Local approvals followed the signature"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.72,
+    1.22,
+    1.66,
+    1.78,
+    2.31,
+    3.04,
+    3.37
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The Board gave its approval 197 days after signature.",
+   "t0": 12.36,
+   "t1": 16.52,
+   "shot": "s3",
+   "visual": {
+    "type": "bignum",
+    "value": "197 days",
+    "label": "Local approvals followed the signature"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.51,
+    0.77,
+    0.92,
+    1.5,
+    1.72,
+    2.1,
+    2.79,
+    3.19,
+    3.49
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "For five months the providers would have different jobs.",
+   "t0": 16.64,
+   "t1": 19.53,
+   "shot": "s4",
+   "visual": {
+    "type": "record",
+    "source": "analysis",
+    "layout": "table",
+    "heading": "Five months",
+    "context": "Hetch Hetchy Water and Power",
+    "rows": [
+     {
+      "label": "CAISO",
+      "value": "Grid coordination"
+     },
+     {
+      "label": "Peak",
+      "value": "Analysis tool"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.21,
+    0.57,
+    0.91,
+    1.02,
+    1.52,
+    1.68,
+    1.85,
+    2.24
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "One coordinated the grid. The other supplied a tool the new provider still needed.",
+   "t0": 19.65,
+   "t1": 24.48,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "analysis",
+    "kicker": "Five months with different duties",
+    "text": "Parallel service",
+    "mark": "Parallel"
+   },
+   "wt": [
+    0.0,
+    0.29,
+    0.91,
+    1.01,
+    1.85,
+    2.06,
+    2.32,
+    2.77,
+    2.88,
+    3.26,
+    3.38,
+    3.54,
+    4.05,
+    4.36
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "City staff expected a December refund of $7,500.",
+   "t0": 24.6,
+   "t1": 29.32,
+   "shot": "s6",
+   "visual": {
+    "type": "bignum",
+    "value": "$7,500",
+    "label": "Five months with different duties"
+   },
+   "wt": [
+    0.0,
+    0.42,
+    0.8,
+    1.31,
+    1.42,
+    1.91,
+    2.48,
+    2.65,
+    3.01,
+    3.47,
+    3.76,
+    4.1
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The voucher register confirms the $90,000 annual payment to Peak.",
+   "t0": 29.54,
+   "t1": 33.94,
+   "shot": "s7",
+   "visual": {
+    "type": "bignum",
+    "value": "$90,000",
+    "label": "The ledger confirms the prepayment; the refund remains unverified"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.54,
+    1.09,
+    1.67,
+    1.8,
+    2.16,
+    2.55,
+    2.98,
+    3.39,
+    3.84,
+    3.98
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The two fiscal years together show $180,000 paid.",
+   "t0": 34.06,
+   "t1": 38.21,
+   "shot": "s8",
+   "visual": {
+    "type": "record",
+    "source": "vouchers",
+    "layout": "table",
+    "heading": "Peak vouchers",
+    "context": "Hetch Hetchy Water and Power",
+    "rows": [
+     {
+      "label": "FY2018",
+      "value": "$90,000"
+     },
+     {
+      "label": "FY2019",
+      "value": "$90,000"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.37,
+    0.82,
+    1.12,
+    1.51,
+    1.8,
+    2.02,
+    2.41,
+    2.74,
+    3.17,
+    3.61
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "Neither contract record identifies the expected credit.",
+   "t0": 38.33,
+   "t1": 42.22,
+   "shot": "s9",
+   "visual": {
+    "type": "doc",
+    "source": "vouchers",
+    "kicker": "The ledger confirms the prepayment; the refund remains unverified",
+    "text": "Refund receipt outstanding",
+    "mark": "Refund"
+   },
+   "wt": [
+    0.0,
+    0.49,
+    1.06,
+    1.42,
+    2.08,
+    2.19,
+    2.73
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "A receipt or accounting offset would settle that question.",
+   "t0": 42.22,
+   "t1": 45.51,
+   "shot": "s9-continued",
+   "visual": {
+    "type": "doc",
+    "source": "vouchers",
+    "kicker": "The ledger confirms the prepayment; the refund remains unverified",
+    "text": "Refund receipt outstanding",
+    "mark": "Refund"
+   },
+   "wt": [
+    0.04,
+    0.25,
+    0.75,
+    0.91,
+    1.5,
+    1.98,
+    2.14,
+    2.44,
+    2.64
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "A lead is a question, not an accusation.",
+   "t0": 45.63,
+   "t1": 47.94,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.18,
+    0.46,
+    0.57,
+    0.64,
+    1.15,
+    1.36,
+    1.45
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "An expiring service and a mandatory deadline",
+  "b": "Local approvals followed the signature",
+  "o": "The ledger confirms the prepayment; the refund remains unverified"
+ },
+ "look": "flow",
+ "hook": "contrast"
+}

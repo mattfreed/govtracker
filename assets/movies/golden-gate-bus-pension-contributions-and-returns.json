@@ -1,1 +1,495 @@
-{"id": "golden-gate-bus-pension-contributions-and-returns", "title": "Golden Gate bus pension contributions missed the actuarial target in nine of ten years", "seconds": 46.7, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "f81b89f4dac3e321", "words": 141, "beats": [{"scene": "p", "kind": "hook", "ref": ["suspicious[0]", "established[0]"], "text": "What did Golden Gate Transit contribute to the bus operators’ pension?", "t0": 0.2, "t1": 3.59, "shot": "s0", "visual": {"type": "hook", "words": ["The", "pension", "record"], "sub": "The union questioned funding at its 2025 hearing"}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "The union said the district had never met the actuarial target during this general manager’s tenure.", "t0": 3.71, "t1": 8.54, "shot": "s1", "visual": {"type": "record", "source": "union", "layout": "table", "heading": "Union testimony", "context": "May 2025 hearing", "rows": [{"label": "Testimony", "value": "Target never met"}, {"label": "Period", "value": "General manager’s tenure"}]}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "The plan’s actuary identified a one-time contribution in 2023.", "t0": 8.66, "t1": 12.61, "shot": "s2", "visual": {"type": "record", "source": "lump", "layout": "table", "heading": "2023 pension contribution", "context": "Actuarial valuation", "rows": [{"label": "Above target", "value": "$888,000"}, {"label": "Contribution", "value": "One-time"}]}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "That year the district paid $10.151 million.", "t0": 12.83, "t1": 16.09, "shot": "s3", "visual": {"type": "record", "source": "earlier", "layout": "table", "heading": "FY 2023 contributions", "context": "Bus pension funding and investment performance", "rows": [{"label": "Actuarial target", "value": "$9.263m"}, {"label": "Contributed", "value": "$10.151m"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "It exceeded the target by $888,000.", "t0": 16.21, "t1": 19.34, "shot": "s4", "visual": {"type": "doc", "source": "recent", "kicker": "Nine of the ten fiscal years fell below the actuarial target", "text": "Above target", "mark": "Above"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The other nine years in the schedule fell short.", "t0": 19.46, "t1": 21.62, "shot": "s5", "visual": {"type": "doc", "source": "recent", "kicker": "Nine of the ten fiscal years fell below the actuarial target", "text": "Ten fiscal years", "mark": "Ten"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "In 2026, the gap was $5.749 million.", "t0": 21.74, "t1": 25.62, "shot": "s6", "visual": {"type": "record", "source": "recent", "layout": "table", "heading": "FY 2026 contributions", "context": "Bus pension funding and investment performance", "rows": [{"label": "Actuarial target", "value": "$11.244m"}, {"label": "Contributed", "value": "$5.495m"}, {"label": "Gap", "value": "$5.749m"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The district says its legal obligation follows the collective bargaining agreement.", "t0": 25.74, "t1": 29.74, "shot": "s7", "visual": {"type": "doc", "source": "recent", "kicker": "Nine of the ten fiscal years fell below the actuarial target", "text": "Negotiated obligation", "mark": "Negotiated"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "The plan also trailed its investment index over ten years.", "t0": 29.86, "t1": 33.06, "shot": "s8", "visual": {"type": "record", "source": "returns", "layout": "table", "heading": "Ten-year annualized returns", "context": "Bus pension funding and investment performance", "rows": [{"label": "Plan", "value": "6.7%"}, {"label": "Policy index", "value": "7.9%"}]}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "It beat that index over five years.", "t0": 33.18, "t1": 35.06, "shot": "s9", "visual": {"type": "record", "source": "returns", "layout": "table", "heading": "Five-year annualized returns", "context": "Bus pension funding and investment performance", "rows": [{"label": "Plan", "value": "7.7%"}, {"label": "Policy index", "value": "7.3%"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The $27 million estimate used a different adviser for comparison.", "t0": 35.18, "t1": 39.24, "shot": "s10", "visual": {"type": "doc", "source": "returns", "kicker": "Returns depended on the investment period and comparator", "text": "A different comparator", "mark": "A"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "In November, the district was studying a possible change of retirement plan.", "t0": 39.46, "t1": 43.47, "shot": "s11", "visual": {"type": "doc", "source": "nov", "kicker": "The District was studying a change to the retirement plan", "text": "November update", "mark": "November"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 43.59, "t1": 45.81, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "The union questioned funding at its 2025 hearing", "b": "Returns depended on the investment period and comparator", "o": "The District was studying a change to the retirement plan"}, "look": "terminal", "hook": "contrast"}
+{
+ "id": "golden-gate-bus-pension-contributions-and-returns",
+ "title": "Golden Gate bus pension contributions missed the actuarial target in nine of ten years",
+ "seconds": 56.0,
+ "voice": "elevenlabs:iPYqcpY8j8Ap4jUf28I3",
+ "narrator": "Michael",
+ "made": "2026-11-28",
+ "key": "da76b1edcbc4b12d",
+ "words": 141,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "hook",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "What did Golden Gate Transit contribute to the bus operators’ pension?",
+   "t0": 0.2,
+   "t1": 4.25,
+   "shot": "s0",
+   "visual": {
+    "type": "hook",
+    "words": [
+     "The",
+     "pension",
+     "record"
+    ],
+    "sub": "The union questioned funding at its 2025 hearing"
+   },
+   "wt": [
+    0.0,
+    0.28,
+    0.48,
+    0.82,
+    1.06,
+    1.57,
+    2.11,
+    2.21,
+    2.32,
+    2.66,
+    3.22
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The union said the district had never met the actuarial target during this general manager’s tenure.",
+   "t0": 4.25,
+   "t1": 10.49,
+   "shot": "s1",
+   "visual": {
+    "type": "record",
+    "source": "union",
+    "layout": "table",
+    "heading": "Union testimony",
+    "context": "May 2025 hearing",
+    "rows": [
+     {
+      "label": "Testimony",
+      "value": "Target never met"
+     },
+     {
+      "label": "Period",
+      "value": "General manager’s tenure"
+     }
+    ]
+   },
+   "wt": [
+    0.04,
+    0.28,
+    0.73,
+    1.16,
+    1.29,
+    1.78,
+    1.94,
+    2.26,
+    2.72,
+    2.91,
+    3.59,
+    4.29,
+    4.58,
+    4.79,
+    5.25,
+    5.78
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The plan’s actuary identified a one-time contribution in 2023.",
+   "t0": 10.61,
+   "t1": 15.44,
+   "shot": "s2",
+   "visual": {
+    "type": "record",
+    "source": "lump",
+    "layout": "table",
+    "heading": "2023 pension contribution",
+    "context": "Actuarial valuation",
+    "rows": [
+     {
+      "label": "Above target",
+      "value": "$888,000"
+     },
+     {
+      "label": "Contribution",
+      "value": "One-time"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.59,
+    1.19,
+    1.73,
+    1.85,
+    2.54,
+    3.55,
+    3.78,
+    4.09
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "That year the district paid $10.151 million.",
+   "t0": 15.66,
+   "t1": 19.76,
+   "shot": "s3",
+   "visual": {
+    "type": "record",
+    "source": "earlier",
+    "layout": "table",
+    "heading": "FY 2023 contributions",
+    "context": "Bus pension funding and investment performance",
+    "rows": [
+     {
+      "label": "Actuarial target",
+      "value": "$9.263m"
+     },
+     {
+      "label": "Contributed",
+      "value": "$10.151m"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.26,
+    0.55,
+    0.67,
+    1.11,
+    1.52,
+    1.84,
+    2.17,
+    2.45,
+    2.84,
+    3.09,
+    3.49
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "It exceeded the target by $888,000.",
+   "t0": 19.88,
+   "t1": 24.45,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "recent",
+    "kicker": "Nine of the ten fiscal years fell below the actuarial target",
+    "text": "Above target",
+    "mark": "Above"
+   },
+   "wt": [
+    0.0,
+    0.18,
+    0.73,
+    0.86,
+    1.26,
+    1.52,
+    1.81,
+    2.32,
+    3.16,
+    3.74
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The other nine years in the schedule fell short.",
+   "t0": 24.57,
+   "t1": 27.13,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "recent",
+    "kicker": "Nine of the ten fiscal years fell below the actuarial target",
+    "text": "Ten fiscal years",
+    "mark": "Ten"
+   },
+   "wt": [
+    0.0,
+    0.21,
+    0.46,
+    0.73,
+    1.11,
+    1.22,
+    1.31,
+    1.82,
+    2.1
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "In 2026, the gap was $5.749 million.",
+   "t0": 27.25,
+   "t1": 32.63,
+   "shot": "s6",
+   "visual": {
+    "type": "record",
+    "source": "recent",
+    "layout": "table",
+    "heading": "FY 2026 contributions",
+    "context": "Bus pension funding and investment performance",
+    "rows": [
+     {
+      "label": "Actuarial target",
+      "value": "$11.244m"
+     },
+     {
+      "label": "Contributed",
+      "value": "$5.495m"
+     },
+     {
+      "label": "Gap",
+      "value": "$5.749m"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.79,
+    1.08,
+    2.13,
+    2.28,
+    2.56,
+    2.74,
+    3.12,
+    3.43,
+    3.74,
+    4.0,
+    4.39,
+    4.82
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The district says its legal obligation follows the collective bargaining agreement.",
+   "t0": 32.75,
+   "t1": 37.26,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "recent",
+    "kicker": "Nine of the ten fiscal years fell below the actuarial target",
+    "text": "Negotiated obligation",
+    "mark": "Negotiated"
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.65,
+    1.14,
+    1.38,
+    1.74,
+    2.45,
+    2.89,
+    3.0,
+    3.49,
+    3.99
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The plan also trailed its investment index over ten years.",
+   "t0": 37.38,
+   "t1": 40.79,
+   "shot": "s8",
+   "visual": {
+    "type": "record",
+    "source": "returns",
+    "layout": "table",
+    "heading": "Ten-year annualized returns",
+    "context": "Bus pension funding and investment performance",
+    "rows": [
+     {
+      "label": "Plan",
+      "value": "6.7%"
+     },
+     {
+      "label": "Policy index",
+      "value": "7.9%"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.54,
+    0.93,
+    1.35,
+    1.51,
+    2.0,
+    2.38,
+    2.6,
+    2.89
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "It beat that index over five years.",
+   "t0": 40.91,
+   "t1": 43.19,
+   "shot": "s9",
+   "visual": {
+    "type": "record",
+    "source": "returns",
+    "layout": "table",
+    "heading": "Five-year annualized returns",
+    "context": "Bus pension funding and investment performance",
+    "rows": [
+     {
+      "label": "Plan",
+      "value": "7.7%"
+     },
+     {
+      "label": "Policy index",
+      "value": "7.3%"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.18,
+    0.43,
+    0.65,
+    1.09,
+    1.35,
+    1.73
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The $27 million estimate used a different adviser for comparison.",
+   "t0": 43.31,
+   "t1": 47.93,
+   "shot": "s10",
+   "visual": {
+    "type": "doc",
+    "source": "returns",
+    "kicker": "Returns depended on the investment period and comparator",
+    "text": "A different comparator",
+    "mark": "A"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.91,
+    1.35,
+    1.78,
+    2.29,
+    2.58,
+    2.73,
+    3.14,
+    3.7,
+    3.87
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "In November, the district was studying a possible change of retirement plan.",
+   "t0": 48.15,
+   "t1": 52.36,
+   "shot": "s11",
+   "visual": {
+    "type": "doc",
+    "source": "nov",
+    "kicker": "The District was studying a change to the retirement plan",
+    "text": "November update",
+    "mark": "November"
+   },
+   "wt": [
+    0.0,
+    0.17,
+    0.69,
+    0.83,
+    1.33,
+    1.49,
+    2.03,
+    2.12,
+    2.63,
+    3.1,
+    3.22,
+    3.79
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 52.48,
+   "t1": 55.12,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.46,
+    0.92,
+    1.11,
+    1.41,
+    1.49,
+    1.6,
+    1.86,
+    2.17
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "The union questioned funding at its 2025 hearing",
+  "b": "Returns depended on the investment period and comparator",
+  "o": "The District was studying a change to the retirement plan"
+ },
+ "look": "terminal",
+ "hook": "contrast"
+}

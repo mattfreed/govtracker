@@ -1,1 +1,459 @@
-{"id": "convention-and-treasure-island-cutoff", "title": "A $1.26 million convention receivable was missing at year-end", "seconds": 51.2, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "1da16ea7c477ae8a", "words": 153, "beats": [{"scene": "p", "kind": "hook", "ref": ["suspicious[0]", "established[0]"], "text": "San Francisco left $1,256,610 in June concessions revenue off its books.", "t0": 0.2, "t1": 5.44, "shot": "s0", "visual": {"type": "hook", "words": ["June", "concessions"], "sub": "The Convention Facilities Fund omitted a June receivable"}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "The entry belonged to the Convention Facilities Fund.", "t0": 5.56, "t1": 8.09, "shot": "s1", "visual": {"type": "record", "source": "amounts", "layout": "table", "heading": "June 2015 receivable", "context": "Convention Facilities Fund", "rows": [{"label": "Revenue due", "value": "$1,256,610"}, {"label": "Cash collection", "value": "Not stated"}]}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "It was money due. The audit did not establish a cash loss.", "t0": 8.21, "t1": 11.85, "shot": "s2", "visual": {"type": "doc", "source": "amounts", "kicker": "The Convention Facilities Fund omitted a June receivable", "text": "Receivable", "mark": "Receivable"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "Another entry concerned Treasure Island. Three expenses arrived in the wrong year.", "t0": 12.07, "t1": 16.52, "shot": "s3", "visual": {"type": "doc", "source": "amounts", "kicker": "Three Treasure Island expenses landed in a later fiscal year", "text": "Three expenses", "mark": "Three"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "They totaled $344,434 and belonged to an earlier period.", "t0": 16.64, "t1": 21.79, "shot": "s4", "visual": {"type": "doc", "source": "amounts", "kicker": "Three Treasure Island expenses landed in a later fiscal year", "text": "Earlier period", "mark": "Earlier"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "A permit fee at Treasure Island went the other way.", "t0": 21.91, "t1": 24.33, "shot": "s5", "visual": {"type": "doc", "source": "amounts", "kicker": "A prepayment moved the other way", "text": "Permit fees", "mark": "Permit"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "The authority charged $10,559 before the year the fees covered.", "t0": 24.45, "t1": 29.04, "shot": "s6", "visual": {"type": "record", "source": "amounts", "layout": "table", "heading": "Treasure Island expenses", "context": "Fiscal cut-off", "rows": [{"label": "Earlier expenses", "value": "$344,434"}, {"label": "Permit fees", "value": "$10,559"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "These entries do not add up to one amount of lost cash.", "t0": 29.16, "t1": 31.94, "shot": "s7", "visual": {"type": "doc", "source": "amounts", "kicker": "A prepayment moved the other way", "text": "Different accounting effects", "mark": "Different"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The Controller and independent auditors identified the missing entries.", "t0": 32.16, "t1": 35.55, "shot": "s8", "visual": {"type": "doc", "source": "follow", "kicker": "Independent and internal reviews detected the adjustments", "text": "Independent review", "mark": "Independent"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The adjustments took time. Auditors considered them immaterial to the overall financial statements.", "t0": 35.67, "t1": 40.89, "shot": "s9", "visual": {"type": "doc", "source": "follow", "kicker": "Independent and internal reviews detected the adjustments", "text": "Overall financial statements", "mark": "Overall"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The fiscal 2016 audit marked corrective action implemented.", "t0": 41.01, "t1": 44.39, "shot": "s10", "visual": {"type": "doc", "source": "follow", "kicker": "Independent and internal reviews detected the adjustments", "text": "Implemented", "mark": "Implemented"}}, {"scene": "o", "kind": "quote", "ref": ["suspicious[3]", "established[3]"], "text": "The report does not show when the concessions receivable reached the bank.", "t0": 44.51, "t1": 47.99, "shot": "s11", "visual": {"type": "quote", "line": "Cash posting"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 48.11, "t1": 50.33, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "The Convention Facilities Fund omitted a June receivable", "b": "Three Treasure Island expenses landed in a later fiscal year", "o": "Independent and internal reviews detected the adjustments"}, "look": "terminal", "hook": "number"}
+{
+ "id": "convention-and-treasure-island-cutoff",
+ "title": "A $1.26 million convention receivable was missing at year-end",
+ "seconds": 50.8,
+ "voice": "elevenlabs:exurTFaGNF2gnRcPNH8I",
+ "narrator": "Phil",
+ "made": "2026-11-28",
+ "key": "b77ccdf78ab8b8ed",
+ "words": 153,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "hook",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "San Francisco left $1,256,610 in June concessions revenue off its books.",
+   "t0": 0.2,
+   "t1": 5.3,
+   "shot": "s0",
+   "visual": {
+    "type": "hook",
+    "words": [
+     "June",
+     "concessions"
+    ],
+    "sub": "The Convention Facilities Fund omitted a June receivable"
+   },
+   "wt": [
+    0.0,
+    0.28,
+    0.88,
+    1.11,
+    1.37,
+    1.65,
+    1.96,
+    2.21,
+    2.51,
+    2.83,
+    2.96,
+    3.24,
+    3.82,
+    4.25,
+    4.47,
+    4.64
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The entry belonged to the Convention Facilities Fund.",
+   "t0": 5.42,
+   "t1": 7.84,
+   "shot": "s1",
+   "visual": {
+    "type": "record",
+    "source": "amounts",
+    "layout": "table",
+    "heading": "June 2015 receivable",
+    "context": "Convention Facilities Fund",
+    "rows": [
+     {
+      "label": "Revenue due",
+      "value": "$1,256,610"
+     },
+     {
+      "label": "Cash collection",
+      "value": "Not stated"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.46,
+    0.79,
+    0.88,
+    0.98,
+    1.43,
+    2.0
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "It was money due. The audit did not establish a cash loss.",
+   "t0": 7.96,
+   "t1": 11.12,
+   "shot": "s2",
+   "visual": {
+    "type": "doc",
+    "source": "amounts",
+    "kicker": "The Convention Facilities Fund omitted a June receivable",
+    "text": "Receivable",
+    "mark": "Receivable"
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.29,
+    0.55,
+    1.11,
+    1.3,
+    1.58,
+    1.71,
+    1.85,
+    2.28,
+    2.35,
+    2.7
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Another entry concerned Treasure Island. Three expenses arrived in the wrong year.",
+   "t0": 11.34,
+   "t1": 15.43,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "amounts",
+    "kicker": "Three Treasure Island expenses landed in a later fiscal year",
+    "text": "Three expenses",
+    "mark": "Three"
+   },
+   "wt": [
+    0.0,
+    0.37,
+    0.71,
+    1.08,
+    1.44,
+    2.22,
+    2.5,
+    3.03,
+    3.37,
+    3.45,
+    3.54,
+    3.81
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "They totaled $344,434 and belonged to an earlier period.",
+   "t0": 15.55,
+   "t1": 21.41,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "amounts",
+    "kicker": "Three Treasure Island expenses landed in a later fiscal year",
+    "text": "Earlier period",
+    "mark": "Earlier"
+   },
+   "wt": [
+    0.0,
+    0.19,
+    0.65,
+    0.92,
+    1.2,
+    1.71,
+    2.18,
+    2.38,
+    2.65,
+    3.15,
+    3.83,
+    4.1,
+    4.53,
+    4.64,
+    4.76,
+    5.17
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "A permit fee at Treasure Island went the other way.",
+   "t0": 21.53,
+   "t1": 23.65,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "amounts",
+    "kicker": "A prepayment moved the other way",
+    "text": "Permit fees",
+    "mark": "Permit"
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.44,
+    0.66,
+    0.75,
+    1.1,
+    1.39,
+    1.55,
+    1.65,
+    1.85
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The authority charged $10,559 before the year the fees covered.",
+   "t0": 23.77,
+   "t1": 28.45,
+   "shot": "s6",
+   "visual": {
+    "type": "record",
+    "source": "amounts",
+    "layout": "table",
+    "heading": "Treasure Island expenses",
+    "context": "Fiscal cut-off",
+    "rows": [
+     {
+      "label": "Earlier expenses",
+      "value": "$344,434"
+     },
+     {
+      "label": "Permit fees",
+      "value": "$10,559"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.11,
+    0.56,
+    0.93,
+    1.19,
+    1.62,
+    1.9,
+    2.19,
+    2.68,
+    3.18,
+    3.53,
+    3.63,
+    3.84,
+    3.96,
+    4.26
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "These entries do not add up to one amount of lost cash.",
+   "t0": 28.57,
+   "t1": 31.18,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "amounts",
+    "kicker": "A prepayment moved the other way",
+    "text": "Different accounting effects",
+    "mark": "Different"
+   },
+   "wt": [
+    0.0,
+    0.22,
+    0.54,
+    0.67,
+    0.85,
+    1.03,
+    1.16,
+    1.31,
+    1.48,
+    1.71,
+    1.81,
+    2.07
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The Controller and independent auditors identified the missing entries.",
+   "t0": 31.4,
+   "t1": 34.64,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "follow",
+    "kicker": "Independent and internal reviews detected the adjustments",
+    "text": "Independent review",
+    "mark": "Independent"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.68,
+    0.83,
+    1.33,
+    1.8,
+    2.31,
+    2.43,
+    2.74
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The adjustments took time. Auditors considered them immaterial to the overall financial statements.",
+   "t0": 34.76,
+   "t1": 40.15,
+   "shot": "s9",
+   "visual": {
+    "type": "doc",
+    "source": "follow",
+    "kicker": "Independent and internal reviews detected the adjustments",
+    "text": "Overall financial statements",
+    "mark": "Overall"
+   },
+   "wt": [
+    0.0,
+    0.08,
+    0.55,
+    0.77,
+    1.89,
+    2.39,
+    2.82,
+    3.03,
+    3.69,
+    3.83,
+    3.97,
+    4.34,
+    4.8
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The fiscal 2016 audit marked corrective action implemented.",
+   "t0": 40.27,
+   "t1": 43.75,
+   "shot": "s10",
+   "visual": {
+    "type": "doc",
+    "source": "follow",
+    "kicker": "Independent and internal reviews detected the adjustments",
+    "text": "Implemented",
+    "mark": "Implemented"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.57,
+    0.91,
+    1.41,
+    1.73,
+    2.01,
+    2.52,
+    2.89
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "quote",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The report does not show when the concessions receivable reached the bank.",
+   "t0": 43.87,
+   "t1": 47.39,
+   "shot": "s11",
+   "visual": {
+    "type": "quote",
+    "line": "Cash posting"
+   },
+   "wt": [
+    0.0,
+    0.22,
+    0.59,
+    0.78,
+    0.99,
+    1.33,
+    1.49,
+    1.58,
+    2.12,
+    2.74,
+    3.01,
+    3.12
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 47.51,
+   "t1": 49.88,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.32,
+    0.72,
+    0.94,
+    1.27,
+    1.38,
+    1.49,
+    1.76,
+    2.01
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "The Convention Facilities Fund omitted a June receivable",
+  "b": "Three Treasure Island expenses landed in a later fiscal year",
+  "o": "Independent and internal reviews detected the adjustments"
+ },
+ "look": "terminal",
+ "hook": "number"
+}

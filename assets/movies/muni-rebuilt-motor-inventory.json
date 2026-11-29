@@ -1,1 +1,411 @@
-{"id": "muni-rebuilt-motor-inventory", "title": "Muni’s inventory sheet showed 32 rebuilt motors. The counter saw six.", "seconds": 43.9, "voice": "tinyvoca:F2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "23fcf153db36f7c6", "words": 123, "beats": [{"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "At Muni’s Green Warehouse, a counter saw six rebuilt motors.", "t0": 0.2, "t1": 3.82, "shot": "s0", "visual": {"type": "doc", "source": "letter", "kicker": "Green Warehouse", "text": "Six rebuilt motors", "mark": "Six"}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "The inventory sheet said 32.", "t0": 3.94, "t1": 5.97, "shot": "s1", "visual": {"type": "record", "source": "letter", "layout": "table", "heading": "Rebuilt motors", "context": "May 16, 2009", "rows": [{"label": "Inventory sheet", "value": "32"}, {"label": "On hand", "value": "6"}]}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "Management said the counter wrote a quantity recalled from memory.", "t0": 6.09, "t1": 9.24, "shot": "s2", "visual": {"type": "doc", "source": "letter", "kicker": "The inventory sheet showed 32 rebuilt motors after the counter saw six", "text": "Count from memory", "mark": "Count"}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "That left a difference of 26 between the count and the sheet.", "t0": 9.36, "t1": 12.52, "shot": "s3", "visual": {"type": "record", "source": "letter", "layout": "table", "heading": "Green Warehouse stock count", "context": "May 16, 2009", "rows": [{"label": "Observed", "value": "6"}, {"label": "Recorded", "value": "32"}, {"label": "Units", "value": "26"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "Rebuilt units sometimes stayed in the maintenance shop because storage space was limited.", "t0": 12.74, "t1": 17.2, "shot": "s4", "visual": {"type": "doc", "source": "letter", "kicker": "The rebuild shop and storeroom kept the same items in different places", "text": "Storage locations", "mark": "Storage"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "Work orders were supposed to track withdrawals.", "t0": 17.32, "t1": 19.81, "shot": "s5", "visual": {"type": "doc", "source": "letter", "kicker": "The rebuild shop and storeroom kept the same items in different places", "text": "Work orders", "mark": "Work"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "SFMTA promised classroom training and practice counts for its inventory staff.", "t0": 19.93, "t1": 24.4, "shot": "s6", "visual": {"type": "doc", "source": "letter", "kicker": "The rebuild shop and storeroom kept the same items in different places", "text": "Practice counts", "mark": "Practice"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The next year an auditor again flagged inventory counting at Muni.", "t0": 24.62, "t1": 28.11, "shot": "s7", "visual": {"type": "doc", "source": "hearing2010", "kicker": "The next year’s auditor continued to flag inventory counting", "text": "Repeated finding", "mark": "Repeated"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "Management said procedures had been updated and would be included in training.", "t0": 28.23, "t1": 31.99, "shot": "s8", "visual": {"type": "doc", "source": "hearing2010", "kicker": "The next year’s auditor continued to flag inventory counting", "text": "Agency response", "mark": "Agency"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The auditor did not report another count of these motors.", "t0": 32.11, "t1": 34.93, "shot": "s9", "visual": {"type": "doc", "source": "hearing2010", "kicker": "The next year’s auditor continued to flag inventory counting", "text": "Follow-up scope", "mark": "Follow-up"}}, {"scene": "o", "kind": "quote", "ref": ["suspicious[2]", "established[2]"], "text": "The evidence documents an unreliable count. It establishes no theft or cash loss.", "t0": 35.05, "t1": 40.4, "shot": "s10", "visual": {"type": "quote", "line": "Financial outcome"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 40.52, "t1": 42.99, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "The inventory sheet showed 32 rebuilt motors after the counter saw six", "b": "The rebuild shop and storeroom kept the same items in different places", "o": "The next year’s auditor continued to flag inventory counting"}, "look": "newsroom", "hook": "document"}
+{
+ "id": "muni-rebuilt-motor-inventory",
+ "title": "Muni’s inventory sheet showed 32 rebuilt motors. The counter saw six.",
+ "seconds": 45.2,
+ "voice": "elevenlabs:OtHu0lbpdNTqJVqaxDtR",
+ "narrator": "Maven",
+ "made": "2026-11-28",
+ "key": "9664f1b4d4fb64d1",
+ "words": 123,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "At Muni’s Green Warehouse, a counter saw six rebuilt motors.",
+   "t0": 0.2,
+   "t1": 3.8,
+   "shot": "s0",
+   "visual": {
+    "type": "doc",
+    "source": "letter",
+    "kicker": "Green Warehouse",
+    "text": "Six rebuilt motors",
+    "mark": "Six"
+   },
+   "wt": [
+    0.0,
+    0.2,
+    0.52,
+    0.77,
+    1.32,
+    1.4,
+    1.74,
+    2.02,
+    2.39,
+    2.95
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The inventory sheet said 32.",
+   "t0": 3.92,
+   "t1": 6.11,
+   "shot": "s1",
+   "visual": {
+    "type": "record",
+    "source": "letter",
+    "layout": "table",
+    "heading": "Rebuilt motors",
+    "context": "May 16, 2009",
+    "rows": [
+     {
+      "label": "Inventory sheet",
+      "value": "32"
+     },
+     {
+      "label": "On hand",
+      "value": "6"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.09,
+    0.73,
+    1.11,
+    1.35
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Management said the counter wrote a quantity recalled from memory.",
+   "t0": 6.23,
+   "t1": 9.14,
+   "shot": "s2",
+   "visual": {
+    "type": "doc",
+    "source": "letter",
+    "kicker": "The inventory sheet showed 32 rebuilt motors after the counter saw six",
+    "text": "Count from memory",
+    "mark": "Count"
+   },
+   "wt": [
+    0.0,
+    0.47,
+    0.63,
+    0.79,
+    1.1,
+    1.27,
+    1.36,
+    1.77,
+    2.23,
+    2.42
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "That left a difference of 26 between the count and the sheet.",
+   "t0": 9.26,
+   "t1": 12.71,
+   "shot": "s3",
+   "visual": {
+    "type": "record",
+    "source": "letter",
+    "layout": "table",
+    "heading": "Green Warehouse stock count",
+    "context": "May 16, 2009",
+    "rows": [
+     {
+      "label": "Observed",
+      "value": "6"
+     },
+     {
+      "label": "Recorded",
+      "value": "32"
+     },
+     {
+      "label": "Units",
+      "value": "26"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.22,
+    0.45,
+    0.52,
+    0.91,
+    1.02,
+    1.82,
+    2.19,
+    2.31,
+    2.69,
+    2.83,
+    2.97
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Rebuilt units sometimes stayed in the maintenance shop because storage space was limited.",
+   "t0": 12.93,
+   "t1": 17.12,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "letter",
+    "kicker": "The rebuild shop and storeroom kept the same items in different places",
+    "text": "Storage locations",
+    "mark": "Storage"
+   },
+   "wt": [
+    0.0,
+    0.41,
+    0.73,
+    1.19,
+    1.43,
+    1.52,
+    1.67,
+    2.1,
+    2.4,
+    2.73,
+    3.13,
+    3.44,
+    3.62
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Work orders were supposed to track withdrawals.",
+   "t0": 17.24,
+   "t1": 19.49,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "letter",
+    "kicker": "The rebuild shop and storeroom kept the same items in different places",
+    "text": "Work orders",
+    "mark": "Work"
+   },
+   "wt": [
+    0.0,
+    0.21,
+    0.52,
+    0.69,
+    1.07,
+    1.18,
+    1.5
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "SFMTA promised classroom training and practice counts for its inventory staff.",
+   "t0": 19.61,
+   "t1": 24.62,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "letter",
+    "kicker": "The rebuild shop and storeroom kept the same items in different places",
+    "text": "Practice counts",
+    "mark": "Practice"
+   },
+   "wt": [
+    0.0,
+    0.89,
+    1.3,
+    1.78,
+    2.23,
+    2.35,
+    2.92,
+    3.39,
+    3.61,
+    3.79,
+    4.45
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The next year an auditor again flagged inventory counting at Muni.",
+   "t0": 24.84,
+   "t1": 28.74,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "hearing2010",
+    "kicker": "The next year’s auditor continued to flag inventory counting",
+    "text": "Repeated finding",
+    "mark": "Repeated"
+   },
+   "wt": [
+    0.0,
+    0.04,
+    0.35,
+    0.62,
+    0.83,
+    1.27,
+    1.79,
+    2.19,
+    2.74,
+    3.15,
+    3.34
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "Management said procedures had been updated and would be included in training.",
+   "t0": 28.86,
+   "t1": 32.73,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "hearing2010",
+    "kicker": "The next year’s auditor continued to flag inventory counting",
+    "text": "Agency response",
+    "mark": "Agency"
+   },
+   "wt": [
+    0.0,
+    0.47,
+    0.66,
+    1.28,
+    1.43,
+    1.63,
+    2.16,
+    2.3,
+    2.49,
+    2.65,
+    3.1,
+    3.22
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The auditor did not report another count of these motors.",
+   "t0": 32.85,
+   "t1": 36.0,
+   "shot": "s9",
+   "visual": {
+    "type": "doc",
+    "source": "hearing2010",
+    "kicker": "The next year’s auditor continued to flag inventory counting",
+    "text": "Follow-up scope",
+    "mark": "Follow-up"
+   },
+   "wt": [
+    0.0,
+    0.11,
+    0.59,
+    0.83,
+    1.07,
+    1.45,
+    1.8,
+    2.16,
+    2.25,
+    2.53
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "quote",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The evidence documents an unreliable count. It establishes no theft or cash loss.",
+   "t0": 36.12,
+   "t1": 41.59,
+   "shot": "s10",
+   "visual": {
+    "type": "quote",
+    "line": "Financial outcome"
+   },
+   "wt": [
+    0.0,
+    0.08,
+    0.57,
+    1.1,
+    1.21,
+    1.86,
+    2.46,
+    2.89,
+    3.6,
+    3.79,
+    4.27,
+    4.51,
+    4.93
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 41.71,
+   "t1": 44.26,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.29,
+    0.71,
+    0.92,
+    1.25,
+    1.37,
+    1.5,
+    1.82,
+    2.14
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "The inventory sheet showed 32 rebuilt motors after the counter saw six",
+  "b": "The rebuild shop and storeroom kept the same items in different places",
+  "o": "The next year’s auditor continued to flag inventory counting"
+ },
+ "look": "newsroom",
+ "hook": "document"
+}

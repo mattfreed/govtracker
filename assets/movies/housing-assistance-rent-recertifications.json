@@ -1,1 +1,368 @@
-{"id": "housing-assistance-rent-recertifications", "title": "Six rent shares disagreed with San Francisco’s notices in a 31-file sample", "seconds": 42.6, "voice": "tinyvoca:F2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "ec5dd19bc8ab27bd", "words": 115, "beats": [{"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "Compass Family Services had incomplete rent recertifications in 4 of 8 files.", "t0": 0.2, "t1": 5.04, "shot": "s0", "visual": {"type": "bignum", "value": "4 of 8", "label": "incomplete recertifications"}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "Three of those 8 also lacked monthly income verification.", "t0": 5.16, "t1": 8.31, "shot": "s1", "visual": {"type": "doc", "source": "earlier", "kicker": "Compass had incomplete certifications in four of eight tested files", "text": "Income checks", "mark": "Income"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "In 2020, Compass reported that it had put checks in place.", "t0": 8.53, "t1": 11.71, "shot": "s2", "visual": {"type": "doc", "source": "earlier", "kicker": "Compass reported a change in supervision and quarterly checks", "text": "Compass follow-up", "mark": "Compass"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "That review covered its own San Francisco housing grant.", "t0": 11.83, "t1": 14.93, "shot": "s3", "visual": {"type": "doc", "source": "earlier", "kicker": "Compass reported a change in supervision and quarterly checks", "text": "Award scope", "mark": "Award"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "A separate audit tested 31 tenant files at Episcopal Community Services.", "t0": 15.05, "t1": 19.45, "shot": "s4", "visual": {"type": "doc", "source": "scope", "kicker": "ECS had six incorrect tenant rent shares among 31 selections", "text": "ECS sample", "mark": "ECS"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "Six rent shares were wrong against the City’s notices.", "t0": 19.57, "t1": 22.5, "shot": "s5", "visual": {"type": "record", "source": "rent", "layout": "table", "heading": "ECS rent portions", "context": "31 selections", "rows": [{"label": "Incorrect", "value": "6"}]}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "Ten recertifications were missing. The audit gave no dollar total.", "t0": 22.62, "t1": 26.82, "shot": "s6", "visual": {"type": "record", "source": "rent", "layout": "table", "heading": "ECS certifications", "context": "Same 31 selections", "rows": [{"label": "Incomplete", "value": "10"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "ECS hired compliance staff and brought in a consultant at one site.", "t0": 27.04, "t1": 30.98, "shot": "s7", "visual": {"type": "doc", "source": "hires", "kicker": "ECS proposed taking over outsourced property management", "text": "Staff and consultant", "mark": "Staff"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "It also planned to bring property management in-house.", "t0": 31.1, "t1": 33.9, "shot": "s8", "visual": {"type": "doc", "source": "hires", "kicker": "ECS proposed taking over outsourced property management", "text": "Property management", "mark": "Property"}}, {"scene": "o", "kind": "quote", "ref": ["suspicious[3]", "established[3]"], "text": "It set June 30, 2026 as its deadline for fixing the certification errors.", "t0": 34.02, "t1": 39.12, "shot": "s9", "visual": {"type": "quote", "line": "Target date"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 39.24, "t1": 41.71, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "Compass had incomplete certifications in four of eight tested files", "b": "Compass reported a change in supervision and quarterly checks", "o": "ECS proposed taking over outsourced property management"}, "look": "terminal", "hook": "timeline"}
+{
+ "id": "housing-assistance-rent-recertifications",
+ "title": "Six rent shares disagreed with San Francisco’s notices in a 31-file sample",
+ "seconds": 46.9,
+ "voice": "elevenlabs:iPYqcpY8j8Ap4jUf28I3",
+ "narrator": "Michael",
+ "made": "2026-11-28",
+ "key": "91bb4cae12018281",
+ "words": 115,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Compass Family Services had incomplete rent recertifications in 4 of 8 files.",
+   "t0": 0.2,
+   "t1": 5.46,
+   "shot": "s0",
+   "visual": {
+    "type": "bignum",
+    "value": "4 of 8",
+    "label": "incomplete recertifications"
+   },
+   "wt": [
+    0.0,
+    0.46,
+    0.84,
+    1.4,
+    1.64,
+    2.36,
+    2.62,
+    3.83,
+    4.05,
+    4.33,
+    4.43,
+    4.66
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Three of those 8 also lacked monthly income verification.",
+   "t0": 5.58,
+   "t1": 9.22,
+   "shot": "s1",
+   "visual": {
+    "type": "doc",
+    "source": "earlier",
+    "kicker": "Compass had incomplete certifications in four of eight tested files",
+    "text": "Income checks",
+    "mark": "Income"
+   },
+   "wt": [
+    0.0,
+    0.32,
+    0.43,
+    0.77,
+    1.14,
+    1.62,
+    1.95,
+    2.38,
+    2.76
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "In 2020, Compass reported that it had put checks in place.",
+   "t0": 9.44,
+   "t1": 13.64,
+   "shot": "s2",
+   "visual": {
+    "type": "doc",
+    "source": "earlier",
+    "kicker": "Compass reported a change in supervision and quarterly checks",
+    "text": "Compass follow-up",
+    "mark": "Compass"
+   },
+   "wt": [
+    0.0,
+    0.2,
+    0.6,
+    1.47,
+    1.93,
+    2.41,
+    2.56,
+    2.65,
+    2.8,
+    3.06,
+    3.49,
+    3.63
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "That review covered its own San Francisco housing grant.",
+   "t0": 13.76,
+   "t1": 16.8,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "earlier",
+    "kicker": "Compass reported a change in supervision and quarterly checks",
+    "text": "Award scope",
+    "mark": "Award"
+   },
+   "wt": [
+    0.0,
+    0.32,
+    0.76,
+    1.1,
+    1.27,
+    1.52,
+    1.74,
+    2.31,
+    2.69
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "A separate audit tested 31 tenant files at Episcopal Community Services.",
+   "t0": 16.92,
+   "t1": 21.59,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "scope",
+    "kicker": "ECS had six incorrect tenant rent shares among 31 selections",
+    "text": "ECS sample",
+    "mark": "ECS"
+   },
+   "wt": [
+    0.0,
+    0.17,
+    0.62,
+    0.95,
+    1.43,
+    2.1,
+    2.44,
+    2.86,
+    2.98,
+    3.53,
+    4.0
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "Six rent shares were wrong against the City’s notices.",
+   "t0": 21.71,
+   "t1": 25.34,
+   "shot": "s5",
+   "visual": {
+    "type": "record",
+    "source": "rent",
+    "layout": "table",
+    "heading": "ECS rent portions",
+    "context": "31 selections",
+    "rows": [
+     {
+      "label": "Incorrect",
+      "value": "6"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.49,
+    0.77,
+    1.24,
+    1.47,
+    2.08,
+    2.54,
+    2.66,
+    3.03
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "Ten recertifications were missing. The audit gave no dollar total.",
+   "t0": 25.46,
+   "t1": 29.89,
+   "shot": "s6",
+   "visual": {
+    "type": "record",
+    "source": "rent",
+    "layout": "table",
+    "heading": "ECS certifications",
+    "context": "Same 31 selections",
+    "rows": [
+     {
+      "label": "Incomplete",
+      "value": "10"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.33,
+    1.26,
+    1.43,
+    2.43,
+    2.65,
+    3.01,
+    3.34,
+    3.61,
+    4.02
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "ECS hired compliance staff and brought in a consultant at one site.",
+   "t0": 30.11,
+   "t1": 34.67,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "hires",
+    "kicker": "ECS proposed taking over outsourced property management",
+    "text": "Staff and consultant",
+    "mark": "Staff"
+   },
+   "wt": [
+    0.0,
+    0.79,
+    1.13,
+    1.66,
+    2.29,
+    2.6,
+    2.87,
+    2.97,
+    3.04,
+    3.69,
+    3.88,
+    4.16
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "It also planned to bring property management in-house.",
+   "t0": 34.79,
+   "t1": 37.77,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "hires",
+    "kicker": "ECS proposed taking over outsourced property management",
+    "text": "Property management",
+    "mark": "Property"
+   },
+   "wt": [
+    0.0,
+    0.18,
+    0.59,
+    0.98,
+    1.07,
+    1.38,
+    1.82,
+    2.33
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "quote",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "It set June 30, 2026 as its deadline for fixing the certification errors.",
+   "t0": 37.89,
+   "t1": 43.27,
+   "shot": "s9",
+   "visual": {
+    "type": "quote",
+    "line": "Target date"
+   },
+   "wt": [
+    0.0,
+    0.2,
+    0.52,
+    0.84,
+    1.36,
+    1.75,
+    2.66,
+    2.88,
+    3.07,
+    3.58,
+    3.73,
+    4.12,
+    4.23,
+    4.95
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 43.39,
+   "t1": 46.03,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.46,
+    0.92,
+    1.11,
+    1.41,
+    1.49,
+    1.6,
+    1.86,
+    2.17
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "Compass had incomplete certifications in four of eight tested files",
+  "b": "Compass reported a change in supervision and quarterly checks",
+  "o": "ECS proposed taking over outsourced property management"
+ },
+ "look": "terminal",
+ "hook": "timeline"
+}

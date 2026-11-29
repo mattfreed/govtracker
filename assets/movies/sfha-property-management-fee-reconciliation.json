@@ -1,1 +1,397 @@
-{"id": "sfha-property-management-fee-reconciliation", "title": "San Francisco Housing Authority’s worksheet fell $2.38 million short of reported fees", "seconds": 43.5, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "8dcaedb11795e5d6", "words": 131, "beats": [{"scene": "p", "kind": "hook", "ref": ["suspicious[0]", "established[0]"], "text": "The San Francisco Housing Authority reported more in fees than its worksheet supported.", "t0": 0.2, "t1": 4.53, "shot": "s0", "visual": {"type": "hook", "words": ["Federal", "fee", "report"], "sub": "Projects reported more in fees than the calculation supported"}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "The federal schedule showed $5,329,060 in property management fees.", "t0": 4.65, "t1": 9.29, "shot": "s1", "visual": {"type": "doc", "source": "figures", "kicker": "Projects reported more in fees than the calculation supported", "text": "Fees reported", "mark": "Fees"}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "The worksheet supported $2,949,718.", "t0": 9.41, "t1": 12.32, "shot": "s2", "visual": {"type": "record", "source": "figures", "layout": "table", "heading": "Property management fees", "context": "FY2016", "rows": [{"label": "Reported", "value": "$5,329,060"}, {"label": "Worksheet", "value": "$2,949,718"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "Auditors also checked a separate fee for overseeing assets.", "t0": 12.54, "t1": 15.53, "shot": "s3", "visual": {"type": "doc", "source": "figures", "kicker": "The same test found five projects used differing asset management rates", "text": "Asset management", "mark": "Asset"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "Five housing projects used rates ranging from $10.02 to $10.30.", "t0": 15.65, "t1": 20.97, "shot": "s4", "visual": {"type": "doc", "source": "figures", "kicker": "The same test found five projects used differing asset management rates", "text": "Five project rates", "mark": "Five"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The audit classified the fee controls as a material weakness.", "t0": 21.09, "t1": 24.4, "shot": "s5", "visual": {"type": "doc", "source": "figures", "kicker": "The same test found five projects used differing asset management rates", "text": "Audit finding", "mark": "Audit"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The auditors questioned about $2.38 million in property management fees.", "t0": 24.52, "t1": 29.14, "shot": "s6", "visual": {"type": "doc", "source": "figures", "kicker": "The audit’s estimate differs by $100 from its printed figures", "text": "Questioned fees", "mark": "Questioned"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "The difference between the printed figures exceeds the audit estimate by $100.", "t0": 29.26, "t1": 33.58, "shot": "s7", "visual": {"type": "record", "source": "questioned", "layout": "table", "heading": "Difference in the record", "context": "FY2016", "rows": [{"label": "Audit estimate", "value": "$2,379,242"}, {"label": "Printed figures", "value": "$2,379,342"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The 2017 audit recorded the finding as corrected.", "t0": 33.8, "t1": 36.66, "shot": "s8", "visual": {"type": "doc", "source": "follow", "kicker": "The next signed audit listed the finding as corrected", "text": "Next audit", "mark": "Next"}}, {"scene": "o", "kind": "quote", "ref": ["suspicious[3]", "established[3]"], "text": "It did not report a cash repayment or a final federal disallowance.", "t0": 36.78, "t1": 40.26, "shot": "s9", "visual": {"type": "quote", "line": "Final disposition"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 40.38, "t1": 42.6, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "Projects reported more in fees than the calculation supported", "b": "The same test found five projects used differing asset management rates", "o": "The next signed audit listed the finding as corrected"}, "look": "flow", "hook": "person"}
+{
+ "id": "sfha-property-management-fee-reconciliation",
+ "title": "San Francisco Housing Authority’s worksheet fell $2.38 million short of reported fees",
+ "seconds": 52.1,
+ "voice": "elevenlabs:iPYqcpY8j8Ap4jUf28I3",
+ "narrator": "Michael",
+ "tempo": 1.033,
+ "made": "2026-11-28",
+ "key": "25f520dfe39ef2eb",
+ "words": 131,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "hook",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The San Francisco Housing Authority reported more in fees than its worksheet supported.",
+   "t0": 0.2,
+   "t1": 5.84,
+   "shot": "s0",
+   "visual": {
+    "type": "hook",
+    "words": [
+     "Federal",
+     "fee",
+     "report"
+    ],
+    "sub": "Projects reported more in fees than the calculation supported"
+   },
+   "wt": [
+    0.0,
+    0.17,
+    0.45,
+    1.12,
+    1.52,
+    2.42,
+    2.9,
+    3.19,
+    3.36,
+    4.16,
+    4.38,
+    4.55,
+    5.09
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The federal schedule showed $5,329,060 in property management fees.",
+   "t0": 5.96,
+   "t1": 11.76,
+   "shot": "s1",
+   "visual": {
+    "type": "doc",
+    "source": "figures",
+    "kicker": "Projects reported more in fees than the calculation supported",
+    "text": "Fees reported",
+    "mark": "Fees"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.54,
+    1.08,
+    1.38,
+    1.72,
+    2.16,
+    2.46,
+    2.89,
+    3.4,
+    4.23,
+    4.43,
+    4.83,
+    5.3
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The worksheet supported $2,949,718.",
+   "t0": 11.88,
+   "t1": 15.4,
+   "shot": "s2",
+   "visual": {
+    "type": "record",
+    "source": "figures",
+    "layout": "table",
+    "heading": "Property management fees",
+    "context": "FY2016",
+    "rows": [
+     {
+      "label": "Reported",
+      "value": "$5,329,060"
+     },
+     {
+      "label": "Worksheet",
+      "value": "$2,949,718"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.71,
+    1.13,
+    1.4,
+    1.78,
+    2.19,
+    2.55,
+    2.95
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Auditors also checked a separate fee for overseeing assets.",
+   "t0": 15.62,
+   "t1": 19.0,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "figures",
+    "kicker": "The same test found five projects used differing asset management rates",
+    "text": "Asset management",
+    "mark": "Asset"
+   },
+   "wt": [
+    0.0,
+    0.52,
+    0.86,
+    1.16,
+    1.26,
+    1.67,
+    2.08,
+    2.28,
+    2.82
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Five housing projects used rates ranging from $10.02 to $10.30.",
+   "t0": 19.12,
+   "t1": 25.99,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "figures",
+    "kicker": "The same test found five projects used differing asset management rates",
+    "text": "Five project rates",
+    "mark": "Five"
+   },
+   "wt": [
+    0.0,
+    0.51,
+    0.92,
+    1.42,
+    1.72,
+    2.11,
+    2.44,
+    2.63,
+    2.88,
+    3.75,
+    4.06,
+    4.4,
+    5.24,
+    5.42,
+    5.66,
+    5.98,
+    6.11,
+    6.43
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The audit classified the fee controls as a material weakness.",
+   "t0": 26.11,
+   "t1": 29.45,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "figures",
+    "kicker": "The same test found five projects used differing asset management rates",
+    "text": "Audit finding",
+    "mark": "Audit"
+   },
+   "wt": [
+    0.0,
+    0.17,
+    0.45,
+    1.0,
+    1.12,
+    1.37,
+    2.0,
+    2.17,
+    2.24,
+    2.76
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The auditors questioned about $2.38 million in property management fees.",
+   "t0": 29.57,
+   "t1": 34.63,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "figures",
+    "kicker": "The audit’s estimate differs by $100 from its printed figures",
+    "text": "Questioned fees",
+    "mark": "Questioned"
+   },
+   "wt": [
+    0.0,
+    0.18,
+    0.72,
+    1.19,
+    1.45,
+    1.78,
+    2.1,
+    2.41,
+    2.68,
+    3.07,
+    3.55,
+    3.71,
+    4.09,
+    4.53
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The difference between the printed figures exceeds the audit estimate by $100.",
+   "t0": 34.75,
+   "t1": 40.75,
+   "shot": "s7",
+   "visual": {
+    "type": "record",
+    "source": "questioned",
+    "layout": "table",
+    "heading": "Difference in the record",
+    "context": "FY2016",
+    "rows": [
+     {
+      "label": "Audit estimate",
+      "value": "$2,379,242"
+     },
+     {
+      "label": "Printed figures",
+      "value": "$2,379,342"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.53,
+    1.02,
+    1.13,
+    1.55,
+    2.63,
+    3.29,
+    3.45,
+    3.77,
+    4.44,
+    4.71,
+    4.97,
+    5.38
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The 2017 audit recorded the finding as corrected.",
+   "t0": 40.97,
+   "t1": 44.05,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "follow",
+    "kicker": "The next signed audit listed the finding as corrected",
+    "text": "Next audit",
+    "mark": "Next"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.45,
+    1.0,
+    1.39,
+    1.82,
+    1.93,
+    2.35,
+    2.52
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "quote",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "It did not report a cash repayment or a final federal disallowance.",
+   "t0": 44.17,
+   "t1": 48.56,
+   "shot": "s9",
+   "visual": {
+    "type": "quote",
+    "line": "Final disposition"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.44,
+    0.89,
+    1.27,
+    1.32,
+    1.7,
+    2.34,
+    2.54,
+    2.63,
+    3.09,
+    3.54
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 48.68,
+   "t1": 51.25,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.44,
+    0.89,
+    1.07,
+    1.37,
+    1.44,
+    1.55,
+    1.8,
+    2.1
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "Projects reported more in fees than the calculation supported",
+  "b": "The same test found five projects used differing asset management rates",
+  "o": "The next signed audit listed the finding as corrected"
+ },
+ "look": "flow",
+ "hook": "person"
+}

@@ -1,1 +1,372 @@
-{"id": "reality-house-west-inspection-and-rent-records", "title": "Reality House West repeatedly lacked inspection records and approved rent schedules", "seconds": 41.6, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "969eac600023bb0e", "words": 119, "beats": [{"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "At Reality House West, seven of ten lease files lacked the latest inspection report.", "t0": 0.2, "t1": 4.78, "shot": "s0", "visual": {"type": "bignum", "value": "7 of 10", "label": "files without the latest inspection"}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "The San Francisco residential hotel has 156 units.", "t0": 4.9, "t1": 8.74, "shot": "s1", "visual": {"type": "doc", "source": "site", "kicker": "Seven of ten files lacked a current inspection report", "text": "Project size", "mark": "Project"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "In a later sample, all five files lacked current income recertification records.", "t0": 8.96, "t1": 13.19, "shot": "s2", "visual": {"type": "record", "source": "repeat", "layout": "table", "heading": "2022 lease files", "context": "Annual income recertification", "rows": [{"label": "Missing", "value": "5 of 5"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "Management said it had done the checks but could not locate the documents.", "t0": 13.31, "t1": 16.66, "shot": "s3", "visual": {"type": "doc", "source": "still", "kicker": "Annual income documentation remained incomplete in later samples", "text": "Management response", "mark": "Management"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "In 2024, neither of two files had current inspection or recertification records.", "t0": 16.78, "t1": 21.6, "shot": "s4", "visual": {"type": "doc", "source": "budget", "kicker": "The project also lacked an approved budget and rent schedule", "text": "2024 sample", "mark": "2024"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The project also lacked an approved budget and rental income schedule.", "t0": 21.72, "t1": 25.11, "shot": "s5", "visual": {"type": "doc", "source": "budget", "kicker": "The project also lacked an approved budget and rent schedule", "text": "Missing approvals", "mark": "Missing"}}, {"scene": "o", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "In 2025, both tested files again lacked current inspection reports.", "t0": 25.33, "t1": 29.59, "shot": "s6", "visual": {"type": "record", "source": "latest", "layout": "table", "heading": "2025 lease files", "context": "Current inspection record", "rows": [{"label": "Missing", "value": "2 of 2"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The approvals were missing again, and the earlier findings remained open.", "t0": 29.71, "t1": 33.07, "shot": "s7", "visual": {"type": "doc", "source": "latest", "kicker": "The 2025 audit found both tested files still lacked inspection records", "text": "Findings still open", "mark": "Findings"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The state housing findings address the project’s regulatory agreement.", "t0": 33.19, "t1": 36.55, "shot": "s8", "visual": {"type": "doc", "source": "latest", "kicker": "The 2025 audit found both tested files still lacked inspection records", "text": "State contract", "mark": "State"}}, {"scene": "o", "kind": "quote", "ref": ["suspicious[3]", "established[3]"], "text": "The audit gave no dollar loss.", "t0": 36.67, "t1": 38.34, "shot": "s9", "visual": {"type": "quote", "line": "Financial limit"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 38.46, "t1": 40.68, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "Seven of ten files lacked a current inspection report", "b": "Annual income documentation remained incomplete in later samples", "o": "The 2025 audit found both tested files still lacked inspection records"}, "look": "midnight", "hook": "contrast"}
+{
+ "id": "reality-house-west-inspection-and-rent-records",
+ "title": "Reality House West repeatedly lacked inspection records and approved rent schedules",
+ "seconds": 44.5,
+ "voice": "elevenlabs:exurTFaGNF2gnRcPNH8I",
+ "narrator": "Phil",
+ "made": "2026-11-28",
+ "key": "5e5f2a40979a8b0d",
+ "words": 119,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "At Reality House West, seven of ten lease files lacked the latest inspection report.",
+   "t0": 0.2,
+   "t1": 5.13,
+   "shot": "s0",
+   "visual": {
+    "type": "bignum",
+    "value": "7 of 10",
+    "label": "files without the latest inspection"
+   },
+   "wt": [
+    0.0,
+    0.18,
+    0.62,
+    0.86,
+    1.66,
+    2.01,
+    2.12,
+    2.36,
+    2.58,
+    3.0,
+    3.28,
+    3.39,
+    3.73,
+    4.22
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The San Francisco residential hotel has 156 units.",
+   "t0": 5.25,
+   "t1": 9.22,
+   "shot": "s1",
+   "visual": {
+    "type": "doc",
+    "source": "site",
+    "kicker": "Seven of ten files lacked a current inspection report",
+    "text": "Project size",
+    "mark": "Project"
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.39,
+    0.9,
+    1.44,
+    1.87,
+    2.11,
+    2.35,
+    2.62,
+    3.28
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "In a later sample, all five files lacked current income recertification records.",
+   "t0": 9.44,
+   "t1": 14.03,
+   "shot": "s2",
+   "visual": {
+    "type": "record",
+    "source": "repeat",
+    "layout": "table",
+    "heading": "2022 lease files",
+    "context": "Annual income recertification",
+    "rows": [
+     {
+      "label": "Missing",
+      "value": "5 of 5"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.23,
+    0.54,
+    1.17,
+    1.46,
+    1.76,
+    2.14,
+    2.5,
+    2.9,
+    3.28,
+    4.09
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Management said it had done the checks but could not locate the documents.",
+   "t0": 14.15,
+   "t1": 17.42,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "still",
+    "kicker": "Annual income documentation remained incomplete in later samples",
+    "text": "Management response",
+    "mark": "Management"
+   },
+   "wt": [
+    0.0,
+    0.52,
+    0.73,
+    0.83,
+    0.97,
+    1.17,
+    1.29,
+    1.66,
+    1.81,
+    1.98,
+    2.13,
+    2.49,
+    2.6
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "In 2024, neither of two files had current inspection or recertification records.",
+   "t0": 17.54,
+   "t1": 23.12,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "budget",
+    "kicker": "The project also lacked an approved budget and rent schedule",
+    "text": "2024 sample",
+    "mark": "2024"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.45,
+    1.5,
+    1.85,
+    1.96,
+    2.19,
+    2.61,
+    2.81,
+    3.19,
+    3.81,
+    4.0,
+    4.85
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The project also lacked an approved budget and rental income schedule.",
+   "t0": 23.24,
+   "t1": 26.57,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "budget",
+    "kicker": "The project also lacked an approved budget and rent schedule",
+    "text": "Missing approvals",
+    "mark": "Missing"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.56,
+    0.92,
+    1.18,
+    1.26,
+    1.69,
+    2.06,
+    2.21,
+    2.53,
+    2.86
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "In 2025, both tested files again lacked current inspection reports.",
+   "t0": 26.79,
+   "t1": 31.71,
+   "shot": "s6",
+   "visual": {
+    "type": "record",
+    "source": "latest",
+    "layout": "table",
+    "heading": "2025 lease files",
+    "context": "Current inspection record",
+    "rows": [
+     {
+      "label": "Missing",
+      "value": "2 of 2"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.5,
+    1.58,
+    1.91,
+    2.31,
+    2.71,
+    3.0,
+    3.31,
+    3.67,
+    4.17
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The approvals were missing again, and the earlier findings remained open.",
+   "t0": 31.83,
+   "t1": 35.64,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "latest",
+    "kicker": "The 2025 audit found both tested files still lacked inspection records",
+    "text": "Findings still open",
+    "mark": "Findings"
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.69,
+    0.85,
+    1.2,
+    1.85,
+    2.04,
+    2.18,
+    2.54,
+    3.0,
+    3.43
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The state housing findings address the project’s regulatory agreement.",
+   "t0": 35.76,
+   "t1": 39.3,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "latest",
+    "kicker": "The 2025 audit found both tested files still lacked inspection records",
+    "text": "State contract",
+    "mark": "State"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.42,
+    0.74,
+    1.16,
+    1.49,
+    1.6,
+    2.08,
+    2.74
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "quote",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The audit gave no dollar loss.",
+   "t0": 39.42,
+   "t1": 41.07,
+   "shot": "s9",
+   "visual": {
+    "type": "quote",
+    "line": "Financial limit"
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.47,
+    0.7,
+    0.87,
+    1.19
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 41.19,
+   "t1": 43.56,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.32,
+    0.72,
+    0.94,
+    1.27,
+    1.38,
+    1.49,
+    1.76,
+    2.01
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "Seven of ten files lacked a current inspection report",
+  "b": "Annual income documentation remained incomplete in later samples",
+  "o": "The 2025 audit found both tested files still lacked inspection records"
+ },
+ "look": "midnight",
+ "hook": "contrast"
+}

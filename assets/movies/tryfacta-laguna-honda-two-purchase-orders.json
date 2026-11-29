@@ -1,1 +1,457 @@
-{"id": "tryfacta-laguna-honda-two-purchase-orders", "title": "Two hospital purchase orders on Laguna Honda’s emergency staffing contract", "seconds": 55.0, "voice": "tinyvoca:F2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "8597e6e195511ac6", "words": 150, "beats": [{"scene": "p", "kind": "hook", "ref": ["suspicious[0]", "established[0]"], "text": "This is an investigative lead about emergency staffing at Laguna Honda.", "t0": 0.2, "t1": 3.99, "shot": "s0", "visual": {"type": "hook", "words": ["Emergency", "staffing", "payments"], "sub": "An emergency contract included a wider staffing option"}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "The June 2022 agreement allowed dietary staff and temporary nurses.", "t0": 4.11, "t1": 8.56, "shot": "s1", "visual": {"type": "record", "source": "scope", "layout": "table", "heading": "June 2022 agreement", "context": "Staffing", "rows": [{"label": "Dietary staff", "value": "Allowed"}, {"label": "Temporary nurses", "value": "Allowed"}]}}, {"scene": "b", "kind": "bignum", "ref": ["suspicious[1]", "established[1]"], "text": "Spending was $203,915.", "t0": 8.78, "t1": 12.3, "shot": "s2", "visual": {"type": "bignum", "value": "$203,915", "label": "Spending at the time"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The analyst recommended $1,000,000 to allow for unexpected costs.", "t0": 12.42, "t1": 16.71, "shot": "s3", "visual": {"type": "doc", "source": "bids", "kicker": "The analyst recommended a lower ceiling after examining spending", "text": "The recommended ceiling", "mark": "The"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "Supervisors adopted that ceiling. The contract register still showed $3,500,000.", "t0": 16.83, "t1": 23.16, "shot": "s4", "visual": {"type": "record", "source": "cap", "layout": "table", "heading": "Contract authority", "context": "Emergency staffing and payment authority", "rows": [{"label": "Board approved", "value": "$1,000,000"}, {"label": "Registry agreed", "value": "$3,500,000"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The voucher ledger shows two purchase orders under that same contract.", "t0": 23.38, "t1": 26.92, "shot": "s5", "visual": {"type": "doc", "source": "paid", "kicker": "Two purchase orders account for all recorded payments", "text": "Two purchase orders", "mark": "Two"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "Laguna Honda paid $884,034.35 from its operating fund.", "t0": 27.04, "t1": 32.64, "shot": "s6", "visual": {"type": "doc", "source": "paid", "kicker": "Two purchase orders account for all recorded payments", "text": "Laguna Honda’s order", "mark": "Laguna"}}, {"scene": "o", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "San Francisco General charged $259,185 to its operating fund.", "t0": 32.76, "t1": 38.66, "shot": "s7", "visual": {"type": "record", "source": "paid", "layout": "table", "heading": "Hospital operating funds", "context": "Emergency staffing and payment authority", "rows": [{"label": "Laguna Honda", "value": "$884,034.35"}, {"label": "SF General", "value": "$259,185"}]}}, {"scene": "o", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "Together those payments were $143,219.35 above the Board figure.", "t0": 38.78, "t1": 45.07, "shot": "s8", "visual": {"type": "record", "source": "paid", "layout": "table", "heading": "All paid vouchers", "context": "Emergency staffing and payment authority", "rows": [{"label": "Paid", "value": "$1,143,219.35"}, {"label": "Above Board figure", "value": "$143,219.35"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "A funding code cannot tell us where anyone worked.", "t0": 45.19, "t1": 47.81, "shot": "s9", "visual": {"type": "doc", "source": "paid", "kicker": "Two purchase orders account for all recorded payments", "text": "What the records establish", "mark": "What"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The purchase orders and their approvals would show what authorized the difference.", "t0": 47.93, "t1": 51.63, "shot": "s10", "visual": {"type": "doc", "source": "paid", "kicker": "Two purchase orders account for all recorded payments", "text": "The outstanding records", "mark": "The"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "A lead is a question, not an accusation.", "t0": 51.75, "t1": 54.09, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "An emergency contract included a wider staffing option", "b": "The analyst recommended a lower ceiling after examining spending", "o": "Two purchase orders account for all recorded payments"}, "look": "map", "hook": "person"}
+{
+ "id": "tryfacta-laguna-honda-two-purchase-orders",
+ "title": "Two hospital purchase orders on Laguna Honda’s emergency staffing contract",
+ "seconds": 53.2,
+ "voice": "elevenlabs:9PVP7ENhDskL0KYHAKtD",
+ "narrator": "Jerry B.",
+ "made": "2026-11-28",
+ "key": "4010ad9c5588cede",
+ "words": 150,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "hook",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "This is an investigative lead about emergency staffing at Laguna Honda.",
+   "t0": 0.2,
+   "t1": 3.82,
+   "shot": "s0",
+   "visual": {
+    "type": "hook",
+    "words": [
+     "Emergency",
+     "staffing",
+     "payments"
+    ],
+    "sub": "An emergency contract included a wider staffing option"
+   },
+   "wt": [
+    0.0,
+    0.2,
+    0.32,
+    0.41,
+    1.13,
+    1.36,
+    1.62,
+    2.17,
+    2.66,
+    2.78,
+    3.18
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The June 2022 agreement allowed dietary staff and temporary nurses.",
+   "t0": 3.94,
+   "t1": 7.89,
+   "shot": "s1",
+   "visual": {
+    "type": "record",
+    "source": "scope",
+    "layout": "table",
+    "heading": "June 2022 agreement",
+    "context": "Staffing",
+    "rows": [
+     {
+      "label": "Dietary staff",
+      "value": "Allowed"
+     },
+     {
+      "label": "Temporary nurses",
+      "value": "Allowed"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.38,
+    0.67,
+    1.15,
+    1.56,
+    1.89,
+    2.47,
+    2.83,
+    2.94,
+    3.45
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Spending was $203,915.",
+   "t0": 8.11,
+   "t1": 11.42,
+   "shot": "s2",
+   "visual": {
+    "type": "bignum",
+    "value": "$203,915",
+    "label": "Spending at the time"
+   },
+   "wt": [
+    0.0,
+    0.49,
+    0.63,
+    0.86,
+    1.18,
+    1.45,
+    1.92,
+    2.14,
+    2.41,
+    2.87
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The analyst recommended $1,000,000 to allow for unexpected costs.",
+   "t0": 11.54,
+   "t1": 15.59,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "bids",
+    "kicker": "The analyst recommended a lower ceiling after examining spending",
+    "text": "The recommended ceiling",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.57,
+    1.14,
+    1.44,
+    1.66,
+    2.01,
+    2.35,
+    2.5,
+    2.8,
+    2.96,
+    3.57
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "Supervisors adopted that ceiling. The contract register still showed $3,500,000.",
+   "t0": 15.71,
+   "t1": 21.66,
+   "shot": "s4",
+   "visual": {
+    "type": "record",
+    "source": "cap",
+    "layout": "table",
+    "heading": "Contract authority",
+    "context": "Emergency staffing and payment authority",
+    "rows": [
+     {
+      "label": "Board approved",
+      "value": "$1,000,000"
+     },
+     {
+      "label": "Registry agreed",
+      "value": "$3,500,000"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.78,
+    1.25,
+    1.45,
+    2.29,
+    2.46,
+    2.92,
+    3.37,
+    3.65,
+    3.94,
+    4.21,
+    4.51,
+    4.81,
+    5.17,
+    5.53
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The voucher ledger shows two purchase orders under that same contract.",
+   "t0": 21.88,
+   "t1": 25.19,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "paid",
+    "kicker": "Two purchase orders account for all recorded payments",
+    "text": "Two purchase orders",
+    "mark": "Two"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.51,
+    0.86,
+    1.15,
+    1.38,
+    1.79,
+    2.1,
+    2.31,
+    2.51,
+    2.79
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "Laguna Honda paid $884,034.35 from its operating fund.",
+   "t0": 25.31,
+   "t1": 31.16,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "paid",
+    "kicker": "Two purchase orders account for all recorded payments",
+    "text": "Laguna Honda’s order",
+    "mark": "Laguna"
+   },
+   "wt": [
+    0.0,
+    0.45,
+    0.82,
+    1.1,
+    1.33,
+    1.66,
+    2.26,
+    2.7,
+    3.22,
+    3.64,
+    3.87,
+    4.5,
+    4.76,
+    4.93,
+    5.08,
+    5.53
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "San Francisco General charged $259,185 to its operating fund.",
+   "t0": 31.28,
+   "t1": 36.74,
+   "shot": "s7",
+   "visual": {
+    "type": "record",
+    "source": "paid",
+    "layout": "table",
+    "heading": "Hospital operating funds",
+    "context": "Emergency staffing and payment authority",
+    "rows": [
+     {
+      "label": "Laguna Honda",
+      "value": "$884,034.35"
+     },
+     {
+      "label": "SF General",
+      "value": "$259,185"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.25,
+    0.83,
+    1.18,
+    1.51,
+    1.71,
+    1.99,
+    2.55,
+    3.01,
+    3.2,
+    3.43,
+    3.99,
+    4.35,
+    4.5,
+    4.65,
+    5.09
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "Together those payments were $143,219.35 above the Board figure.",
+   "t0": 36.86,
+   "t1": 43.59,
+   "shot": "s8",
+   "visual": {
+    "type": "record",
+    "source": "paid",
+    "layout": "table",
+    "heading": "All paid vouchers",
+    "context": "Emergency staffing and payment authority",
+    "rows": [
+     {
+      "label": "Paid",
+      "value": "$1,143,219.35"
+     },
+     {
+      "label": "Above Board figure",
+      "value": "$143,219.35"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.48,
+    0.72,
+    1.11,
+    1.32,
+    1.53,
+    1.84,
+    2.47,
+    2.93,
+    3.17,
+    3.49,
+    3.94,
+    4.46,
+    4.75,
+    5.41,
+    5.7,
+    6.02,
+    6.13,
+    6.4
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "A funding code cannot tell us where anyone worked.",
+   "t0": 43.71,
+   "t1": 46.22,
+   "shot": "s9",
+   "visual": {
+    "type": "doc",
+    "source": "paid",
+    "kicker": "Two purchase orders account for all recorded payments",
+    "text": "What the records establish",
+    "mark": "What"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.51,
+    0.77,
+    1.17,
+    1.42,
+    1.54,
+    1.76,
+    2.13
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The purchase orders and their approvals would show what authorized the difference.",
+   "t0": 46.34,
+   "t1": 49.83,
+   "shot": "s10",
+   "visual": {
+    "type": "doc",
+    "source": "paid",
+    "kicker": "Two purchase orders account for all recorded payments",
+    "text": "The outstanding records",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.54,
+    0.84,
+    0.97,
+    1.15,
+    1.66,
+    1.86,
+    2.15,
+    2.37,
+    2.94,
+    3.04
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "A lead is a question, not an accusation.",
+   "t0": 49.95,
+   "t1": 52.3,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.38,
+    0.5,
+    0.58,
+    1.3,
+    1.53,
+    1.63
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "An emergency contract included a wider staffing option",
+  "b": "The analyst recommended a lower ceiling after examining spending",
+  "o": "Two purchase orders account for all recorded payments"
+ },
+ "look": "map",
+ "hook": "person"
+}

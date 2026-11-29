@@ -1,1 +1,481 @@
-{"id": "potrero-yard-housing-schedule-and-first-milestone", "title": "Potrero’s housing forecast moved three years. The first $65 million went to the bus yard.", "seconds": 52.5, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "1478ca282637ff1c", "words": 153, "beats": [{"scene": "p", "kind": "hook", "ref": ["suspicious[0]", "established[0]"], "text": "Two City reports give the housing at Potrero Yard completion dates three years apart.", "t0": 0.2, "t1": 4.42, "shot": "s0", "visual": {"type": "hook", "words": ["When", "would", "the", "homes", "open?"], "sub": "Two housing schedules, three years apart"}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "The first schedule said November 2029. The next said November 2032.", "t0": 4.54, "t1": 9.47, "shot": "s1", "visual": {"type": "record", "source": "second", "layout": "table", "heading": "Housing forecasts", "context": "Potrero Yard", "rows": [{"label": "First half", "value": "November 2029"}, {"label": "Second half", "value": "November 2032"}]}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "Both carried the same three million dollar predevelopment loan.", "t0": 9.59, "t1": 12.74, "shot": "s2", "visual": {"type": "record", "layout": "table", "source": "first", "heading": "Housing predevelopment", "context": "Same commitment in both reports", "rows": [{"label": "First half", "value": "$3,000,000"}, {"label": "Second half", "value": "$3,000,000"}]}}, {"scene": "b", "kind": "bignum", "ref": ["suspicious[1]", "established[1]"], "text": "The original concept included 465 homes across a larger project.", "t0": 12.96, "t1": 17.51, "shot": "s3", "visual": {"type": "bignum", "value": "465", "label": "The larger plan changed before the contract"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The revised design kept about 104 homes and a manager’s unit beside the bus yard.", "t0": 17.63, "t1": 22.32, "shot": "s4", "visual": {"type": "doc", "source": "summary", "kicker": "The larger plan changed before the contract", "text": "Bryant Street", "mark": "Bryant"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "Removing the structures above the yard saved an estimated seventy million in construction costs.", "t0": 22.44, "t1": 27.22, "shot": "s5", "visual": {"type": "doc", "source": "summary", "kicker": "Two savings estimates cover overlapping costs", "text": "Design and construction", "mark": "Design"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "The larger savings figure already included the debt service effect.", "t0": 27.34, "t1": 30.7, "shot": "s6", "visual": {"type": "record", "source": "summary", "layout": "table", "heading": "Estimated savings", "context": "Potrero Yard", "rows": [{"label": "One-time costs", "value": "$70 million"}, {"label": "Including debt service", "value": "$161 million"}]}}, {"scene": "b", "kind": "bignum", "ref": ["suspicious[3]", "established[3]"], "text": "The first bus facility milestone was sixty-five million dollars.", "t0": 30.82, "t1": 34.32, "shot": "s7", "visual": {"type": "bignum", "value": "$65,000,000", "label": "The first infrastructure milestone was actually paid"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "We found that exact amount in the Controller’s register under the named developer.", "t0": 34.44, "t1": 38.28, "shot": "s8", "visual": {"type": "record", "source": "register", "layout": "table", "heading": "Transit payment", "context": "Potrero Yard", "rows": [{"label": "FY2026 voucher", "value": "0383916301"}, {"label": "Paid", "value": "$65,000,000"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The nominal ceiling covers decades of payments. It is not cash paid to date.", "t0": 38.4, "t1": 42.66, "shot": "s9", "visual": {"type": "doc", "source": "law", "kicker": "The first infrastructure milestone was actually paid", "text": "Contract ceiling", "mark": "Contract"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[4]", "established[4]"], "text": "In 2026 the agency confirmed construction on the bus yard had begun.", "t0": 42.88, "t1": 46.92, "shot": "s10", "visual": {"type": "doc", "source": "construction", "kicker": "Construction and housing have separate financing", "text": "Construction underway", "mark": "Construction"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[4]", "established[4]"], "text": "Housing still depends on separate financing.", "t0": 47.04, "t1": 49.3, "shot": "s11", "visual": {"type": "doc", "source": "construction", "kicker": "Construction and housing have separate financing", "text": "Housing financing", "mark": "Housing"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 49.41, "t1": 51.64, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "Two housing schedules, three years apart", "b": "The larger plan changed before the contract", "o": "Construction and housing have separate financing"}, "look": "dossier", "hook": "contrast"}
+{
+ "id": "potrero-yard-housing-schedule-and-first-milestone",
+ "title": "Potrero’s housing forecast moved three years. The first $65 million went to the bus yard.",
+ "seconds": 58.1,
+ "voice": "elevenlabs:OUMCzFUTd0F4Q6lkLkco",
+ "narrator": "Roxy",
+ "made": "2026-11-28",
+ "key": "92bb34c154a4f16d",
+ "words": 153,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "hook",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Two City reports give the housing at Potrero Yard completion dates three years apart.",
+   "t0": 0.2,
+   "t1": 5.24,
+   "shot": "s0",
+   "visual": {
+    "type": "hook",
+    "words": [
+     "When",
+     "would",
+     "the",
+     "homes",
+     "open?"
+    ],
+    "sub": "Two housing schedules, three years apart"
+   },
+   "wt": [
+    0.0,
+    0.29,
+    0.61,
+    1.14,
+    1.36,
+    1.48,
+    1.91,
+    2.04,
+    2.53,
+    2.82,
+    3.49,
+    3.87,
+    4.18,
+    4.5
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The first schedule said November 2029. The next said November 2032.",
+   "t0": 5.36,
+   "t1": 10.67,
+   "shot": "s1",
+   "visual": {
+    "type": "record",
+    "source": "second",
+    "layout": "table",
+    "heading": "Housing forecasts",
+    "context": "Potrero Yard",
+    "rows": [
+     {
+      "label": "First half",
+      "value": "November 2029"
+     },
+     {
+      "label": "Second half",
+      "value": "November 2032"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.41,
+    0.92,
+    1.21,
+    1.68,
+    2.03,
+    3.02,
+    3.22,
+    3.52,
+    3.79,
+    4.25,
+    4.6
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Both carried the same three million dollar predevelopment loan.",
+   "t0": 10.79,
+   "t1": 14.15,
+   "shot": "s2",
+   "visual": {
+    "type": "record",
+    "layout": "table",
+    "source": "first",
+    "heading": "Housing predevelopment",
+    "context": "Same commitment in both reports",
+    "rows": [
+     {
+      "label": "First half",
+      "value": "$3,000,000"
+     },
+     {
+      "label": "Second half",
+      "value": "$3,000,000"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.39,
+    0.73,
+    0.82,
+    1.16,
+    1.47,
+    1.83,
+    2.19,
+    2.96
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The original concept included 465 homes across a larger project.",
+   "t0": 14.37,
+   "t1": 19.36,
+   "shot": "s3",
+   "visual": {
+    "type": "bignum",
+    "value": "465",
+    "label": "The larger plan changed before the contract"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.6,
+    1.15,
+    1.63,
+    1.93,
+    2.33,
+    3.08,
+    3.45,
+    3.83,
+    3.91,
+    4.3
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The revised design kept about 104 homes and a manager’s unit beside the bus yard.",
+   "t0": 19.48,
+   "t1": 24.88,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "summary",
+    "kicker": "The larger plan changed before the contract",
+    "text": "Bryant Street",
+    "mark": "Bryant"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.66,
+    1.16,
+    1.42,
+    1.72,
+    1.93,
+    2.32,
+    2.67,
+    3.15,
+    3.34,
+    3.42,
+    3.97,
+    4.24,
+    4.64,
+    4.73,
+    5.01
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "Removing the structures above the yard saved an estimated seventy million in construction costs.",
+   "t0": 25.0,
+   "t1": 30.47,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "summary",
+    "kicker": "Two savings estimates cover overlapping costs",
+    "text": "Design and construction",
+    "mark": "Design"
+   },
+   "wt": [
+    0.0,
+    0.5,
+    0.62,
+    1.17,
+    1.46,
+    1.58,
+    2.03,
+    2.34,
+    2.48,
+    3.11,
+    3.63,
+    4.07,
+    4.18,
+    4.88
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The larger savings figure already included the debt service effect.",
+   "t0": 30.59,
+   "t1": 34.15,
+   "shot": "s6",
+   "visual": {
+    "type": "record",
+    "source": "summary",
+    "layout": "table",
+    "heading": "Estimated savings",
+    "context": "Potrero Yard",
+    "rows": [
+     {
+      "label": "One-time costs",
+      "value": "$70 million"
+     },
+     {
+      "label": "Including debt service",
+      "value": "$161 million"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.59,
+    1.04,
+    1.42,
+    1.83,
+    2.25,
+    2.36,
+    2.64,
+    3.05
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The first bus facility milestone was sixty-five million dollars.",
+   "t0": 34.27,
+   "t1": 38.08,
+   "shot": "s7",
+   "visual": {
+    "type": "bignum",
+    "value": "$65,000,000",
+    "label": "The first infrastructure milestone was actually paid"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.47,
+    0.73,
+    1.29,
+    1.87,
+    2.03,
+    2.79,
+    3.18
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "We found that exact amount in the Controller’s register under the named developer.",
+   "t0": 38.2,
+   "t1": 42.3,
+   "shot": "s8",
+   "visual": {
+    "type": "record",
+    "source": "register",
+    "layout": "table",
+    "heading": "Transit payment",
+    "context": "Potrero Yard",
+    "rows": [
+     {
+      "label": "FY2026 voucher",
+      "value": "0383916301"
+     },
+     {
+      "label": "Paid",
+      "value": "$65,000,000"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.42,
+    0.61,
+    1.1,
+    1.47,
+    1.57,
+    1.66,
+    2.23,
+    2.8,
+    3.05,
+    3.17,
+    3.43
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The nominal ceiling covers decades of payments. It is not cash paid to date.",
+   "t0": 42.42,
+   "t1": 47.31,
+   "shot": "s9",
+   "visual": {
+    "type": "doc",
+    "source": "law",
+    "kicker": "The first infrastructure milestone was actually paid",
+    "text": "Contract ceiling",
+    "mark": "Contract"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.62,
+    1.01,
+    1.38,
+    1.87,
+    2.0,
+    3.1,
+    3.3,
+    3.45,
+    3.68,
+    4.06,
+    4.37,
+    4.47
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[4]",
+    "established[4]"
+   ],
+   "text": "In 2026 the agency confirmed construction on the bus yard had begun.",
+   "t0": 47.53,
+   "t1": 51.91,
+   "shot": "s10",
+   "visual": {
+    "type": "doc",
+    "source": "construction",
+    "kicker": "Construction and housing have separate financing",
+    "text": "Construction underway",
+    "mark": "Construction"
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.48,
+    1.14,
+    1.27,
+    1.71,
+    2.26,
+    2.92,
+    3.04,
+    3.13,
+    3.41,
+    3.7,
+    3.86
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[4]",
+    "established[4]"
+   ],
+   "text": "Housing still depends on separate financing.",
+   "t0": 52.03,
+   "t1": 54.42,
+   "shot": "s11",
+   "visual": {
+    "type": "doc",
+    "source": "construction",
+    "kicker": "Construction and housing have separate financing",
+    "text": "Housing financing",
+    "mark": "Housing"
+   },
+   "wt": [
+    0.0,
+    0.46,
+    0.69,
+    1.08,
+    1.23,
+    1.57
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 54.54,
+   "t1": 57.15,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.41,
+    0.8,
+    0.97,
+    1.29,
+    1.39,
+    1.48,
+    1.78,
+    2.11
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "Two housing schedules, three years apart",
+  "b": "The larger plan changed before the contract",
+  "o": "Construction and housing have separate financing"
+ },
+ "look": "dossier",
+ "hook": "contrast"
+}

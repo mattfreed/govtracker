@@ -1,1 +1,384 @@
-{"id": "meda-housing-cost-and-grant-accruals", "title": "MEDA missed $1.1 million in housing invoices and misstated grant revenue", "seconds": 41.1, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "3072494dbab9e346", "words": 125, "beats": [{"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "In 2016, a grant rate changed after some costs were already incurred.", "t0": 0.2, "t1": 4.29, "shot": "s0", "visual": {"type": "bignum", "value": "2016", "label": "Grant rate changed"}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "A calculation error left about $120,000 of excess revenue on the books.", "t0": 4.41, "t1": 9.13, "shot": "s1", "visual": {"type": "record", "source": "bill", "layout": "table", "heading": "FY2016", "context": "Grant revenue", "rows": [{"label": "Excess", "value": "$120,000"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "In 2018, late housing contractor invoices caused a different problem.", "t0": 9.35, "t1": 13.2, "shot": "s2", "visual": {"type": "doc", "source": "home", "kicker": "Late contractor invoices left both housing costs and payables short by about $1,106,000", "text": "Housing invoices", "mark": "Housing"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "About $1,106,000 was missing from both project costs and payables.", "t0": 13.32, "t1": 17.86, "shot": "s3", "visual": {"type": "record", "source": "work", "layout": "table", "heading": "FY2018", "context": "Development in progress", "rows": [{"label": "Omitted", "value": "$1,106,000"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The correction did not change net assets.", "t0": 17.98, "t1": 20.03, "shot": "s4", "visual": {"type": "doc", "source": "home", "kicker": "Late contractor invoices left both housing costs and payables short by about $1,106,000", "text": "Accounting effect", "mark": "Accounting"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "In 2019, some grants were booked before their conditions were met.", "t0": 20.15, "t1": 23.53, "shot": "s5", "visual": {"type": "doc", "source": "grants", "kicker": "A separate grant review found net revenue overstated by $1,309,000", "text": "Grant conditions", "mark": "Grant"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "A separate $50,000 contribution was left out.", "t0": 23.65, "t1": 26.66, "shot": "s6", "visual": {"type": "doc", "source": "grants", "kicker": "A separate grant review found net revenue overstated by $1,309,000", "text": "Omitted contribution", "mark": "Omitted"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "The net overstatement was $1,309,000.", "t0": 26.78, "t1": 29.82, "shot": "s7", "visual": {"type": "record", "source": "grants", "layout": "table", "heading": "FY2019", "context": "Grant revenue", "rows": [{"label": "Overstated", "value": "$1,309,000"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "By the 2020 review, staff had been trained on grant conditions.", "t0": 30.04, "t1": 33.47, "shot": "s8", "visual": {"type": "doc", "source": "resolved", "kicker": "MEDA reported changing how it tracked invoices and grant conditions", "text": "Staff training", "mark": "Staff"}}, {"scene": "o", "kind": "quote", "ref": ["suspicious[3]", "established[3]"], "text": "Management also described reviewing project bills by property and accounting period.", "t0": 33.59, "t1": 37.84, "shot": "s9", "visual": {"type": "quote", "line": "Project review"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 37.96, "t1": 40.18, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "A retroactive rate adjustment led to about $120,000 of excess grant revenue on the books", "b": "Late contractor invoices left both housing costs and payables short by about $1,106,000", "o": "MEDA reported changing how it tracked invoices and grant conditions"}, "look": "midnight", "hook": "contrast"}
+{
+ "id": "meda-housing-cost-and-grant-accruals",
+ "title": "MEDA missed $1.1 million in housing invoices and misstated grant revenue",
+ "seconds": 51.4,
+ "voice": "elevenlabs:iPYqcpY8j8Ap4jUf28I3",
+ "narrator": "Michael",
+ "made": "2026-11-28",
+ "key": "382136e10579b321",
+ "words": 125,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "In 2016, a grant rate changed after some costs were already incurred.",
+   "t0": 0.2,
+   "t1": 4.95,
+   "shot": "s0",
+   "visual": {
+    "type": "bignum",
+    "value": "2016",
+    "label": "Grant rate changed"
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.49,
+    1.48,
+    1.61,
+    1.88,
+    2.13,
+    2.71,
+    2.96,
+    3.19,
+    3.62,
+    3.81,
+    4.19
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "A calculation error left about $120,000 of excess revenue on the books.",
+   "t0": 5.07,
+   "t1": 11.02,
+   "shot": "s1",
+   "visual": {
+    "type": "record",
+    "source": "bill",
+    "layout": "table",
+    "heading": "FY2016",
+    "context": "Grant revenue",
+    "rows": [
+     {
+      "label": "Excess",
+      "value": "$120,000"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.9,
+    1.26,
+    1.54,
+    1.9,
+    2.14,
+    2.5,
+    3.01,
+    3.54,
+    4.4,
+    4.59,
+    5.0,
+    5.36,
+    5.45,
+    5.56
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "In 2018, late housing contractor invoices caused a different problem.",
+   "t0": 11.24,
+   "t1": 16.11,
+   "shot": "s2",
+   "visual": {
+    "type": "doc",
+    "source": "home",
+    "kicker": "Late contractor invoices left both housing costs and payables short by about $1,106,000",
+    "text": "Housing invoices",
+    "mark": "Housing"
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.49,
+    1.67,
+    1.95,
+    2.35,
+    3.02,
+    3.62,
+    3.95,
+    4.03,
+    4.37
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "About $1,106,000 was missing from both project costs and payables.",
+   "t0": 16.23,
+   "t1": 22.26,
+   "shot": "s3",
+   "visual": {
+    "type": "record",
+    "source": "work",
+    "layout": "table",
+    "heading": "FY2018",
+    "context": "Development in progress",
+    "rows": [
+     {
+      "label": "Omitted",
+      "value": "$1,106,000"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.26,
+    0.59,
+    0.97,
+    1.36,
+    1.71,
+    2.17,
+    3.0,
+    3.24,
+    3.58,
+    3.76,
+    4.05,
+    4.47,
+    5.18,
+    5.4
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The correction did not change net assets.",
+   "t0": 22.38,
+   "t1": 24.8,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "home",
+    "kicker": "Late contractor invoices left both housing costs and payables short by about $1,106,000",
+    "text": "Accounting effect",
+    "mark": "Accounting"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.62,
+    0.82,
+    1.11,
+    1.58,
+    1.83
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "In 2019, some grants were booked before their conditions were met.",
+   "t0": 24.92,
+   "t1": 29.4,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "grants",
+    "kicker": "A separate grant review found net revenue overstated by $1,309,000",
+    "text": "Grant conditions",
+    "mark": "Grant"
+   },
+   "wt": [
+    0.0,
+    0.19,
+    0.55,
+    1.69,
+    2.06,
+    2.42,
+    2.59,
+    2.9,
+    3.22,
+    3.4,
+    3.94,
+    4.13
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "A separate $50,000 contribution was left out.",
+   "t0": 29.52,
+   "t1": 32.92,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "grants",
+    "kicker": "A separate grant review found net revenue overstated by $1,309,000",
+    "text": "Omitted contribution",
+    "mark": "Omitted"
+   },
+   "wt": [
+    0.0,
+    0.18,
+    0.7,
+    1.1,
+    1.51,
+    1.92,
+    2.63,
+    2.81,
+    3.09
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The net overstatement was $1,309,000.",
+   "t0": 33.04,
+   "t1": 37.73,
+   "shot": "s7",
+   "visual": {
+    "type": "record",
+    "source": "grants",
+    "layout": "table",
+    "heading": "FY2019",
+    "context": "Grant revenue",
+    "rows": [
+     {
+      "label": "Overstated",
+      "value": "$1,309,000"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.19,
+    0.5,
+    1.79,
+    2.02,
+    2.42,
+    2.79,
+    3.16,
+    3.6,
+    4.08
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "By the 2020 review, staff had been trained on grant conditions.",
+   "t0": 37.95,
+   "t1": 42.39,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "resolved",
+    "kicker": "MEDA reported changing how it tracked invoices and grant conditions",
+    "text": "Staff training",
+    "mark": "Staff"
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.28,
+    0.64,
+    1.0,
+    2.02,
+    2.54,
+    2.69,
+    2.89,
+    3.32,
+    3.47,
+    3.77
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "quote",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "Management also described reviewing project bills by property and accounting period.",
+   "t0": 42.51,
+   "t1": 47.77,
+   "shot": "s9",
+   "visual": {
+    "type": "quote",
+    "line": "Project review"
+   },
+   "wt": [
+    0.0,
+    0.57,
+    1.27,
+    1.87,
+    2.35,
+    2.76,
+    3.44,
+    3.69,
+    4.15,
+    4.25,
+    4.77
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 47.89,
+   "t1": 50.53,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.46,
+    0.92,
+    1.11,
+    1.41,
+    1.49,
+    1.6,
+    1.86,
+    2.17
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "A retroactive rate adjustment led to about $120,000 of excess grant revenue on the books",
+  "b": "Late contractor invoices left both housing costs and payables short by about $1,106,000",
+  "o": "MEDA reported changing how it tracked invoices and grant conditions"
+ },
+ "look": "midnight",
+ "hook": "contrast"
+}

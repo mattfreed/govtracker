@@ -1,1 +1,375 @@
-{"id": "open-hand-meal-eligibility-records", "title": "Six Project Open Hand meal files lost their award-year eligibility records", "seconds": 40.4, "voice": "tinyvoca:F2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "dacb220b162b6865", "words": 114, "beats": [{"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "Project Open Hand served senior meals through 20 sites across San Francisco.", "t0": 0.2, "t1": 4.62, "shot": "s0", "visual": {"type": "record", "source": "city", "layout": "table", "heading": "San Francisco congregate meals", "context": "Partner sites", "rows": [{"label": "Sites", "value": "20"}]}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "Its City grant set several routes to eligibility.", "t0": 4.74, "t1": 7.43, "shot": "s1", "visual": {"type": "doc", "source": "local", "kicker": "The City grant served seniors and other qualifying participants", "text": "Grant rules", "mark": "Grant"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "Six of 40 tested files lacked the supporting forms for the year under review.", "t0": 7.65, "t1": 11.82, "shot": "s2", "visual": {"type": "record", "source": "local", "layout": "table", "heading": "FY2017 grant test", "context": "Award-year documents", "rows": [{"label": "Missing", "value": "6 of 40"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "Updated records had replaced the earlier entries.", "t0": 11.94, "t1": 14.6, "shot": "s3", "visual": {"type": "doc", "source": "local", "kicker": "Six of 40 tested files lacked supporting documents for the award year", "text": "Earlier entries", "mark": "Earlier"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The auditor questioned no costs.", "t0": 14.72, "t1": 16.51, "shot": "s4", "visual": {"type": "doc", "source": "local", "kicker": "Six of 40 tested files lacked supporting documents for the award year", "text": "Audit outcome", "mark": "Audit"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The provider set January 1, 2018 as the date to begin keeping paper copies.", "t0": 16.63, "t1": 21.65, "shot": "s5", "visual": {"type": "doc", "source": "older", "kicker": "Project Open Hand proposed keeping hard copies for three years", "text": "Retention plan", "mark": "Retention"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "A separate earlier grant had two invoices without the supporting records.", "t0": 21.77, "t1": 25.51, "shot": "s6", "visual": {"type": "doc", "source": "older", "kicker": "Project Open Hand proposed keeping hard copies for three years", "text": "Separate invoices", "mark": "Separate"}}, {"scene": "o", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "A different health grant later had two of 40 files without current income documents.", "t0": 25.73, "t1": 30.08, "shot": "s7", "visual": {"type": "record", "source": "related", "layout": "table", "heading": "Different health grant", "context": "FY2018 income documents", "rows": [{"label": "Missing", "value": "2 of 40"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "Management said it kept provisional clients out of federal billing until verification.", "t0": 30.2, "t1": 34.57, "shot": "s8", "visual": {"type": "doc", "source": "related", "kicker": "A later audit described how provisional clients were kept out of federal billing", "text": "Billing safeguard", "mark": "Billing"}}, {"scene": "o", "kind": "quote", "ref": ["suspicious[3]", "established[3]"], "text": "The later audit listed no new findings.", "t0": 34.69, "t1": 36.94, "shot": "s9", "visual": {"type": "quote", "line": "Later audit"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 37.06, "t1": 39.53, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "The City grant served seniors and other qualifying participants", "b": "Six of 40 tested files lacked supporting documents for the award year", "o": "A later audit described how provisional clients were kept out of federal billing"}, "look": "newsroom", "hook": "question"}
+{
+ "id": "open-hand-meal-eligibility-records",
+ "title": "Six Project Open Hand meal files lost their award-year eligibility records",
+ "seconds": 42.5,
+ "voice": "elevenlabs:OtHu0lbpdNTqJVqaxDtR",
+ "narrator": "Maven",
+ "made": "2026-11-28",
+ "key": "e132efee6fed3c05",
+ "words": 114,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Project Open Hand served senior meals through 20 sites across San Francisco.",
+   "t0": 0.2,
+   "t1": 4.56,
+   "shot": "s0",
+   "visual": {
+    "type": "record",
+    "source": "city",
+    "layout": "table",
+    "heading": "San Francisco congregate meals",
+    "context": "Partner sites",
+    "rows": [
+     {
+      "label": "Sites",
+      "value": "20"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.35,
+    0.68,
+    1.05,
+    1.37,
+    1.72,
+    2.14,
+    2.33,
+    2.67,
+    3.06,
+    3.44,
+    3.63
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Its City grant set several routes to eligibility.",
+   "t0": 4.68,
+   "t1": 7.58,
+   "shot": "s1",
+   "visual": {
+    "type": "doc",
+    "source": "local",
+    "kicker": "The City grant served seniors and other qualifying participants",
+    "text": "Grant rules",
+    "mark": "Grant"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.4,
+    0.79,
+    1.03,
+    1.51,
+    1.88,
+    2.0
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Six of 40 tested files lacked the supporting forms for the year under review.",
+   "t0": 7.8,
+   "t1": 12.04,
+   "shot": "s2",
+   "visual": {
+    "type": "record",
+    "source": "local",
+    "layout": "table",
+    "heading": "FY2017 grant test",
+    "context": "Award-year documents",
+    "rows": [
+     {
+      "label": "Missing",
+      "value": "6 of 40"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.29,
+    0.45,
+    0.78,
+    1.2,
+    1.65,
+    1.94,
+    2.04,
+    2.56,
+    3.0,
+    3.14,
+    3.25,
+    3.48,
+    3.75
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Updated records had replaced the earlier entries.",
+   "t0": 12.16,
+   "t1": 14.72,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "local",
+    "kicker": "Six of 40 tested files lacked supporting documents for the award year",
+    "text": "Earlier entries",
+    "mark": "Earlier"
+   },
+   "wt": [
+    0.0,
+    0.4,
+    0.79,
+    0.95,
+    1.35,
+    1.51,
+    1.87
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The auditor questioned no costs.",
+   "t0": 14.84,
+   "t1": 17.08,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "local",
+    "kicker": "Six of 40 tested files lacked supporting documents for the award year",
+    "text": "Audit outcome",
+    "mark": "Audit"
+   },
+   "wt": [
+    0.0,
+    0.07,
+    0.62,
+    1.25,
+    1.48
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The provider set January 1, 2018 as the date to begin keeping paper copies.",
+   "t0": 17.2,
+   "t1": 22.52,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "older",
+    "kicker": "Project Open Hand proposed keeping hard copies for three years",
+    "text": "Retention plan",
+    "mark": "Retention"
+   },
+   "wt": [
+    0.0,
+    0.09,
+    0.5,
+    0.75,
+    1.3,
+    1.68,
+    1.94,
+    2.5,
+    2.8,
+    2.97,
+    3.22,
+    3.38,
+    3.69,
+    4.1,
+    4.46
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "A separate earlier grant had two invoices without the supporting records.",
+   "t0": 22.64,
+   "t1": 26.67,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "older",
+    "kicker": "Project Open Hand proposed keeping hard copies for three years",
+    "text": "Separate invoices",
+    "mark": "Separate"
+   },
+   "wt": [
+    0.0,
+    0.07,
+    0.47,
+    0.83,
+    1.29,
+    1.51,
+    1.69,
+    2.24,
+    2.61,
+    2.71,
+    3.22
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "A different health grant later had two of 40 files without current income documents.",
+   "t0": 26.89,
+   "t1": 31.61,
+   "shot": "s7",
+   "visual": {
+    "type": "record",
+    "source": "related",
+    "layout": "table",
+    "heading": "Different health grant",
+    "context": "FY2018 income documents",
+    "rows": [
+     {
+      "label": "Missing",
+      "value": "2 of 40"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.11,
+    0.43,
+    0.68,
+    0.93,
+    1.28,
+    1.58,
+    1.84,
+    2.05,
+    2.4,
+    2.84,
+    3.16,
+    3.49,
+    3.83
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "Management said it kept provisional clients out of federal billing until verification.",
+   "t0": 31.73,
+   "t1": 36.41,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "related",
+    "kicker": "A later audit described how provisional clients were kept out of federal billing",
+    "text": "Billing safeguard",
+    "mark": "Billing"
+   },
+   "wt": [
+    0.0,
+    0.49,
+    0.74,
+    0.89,
+    1.12,
+    1.63,
+    2.16,
+    2.34,
+    2.48,
+    2.81,
+    3.23,
+    3.63
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "quote",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The later audit listed no new findings.",
+   "t0": 36.53,
+   "t1": 38.94,
+   "shot": "s9",
+   "visual": {
+    "type": "quote",
+    "line": "Later audit"
+   },
+   "wt": [
+    0.0,
+    0.06,
+    0.4,
+    0.8,
+    1.26,
+    1.43,
+    1.68
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 39.06,
+   "t1": 41.61,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.29,
+    0.71,
+    0.92,
+    1.25,
+    1.37,
+    1.5,
+    1.82,
+    2.14
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "The City grant served seniors and other qualifying participants",
+  "b": "Six of 40 tested files lacked supporting documents for the award year",
+  "o": "A later audit described how provisional clients were kept out of federal billing"
+ },
+ "look": "newsroom",
+ "hook": "question"
+}

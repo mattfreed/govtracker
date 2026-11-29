@@ -1,1 +1,419 @@
-{"id": "chamber-campaign-check-reissues", "title": "The canceled checks behind a San Francisco campaign’s $109,690 reporting finding", "seconds": 56.3, "voice": "tinyvoca:F2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "5a203bd857df23d2", "words": 151, "beats": [{"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "Did a San Francisco campaign pay its vendors twice? The bank records show what happened.", "t0": 0.2, "t1": 5.55, "shot": "s0", "visual": {"type": "bignum", "value": "$109,690", "label": "Reporting finding"}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "Auditors found three replacement payments totaling $109,690.", "t0": 5.67, "t1": 10.68, "shot": "s1", "visual": {"type": "record", "source": "audit", "layout": "table", "heading": "Three replacement checks", "context": "Campaign finance and ballot measures", "rows": [{"label": "50+1 Strategies", "value": "$20,000"}, {"label": "Whitehurst Mosher", "value": "$20,000"}, {"label": "Whitehurst Mosher", "value": "$69,690"}]}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "The campaign pointed to its filings. Those entries matched earlier checks that were canceled or reversed.", "t0": 10.8, "t1": 16.4, "shot": "s2", "visual": {"type": "doc", "source": "audit", "kicker": "Auditors distinguished issued checks from their replacements", "text": "Original checks", "mark": "Original"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "Two reversals credited $89,690 back to the account.", "t0": 16.62, "t1": 20.99, "shot": "s3", "visual": {"type": "doc", "source": "reversals", "kicker": "Two bank credits belonged to the same sequence", "text": "Two bank credits", "mark": "Two"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The auditor said the credits and replacement payments each required disclosure.", "t0": 21.11, "t1": 25.04, "shot": "s4", "visual": {"type": "doc", "source": "reversals", "kicker": "Two bank credits belonged to the same sequence", "text": "Bank reporting", "mark": "Bank"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "Another table listed four accruals totaling $17,382.", "t0": 25.16, "t1": 30.18, "shot": "s5", "visual": {"type": "doc", "source": "accrual", "kicker": "The accrual table itself has a conflicting total", "text": "Four accruals", "mark": "Four"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "The printed total was $27,545. It exceeded the four entries.", "t0": 30.3, "t1": 36.26, "shot": "s6", "visual": {"type": "record", "source": "accrual", "layout": "table", "heading": "Two totals in one report", "context": "Campaign finance and ballot measures", "rows": [{"label": "Four accruals", "value": "$17,382"}, {"label": "Printed total", "value": "$27,545"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "In October 2021, the Ethics Commission settled a separate text advertisement violation for $500.", "t0": 36.48, "t1": 42.97, "shot": "s7", "visual": {"type": "doc", "source": "text", "kicker": "An October 2021 settlement addressed the text advertisement", "text": "The text advertisement", "mark": "The"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The committee reported a $500 payment to the Commission six days later.", "t0": 43.09, "t1": 47.27, "shot": "s8", "visual": {"type": "doc", "source": "text", "kicker": "An October 2021 settlement addressed the text advertisement", "text": "The reported payment", "mark": "The"}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "The audit establishes a reporting failure. It does not show that vendors kept both checks.", "t0": 47.49, "t1": 52.67, "shot": "s9", "visual": {"type": "doc", "source": "audit", "kicker": "Auditors distinguished issued checks from their replacements", "text": "What the audit establishes", "mark": "What"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 52.89, "t1": 55.36, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "Auditors distinguished issued checks from their replacements", "b": "Two bank credits belonged to the same sequence", "o": "An October 2021 settlement addressed the text advertisement"}, "look": "terminal", "hook": "number"}
+{
+ "id": "chamber-campaign-check-reissues",
+ "title": "The canceled checks behind a San Francisco campaign’s $109,690 reporting finding",
+ "seconds": 51.4,
+ "voice": "elevenlabs:OtHu0lbpdNTqJVqaxDtR",
+ "narrator": "Maven",
+ "made": "2026-11-28",
+ "key": "5e8e902b3ca2c032",
+ "words": 151,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Did a San Francisco campaign pay its vendors twice? The bank records show what happened.",
+   "t0": 0.2,
+   "t1": 4.62,
+   "shot": "s0",
+   "visual": {
+    "type": "bignum",
+    "value": "$109,690",
+    "label": "Reporting finding"
+   },
+   "wt": [
+    0.0,
+    0.18,
+    0.26,
+    0.46,
+    0.96,
+    1.41,
+    1.58,
+    1.73,
+    2.08,
+    2.78,
+    2.95,
+    3.21,
+    3.58,
+    3.79,
+    3.95
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Auditors found three replacement payments totaling $109,690.",
+   "t0": 4.74,
+   "t1": 10.48,
+   "shot": "s1",
+   "visual": {
+    "type": "record",
+    "source": "audit",
+    "layout": "table",
+    "heading": "Three replacement checks",
+    "context": "Campaign finance and ballot measures",
+    "rows": [
+     {
+      "label": "50+1 Strategies",
+      "value": "$20,000"
+     },
+     {
+      "label": "Whitehurst Mosher",
+      "value": "$20,000"
+     },
+     {
+      "label": "Whitehurst Mosher",
+      "value": "$69,690"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.47,
+    0.7,
+    0.99,
+    1.48,
+    1.88,
+    2.39,
+    2.64,
+    3.02,
+    3.28,
+    4.17,
+    4.58,
+    4.91,
+    5.17
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The campaign pointed to its filings. Those entries matched earlier checks that were canceled or reversed.",
+   "t0": 10.6,
+   "t1": 15.81,
+   "shot": "s2",
+   "visual": {
+    "type": "doc",
+    "source": "audit",
+    "kicker": "Auditors distinguished issued checks from their replacements",
+    "text": "Original checks",
+    "mark": "Original"
+   },
+   "wt": [
+    0.0,
+    0.11,
+    0.55,
+    0.87,
+    0.99,
+    1.12,
+    2.15,
+    2.45,
+    2.82,
+    3.13,
+    3.51,
+    3.82,
+    3.95,
+    4.08,
+    4.51,
+    4.62
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Two reversals credited $89,690 back to the account.",
+   "t0": 16.03,
+   "t1": 20.16,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "reversals",
+    "kicker": "Two bank credits belonged to the same sequence",
+    "text": "Two bank credits",
+    "mark": "Two"
+   },
+   "wt": [
+    0.0,
+    0.21,
+    0.78,
+    1.26,
+    1.78,
+    2.21,
+    2.44,
+    2.73,
+    3.03,
+    3.42,
+    3.6,
+    3.7,
+    3.8
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The auditor said the credits and replacement payments each required disclosure.",
+   "t0": 20.28,
+   "t1": 23.74,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "reversals",
+    "kicker": "Two bank credits belonged to the same sequence",
+    "text": "Bank reporting",
+    "mark": "Bank"
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.49,
+    0.65,
+    0.75,
+    1.11,
+    1.23,
+    1.73,
+    2.22,
+    2.47,
+    2.87
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "Another table listed four accruals totaling $17,382.",
+   "t0": 23.86,
+   "t1": 28.26,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "accrual",
+    "kicker": "The accrual table itself has a conflicting total",
+    "text": "Four accruals",
+    "mark": "Four"
+   },
+   "wt": [
+    0.0,
+    0.36,
+    0.68,
+    1.0,
+    1.24,
+    1.72,
+    2.1,
+    2.52,
+    2.97,
+    3.19,
+    3.48,
+    3.89
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The printed total was $27,545. It exceeded the four entries.",
+   "t0": 28.38,
+   "t1": 33.68,
+   "shot": "s6",
+   "visual": {
+    "type": "record",
+    "source": "accrual",
+    "layout": "table",
+    "heading": "Two totals in one report",
+    "context": "Campaign finance and ballot measures",
+    "rows": [
+     {
+      "label": "Four accruals",
+      "value": "$17,382"
+     },
+     {
+      "label": "Printed total",
+      "value": "$27,545"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.1,
+    0.41,
+    0.93,
+    1.13,
+    1.61,
+    2.03,
+    2.29,
+    2.6,
+    3.1,
+    3.94,
+    4.11,
+    4.48,
+    4.59,
+    4.78
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "In October 2021, the Ethics Commission settled a separate text advertisement violation for $500.",
+   "t0": 33.9,
+   "t1": 39.92,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "text",
+    "kicker": "An October 2021 settlement addressed the text advertisement",
+    "text": "The text advertisement",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.69,
+    0.98,
+    1.79,
+    1.97,
+    2.33,
+    2.77,
+    3.06,
+    3.14,
+    3.51,
+    3.81,
+    4.38,
+    4.91,
+    5.07,
+    5.29,
+    5.5
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The committee reported a $500 payment to the Commission six days later.",
+   "t0": 40.04,
+   "t1": 43.42,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "text",
+    "kicker": "An October 2021 settlement addressed the text advertisement",
+    "text": "The reported payment",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.1,
+    0.42,
+    0.8,
+    0.88,
+    1.13,
+    1.35,
+    1.64,
+    1.96,
+    2.06,
+    2.16,
+    2.62,
+    2.83,
+    3.04
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The audit establishes a reporting failure. It does not show that vendors kept both checks.",
+   "t0": 43.64,
+   "t1": 48.16,
+   "shot": "s9",
+   "visual": {
+    "type": "doc",
+    "source": "audit",
+    "kicker": "Auditors distinguished issued checks from their replacements",
+    "text": "What the audit establishes",
+    "mark": "What"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.47,
+    1.09,
+    1.18,
+    1.61,
+    2.33,
+    2.49,
+    2.66,
+    2.85,
+    3.06,
+    3.2,
+    3.56,
+    3.77,
+    4.0
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 48.38,
+   "t1": 50.52,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.31,
+    0.65,
+    0.8,
+    1.06,
+    1.17,
+    1.26,
+    1.5,
+    1.76
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "Auditors distinguished issued checks from their replacements",
+  "b": "Two bank credits belonged to the same sequence",
+  "o": "An October 2021 settlement addressed the text advertisement"
+ },
+ "look": "terminal",
+ "hook": "number"
+}

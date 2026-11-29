@@ -1,1 +1,484 @@
-{"id": "water-utility-mitigation-grant-reports", "title": "Three utility grant reports missed deadlines by up to 32 days", "seconds": 53.7, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "882656a0d0d848de", "words": 157, "beats": [{"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "San Francisco’s utility commission filed three disaster mitigation reports late.", "t0": 0.2, "t1": 4.64, "shot": "s0", "visual": {"type": "bignum", "value": "32 days", "label": "Grant report delay"}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "Auditors checked four reports. The January filing came 29 days late.", "t0": 4.76, "t1": 9.16, "shot": "s1", "visual": {"type": "doc", "source": "sample", "kicker": "Three of four quarterly reports arrived late", "text": "January filing", "mark": "January"}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "The April filing was 32 days late, and July was 2 days late.", "t0": 9.28, "t1": 13.02, "shot": "s2", "visual": {"type": "record", "source": "sample", "layout": "table", "heading": "Quarterly reports", "context": "Days past deadline", "rows": [{"label": "January", "value": "29"}, {"label": "April", "value": "32"}, {"label": "July", "value": "2"}]}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "One file lacked signed and dated approval. In fiscal 2007, the auditors questioned no spending.", "t0": 13.24, "t1": 19.47, "shot": "s3", "visual": {"type": "record", "source": "sample", "layout": "table", "heading": "Approval evidence", "context": "Four reports tested", "rows": [{"label": "Missing signed approval", "value": "1"}, {"label": "Questioned costs", "value": "None"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The utility attributed the delays to a change of project manager.", "t0": 19.59, "t1": 22.8, "shot": "s4", "visual": {"type": "doc", "source": "sample", "kicker": "The audit found a material weakness without questioning a dollar", "text": "Staff turnover", "mark": "Staff"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "It promised signed copies and a calendar to track deadlines.", "t0": 22.92, "t1": 25.94, "shot": "s5", "visual": {"type": "doc", "source": "sample", "kicker": "The audit found a material weakness without questioning a dollar", "text": "Corrective action", "mark": "Corrective"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "One utility grant covered seismic work on Bay Division Pipelines 3 and 4.", "t0": 26.06, "t1": 30.21, "shot": "s6", "visual": {"type": "record", "source": "hayward", "layout": "table", "heading": "Separate resolution", "context": "Bay Division Pipelines", "rows": [{"label": "Pipeline 3", "value": "Seismic work"}, {"label": "Pipeline 4", "value": "Seismic work"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "A separate parks project used the same federal program.", "t0": 30.33, "t1": 33.28, "shot": "s7", "visual": {"type": "doc", "source": "hayward", "kicker": "Two City projects used the same federal program", "text": "Separate awards", "mark": "Separate"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "A separate check of 125 payroll and related records found two missing statements.", "t0": 33.4, "t1": 38.11, "shot": "s8", "visual": {"type": "record", "source": "labor", "layout": "table", "heading": "Separate review", "context": "Payroll and nonperformance records", "rows": [{"label": "Records tested", "value": "125"}, {"label": "Missing originals", "value": "2"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "Auditors verified from the replacements that no work was done and no payment was made.", "t0": 38.23, "t1": 42.48, "shot": "s9", "visual": {"type": "doc", "source": "hayward", "kicker": "Two City projects used the same federal program", "text": "No payment", "mark": "No"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The next federal filing listed the program outside the major audit sample.", "t0": 42.7, "t1": 46.47, "shot": "s10", "visual": {"type": "doc", "source": "fac2008", "kicker": "The next audit did not retest this as a major program", "text": "Next audit", "mark": "Next"}}, {"scene": "o", "kind": "quote", "ref": ["suspicious[3]", "established[3]"], "text": "The utility’s submission receipts would show whether later reports arrived on time.", "t0": 46.59, "t1": 50.48, "shot": "s11", "visual": {"type": "quote", "line": "Submission receipts"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 50.6, "t1": 52.82, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "Three of four quarterly reports arrived late", "b": "The audit found a material weakness without questioning a dollar", "o": "The next audit did not retest this as a major program"}, "look": "map", "hook": "person"}
+{
+ "id": "water-utility-mitigation-grant-reports",
+ "title": "Three utility grant reports missed deadlines by up to 32 days",
+ "seconds": 52.5,
+ "voice": "elevenlabs:9PVP7ENhDskL0KYHAKtD",
+ "narrator": "Jerry B.",
+ "made": "2026-11-28",
+ "key": "30ce2e1fbfc70216",
+ "words": 157,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "San Francisco’s utility commission filed three disaster mitigation reports late.",
+   "t0": 0.2,
+   "t1": 4.36,
+   "shot": "s0",
+   "visual": {
+    "type": "bignum",
+    "value": "32 days",
+    "label": "Grant report delay"
+   },
+   "wt": [
+    0.0,
+    0.23,
+    0.84,
+    1.29,
+    1.74,
+    2.09,
+    2.35,
+    2.85,
+    3.38,
+    3.83
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Auditors checked four reports. The January filing came 29 days late.",
+   "t0": 4.48,
+   "t1": 8.61,
+   "shot": "s1",
+   "visual": {
+    "type": "doc",
+    "source": "sample",
+    "kicker": "Three of four quarterly reports arrived late",
+    "text": "January filing",
+    "mark": "January"
+   },
+   "wt": [
+    0.0,
+    0.48,
+    0.78,
+    1.03,
+    1.75,
+    1.93,
+    2.44,
+    2.86,
+    3.09,
+    3.62,
+    3.89
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The April filing was 32 days late, and July was 2 days late.",
+   "t0": 8.73,
+   "t1": 12.55,
+   "shot": "s2",
+   "visual": {
+    "type": "record",
+    "source": "sample",
+    "layout": "table",
+    "heading": "Quarterly reports",
+    "context": "Days past deadline",
+    "rows": [
+     {
+      "label": "January",
+      "value": "29"
+     },
+     {
+      "label": "April",
+      "value": "32"
+     },
+     {
+      "label": "July",
+      "value": "2"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.47,
+    0.87,
+    1.04,
+    1.55,
+    1.87,
+    2.31,
+    2.5,
+    2.96,
+    3.12,
+    3.32,
+    3.58
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "One file lacked signed and dated approval. In fiscal 2007, the auditors questioned no spending.",
+   "t0": 12.77,
+   "t1": 18.64,
+   "shot": "s3",
+   "visual": {
+    "type": "record",
+    "source": "sample",
+    "layout": "table",
+    "heading": "Approval evidence",
+    "context": "Four reports tested",
+    "rows": [
+     {
+      "label": "Missing signed approval",
+      "value": "1"
+     },
+     {
+      "label": "Questioned costs",
+      "value": "None"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.23,
+    0.56,
+    0.8,
+    1.1,
+    1.21,
+    1.47,
+    2.4,
+    2.61,
+    2.96,
+    3.12,
+    3.53,
+    4.16,
+    4.32,
+    4.78,
+    5.24,
+    5.41
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The utility attributed the delays to a change of project manager.",
+   "t0": 18.76,
+   "t1": 22.01,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "sample",
+    "kicker": "The audit found a material weakness without questioning a dollar",
+    "text": "Staff turnover",
+    "mark": "Staff"
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.68,
+    1.17,
+    1.31,
+    1.73,
+    1.89,
+    1.98,
+    2.28,
+    2.37,
+    2.78
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "It promised signed copies and a calendar to track deadlines.",
+   "t0": 22.13,
+   "t1": 24.95,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "sample",
+    "kicker": "The audit found a material weakness without questioning a dollar",
+    "text": "Corrective action",
+    "mark": "Corrective"
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.51,
+    0.81,
+    1.19,
+    1.31,
+    1.4,
+    1.84,
+    1.95,
+    2.24
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "One utility grant covered seismic work on Bay Division Pipelines 3 and 4.",
+   "t0": 25.07,
+   "t1": 29.3,
+   "shot": "s6",
+   "visual": {
+    "type": "record",
+    "source": "hayward",
+    "layout": "table",
+    "heading": "Separate resolution",
+    "context": "Bay Division Pipelines",
+    "rows": [
+     {
+      "label": "Pipeline 3",
+      "value": "Seismic work"
+     },
+     {
+      "label": "Pipeline 4",
+      "value": "Seismic work"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.23,
+    0.72,
+    1.03,
+    1.32,
+    1.78,
+    2.03,
+    2.17,
+    2.37,
+    2.79,
+    3.45,
+    3.73,
+    3.87
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "A separate parks project used the same federal program.",
+   "t0": 29.42,
+   "t1": 32.15,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "hayward",
+    "kicker": "Two City projects used the same federal program",
+    "text": "Separate awards",
+    "mark": "Separate"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.49,
+    0.78,
+    1.26,
+    1.43,
+    1.57,
+    1.88,
+    2.22
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "A separate check of 125 payroll and related records found two missing statements.",
+   "t0": 32.27,
+   "t1": 36.98,
+   "shot": "s8",
+   "visual": {
+    "type": "record",
+    "source": "labor",
+    "layout": "table",
+    "heading": "Separate review",
+    "context": "Payroll and nonperformance records",
+    "rows": [
+     {
+      "label": "Records tested",
+      "value": "125"
+     },
+     {
+      "label": "Missing originals",
+      "value": "2"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.47,
+    0.76,
+    0.88,
+    1.03,
+    1.27,
+    1.87,
+    2.29,
+    2.41,
+    2.81,
+    3.23,
+    3.56,
+    3.85,
+    4.18
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "Auditors verified from the replacements that no work was done and no payment was made.",
+   "t0": 37.1,
+   "t1": 41.23,
+   "shot": "s9",
+   "visual": {
+    "type": "doc",
+    "source": "hayward",
+    "kicker": "Two City projects used the same federal program",
+    "text": "No payment",
+    "mark": "No"
+   },
+   "wt": [
+    0.0,
+    0.51,
+    1.05,
+    1.2,
+    1.3,
+    1.88,
+    2.08,
+    2.26,
+    2.5,
+    2.67,
+    2.96,
+    3.1,
+    3.29,
+    3.62,
+    3.78
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The next federal filing listed the program outside the major audit sample.",
+   "t0": 41.45,
+   "t1": 45.2,
+   "shot": "s10",
+   "visual": {
+    "type": "doc",
+    "source": "fac2008",
+    "kicker": "The next audit did not retest this as a major program",
+    "text": "Next audit",
+    "mark": "Next"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.37,
+    0.73,
+    1.16,
+    1.44,
+    1.55,
+    2.09,
+    2.63,
+    2.75,
+    3.09,
+    3.32
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "quote",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The utility’s submission receipts would show whether later reports arrived on time.",
+   "t0": 45.32,
+   "t1": 49.34,
+   "shot": "s11",
+   "visual": {
+    "type": "quote",
+    "line": "Submission receipts"
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.69,
+    1.2,
+    1.6,
+    1.79,
+    2.04,
+    2.38,
+    2.66,
+    3.07,
+    3.47,
+    3.62
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 49.46,
+   "t1": 51.57,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.32,
+    0.63,
+    0.79,
+    1.03,
+    1.11,
+    1.21,
+    1.47,
+    1.75
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "Three of four quarterly reports arrived late",
+  "b": "The audit found a material weakness without questioning a dollar",
+  "o": "The next audit did not retest this as a major program"
+ },
+ "look": "map",
+ "hook": "person"
+}

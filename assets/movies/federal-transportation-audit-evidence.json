@@ -1,1 +1,402 @@
-{"id": "federal-transportation-audit-evidence", "title": "Federal reviewers found gaps in how two firms audited San Francisco transportation grants", "seconds": 49.3, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "d8bec0e9360165b5", "words": 131, "beats": [{"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "Federal reviewers checked the work of two firms auditing San Francisco transportation grants.", "t0": 0.2, "t1": 4.96, "shot": "s0", "visual": {"type": "bignum", "value": "2009", "label": "Federal audit review"}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "Their scope covered more than $72 million in annual airport and transit spending.", "t0": 5.08, "t1": 9.82, "shot": "s1", "visual": {"type": "record", "source": "scope", "layout": "table", "heading": "FY2009 program spending", "context": "Federal audit scope", "rows": [{"label": "Airport", "value": "$23,839,028"}, {"label": "Transit", "value": "$48,283,107"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "One firm tested compliance with airport revenue rules.", "t0": 10.04, "t1": 13.05, "shot": "s2", "visual": {"type": "doc", "source": "evidence", "kicker": "The airport audit did not demonstrate a test of controls", "text": "Airport revenue", "mark": "Airport"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "It did not show that it tested the controls supporting its low-risk assessment.", "t0": 13.17, "t1": 16.75, "shot": "s3", "visual": {"type": "doc", "source": "evidence", "kicker": "The airport audit did not demonstrate a test of controls", "text": "Controls testing", "mark": "Controls"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "KPMG had not adequately documented its review of transit procurement certifications.", "t0": 16.87, "t1": 21.47, "shot": "s4", "visual": {"type": "doc", "source": "evidence", "kicker": "KPMG produced the transit procurement documents at the exit conference", "text": "Procurement records", "mark": "Procurement"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "Those tests covered domestic sourcing, disadvantaged businesses and accessibility.", "t0": 21.59, "t1": 25.84, "shot": "s5", "visual": {"type": "doc", "source": "evidence", "kicker": "KPMG produced the transit procurement documents at the exit conference", "text": "Audit requirements", "mark": "Audit"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "KPMG produced the records at the exit conference. Federal reviewers upheld both opinions.", "t0": 25.96, "t1": 31.17, "shot": "s6", "visual": {"type": "record", "source": "evidence", "layout": "table", "heading": "Transit procurement", "context": "Reviewer requested evidence", "rows": [{"label": "Records", "value": "Produced"}, {"label": "Opinions", "value": "Upheld"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "An independent federal review followed in 2014, covering Muni’s 2013 audit.", "t0": 31.39, "t1": 35.95, "shot": "s7", "visual": {"type": "doc", "source": "follow", "kicker": "The next federal review reached a favorable conclusion on Muni", "text": "Later review", "mark": "Later"}}, {"scene": "o", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "The inspector general found the transit audit acceptable. No costs were questioned.", "t0": 36.07, "t1": 40.64, "shot": "s8", "visual": {"type": "record", "source": "conclusion", "layout": "table", "heading": "Different fiscal year", "context": "Federal Transit Cluster", "rows": [{"label": "FY2013 audit", "value": "Acceptable"}, {"label": "Questioned costs", "value": "None"}]}}, {"scene": "o", "kind": "quote", "ref": ["suspicious[3]", "established[3]"], "text": "The underlying 2009 airport control workpapers would show how that separate issue was resolved.", "t0": 40.76, "t1": 46.01, "shot": "s9", "visual": {"type": "quote", "line": "Airport workpapers"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 46.13, "t1": 48.35, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "Federal reviewers examined airport and transit grant audit work", "b": "The airport audit did not demonstrate a test of controls", "o": "The next federal review reached a favorable conclusion on Muni"}, "look": "map", "hook": "document"}
+{
+ "id": "federal-transportation-audit-evidence",
+ "title": "Federal reviewers found gaps in how two firms audited San Francisco transportation grants",
+ "seconds": 53.4,
+ "voice": "elevenlabs:exurTFaGNF2gnRcPNH8I",
+ "narrator": "Phil",
+ "made": "2026-11-28",
+ "key": "db3e20d49dc711f5",
+ "words": 131,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Federal reviewers checked the work of two firms auditing San Francisco transportation grants.",
+   "t0": 0.2,
+   "t1": 5.25,
+   "shot": "s0",
+   "visual": {
+    "type": "bignum",
+    "value": "2009",
+    "label": "Federal audit review"
+   },
+   "wt": [
+    0.0,
+    0.49,
+    1.0,
+    1.32,
+    1.43,
+    1.66,
+    1.78,
+    2.03,
+    2.44,
+    2.9,
+    3.15,
+    3.69,
+    4.47
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Their scope covered more than $72 million in annual airport and transit spending.",
+   "t0": 5.37,
+   "t1": 9.78,
+   "shot": "s1",
+   "visual": {
+    "type": "record",
+    "source": "scope",
+    "layout": "table",
+    "heading": "FY2009 program spending",
+    "context": "Federal audit scope",
+    "rows": [
+     {
+      "label": "Airport",
+      "value": "$23,839,028"
+     },
+     {
+      "label": "Transit",
+      "value": "$48,283,107"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.18,
+    0.5,
+    0.79,
+    0.94,
+    1.11,
+    1.7,
+    2.02,
+    2.4,
+    2.55,
+    2.96,
+    3.41,
+    3.53,
+    3.96
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "One firm tested compliance with airport revenue rules.",
+   "t0": 10.0,
+   "t1": 12.84,
+   "shot": "s2",
+   "visual": {
+    "type": "doc",
+    "source": "evidence",
+    "kicker": "The airport audit did not demonstrate a test of controls",
+    "text": "Airport revenue",
+    "mark": "Airport"
+   },
+   "wt": [
+    0.0,
+    0.24,
+    0.55,
+    0.94,
+    1.47,
+    1.62,
+    2.0,
+    2.38
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "It did not show that it tested the controls supporting its low-risk assessment.",
+   "t0": 12.96,
+   "t1": 16.7,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "evidence",
+    "kicker": "The airport audit did not demonstrate a test of controls",
+    "text": "Controls testing",
+    "mark": "Controls"
+   },
+   "wt": [
+    0.0,
+    0.11,
+    0.26,
+    0.45,
+    0.74,
+    0.91,
+    1.03,
+    1.47,
+    1.57,
+    2.12,
+    2.57,
+    2.72,
+    3.14
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "KPMG had not adequately documented its review of transit procurement certifications.",
+   "t0": 16.82,
+   "t1": 22.02,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "evidence",
+    "kicker": "KPMG produced the transit procurement documents at the exit conference",
+    "text": "Procurement records",
+    "mark": "Procurement"
+   },
+   "wt": [
+    0.0,
+    0.9,
+    1.08,
+    1.28,
+    1.83,
+    2.47,
+    2.65,
+    3.0,
+    3.12,
+    3.55,
+    4.07
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "Those tests covered domestic sourcing, disadvantaged businesses and accessibility.",
+   "t0": 22.14,
+   "t1": 26.83,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "evidence",
+    "kicker": "KPMG produced the transit procurement documents at the exit conference",
+    "text": "Audit requirements",
+    "mark": "Audit"
+   },
+   "wt": [
+    0.0,
+    0.27,
+    0.62,
+    0.93,
+    1.37,
+    2.37,
+    3.04,
+    3.68,
+    3.87
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "KPMG produced the records at the exit conference. Federal reviewers upheld both opinions.",
+   "t0": 26.95,
+   "t1": 33.1,
+   "shot": "s6",
+   "visual": {
+    "type": "record",
+    "source": "evidence",
+    "layout": "table",
+    "heading": "Transit procurement",
+    "context": "Reviewer requested evidence",
+    "rows": [
+     {
+      "label": "Records",
+      "value": "Produced"
+     },
+     {
+      "label": "Opinions",
+      "value": "Upheld"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.91,
+    1.33,
+    1.45,
+    1.86,
+    2.01,
+    2.14,
+    2.44,
+    3.47,
+    3.95,
+    4.5,
+    4.98,
+    5.27
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "An independent federal review followed in 2014, covering Muni’s 2013 audit.",
+   "t0": 33.32,
+   "t1": 39.43,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "follow",
+    "kicker": "The next federal review reached a favorable conclusion on Muni",
+    "text": "Later review",
+    "mark": "Later"
+   },
+   "wt": [
+    0.0,
+    0.2,
+    0.9,
+    1.28,
+    1.74,
+    2.13,
+    2.24,
+    2.58,
+    3.89,
+    4.32,
+    4.68,
+    5.01,
+    5.52
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The inspector general found the transit audit acceptable. No costs were questioned.",
+   "t0": 39.55,
+   "t1": 44.45,
+   "shot": "s8",
+   "visual": {
+    "type": "record",
+    "source": "conclusion",
+    "layout": "table",
+    "heading": "Different fiscal year",
+    "context": "Federal Transit Cluster",
+    "rows": [
+     {
+      "label": "FY2013 audit",
+      "value": "Acceptable"
+     },
+     {
+      "label": "Questioned costs",
+      "value": "None"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.62,
+    1.0,
+    1.26,
+    1.38,
+    1.77,
+    2.0,
+    3.28,
+    3.51,
+    3.86,
+    4.02
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "quote",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The underlying 2009 airport control workpapers would show how that separate issue was resolved.",
+   "t0": 44.57,
+   "t1": 49.98,
+   "shot": "s9",
+   "visual": {
+    "type": "quote",
+    "line": "Airport workpapers"
+   },
+   "wt": [
+    0.0,
+    0.2,
+    0.77,
+    0.99,
+    1.37,
+    1.64,
+    2.04,
+    2.42,
+    3.05,
+    3.25,
+    3.58,
+    3.75,
+    3.95,
+    4.31,
+    4.58,
+    4.74
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 50.1,
+   "t1": 52.47,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.32,
+    0.72,
+    0.94,
+    1.27,
+    1.38,
+    1.49,
+    1.76,
+    2.01
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "Federal reviewers examined airport and transit grant audit work",
+  "b": "The airport audit did not demonstrate a test of controls",
+  "o": "The next federal review reached a favorable conclusion on Muni"
+ },
+ "look": "map",
+ "hook": "document"
+}

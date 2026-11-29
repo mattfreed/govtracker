@@ -1,1 +1,422 @@
-{"id": "sfmta-federal-payroll-approval", "title": "An SFMTA payroll approval put $35,854 in federal charges in question", "seconds": 45.0, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "3e9af2e4b1ae9997", "words": 125, "beats": [{"scene": "p", "kind": "hook", "ref": ["suspicious[0]", "established[0]"], "text": "A San Francisco transit audit questioned the approval of payroll costs for 39 users.", "t0": 0.2, "t1": 5.16, "shot": "s0", "visual": {"type": "hook", "words": ["Who", "approved", "the", "time?"], "sub": "The disputed cost had a narrow scope"}}, {"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "The questioned payroll and indirect costs totaled $35,854.", "t0": 5.28, "t1": 10.22, "shot": "s1", "visual": {"type": "bignum", "value": "$35,854", "label": "The disputed cost had a narrow scope"}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "The finding concerns approval of the time recorded.", "t0": 10.34, "t1": 12.74, "shot": "s2", "visual": {"type": "record", "layout": "table", "source": "audit", "heading": "Payroll approval", "context": "FY2016 audit", "rows": [{"label": "Users", "value": "39"}, {"label": "Costs questioned", "value": "$35,854"}]}}, {"scene": "b", "kind": "bignum", "ref": ["suspicious[1]", "established[1]"], "text": "The transit program accounted for $9,189.", "t0": 12.96, "t1": 16.74, "shot": "s3", "visual": {"type": "bignum", "value": "$9,189", "label": "Two separate federal programs"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "Highway planning and construction accounted for $26,665.", "t0": 16.86, "t1": 21.71, "shot": "s4", "visual": {"type": "record", "source": "oig", "layout": "table", "heading": "Federal shares", "context": "San Francisco Municipal Transportation Agency", "rows": [{"label": "Federal Transit", "value": "$9,189"}, {"label": "Highway Planning", "value": "$26,665"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The two figures are parts of the same original total.", "t0": 21.83, "t1": 24.39, "shot": "s5", "visual": {"type": "doc", "source": "audit", "kicker": "Two separate federal programs", "text": "One cost finding", "mark": "One"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The next audit marked the problem fully corrected in 2017.", "t0": 24.51, "t1": 27.82, "shot": "s6", "visual": {"type": "doc", "source": "reply", "kicker": "Agency response and audit follow-up", "text": "Fully corrected", "mark": "Fully"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The federal oversight record followed its own timeline.", "t0": 27.94, "t1": 30.63, "shot": "s7", "visual": {"type": "doc", "source": "reply", "kicker": "Agency response and audit follow-up", "text": "Federal recommendations", "mark": "Federal"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The highway recommendations closed in January 2018.", "t0": 30.85, "t1": 33.97, "shot": "s8", "visual": {"type": "doc", "source": "closure", "kicker": "Four federal recommendations closed on different dates", "text": "Highway recommendations", "mark": "Highway"}}, {"scene": "o", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "The final transit recovery recommendation closed in September 2022.", "t0": 34.09, "t1": 38.08, "shot": "s9", "visual": {"type": "record", "source": "closure", "layout": "table", "heading": "Conditional recovery closure", "context": "San Francisco Municipal Transportation Agency", "rows": [{"label": "Highway", "value": "January 2018"}, {"label": "Transit", "value": "September 2022"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The underlying decision would show whether the agency actually repaid money.", "t0": 38.2, "t1": 41.77, "shot": "s10", "visual": {"type": "doc", "source": "closure", "kicker": "Four federal recommendations closed on different dates", "text": "Final cost decision", "mark": "Final"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 41.89, "t1": 44.11, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "The disputed cost had a narrow scope", "b": "Two separate federal programs", "o": "Four federal recommendations closed on different dates"}, "look": "midnight", "hook": "number"}
+{
+ "id": "sfmta-federal-payroll-approval",
+ "title": "An SFMTA payroll approval put $35,854 in federal charges in question",
+ "seconds": 49.7,
+ "voice": "elevenlabs:iPYqcpY8j8Ap4jUf28I3",
+ "narrator": "Michael",
+ "tempo": 1.168,
+ "made": "2026-11-28",
+ "key": "2c6df9f0d557a8d2",
+ "words": 125,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "hook",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "A San Francisco transit audit questioned the approval of payroll costs for 39 users.",
+   "t0": 0.2,
+   "t1": 5.2,
+   "shot": "s0",
+   "visual": {
+    "type": "hook",
+    "words": [
+     "Who",
+     "approved",
+     "the",
+     "time?"
+    ],
+    "sub": "The disputed cost had a narrow scope"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.37,
+    0.95,
+    1.41,
+    1.95,
+    2.39,
+    2.47,
+    2.83,
+    2.93,
+    3.34,
+    3.82,
+    3.99,
+    4.54
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The questioned payroll and indirect costs totaled $35,854.",
+   "t0": 5.32,
+   "t1": 12.18,
+   "shot": "s1",
+   "visual": {
+    "type": "bignum",
+    "value": "$35,854",
+    "label": "The disputed cost had a narrow scope"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.62,
+    1.3,
+    1.58,
+    2.07,
+    2.93,
+    3.28,
+    3.81,
+    4.59,
+    4.81,
+    5.25,
+    6.24
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The finding concerns approval of the time recorded.",
+   "t0": 12.3,
+   "t1": 14.75,
+   "shot": "s2",
+   "visual": {
+    "type": "record",
+    "layout": "table",
+    "source": "audit",
+    "heading": "Payroll approval",
+    "context": "FY2016 audit",
+    "rows": [
+     {
+      "label": "Users",
+      "value": "39"
+     },
+     {
+      "label": "Costs questioned",
+      "value": "$35,854"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.54,
+    1.07,
+    1.48,
+    1.58,
+    1.68,
+    1.94
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The transit program accounted for $9,189.",
+   "t0": 14.97,
+   "t1": 19.08,
+   "shot": "s3",
+   "visual": {
+    "type": "bignum",
+    "value": "$9,189",
+    "label": "Two separate federal programs"
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.49,
+    0.86,
+    1.23,
+    1.42,
+    1.76,
+    2.22,
+    2.48,
+    2.91,
+    3.56
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Highway planning and construction accounted for $26,665.",
+   "t0": 19.2,
+   "t1": 25.84,
+   "shot": "s4",
+   "visual": {
+    "type": "record",
+    "source": "oig",
+    "layout": "table",
+    "heading": "Federal shares",
+    "context": "San Francisco Municipal Transportation Agency",
+    "rows": [
+     {
+      "label": "Federal Transit",
+      "value": "$9,189"
+     },
+     {
+      "label": "Highway Planning",
+      "value": "$26,665"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.47,
+    0.92,
+    1.23,
+    2.13,
+    2.62,
+    2.76,
+    3.39,
+    4.19,
+    4.57,
+    5.13,
+    6.04
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The two figures are parts of the same original total.",
+   "t0": 25.96,
+   "t1": 28.81,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "audit",
+    "kicker": "Two separate federal programs",
+    "text": "One cost finding",
+    "mark": "One"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.42,
+    0.78,
+    0.95,
+    1.27,
+    1.37,
+    1.5,
+    1.95,
+    2.48
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The next audit marked the problem fully corrected in 2017.",
+   "t0": 28.93,
+   "t1": 32.3,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "reply",
+    "kicker": "Agency response and audit follow-up",
+    "text": "Fully corrected",
+    "mark": "Fully"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.43,
+    0.73,
+    1.0,
+    1.1,
+    1.52,
+    1.83,
+    2.31,
+    2.43,
+    2.7
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The federal oversight record followed its own timeline.",
+   "t0": 32.42,
+   "t1": 35.14,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "reply",
+    "kicker": "Agency response and audit follow-up",
+    "text": "Federal recommendations",
+    "mark": "Federal"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.51,
+    1.01,
+    1.33,
+    1.7,
+    1.85,
+    2.06
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The highway recommendations closed in January 2018.",
+   "t0": 35.36,
+   "t1": 38.27,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "closure",
+    "kicker": "Four federal recommendations closed on different dates",
+    "text": "Highway recommendations",
+    "mark": "Highway"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.46,
+    1.12,
+    1.52,
+    1.63,
+    2.07,
+    2.35
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The final transit recovery recommendation closed in September 2022.",
+   "t0": 38.39,
+   "t1": 42.56,
+   "shot": "s9",
+   "visual": {
+    "type": "record",
+    "source": "closure",
+    "layout": "table",
+    "heading": "Conditional recovery closure",
+    "context": "San Francisco Municipal Transportation Agency",
+    "rows": [
+     {
+      "label": "Highway",
+      "value": "January 2018"
+     },
+     {
+      "label": "Transit",
+      "value": "September 2022"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.17,
+    0.52,
+    0.93,
+    1.34,
+    2.24,
+    2.61,
+    2.71,
+    3.14,
+    3.55
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The underlying decision would show whether the agency actually repaid money.",
+   "t0": 42.68,
+   "t1": 46.43,
+   "shot": "s10",
+   "visual": {
+    "type": "doc",
+    "source": "closure",
+    "kicker": "Four federal recommendations closed on different dates",
+    "text": "Final cost decision",
+    "mark": "Final"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.61,
+    1.05,
+    1.22,
+    1.48,
+    1.73,
+    1.86,
+    2.42,
+    2.98,
+    3.44
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 46.55,
+   "t1": 48.81,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.39,
+    0.79,
+    0.95,
+    1.21,
+    1.28,
+    1.37,
+    1.6,
+    1.85
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "The disputed cost had a narrow scope",
+  "b": "Two separate federal programs",
+  "o": "Four federal recommendations closed on different dates"
+ },
+ "look": "midnight",
+ "hook": "number"
+}

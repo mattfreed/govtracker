@@ -1,1 +1,492 @@
-{"id": "bart-consultant-overhead-closeout-collections", "title": "BART tracked $7.9 million net in consultant overhead adjustments", "seconds": 53.3, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "2192cfd236526b85", "words": 157, "beats": [{"scene": "p", "kind": "hook", "ref": ["suspicious[0]", "established[0]"], "text": "What happens after a consultant sends BART the last invoice?", "t0": 0.2, "t1": 3.29, "shot": "s0", "visual": {"type": "hook", "words": ["After", "the", "last", "invoice"], "sub": "BART checks the estimates used to pay consultant invoices"}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "BART checks final rates on consultant contracts of $1 million or more.", "t0": 3.41, "t1": 7.4, "shot": "s1", "visual": {"type": "record", "source": "capital", "layout": "table", "heading": "Consultant contract closeout", "context": "Final overhead rate", "rows": [{"label": "Contract value", "value": "$1 million"}, {"label": "Review", "value": "Final rates"}]}}, {"scene": "b", "kind": "bignum", "ref": ["suspicious[1]", "established[1]"], "text": "In June, auditors identified $8.3 million in potential recoveries.", "t0": 7.62, "t1": 12.36, "shot": "s2", "visual": {"type": "bignum", "value": "$8.3 million", "label": "June’s $8.3 million headline included three stages of collection"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "The diagram separated money received, agreed payments, and amounts still under review.", "t0": 12.48, "t1": 17.09, "shot": "s3", "visual": {"type": "record", "source": "june", "layout": "table", "heading": "June collection stages", "context": "BART capital audit", "rows": [{"label": "Cash received", "value": "$830,000"}, {"label": "Payment agreed", "value": "$1.1 million"}, {"label": "Under review", "value": "$6.4 million"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "Just $830,000 was labeled cash recovered.", "t0": 17.21, "t1": 20.36, "shot": "s4", "visual": {"type": "doc", "source": "annual", "kicker": "June’s $8.3 million headline included three stages of collection", "text": "Cash already received", "mark": "Cash"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "A November report followed the money back to projects.", "t0": 20.48, "t1": 23.11, "shot": "s5", "visual": {"type": "doc", "source": "capital", "kicker": "October figures distinguish newly calculated balances from actual project credits", "text": "A later audit report", "mark": "A"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "It recorded $620,000 collected in the new fiscal year through October.", "t0": 23.23, "t1": 27.6, "shot": "s6", "visual": {"type": "record", "source": "capital", "layout": "table", "heading": "Returned to projects", "context": "BART capital audit", "rows": [{"label": "FY2026", "value": "$530,000"}, {"label": "FY2027 through October", "value": "$620,000"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The reports gave different figures for the prior fiscal year. Individual project entries would explain why.", "t0": 27.72, "t1": 33.3, "shot": "s7", "visual": {"type": "doc", "source": "capital", "kicker": "October figures distinguish newly calculated balances from actual project credits", "text": "A reconciliation still needed", "mark": "A"}}, {"scene": "o", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "The final rates also showed $700,000 owed to consultants.", "t0": 33.52, "t1": 37.44, "shot": "s8", "visual": {"type": "record", "source": "capital", "layout": "table", "heading": "Balances since FY2022", "context": "BART capital audit", "rows": [{"label": "Owed to BART", "value": "$8.6 million"}, {"label": "Owed to consultants", "value": "$700,000"}, {"label": "Net to BART", "value": "$7.9 million"}]}}, {"scene": "o", "kind": "bignum", "ref": ["suspicious[3]", "established[3]"], "text": "That left $7.9 million net in BART’s favor on the calculations.", "t0": 37.56, "t1": 41.67, "shot": "s9", "visual": {"type": "bignum", "value": "$7.9 million", "label": "The November report showed $700,000 due the other way"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "Separately, auditors reported recovering $122,000 from a billing error.", "t0": 41.79, "t1": 46.61, "shot": "s10", "visual": {"type": "doc", "source": "capital", "kicker": "The November report showed $700,000 due the other way", "text": "One documented recovery", "mark": "One"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The missing records are the dated payments and credits for each contract.", "t0": 46.73, "t1": 50.03, "shot": "s11", "visual": {"type": "doc", "source": "capital", "kicker": "The November report showed $700,000 due the other way", "text": "Each project credit", "mark": "Each"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 50.15, "t1": 52.37, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "BART checks the estimates used to pay consultant invoices", "b": "June’s $8.3 million headline included three stages of collection", "o": "The November report showed $700,000 due the other way"}, "look": "midnight", "hook": "document"}
+{
+ "id": "bart-consultant-overhead-closeout-collections",
+ "title": "BART tracked $7.9 million net in consultant overhead adjustments",
+ "seconds": 51.1,
+ "voice": "elevenlabs:OtHu0lbpdNTqJVqaxDtR",
+ "narrator": "Maven",
+ "made": "2026-11-28",
+ "key": "f6db46205280d02c",
+ "words": 157,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "hook",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "What happens after a consultant sends BART the last invoice?",
+   "t0": 0.2,
+   "t1": 3.65,
+   "shot": "s0",
+   "visual": {
+    "type": "hook",
+    "words": [
+     "After",
+     "the",
+     "last",
+     "invoice"
+    ],
+    "sub": "BART checks the estimates used to pay consultant invoices"
+   },
+   "wt": [
+    0.0,
+    0.28,
+    0.69,
+    0.93,
+    0.98,
+    1.46,
+    1.73,
+    2.02,
+    2.14,
+    2.41
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "BART checks final rates on consultant contracts of $1 million or more.",
+   "t0": 3.65,
+   "t1": 7.02,
+   "shot": "s1",
+   "visual": {
+    "type": "record",
+    "source": "capital",
+    "layout": "table",
+    "heading": "Consultant contract closeout",
+    "context": "Final overhead rate",
+    "rows": [
+     {
+      "label": "Contract value",
+      "value": "$1 million"
+     },
+     {
+      "label": "Review",
+      "value": "Final rates"
+     }
+    ]
+   },
+   "wt": [
+    0.04,
+    0.32,
+    0.6,
+    0.89,
+    1.13,
+    1.25,
+    1.68,
+    2.14,
+    2.26,
+    2.42,
+    2.68,
+    2.95,
+    3.06
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "In June, auditors identified $8.3 million in potential recoveries.",
+   "t0": 7.24,
+   "t1": 11.72,
+   "shot": "s2",
+   "visual": {
+    "type": "bignum",
+    "value": "$8.3 million",
+    "label": "June’s $8.3 million headline included three stages of collection"
+   },
+   "wt": [
+    0.0,
+    0.18,
+    0.64,
+    1.14,
+    1.75,
+    2.01,
+    2.29,
+    2.56,
+    2.88,
+    3.31,
+    3.42,
+    3.83
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The diagram separated money received, agreed payments, and amounts still under review.",
+   "t0": 11.84,
+   "t1": 16.08,
+   "shot": "s3",
+   "visual": {
+    "type": "record",
+    "source": "june",
+    "layout": "table",
+    "heading": "June collection stages",
+    "context": "BART capital audit",
+    "rows": [
+     {
+      "label": "Cash received",
+      "value": "$830,000"
+     },
+     {
+      "label": "Payment agreed",
+      "value": "$1.1 million"
+     },
+     {
+      "label": "Under review",
+      "value": "$6.4 million"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.1,
+    0.58,
+    1.06,
+    1.28,
+    1.86,
+    2.18,
+    2.73,
+    2.95,
+    3.32,
+    3.58,
+    3.79
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Just $830,000 was labeled cash recovered.",
+   "t0": 16.2,
+   "t1": 19.64,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "annual",
+    "kicker": "June’s $8.3 million headline included three stages of collection",
+    "text": "Cash already received",
+    "mark": "Cash"
+   },
+   "wt": [
+    0.0,
+    0.28,
+    0.54,
+    0.9,
+    1.24,
+    1.63,
+    2.01,
+    2.16,
+    2.56,
+    2.9
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "A November report followed the money back to projects.",
+   "t0": 19.76,
+   "t1": 22.3,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "capital",
+    "kicker": "October figures distinguish newly calculated balances from actual project credits",
+    "text": "A later audit report",
+    "mark": "A"
+   },
+   "wt": [
+    0.0,
+    0.11,
+    0.54,
+    0.95,
+    1.26,
+    1.37,
+    1.6,
+    1.78,
+    1.88
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "It recorded $620,000 collected in the new fiscal year through October.",
+   "t0": 22.42,
+   "t1": 26.58,
+   "shot": "s6",
+   "visual": {
+    "type": "record",
+    "source": "capital",
+    "layout": "table",
+    "heading": "Returned to projects",
+    "context": "BART capital audit",
+    "rows": [
+     {
+      "label": "FY2026",
+      "value": "$530,000"
+     },
+     {
+      "label": "FY2027 through October",
+      "value": "$620,000"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.52,
+    0.73,
+    0.99,
+    1.28,
+    1.62,
+    2.03,
+    2.5,
+    2.58,
+    2.68,
+    2.86,
+    3.25,
+    3.45,
+    3.65
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The reports gave different figures for the prior fiscal year. Individual project entries would explain why.",
+   "t0": 26.7,
+   "t1": 31.77,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "capital",
+    "kicker": "October figures distinguish newly calculated balances from actual project credits",
+    "text": "A reconciliation still needed",
+    "mark": "A"
+   },
+   "wt": [
+    0.0,
+    0.08,
+    0.42,
+    0.62,
+    0.93,
+    1.32,
+    1.44,
+    1.54,
+    1.81,
+    2.17,
+    2.93,
+    3.47,
+    3.88,
+    4.23,
+    4.39,
+    4.72
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The final rates also showed $700,000 owed to consultants.",
+   "t0": 31.99,
+   "t1": 35.76,
+   "shot": "s8",
+   "visual": {
+    "type": "record",
+    "source": "capital",
+    "layout": "table",
+    "heading": "Balances since FY2022",
+    "context": "BART capital audit",
+    "rows": [
+     {
+      "label": "Owed to BART",
+      "value": "$8.6 million"
+     },
+     {
+      "label": "Owed to consultants",
+      "value": "$700,000"
+     },
+     {
+      "label": "Net to BART",
+      "value": "$7.9 million"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.43,
+    0.69,
+    1.02,
+    1.31,
+    1.62,
+    1.85,
+    2.18,
+    2.74,
+    2.99,
+    3.09
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "That left $7.9 million net in BART’s favor on the calculations.",
+   "t0": 35.88,
+   "t1": 39.61,
+   "shot": "s9",
+   "visual": {
+    "type": "bignum",
+    "value": "$7.9 million",
+    "label": "The November report showed $700,000 due the other way"
+   },
+   "wt": [
+    0.0,
+    0.17,
+    0.37,
+    0.63,
+    0.87,
+    1.06,
+    1.35,
+    1.69,
+    1.93,
+    2.06,
+    2.35,
+    2.67,
+    2.75,
+    2.84
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "Separately, auditors reported recovering $122,000 from a billing error.",
+   "t0": 39.73,
+   "t1": 44.27,
+   "shot": "s10",
+   "visual": {
+    "type": "doc",
+    "source": "capital",
+    "kicker": "The November report showed $700,000 due the other way",
+    "text": "One documented recovery",
+    "mark": "One"
+   },
+   "wt": [
+    0.0,
+    0.62,
+    1.06,
+    1.47,
+    2.0,
+    2.19,
+    2.46,
+    2.94,
+    3.3,
+    3.65,
+    3.82,
+    3.88,
+    4.19
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The missing records are the dated payments and credits for each contract.",
+   "t0": 44.39,
+   "t1": 47.92,
+   "shot": "s11",
+   "visual": {
+    "type": "doc",
+    "source": "capital",
+    "kicker": "The November report showed $700,000 due the other way",
+    "text": "Each project credit",
+    "mark": "Each"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.48,
+    0.86,
+    1.0,
+    1.12,
+    1.45,
+    1.94,
+    2.09,
+    2.52,
+    2.68,
+    2.89
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 48.04,
+   "t1": 50.19,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.31,
+    0.65,
+    0.8,
+    1.06,
+    1.17,
+    1.26,
+    1.5,
+    1.76
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "BART checks the estimates used to pay consultant invoices",
+  "b": "June’s $8.3 million headline included three stages of collection",
+  "o": "The November report showed $700,000 due the other way"
+ },
+ "look": "midnight",
+ "hook": "document"
+}

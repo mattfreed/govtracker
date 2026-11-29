@@ -1,1 +1,390 @@
-{"id": "air-district-federal-highway-overcharge", "title": "Caltrans reimbursed $37,092 in excessive Air District overhead", "seconds": 44.4, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "38b8d606ab1b3ead", "words": 131, "beats": [{"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "California reimbursed the regional Air District for work on federal highway grants.", "t0": 0.2, "t1": 4.33, "shot": "s0", "visual": {"type": "bignum", "value": "9", "label": "Employees tested across four highway grants"}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "The district’s 68.12% overhead rate excluded fringe benefits.", "t0": 4.45, "t1": 8.71, "shot": "s1", "visual": {"type": "record", "source": "rate", "layout": "table", "heading": "Negotiated rate", "context": "FY2019 salary and wage base", "rows": [{"label": "Overhead", "value": "68.12%"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "Auditors first tested three employees and then examined the remaining six.", "t0": 8.93, "t1": 12.5, "shot": "s2", "visual": {"type": "doc", "source": "rate", "kicker": "Auditors checked all nine employees and found a $37,092 overcharge", "text": "Full payroll test", "mark": "Full"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "The district overcharged $37,092 by including fringe benefits.", "t0": 12.62, "t1": 17.35, "shot": "s3", "visual": {"type": "record", "source": "bill", "layout": "table", "heading": "Excess overhead", "context": "All nine employees reviewed", "rows": [{"label": "Reimbursed", "value": "$37,092"}]}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "That was part of $126,798 in billed overhead.", "t0": 17.47, "t1": 22.08, "shot": "s4", "visual": {"type": "record", "source": "bill", "layout": "table", "heading": "Billed overhead", "context": "Same fiscal year", "rows": [{"label": "Billed", "value": "$126,798"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The district confirmed that Caltrans had paid the excessive charges in 2019.", "t0": 22.2, "t1": 26.36, "shot": "s5", "visual": {"type": "doc", "source": "bill", "kicker": "Caltrans reimbursed the overcharges. The District agreed to repay an amount to be settled.", "text": "Payment confirmed", "mark": "Payment"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "It agreed to repay a figure to be settled with the state.", "t0": 26.48, "t1": 29.05, "shot": "s6", "visual": {"type": "doc", "source": "bill", "kicker": "Caltrans reimbursed the overcharges. The District agreed to repay an amount to be settled.", "text": "Repayment commitment", "mark": "Repayment"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The next audit confirmed a control change but gave no repayment amount.", "t0": 29.17, "t1": 32.68, "shot": "s7", "visual": {"type": "doc", "source": "bill", "kicker": "Caltrans reimbursed the overcharges. The District agreed to repay an amount to be settled.", "text": "Follow-up", "mark": "Follow-up"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "In 2022, a different test found missing provisions in a vendor contract.", "t0": 32.9, "t1": 37.24, "shot": "s8", "visual": {"type": "doc", "source": "vendor", "kicker": "Two of the grant numbers resurfaced in a separate procurement audit", "text": "Later procurement test", "mark": "Later"}}, {"scene": "o", "kind": "quote", "ref": ["suspicious[3]", "established[3]"], "text": "The vendor was eligible at audit. The auditor questioned no costs.", "t0": 37.36, "t1": 41.11, "shot": "s9", "visual": {"type": "quote", "line": "Vendor verification"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 41.23, "t1": 43.45, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "The overhead agreement excluded fringe benefits from the calculation", "b": "Auditors checked all nine employees and found a $37,092 overcharge", "o": "Two of the grant numbers resurfaced in a separate procurement audit"}, "look": "midnight", "hook": "question"}
+{
+ "id": "air-district-federal-highway-overcharge",
+ "title": "Caltrans reimbursed $37,092 in excessive Air District overhead",
+ "seconds": 44.4,
+ "voice": "elevenlabs:9PVP7ENhDskL0KYHAKtD",
+ "narrator": "Jerry B.",
+ "made": "2026-11-28",
+ "key": "9af2ab6b70fc4859",
+ "words": 131,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "California reimbursed the regional Air District for work on federal highway grants.",
+   "t0": 0.2,
+   "t1": 4.3,
+   "shot": "s0",
+   "visual": {
+    "type": "bignum",
+    "value": "9",
+    "label": "Employees tested across four highway grants"
+   },
+   "wt": [
+    0.0,
+    0.69,
+    1.23,
+    1.35,
+    1.74,
+    1.92,
+    2.3,
+    2.49,
+    2.77,
+    2.91,
+    3.26,
+    3.64
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The district’s 68.12% overhead rate excluded fringe benefits.",
+   "t0": 4.42,
+   "t1": 8.63,
+   "shot": "s1",
+   "visual": {
+    "type": "record",
+    "source": "rate",
+    "layout": "table",
+    "heading": "Negotiated rate",
+    "context": "FY2019 salary and wage base",
+    "rows": [
+     {
+      "label": "Overhead",
+      "value": "68.12%"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.56,
+    1.09,
+    1.38,
+    1.6,
+    1.81,
+    2.17,
+    2.61,
+    2.87,
+    3.39,
+    3.68
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Auditors first tested three employees and then examined the remaining six.",
+   "t0": 8.85,
+   "t1": 12.68,
+   "shot": "s2",
+   "visual": {
+    "type": "doc",
+    "source": "rate",
+    "kicker": "Auditors checked all nine employees and found a $37,092 overcharge",
+    "text": "Full payroll test",
+    "mark": "Full"
+   },
+   "wt": [
+    0.0,
+    0.5,
+    0.78,
+    1.16,
+    1.39,
+    1.97,
+    2.17,
+    2.37,
+    2.83,
+    2.96,
+    3.39
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The district overcharged $37,092 by including fringe benefits.",
+   "t0": 12.8,
+   "t1": 17.68,
+   "shot": "s3",
+   "visual": {
+    "type": "record",
+    "source": "bill",
+    "layout": "table",
+    "heading": "Excess overhead",
+    "context": "All nine employees reviewed",
+    "rows": [
+     {
+      "label": "Reimbursed",
+      "value": "$37,092"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.17,
+    0.6,
+    1.18,
+    1.83,
+    2.24,
+    2.77,
+    3.37,
+    3.58,
+    4.04,
+    4.35
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "That was part of $126,798 in billed overhead.",
+   "t0": 17.8,
+   "t1": 22.71,
+   "shot": "s4",
+   "visual": {
+    "type": "record",
+    "source": "bill",
+    "layout": "table",
+    "heading": "Billed overhead",
+    "context": "Same fiscal year",
+    "rows": [
+     {
+      "label": "Billed",
+      "value": "$126,798"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.19,
+    0.36,
+    0.62,
+    0.77,
+    0.99,
+    1.3,
+    1.98,
+    2.45,
+    2.78,
+    3.08,
+    3.58,
+    3.99,
+    4.11,
+    4.4
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The district confirmed that Caltrans had paid the excessive charges in 2019.",
+   "t0": 22.83,
+   "t1": 26.89,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "bill",
+    "kicker": "Caltrans reimbursed the overcharges. The District agreed to repay an amount to be settled.",
+    "text": "Payment confirmed",
+    "mark": "Payment"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.54,
+    1.02,
+    1.15,
+    1.7,
+    1.81,
+    2.06,
+    2.17,
+    2.64,
+    3.06,
+    3.16,
+    3.47
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "It agreed to repay a figure to be settled with the state.",
+   "t0": 27.01,
+   "t1": 29.53,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "bill",
+    "kicker": "Caltrans reimbursed the overcharges. The District agreed to repay an amount to be settled.",
+    "text": "Repayment commitment",
+    "mark": "Repayment"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.45,
+    0.57,
+    0.94,
+    1.06,
+    1.36,
+    1.46,
+    1.61,
+    1.94,
+    2.08,
+    2.18
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The next audit confirmed a control change but gave no repayment amount.",
+   "t0": 29.65,
+   "t1": 33.14,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "bill",
+    "kicker": "Caltrans reimbursed the overcharges. The District agreed to repay an amount to be settled.",
+    "text": "Follow-up",
+    "mark": "Follow-up"
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.45,
+    0.71,
+    1.19,
+    1.26,
+    1.66,
+    1.99,
+    2.15,
+    2.45,
+    2.69,
+    3.16
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "In 2022, a different test found missing provisions in a vendor contract.",
+   "t0": 33.36,
+   "t1": 37.72,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "vendor",
+    "kicker": "Two of the grant numbers resurfaced in a separate procurement audit",
+    "text": "Later procurement test",
+    "mark": "Later"
+   },
+   "wt": [
+    0.0,
+    0.17,
+    0.49,
+    1.41,
+    1.58,
+    1.93,
+    2.25,
+    2.54,
+    2.83,
+    3.35,
+    3.47,
+    3.55,
+    3.87
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "quote",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The vendor was eligible at audit. The auditor questioned no costs.",
+   "t0": 37.84,
+   "t1": 41.28,
+   "shot": "s9",
+   "visual": {
+    "type": "quote",
+    "line": "Vendor verification"
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.41,
+    0.57,
+    1.01,
+    1.13,
+    1.76,
+    1.93,
+    2.32,
+    2.79,
+    2.98
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 41.4,
+   "t1": 43.51,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.32,
+    0.63,
+    0.79,
+    1.03,
+    1.11,
+    1.21,
+    1.47,
+    1.75
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "The overhead agreement excluded fringe benefits from the calculation",
+  "b": "Auditors checked all nine employees and found a $37,092 overcharge",
+  "o": "Two of the grant numbers resurfaced in a separate procurement audit"
+ },
+ "look": "midnight",
+ "hook": "question"
+}

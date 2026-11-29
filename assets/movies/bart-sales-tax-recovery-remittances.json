@@ -1,1 +1,476 @@
-{"id": "bart-sales-tax-recovery-remittances", "title": "State tax corrections returned $33,856.95 to BART in three quarters", "seconds": 58.4, "voice": "tinyvoca:F2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "d31d4ea22e992547", "words": 155, "beats": [{"scene": "p", "kind": "hook", "ref": ["suspicious[0]", "established[0]"], "text": "When sales tax goes to the wrong district, BART can miss revenue.", "t0": 0.2, "t1": 3.78, "shot": "s0", "visual": {"type": "hook", "words": ["Who", "receives", "the", "tax?"], "sub": "The district awarded an 18 percent recovery fee"}}, {"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "The board approved an 18 percent fee, payable only after funds came in.", "t0": 3.9, "t1": 7.98, "shot": "s1", "visual": {"type": "bignum", "value": "18%", "label": "Fee payable after recovery"}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "There had been two competing rates in 2018. The lower offer was 18 percent.", "t0": 8.1, "t1": 13.18, "shot": "s2", "visual": {"type": "record", "source": "earlier", "layout": "table", "heading": "2018 offers", "context": "Two responsive offers", "rows": [{"label": "HdL", "value": "18%"}, {"label": "Avenu", "value": "20%"}]}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "Nine firms downloaded the solicitation. One submitted a proposal.", "t0": 13.3, "t1": 17.59, "shot": "s3", "visual": {"type": "doc", "source": "decision", "kicker": "The district awarded an 18 percent recovery fee", "text": "How the contract was awarded", "mark": "How"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "An early four-quarter table showed $78,499 returned to BART.", "t0": 17.81, "t1": 23.21, "shot": "s4", "visual": {"type": "record", "source": "fy24", "layout": "table", "heading": "Q4 2023 through Q3 2024", "context": "BART sales tax recovery", "rows": [{"label": "Gross", "value": "$95,728"}, {"label": "Commission", "value": "$17,229"}, {"label": "BART share", "value": "$78,499"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "A later fiscal-year summary gave a different figure. The reporting windows matter.", "t0": 23.33, "t1": 28.06, "shot": "s5", "visual": {"type": "doc", "source": "fy25", "kicker": "An early recovery table covered four quarters across two labeled years", "text": "Why the totals differ", "mark": "Why"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "In fiscal 2025, the state returned $26,888 after commission.", "t0": 28.18, "t1": 33.91, "shot": "s6", "visual": {"type": "record", "source": "fy25", "layout": "table", "heading": "FY2025 recovery", "context": "BART sales tax recovery", "rows": [{"label": "Gross", "value": "$32,790"}, {"label": "Commission", "value": "$5,902"}, {"label": "BART share", "value": "$26,888"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "Internal Audit matched the contractor’s invoices to state records.", "t0": 34.03, "t1": 37.39, "shot": "s7", "visual": {"type": "doc", "source": "fy25", "kicker": "The state remitted $26,888 net for FY2025", "text": "How the amounts were checked", "mark": "How"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The first three FY2026 quarters brought in $41,288.96.", "t0": 37.61, "t1": 43.91, "shot": "s8", "visual": {"type": "doc", "source": "fy26", "kicker": "Through the first three FY2026 quarters BART received $33,856.95", "text": "The gross amount", "mark": "The"}}, {"scene": "o", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "After commission, BART kept $33,856.95.", "t0": 44.03, "t1": 49.14, "shot": "s9", "visual": {"type": "record", "source": "fy26", "layout": "table", "heading": "FY2026 through Q3", "context": "BART sales tax recovery", "rows": [{"label": "Gross", "value": "$41,288.96"}, {"label": "Commission", "value": "$7,432.01"}, {"label": "BART share", "value": "$33,856.95"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The public tables show the money returned. They do not identify the original allocation errors.", "t0": 49.26, "t1": 54.89, "shot": "s10", "visual": {"type": "doc", "source": "fy26", "kicker": "Through the first three FY2026 quarters BART received $33,856.95", "text": "The underlying entries", "mark": "The"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 55.01, "t1": 57.48, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "The district awarded an 18 percent recovery fee", "b": "An early recovery table covered four quarters across two labeled years", "o": "Through the first three FY2026 quarters BART received $33,856.95"}, "look": "terminal", "hook": "timeline"}
+{
+ "id": "bart-sales-tax-recovery-remittances",
+ "title": "State tax corrections returned $33,856.95 to BART in three quarters",
+ "seconds": 58.5,
+ "voice": "elevenlabs:exurTFaGNF2gnRcPNH8I",
+ "narrator": "Phil",
+ "tempo": 1.044,
+ "made": "2026-11-28",
+ "key": "ab73260465c32013",
+ "words": 155,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "hook",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "When sales tax goes to the wrong district, BART can miss revenue.",
+   "t0": 0.2,
+   "t1": 3.91,
+   "shot": "s0",
+   "visual": {
+    "type": "hook",
+    "words": [
+     "Who",
+     "receives",
+     "the",
+     "tax?"
+    ],
+    "sub": "The district awarded an 18 percent recovery fee"
+   },
+   "wt": [
+    0.0,
+    0.19,
+    0.5,
+    0.82,
+    1.09,
+    1.2,
+    1.3,
+    1.56,
+    2.45,
+    2.82,
+    3.0,
+    3.26
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The board approved an 18 percent fee, payable only after funds came in.",
+   "t0": 4.03,
+   "t1": 8.45,
+   "shot": "s1",
+   "visual": {
+    "type": "bignum",
+    "value": "18%",
+    "label": "Fee payable after recovery"
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.34,
+    0.83,
+    0.98,
+    1.38,
+    1.77,
+    2.53,
+    2.96,
+    3.19,
+    3.45,
+    3.76,
+    4.0
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "There had been two competing rates in 2018. The lower offer was 18 percent.",
+   "t0": 8.57,
+   "t1": 13.58,
+   "shot": "s2",
+   "visual": {
+    "type": "record",
+    "source": "earlier",
+    "layout": "table",
+    "heading": "2018 offers",
+    "context": "Two responsive offers",
+    "rows": [
+     {
+      "label": "HdL",
+      "value": "18%"
+     },
+     {
+      "label": "Avenu",
+      "value": "20%"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.24,
+    0.41,
+    0.65,
+    1.05,
+    1.26,
+    1.35,
+    1.63,
+    2.76,
+    2.95,
+    3.27,
+    3.7,
+    3.92,
+    4.31
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Nine firms downloaded the solicitation. One submitted a proposal.",
+   "t0": 13.7,
+   "t1": 17.84,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "decision",
+    "kicker": "The district awarded an 18 percent recovery fee",
+    "text": "How the contract was awarded",
+    "mark": "How"
+   },
+   "wt": [
+    0.0,
+    0.32,
+    0.65,
+    1.11,
+    1.21,
+    2.66,
+    2.9,
+    3.29,
+    3.37
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "An early four-quarter table showed $78,499 returned to BART.",
+   "t0": 18.06,
+   "t1": 23.35,
+   "shot": "s4",
+   "visual": {
+    "type": "record",
+    "source": "fy24",
+    "layout": "table",
+    "heading": "Q4 2023 through Q3 2024",
+    "context": "BART sales tax recovery",
+    "rows": [
+     {
+      "label": "Gross",
+      "value": "$95,728"
+     },
+     {
+      "label": "Commission",
+      "value": "$17,229"
+     },
+     {
+      "label": "BART share",
+      "value": "$78,499"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.17,
+    0.47,
+    0.97,
+    1.46,
+    1.79,
+    2.31,
+    2.75,
+    2.96,
+    3.25,
+    3.75,
+    4.12,
+    4.51,
+    4.61
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "A later fiscal-year summary gave a different figure. The reporting windows matter.",
+   "t0": 23.47,
+   "t1": 27.67,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "fy25",
+    "kicker": "An early recovery table covered four quarters across two labeled years",
+    "text": "Why the totals differ",
+    "mark": "Why"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.43,
+    1.02,
+    1.36,
+    1.54,
+    1.61,
+    1.93,
+    2.6,
+    2.78,
+    3.2,
+    3.56
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "In fiscal 2025, the state returned $26,888 after commission.",
+   "t0": 27.79,
+   "t1": 33.56,
+   "shot": "s6",
+   "visual": {
+    "type": "record",
+    "source": "fy25",
+    "layout": "table",
+    "heading": "FY2025 recovery",
+    "context": "BART sales tax recovery",
+    "rows": [
+     {
+      "label": "Gross",
+      "value": "$32,790"
+     },
+     {
+      "label": "Commission",
+      "value": "$5,902"
+     },
+     {
+      "label": "BART share",
+      "value": "$26,888"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.18,
+    0.62,
+    0.88,
+    1.72,
+    1.87,
+    2.2,
+    2.65,
+    3.16,
+    3.61,
+    3.8,
+    4.09,
+    4.48,
+    4.85,
+    5.11
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "Internal Audit matched the contractor’s invoices to state records.",
+   "t0": 33.68,
+   "t1": 36.97,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "fy25",
+    "kicker": "The state remitted $26,888 net for FY2025",
+    "text": "How the amounts were checked",
+    "mark": "How"
+   },
+   "wt": [
+    0.0,
+    0.49,
+    0.79,
+    1.05,
+    1.17,
+    1.78,
+    2.34,
+    2.48,
+    2.78
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The first three FY2026 quarters brought in $41,288.96.",
+   "t0": 37.19,
+   "t1": 44.04,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "fy26",
+    "kicker": "Through the first three FY2026 quarters BART received $33,856.95",
+    "text": "The gross amount",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.37,
+    0.6,
+    0.96,
+    1.28,
+    1.69,
+    2.19,
+    3.05,
+    3.33,
+    3.46,
+    3.97,
+    4.39,
+    4.59,
+    4.88,
+    5.28,
+    5.7,
+    5.9,
+    6.41
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "After commission, BART kept $33,856.95.",
+   "t0": 44.16,
+   "t1": 49.89,
+   "shot": "s9",
+   "visual": {
+    "type": "record",
+    "source": "fy26",
+    "layout": "table",
+    "heading": "FY2026 through Q3",
+    "context": "BART sales tax recovery",
+    "rows": [
+     {
+      "label": "Gross",
+      "value": "$41,288.96"
+     },
+     {
+      "label": "Commission",
+      "value": "$7,432.01"
+     },
+     {
+      "label": "BART share",
+      "value": "$33,856.95"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.31,
+    1.3,
+    1.65,
+    1.93,
+    2.48,
+    2.92,
+    3.08,
+    3.35,
+    3.87,
+    4.32,
+    4.55,
+    5.08
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The public tables show the money returned. They do not identify the original allocation errors.",
+   "t0": 50.01,
+   "t1": 55.2,
+   "shot": "s10",
+   "visual": {
+    "type": "doc",
+    "source": "fy26",
+    "kicker": "Through the first three FY2026 quarters BART received $33,856.95",
+    "text": "The underlying entries",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.46,
+    0.82,
+    1.21,
+    1.34,
+    1.62,
+    2.67,
+    2.85,
+    2.96,
+    3.12,
+    3.65,
+    3.77,
+    4.16,
+    4.73
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 55.32,
+   "t1": 57.6,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.3,
+    0.69,
+    0.9,
+    1.21,
+    1.33,
+    1.43,
+    1.68,
+    1.93
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "The district awarded an 18 percent recovery fee",
+  "b": "An early recovery table covered four quarters across two labeled years",
+  "o": "Through the first three FY2026 quarters BART received $33,856.95"
+ },
+ "look": "terminal",
+ "hook": "timeline"
+}
