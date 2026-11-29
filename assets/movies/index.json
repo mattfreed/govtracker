@@ -1958,8 +1958,10 @@
   "passages": 12
  },
  "ferry-building-power-and-franchise-fees": {
-  "seconds": 51.6,
-  "passages": 12
+  "seconds": 69.3,
+  "passages": 16,
+  "audioStatus": "mixed-narration",
+  "narrator": "Jerry B. and temporary local narration"
  },
  "housing-authority-cash-and-pension-reconciliations": {
   "seconds": 43.7,
@@ -3556,6 +3558,16 @@
  "uchs-ymca-payroll-and-fiscal-sponsor-follow-up": {
   "seconds": 48.8,
   "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "sfmta-garage-management-fees-and-customer-refunds": {
+  "seconds": 58.0,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "treasury-quarterly-reviews-investment-disclosure-exceptions": {
+  "seconds": 47.6,
+  "passages": 13,
   "audioStatus": "temporary-local"
  }
 }
