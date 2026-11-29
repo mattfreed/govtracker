@@ -183,7 +183,9 @@
  },
  "bay-area-hospice-surge": {
   "seconds": 130.2,
-  "passages": 38
+  "passages": 38,
+  "audioStatus": "mixed-narration",
+  "narrator": "Maven and temporary local narration"
  },
  "bay-corridor-design-contract-term": {
   "seconds": 51.8,
@@ -438,12 +440,16 @@
   "passages": 26
  },
  "cpa-resilient-back-office": {
-  "seconds": 172.4,
-  "passages": 46
+  "seconds": 172.2,
+  "passages": 46,
+  "audioStatus": "mixed-narration",
+  "narrator": "Michael and temporary local narration"
  },
  "credible-messengers-sixteen-youths": {
-  "seconds": 130.8,
-  "passages": 33
+  "seconds": 129.6,
+  "passages": 33,
+  "audioStatus": "mixed-narration",
+  "narrator": "Maven and temporary local narration"
  },
  "crestwood-locked-beds-contract": {
   "seconds": 130.6,
@@ -455,7 +461,9 @@
  },
  "dish-sf-contingency": {
   "seconds": 130.2,
-  "passages": 34
+  "passages": 34,
+  "audioStatus": "mixed-narration",
+  "narrator": "Roxy and temporary local narration"
  },
  "district-six-newsletter-and-campaign-resources": {
   "seconds": 40.5,
@@ -579,7 +587,9 @@
  },
  "glide-board-donor-prop-e": {
   "seconds": 130.2,
-  "passages": 38
+  "passages": 38,
+  "audioStatus": "mixed-narration",
+  "narrator": "Jerry B. and temporary local narration"
  },
  "gmg-janitors-health-benefit-judgment": {
   "seconds": 60.8,
@@ -668,8 +678,10 @@
   "passages": 35
  },
  "hsh-oversight-declined": {
-  "seconds": 139.9,
-  "passages": 47
+  "seconds": 142.0,
+  "passages": 47,
+  "audioStatus": "mixed-narration",
+  "narrator": "Jerry B. and temporary local narration"
  },
  "huckleberry-federal-match-city-grant": {
   "seconds": 152.1,
@@ -837,7 +849,9 @@
  },
  "mid-market-urban-alchemy": {
   "seconds": 130.3,
-  "passages": 34
+  "passages": 34,
+  "audioStatus": "mixed-narration",
+  "narrator": "Roxy and temporary local narration"
  },
  "mission-housing-tax-appeal-deadlines": {
   "seconds": 53.4,
@@ -887,7 +901,9 @@
  },
  "nexstreet-district-contracts": {
   "seconds": 130.2,
-  "passages": 34
+  "passages": 34,
+  "audioStatus": "mixed-narration",
+  "narrator": "Jerry B. and temporary local narration"
  },
  "no-bid-half-billion": {
   "seconds": 154.4,
@@ -904,8 +920,10 @@
   "narrator": "Maven and temporary local narration"
  },
  "nuru-public-works-web": {
-  "seconds": 130.2,
-  "passages": 34
+  "seconds": 130.3,
+  "passages": 34,
+  "audioStatus": "mixed-narration",
+  "narrator": "Phil and temporary local narration"
  },
  "oakes-closed-debts-to-the-city-address": {
   "seconds": 136.1,
@@ -926,8 +944,10 @@
   "passages": 38
  },
  "one-apartment-62-billing-numbers": {
-  "seconds": 139.0,
-  "passages": 35
+  "seconds": 139.8,
+  "passages": 35,
+  "audioStatus": "mixed-narration",
+  "narrator": "Michael and temporary local narration"
  },
  "one-owner-several-names": {
   "seconds": 130.6,
@@ -960,8 +980,10 @@
   "passages": 37
  },
  "parks-alliance-accounts-to-collapse": {
-  "seconds": 137.5,
-  "passages": 34
+  "seconds": 137.7,
+  "passages": 34,
+  "audioStatus": "mixed-narration",
+  "narrator": "Jerry B. and temporary local narration"
  },
  "pay-at-the-top-and-bonuses": {
   "seconds": 140.0,
@@ -1042,8 +1064,10 @@
   "passages": 15
  },
  "ppp-and-city-money": {
-  "seconds": 134.1,
-  "passages": 38
+  "seconds": 134.6,
+  "passages": 38,
+  "audioStatus": "mixed-narration",
+  "narrator": "Roxy and temporary local narration"
  },
  "practice-fusion-opioid-alert-kickbacks": {
   "seconds": 55.5,
@@ -1102,8 +1126,10 @@
   "passages": 13
  },
  "recology-payments-for-rates": {
-  "seconds": 130.3,
-  "passages": 35
+  "seconds": 130.4,
+  "passages": 35,
+  "audioStatus": "mixed-narration",
+  "narrator": "Maven and temporary local narration"
  },
  "recovery-survival-network-board-of-one": {
   "seconds": 130.3,
@@ -1224,8 +1250,10 @@
   "passages": 16
  },
  "sf-safe-gift-boxes": {
-  "seconds": 145.8,
-  "passages": 37
+  "seconds": 146.8,
+  "passages": 37,
+  "audioStatus": "mixed-narration",
+  "narrator": "Maven and temporary local narration"
  },
  "sf-seismic-tax-exclusion-claim-controls": {
   "seconds": 44.6,
@@ -1260,8 +1288,10 @@
   "passages": 17
  },
  "sfmta-garage-contracts-counted-by-fee": {
-  "seconds": 130.4,
-  "passages": 33
+  "seconds": 130.3,
+  "passages": 33,
+  "audioStatus": "mixed-narration",
+  "narrator": "Jerry B. and temporary local narration"
  },
  "sfmta-overtime-slips-and-operator-settlement": {
   "seconds": 56.5,
@@ -1272,8 +1302,10 @@
   "passages": 33
  },
  "sfmta-shop-rents-changed-by-word": {
-  "seconds": 143.7,
-  "passages": 31
+  "seconds": 142.7,
+  "passages": 31,
+  "audioStatus": "mixed-narration",
+  "narrator": "Michael and temporary local narration"
  },
  "sfo-aeromexico-landing-weight-fees": {
   "seconds": 65.0,
@@ -1388,8 +1420,10 @@
   "passages": 13
  },
  "small-grantees-insider-loans": {
-  "seconds": 179.1,
-  "passages": 43
+  "seconds": 179.6,
+  "passages": 43,
+  "audioStatus": "mixed-narration",
+  "narrator": "Michael and temporary local narration"
  },
  "soft-story-retrofit-permits-and-certificates": {
   "seconds": 49.0,
@@ -1404,8 +1438,10 @@
   "passages": 11
  },
  "spent-first-approved-later": {
-  "seconds": 132.0,
-  "passages": 41
+  "seconds": 132.6,
+  "passages": 41,
+  "audioStatus": "mixed-narration",
+  "narrator": "Roxy and temporary local narration"
  },
  "st-francis-marine-lease-audits": {
   "seconds": 79.7,
@@ -1440,7 +1476,7 @@
   "passages": 14
  },
  "successor-contracts-restart-under-the-line": {
-  "seconds": 143.6,
+  "seconds": 143.8,
   "passages": 41,
   "audioStatus": "mixed-narration",
   "narrator": "Maven and temporary local narration"
@@ -1534,8 +1570,10 @@
   "passages": 43
  },
  "union-square-foundation-passthrough": {
-  "seconds": 130.3,
-  "passages": 33
+  "seconds": 130.4,
+  "passages": 33,
+  "audioStatus": "mixed-narration",
+  "narrator": "Phil and temporary local narration"
  },
  "united-council-westbrook": {
   "seconds": 166.9,
@@ -1551,7 +1589,9 @@
  },
  "urban-place-two-routes": {
   "seconds": 130.4,
-  "passages": 34
+  "passages": 34,
+  "audioStatus": "mixed-narration",
+  "narrator": "Maven and temporary local narration"
  },
  "usf-teacher-residency-americorps-settlement": {
   "seconds": 66.7,
@@ -1636,7 +1676,7 @@
   "passages": 14
  },
  "zoo-loan-and-ledger": {
-  "seconds": 167.4,
+  "seconds": 167.3,
   "passages": 44,
   "audioStatus": "mixed-narration",
   "narrator": "Michael and temporary local narration"
