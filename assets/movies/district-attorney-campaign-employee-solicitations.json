@@ -1,1 +1,464 @@
-{"id": "district-attorney-campaign-employee-solicitations", "title": "Three fines for a fundraiser in the district attorney’s office", "seconds": 49.6, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "da5dcd07a33a8ae7", "words": 132, "beats": [{"scene": "p", "kind": "hook", "ref": ["suspicious[0]", "established[0]"], "text": "At a San Francisco fundraiser, a prosecutor asked District Attorney employees for campaign contributions.", "t0": 0.2, "t1": 6.1, "shot": "s0", "visual": {"type": "hook", "words": ["Who", "asked", "the", "staff?"], "sub": "District Attorney employees were asked to fund the reelection campaign"}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "The campaign was for District Attorney George Gascón’s 2015 reelection.", "t0": 6.22, "t1": 10.1, "shot": "s1", "visual": {"type": "record", "source": "orders", "layout": "table", "heading": "District Attorney campaign", "context": "Campaign records", "rows": [{"label": "Candidate", "value": "George Gascón"}, {"label": "Reelection", "value": "2015"}]}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "Chief of Staff Cristine Soto DeBerry proposed the event.", "t0": 10.22, "t1": 13.15, "shot": "s2", "visual": {"type": "record", "source": "orders", "layout": "table", "heading": "The fundraiser", "context": "Campaign records", "rows": [{"label": "Proposed", "value": "Cristine Soto DeBerry"}, {"label": "Helped organize", "value": "Michael Swart"}]}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "Assistant District Attorney Michael Swart directly asked attendees to contribute.", "t0": 13.27, "t1": 17.16, "shot": "s3", "visual": {"type": "doc", "source": "orders", "kicker": "District Attorney employees were asked to fund the reelection campaign", "text": "Direct solicitation", "mark": "Direct"}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "Gascón thanked the group. He acknowledged indirect solicitation.", "t0": 17.28, "t1": 20.88, "shot": "s4", "visual": {"type": "doc", "source": "orders", "kicker": "District Attorney employees were asked to fund the reelection campaign", "text": "Indirect solicitation", "mark": "Indirect"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "About 56 employees contributed roughly 8,800 dollars.", "t0": 21.1, "t1": 25.12, "shot": "s5", "visual": {"type": "record", "source": "orders", "layout": "table", "heading": "Campaign contributions", "context": "Commission Case 14-141202", "rows": [{"label": "Employees", "value": "About 56 employees"}, {"label": "Received at event", "value": "Roughly $8,800"}, {"label": "Committee", "value": "Returned before deposit"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The committee returned the contributions before depositing them.", "t0": 25.24, "t1": 28.11, "shot": "s6", "visual": {"type": "doc", "source": "orders", "kicker": "The committee returned the contributions before depositing them", "text": "Returned before deposit", "mark": "Returned"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The Commission approved three separate orders in May 2016.", "t0": 28.23, "t1": 31.46, "shot": "s7", "visual": {"type": "doc", "source": "orders", "kicker": "Three people signed three separate settlements", "text": "Three signed orders", "mark": "Three"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "Gascón agreed to 4,000 dollars. Each staff member agreed to 1,500.", "t0": 31.58, "t1": 36.81, "shot": "s8", "visual": {"type": "record", "source": "orders", "layout": "table", "heading": "Three separate assessments", "context": "Commission Case 14-141202", "rows": [{"label": "George Gascón", "value": "$4,000"}, {"label": "Cristine Soto DeBerry", "value": "$1,500"}, {"label": "Michael Swart", "value": "$1,500"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The public register names all three people and shows only 4,000 dollars.", "t0": 37.03, "t1": 41.11, "shot": "s9", "visual": {"type": "doc", "source": "orders", "kicker": "One public register row shows only the first respondent’s amount", "text": "One register row", "mark": "One"}}, {"scene": "o", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "The signed penalties total 7,000 dollars. City receipts would show when each was paid.", "t0": 41.23, "t1": 46.31, "shot": "s10", "visual": {"type": "record", "source": "release", "layout": "table", "heading": "Register and signed orders", "context": "Commission Case 14-141202", "rows": [{"label": "Register row", "value": "$4,000"}, {"label": "Three orders", "value": "$7,000"}, {"label": "Difference", "value": "$3,000"}]}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 46.43, "t1": 48.65, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "District Attorney employees were asked to fund the reelection campaign", "b": "The committee returned the contributions before depositing them", "o": "One public register row shows only the first respondent’s amount"}, "look": "terminal", "hook": "person"}
+{
+ "id": "district-attorney-campaign-employee-solicitations",
+ "title": "Three fines for a fundraiser in the district attorney’s office",
+ "seconds": 48.8,
+ "voice": "elevenlabs:9PVP7ENhDskL0KYHAKtD",
+ "narrator": "Jerry B.",
+ "made": "2026-11-28",
+ "key": "683cc713f69f0cf4",
+ "words": 132,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "hook",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "At a San Francisco fundraiser, a prosecutor asked District Attorney employees for campaign contributions.",
+   "t0": 0.2,
+   "t1": 5.74,
+   "shot": "s0",
+   "visual": {
+    "type": "hook",
+    "words": [
+     "Who",
+     "asked",
+     "the",
+     "staff?"
+    ],
+    "sub": "District Attorney employees were asked to fund the reelection campaign"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.22,
+    0.44,
+    1.05,
+    1.79,
+    1.93,
+    2.59,
+    2.79,
+    3.15,
+    3.54,
+    4.09,
+    4.25,
+    4.73
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The campaign was for District Attorney George Gascón’s 2015 reelection.",
+   "t0": 5.86,
+   "t1": 10.03,
+   "shot": "s1",
+   "visual": {
+    "type": "record",
+    "source": "orders",
+    "layout": "table",
+    "heading": "District Attorney campaign",
+    "context": "Campaign records",
+    "rows": [
+     {
+      "label": "Candidate",
+      "value": "George Gascón"
+     },
+     {
+      "label": "Reelection",
+      "value": "2015"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.63,
+    0.77,
+    0.93,
+    1.33,
+    1.77,
+    2.08,
+    2.72,
+    3.03,
+    3.52
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Chief of Staff Cristine Soto DeBerry proposed the event.",
+   "t0": 10.15,
+   "t1": 13.05,
+   "shot": "s2",
+   "visual": {
+    "type": "record",
+    "source": "orders",
+    "layout": "table",
+    "heading": "The fundraiser",
+    "context": "Campaign records",
+    "rows": [
+     {
+      "label": "Proposed",
+      "value": "Cristine Soto DeBerry"
+     },
+     {
+      "label": "Helped organize",
+      "value": "Michael Swart"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.28,
+    0.37,
+    0.73,
+    1.19,
+    1.53,
+    1.99,
+    2.39,
+    2.51
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Assistant District Attorney Michael Swart directly asked attendees to contribute.",
+   "t0": 13.17,
+   "t1": 17.06,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "orders",
+    "kicker": "District Attorney employees were asked to fund the reelection campaign",
+    "text": "Direct solicitation",
+    "mark": "Direct"
+   },
+   "wt": [
+    0.0,
+    0.48,
+    0.85,
+    1.28,
+    1.63,
+    2.0,
+    2.53,
+    2.76,
+    3.23,
+    3.34
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Gascón thanked the group. He acknowledged indirect solicitation.",
+   "t0": 17.18,
+   "t1": 20.84,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "orders",
+    "kicker": "District Attorney employees were asked to fund the reelection campaign",
+    "text": "Indirect solicitation",
+    "mark": "Indirect"
+   },
+   "wt": [
+    0.0,
+    0.54,
+    0.82,
+    0.92,
+    1.61,
+    1.77,
+    2.31,
+    2.84
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "About 56 employees contributed roughly 8,800 dollars.",
+   "t0": 21.06,
+   "t1": 25.08,
+   "shot": "s5",
+   "visual": {
+    "type": "record",
+    "source": "orders",
+    "layout": "table",
+    "heading": "Campaign contributions",
+    "context": "Commission Case 14-141202",
+    "rows": [
+     {
+      "label": "Employees",
+      "value": "About 56 employees"
+     },
+     {
+      "label": "Received at event",
+      "value": "Roughly $8,800"
+     },
+     {
+      "label": "Committee",
+      "value": "Returned before deposit"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.32,
+    0.9,
+    1.42,
+    2.04,
+    2.47,
+    2.71,
+    3.12,
+    3.29,
+    3.54
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The committee returned the contributions before depositing them.",
+   "t0": 25.2,
+   "t1": 28.05,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "orders",
+    "kicker": "The committee returned the contributions before depositing them",
+    "text": "Returned before deposit",
+    "mark": "Returned"
+   },
+   "wt": [
+    0.0,
+    0.11,
+    0.49,
+    0.86,
+    0.96,
+    1.69,
+    2.01,
+    2.59
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The Commission approved three separate orders in May 2016.",
+   "t0": 28.17,
+   "t1": 31.39,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "orders",
+    "kicker": "Three people signed three separate settlements",
+    "text": "Three signed orders",
+    "mark": "Three"
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.59,
+    1.0,
+    1.28,
+    1.66,
+    1.99,
+    2.13,
+    2.34,
+    2.63
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "Gascón agreed to 4,000 dollars. Each staff member agreed to 1,500.",
+   "t0": 31.51,
+   "t1": 36.26,
+   "shot": "s8",
+   "visual": {
+    "type": "record",
+    "source": "orders",
+    "layout": "table",
+    "heading": "Three separate assessments",
+    "context": "Commission Case 14-141202",
+    "rows": [
+     {
+      "label": "George Gascón",
+      "value": "$4,000"
+     },
+     {
+      "label": "Cristine Soto DeBerry",
+      "value": "$1,500"
+     },
+     {
+      "label": "Michael Swart",
+      "value": "$1,500"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.5,
+    0.8,
+    0.9,
+    1.15,
+    1.51,
+    2.23,
+    2.45,
+    2.78,
+    3.09,
+    3.39,
+    3.53,
+    3.75,
+    4.15,
+    4.44
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The public register names all three people and shows only 4,000 dollars.",
+   "t0": 36.48,
+   "t1": 40.49,
+   "shot": "s9",
+   "visual": {
+    "type": "doc",
+    "source": "orders",
+    "kicker": "One public register row shows only the first respondent’s amount",
+    "text": "One register row",
+    "mark": "One"
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.47,
+    0.94,
+    1.21,
+    1.38,
+    1.64,
+    2.09,
+    2.36,
+    2.66,
+    2.91,
+    3.18,
+    3.55
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The signed penalties total 7,000 dollars. City receipts would show when each was paid.",
+   "t0": 40.61,
+   "t1": 45.7,
+   "shot": "s10",
+   "visual": {
+    "type": "record",
+    "source": "release",
+    "layout": "table",
+    "heading": "Register and signed orders",
+    "context": "Commission Case 14-141202",
+    "rows": [
+     {
+      "label": "Register row",
+      "value": "$4,000"
+     },
+     {
+      "label": "Three orders",
+      "value": "$7,000"
+     },
+     {
+      "label": "Difference",
+      "value": "$3,000"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.46,
+    0.96,
+    1.34,
+    1.69,
+    2.08,
+    3.02,
+    3.35,
+    3.74,
+    3.93,
+    4.18,
+    4.36,
+    4.54,
+    4.71
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 45.82,
+   "t1": 47.94,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.32,
+    0.63,
+    0.79,
+    1.03,
+    1.11,
+    1.21,
+    1.47,
+    1.75
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "District Attorney employees were asked to fund the reelection campaign",
+  "b": "The committee returned the contributions before depositing them",
+  "o": "One public register row shows only the first respondent’s amount"
+ },
+ "look": "terminal",
+ "hook": "person"
+}

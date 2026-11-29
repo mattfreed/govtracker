@@ -1,1 +1,423 @@
-{"id": "mayoral-campaign-ballot-video", "title": "A mayoral campaign paid for a ballot ad. Its share of spending was misstated.", "seconds": 45.2, "voice": "tinyvoca:F2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "1e90b7c052053402", "words": 128, "beats": [{"scene": "p", "kind": "hook", "ref": ["suspicious[0]", "established[0]"], "text": "A San Francisco mayoral committee used campaign money to promote Proposition F.", "t0": 0.2, "t1": 4.47, "shot": "s0", "visual": {"type": "hook", "words": ["A", "mayoral", "committee’s", "ballot", "ad"], "sub": "Mayoral campaign money promoted a ballot measure"}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "The video urged voters to back the 2015 short-term rental measure.", "t0": 4.59, "t1": 8.4, "shot": "s1", "visual": {"type": "record", "source": "order", "layout": "table", "heading": "Proposition F", "context": "Campaign records", "rows": [{"label": "Measure", "value": "Short-term rentals"}, {"label": "Campaign", "value": "2015"}]}}, {"scene": "b", "kind": "bignum", "ref": ["suspicious[1]", "established[1]"], "text": "The campaign filed a 1,000 dollar payment for video production.", "t0": 8.62, "t1": 12.17, "shot": "s2", "visual": {"type": "bignum", "value": "$1,000", "label": "Two itemized campaign payments match the enforcement finding"}}, {"scene": "b", "kind": "bignum", "ref": ["suspicious[1]", "established[1]"], "text": "Another 276 dollars paid for shirts used in the ad.", "t0": 12.29, "t1": 16.08, "shot": "s3", "visual": {"type": "bignum", "value": "$276", "label": "Two itemized campaign payments match the enforcement finding"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "Investigators attributed 1,276 dollars to that video.", "t0": 16.2, "t1": 20.63, "shot": "s4", "visual": {"type": "record", "source": "preelection", "layout": "table", "heading": "Spending on the ad", "context": "San Francisco Ethics Commission", "rows": [{"label": "Video", "value": "$1,000"}, {"label": "Shirts", "value": "$276"}, {"label": "Ad expense", "value": "$1,276"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "Four campaign statements put total spending at 32,385.99 dollars.", "t0": 20.75, "t1": 26.41, "shot": "s5", "visual": {"type": "doc", "source": "order", "kicker": "The order understates the share of campaign spending", "text": "Four campaign statements", "mark": "Four"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The order says the video accounted for less than 1 percent.", "t0": 26.53, "t1": 29.56, "shot": "s6", "visual": {"type": "doc", "source": "order", "kicker": "The order understates the share of campaign spending", "text": "The signed order", "mark": "The"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "Its own figures give 3.94 percent.", "t0": 29.68, "t1": 32.25, "shot": "s7", "visual": {"type": "record", "source": "order", "layout": "table", "heading": "The reported share", "context": "San Francisco Ethics Commission", "rows": [{"label": "Signed order", "value": "Less than 1%"}, {"label": "Campaign spending", "value": "$32,385.99"}, {"label": "Calculation", "value": "3.94%"}]}}, {"scene": "o", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "The Commission assessed a 2,552 dollar penalty, twice the spending.", "t0": 32.47, "t1": 37.21, "shot": "s8", "visual": {"type": "record", "source": "order", "layout": "table", "heading": "Assessed penalty", "context": "San Francisco Ethics Commission", "rows": [{"label": "Ad spending", "value": "$1,276"}, {"label": "Penalty", "value": "$2,552"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The order set two installment dates. City receipts would verify payment.", "t0": 37.33, "t1": 41.71, "shot": "s9", "visual": {"type": "doc", "source": "order", "kicker": "The Commission assessed double the ad spending", "text": "Two installments", "mark": "Two"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 41.83, "t1": 44.31, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "Mayoral campaign money promoted a ballot measure", "b": "Two itemized campaign payments match the enforcement finding", "o": "The Commission assessed double the ad spending"}, "look": "midnight", "hook": "contrast"}
+{
+ "id": "mayoral-campaign-ballot-video",
+ "title": "A mayoral campaign paid for a ballot ad. Its share of spending was misstated.",
+ "seconds": 48.9,
+ "voice": "elevenlabs:OUMCzFUTd0F4Q6lkLkco",
+ "narrator": "Roxy",
+ "tempo": 1.007,
+ "made": "2026-11-28",
+ "key": "53223373dcf048f5",
+ "words": 128,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "hook",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "A San Francisco mayoral committee used campaign money to promote Proposition F.",
+   "t0": 0.2,
+   "t1": 4.91,
+   "shot": "s0",
+   "visual": {
+    "type": "hook",
+    "words": [
+     "A",
+     "mayoral",
+     "committee’s",
+     "ballot",
+     "ad"
+    ],
+    "sub": "Mayoral campaign money promoted a ballot measure"
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.42,
+    1.01,
+    1.44,
+    1.91,
+    2.18,
+    2.71,
+    2.99,
+    3.1,
+    3.48,
+    4.25
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The video urged voters to back the 2015 short-term rental measure.",
+   "t0": 5.03,
+   "t1": 9.31,
+   "shot": "s1",
+   "visual": {
+    "type": "record",
+    "source": "order",
+    "layout": "table",
+    "heading": "Proposition F",
+    "context": "Campaign records",
+    "rows": [
+     {
+      "label": "Measure",
+      "value": "Short-term rentals"
+     },
+     {
+      "label": "Campaign",
+      "value": "2015"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.59,
+    0.99,
+    1.39,
+    1.51,
+    1.82,
+    1.91,
+    2.26,
+    2.8,
+    3.42,
+    3.79
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The campaign filed a 1,000 dollar payment for video production.",
+   "t0": 9.53,
+   "t1": 13.1,
+   "shot": "s2",
+   "visual": {
+    "type": "bignum",
+    "value": "$1,000",
+    "label": "Two itemized campaign payments match the enforcement finding"
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.68,
+    1.0,
+    1.09,
+    1.3,
+    1.69,
+    1.99,
+    2.39,
+    2.53,
+    2.89
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Another 276 dollars paid for shirts used in the ad.",
+   "t0": 13.22,
+   "t1": 17.18,
+   "shot": "s3",
+   "visual": {
+    "type": "bignum",
+    "value": "$276",
+    "label": "Two itemized campaign payments match the enforcement finding"
+   },
+   "wt": [
+    0.0,
+    0.44,
+    0.65,
+    1.04,
+    1.75,
+    2.18,
+    2.43,
+    2.61,
+    3.07,
+    3.35,
+    3.47,
+    3.61
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Investigators attributed 1,276 dollars to that video.",
+   "t0": 17.3,
+   "t1": 22.09,
+   "shot": "s4",
+   "visual": {
+    "type": "record",
+    "source": "preelection",
+    "layout": "table",
+    "heading": "Spending on the ad",
+    "context": "San Francisco Ethics Commission",
+    "rows": [
+     {
+      "label": "Video",
+      "value": "$1,000"
+     },
+     {
+      "label": "Shirts",
+      "value": "$276"
+     },
+     {
+      "label": "Ad expense",
+      "value": "$1,276"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.81,
+    1.38,
+    1.61,
+    2.09,
+    2.31,
+    2.74,
+    3.44,
+    3.91,
+    4.04,
+    4.23
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "Four campaign statements put total spending at 32,385.99 dollars.",
+   "t0": 22.21,
+   "t1": 29.05,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "order",
+    "kicker": "The order understates the share of campaign spending",
+    "text": "Four campaign statements",
+    "mark": "Four"
+   },
+   "wt": [
+    0.0,
+    0.4,
+    0.95,
+    1.47,
+    1.71,
+    2.08,
+    2.53,
+    2.68,
+    3.22,
+    3.74,
+    4.03,
+    4.38,
+    4.96,
+    5.47,
+    5.67,
+    6.31
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The order says the video accounted for less than 1 percent.",
+   "t0": 29.17,
+   "t1": 32.18,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "order",
+    "kicker": "The order understates the share of campaign spending",
+    "text": "The signed order",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.43,
+    0.69,
+    0.81,
+    1.14,
+    1.59,
+    1.76,
+    2.02,
+    2.23,
+    2.43
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "Its own figures give 3.94 percent.",
+   "t0": 32.3,
+   "t1": 35.27,
+   "shot": "s7",
+   "visual": {
+    "type": "record",
+    "source": "order",
+    "layout": "table",
+    "heading": "The reported share",
+    "context": "San Francisco Ethics Commission",
+    "rows": [
+     {
+      "label": "Signed order",
+      "value": "Less than 1%"
+     },
+     {
+      "label": "Campaign spending",
+      "value": "$32,385.99"
+     },
+     {
+      "label": "Calculation",
+      "value": "3.94%"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.24,
+    0.46,
+    0.9,
+    1.13,
+    1.42,
+    1.74,
+    2.06,
+    2.38
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The Commission assessed a 2,552 dollar penalty, twice the spending.",
+   "t0": 35.49,
+   "t1": 40.82,
+   "shot": "s8",
+   "visual": {
+    "type": "record",
+    "source": "order",
+    "layout": "table",
+    "heading": "Assessed penalty",
+    "context": "San Francisco Ethics Commission",
+    "rows": [
+     {
+      "label": "Ad spending",
+      "value": "$1,276"
+     },
+     {
+      "label": "Penalty",
+      "value": "$2,552"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.58,
+    1.06,
+    1.17,
+    1.41,
+    1.93,
+    2.26,
+    2.66,
+    3.25,
+    3.6,
+    4.13,
+    4.58,
+    4.69
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The order set two installment dates. City receipts would verify payment.",
+   "t0": 40.94,
+   "t1": 45.29,
+   "shot": "s9",
+   "visual": {
+    "type": "doc",
+    "source": "order",
+    "kicker": "The Commission assessed double the ad spending",
+    "text": "Two installments",
+    "mark": "Two"
+   },
+   "wt": [
+    0.0,
+    0.18,
+    0.49,
+    0.76,
+    0.99,
+    1.59,
+    2.21,
+    2.58,
+    3.05,
+    3.23,
+    3.74
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 45.41,
+   "t1": 47.99,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.41,
+    0.8,
+    0.96,
+    1.28,
+    1.38,
+    1.47,
+    1.77,
+    2.09
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "Mayoral campaign money promoted a ballot measure",
+  "b": "Two itemized campaign payments match the enforcement finding",
+  "o": "The Commission assessed double the ad spending"
+ },
+ "look": "midnight",
+ "hook": "contrast"
+}

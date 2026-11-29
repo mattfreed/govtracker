@@ -1,1 +1,384 @@
-{"id": "highway-grant-certified-payroll-files", "title": "Eight certified highway payrolls were unavailable for wage testing", "seconds": 41.5, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "7fda9f9d6c9ed1d7", "words": 123, "beats": [{"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "Eight of 40 certified payrolls were unavailable in a San Francisco highway grant audit.", "t0": 0.2, "t1": 4.84, "shot": "s0", "visual": {"type": "bignum", "value": "8", "label": "Certified payrolls"}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "The program reported nearly nineteen million dollars in annual spending.", "t0": 4.96, "t1": 8.52, "shot": "s1", "visual": {"type": "doc", "source": "prior", "kicker": "Eight payroll records were unavailable to the auditors", "text": "Program spending", "mark": "Program"}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "The audit never assigned a dollar value to the missing records.", "t0": 8.64, "t1": 11.62, "shot": "s2", "visual": {"type": "doc", "source": "prior", "kicker": "Eight payroll records were unavailable to the auditors", "text": "Payroll records", "mark": "Payroll"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "Federal rules required contractors to submit certified payrolls every week.", "t0": 11.84, "t1": 15.95, "shot": "s3", "visual": {"type": "doc", "source": "law", "kicker": "The records supported a federal prevailing wage test", "text": "Weekly payrolls", "mark": "Weekly"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "Those records showed hours, wage rates and actual pay.", "t0": 16.07, "t1": 19.27, "shot": "s4", "visual": {"type": "record", "source": "law", "layout": "table", "heading": "Weekly payrolls", "context": "Required wage records", "rows": [{"label": "Work", "value": "Hours and classification"}, {"label": "Wages", "value": "Rates and deductions"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "At a hearing in 2007, the auditor said the payrolls were unavailable in time for testing.", "t0": 19.39, "t1": 24.48, "shot": "s5", "visual": {"type": "doc", "source": "testimony", "kicker": "The auditor described a timing problem at a City hearing", "text": "Public hearing", "mark": "Public"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The records available today identify no contractor and no wage shortage.", "t0": 24.6, "t1": 28.5, "shot": "s6", "visual": {"type": "doc", "source": "testimony", "kicker": "The auditor described a timing problem at a City hearing", "text": "Audit scope", "mark": "Audit"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The next signed audit marked the finding corrected.", "t0": 28.72, "t1": 31.04, "shot": "s7", "visual": {"type": "doc", "source": "prior", "kicker": "The signed next audit marked the issue corrected", "text": "Corrective action", "mark": "Corrective"}}, {"scene": "o", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "The same highway program had an unqualified opinion in 2007.", "t0": 31.16, "t1": 34.92, "shot": "s8", "visual": {"type": "record", "source": "prior", "layout": "table", "heading": "Corrective action", "context": "City’s signed status", "rows": [{"label": "Finding", "value": "2006-03"}, {"label": "Status", "value": "Corrected"}]}}, {"scene": "o", "kind": "quote", "ref": ["suspicious[3]", "established[3]"], "text": "The original list of contracts would show which projects were sampled.", "t0": 35.04, "t1": 38.29, "shot": "s9", "visual": {"type": "quote", "line": "Contract list"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 38.41, "t1": 40.63, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "Eight payroll records were unavailable to the auditors", "b": "The records supported a federal prevailing wage test", "o": "The signed next audit marked the issue corrected"}, "look": "flow", "hook": "timeline"}
+{
+ "id": "highway-grant-certified-payroll-files",
+ "title": "Eight certified highway payrolls were unavailable for wage testing",
+ "seconds": 41.9,
+ "voice": "elevenlabs:exurTFaGNF2gnRcPNH8I",
+ "narrator": "Phil",
+ "made": "2026-11-28",
+ "key": "69d4031afd6bb4e5",
+ "words": 123,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Eight of 40 certified payrolls were unavailable in a San Francisco highway grant audit.",
+   "t0": 0.2,
+   "t1": 4.74,
+   "shot": "s0",
+   "visual": {
+    "type": "bignum",
+    "value": "8",
+    "label": "Certified payrolls"
+   },
+   "wt": [
+    0.0,
+    0.24,
+    0.39,
+    0.74,
+    1.25,
+    1.7,
+    1.88,
+    2.51,
+    2.63,
+    2.71,
+    2.93,
+    3.44,
+    3.8,
+    4.11
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The program reported nearly nineteen million dollars in annual spending.",
+   "t0": 4.86,
+   "t1": 8.64,
+   "shot": "s1",
+   "visual": {
+    "type": "doc",
+    "source": "prior",
+    "kicker": "Eight payroll records were unavailable to the auditors",
+    "text": "Program spending",
+    "mark": "Program"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.58,
+    0.96,
+    1.28,
+    1.77,
+    2.14,
+    2.51,
+    2.64,
+    2.98
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The audit never assigned a dollar value to the missing records.",
+   "t0": 8.76,
+   "t1": 11.88,
+   "shot": "s2",
+   "visual": {
+    "type": "doc",
+    "source": "prior",
+    "kicker": "Eight payroll records were unavailable to the auditors",
+    "text": "Payroll records",
+    "mark": "Payroll"
+   },
+   "wt": [
+    0.0,
+    0.2,
+    0.5,
+    0.73,
+    1.16,
+    1.24,
+    1.54,
+    1.9,
+    2.01,
+    2.12,
+    2.43
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Federal rules required contractors to submit certified payrolls every week.",
+   "t0": 12.1,
+   "t1": 16.22,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "law",
+    "kicker": "The records supported a federal prevailing wage test",
+    "text": "Weekly payrolls",
+    "mark": "Weekly"
+   },
+   "wt": [
+    0.0,
+    0.46,
+    0.84,
+    1.3,
+    1.97,
+    2.1,
+    2.44,
+    2.93,
+    3.5,
+    3.8
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Those records showed hours, wage rates and actual pay.",
+   "t0": 16.34,
+   "t1": 19.29,
+   "shot": "s4",
+   "visual": {
+    "type": "record",
+    "source": "law",
+    "layout": "table",
+    "heading": "Weekly payrolls",
+    "context": "Required wage records",
+    "rows": [
+     {
+      "label": "Work",
+      "value": "Hours and classification"
+     },
+     {
+      "label": "Wages",
+      "value": "Rates and deductions"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.27,
+    0.59,
+    0.86,
+    1.32,
+    1.64,
+    1.89,
+    1.99,
+    2.36
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "At a hearing in 2007, the auditor said the payrolls were unavailable in time for testing.",
+   "t0": 19.41,
+   "t1": 24.8,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "testimony",
+    "kicker": "The auditor described a timing problem at a City hearing",
+    "text": "Public hearing",
+    "mark": "Public"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.25,
+    0.56,
+    0.65,
+    0.84,
+    1.22,
+    2.08,
+    2.27,
+    2.69,
+    2.88,
+    3.01,
+    3.57,
+    3.73,
+    4.32,
+    4.47,
+    4.74,
+    4.89
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The records available today identify no contractor and no wage shortage.",
+   "t0": 24.92,
+   "t1": 28.43,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "testimony",
+    "kicker": "The auditor described a timing problem at a City hearing",
+    "text": "Audit scope",
+    "mark": "Audit"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.44,
+    0.87,
+    1.15,
+    1.63,
+    1.79,
+    2.41,
+    2.52,
+    2.7,
+    2.99
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The next signed audit marked the finding corrected.",
+   "t0": 28.65,
+   "t1": 31.31,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "prior",
+    "kicker": "The signed next audit marked the issue corrected",
+    "text": "Corrective action",
+    "mark": "Corrective"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.39,
+    0.71,
+    1.04,
+    1.3,
+    1.41,
+    1.85
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The same highway program had an unqualified opinion in 2007.",
+   "t0": 31.43,
+   "t1": 35.18,
+   "shot": "s8",
+   "visual": {
+    "type": "record",
+    "source": "prior",
+    "layout": "table",
+    "heading": "Corrective action",
+    "context": "City’s signed status",
+    "rows": [
+     {
+      "label": "Finding",
+      "value": "2006-03"
+     },
+     {
+      "label": "Status",
+      "value": "Corrected"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.17,
+    0.48,
+    0.81,
+    1.23,
+    1.37,
+    1.51,
+    2.19,
+    2.59,
+    2.69,
+    2.86,
+    3.23
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "quote",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The original list of contracts would show which projects were sampled.",
+   "t0": 35.3,
+   "t1": 38.49,
+   "shot": "s9",
+   "visual": {
+    "type": "quote",
+    "line": "Contract list"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.56,
+    0.77,
+    0.88,
+    1.47,
+    1.64,
+    1.86,
+    2.08,
+    2.52,
+    2.67
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 38.61,
+   "t1": 40.98,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.32,
+    0.72,
+    0.94,
+    1.27,
+    1.38,
+    1.49,
+    1.76,
+    2.01
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "Eight payroll records were unavailable to the auditors",
+  "b": "The records supported a federal prevailing wage test",
+  "o": "The signed next audit marked the issue corrected"
+ },
+ "look": "flow",
+ "hook": "timeline"
+}

@@ -1,1 +1,426 @@
-{"id": "human-services-guard-bid-scoring", "title": "Two competing estimates of savings in a City security contract", "seconds": 47.4, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "22867f3114ab3ffd", "words": 133, "beats": [{"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "Six firms competed to guard San Francisco Human Services facilities.", "t0": 0.2, "t1": 4.21, "shot": "s0", "visual": {"type": "bignum", "value": "6", "label": "Firms competing for the guard agreement"}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "The two finalists had signed the same collective bargaining agreement.", "t0": 4.33, "t1": 7.48, "shot": "s1", "visual": {"type": "doc", "source": "case", "kicker": "Six qualified contractors proposed security services", "text": "Collective bargaining", "mark": "Collective"}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "Guardsmark scored 134 points. Cypress scored 121.", "t0": 7.6, "t1": 12.3, "shot": "s2", "visual": {"type": "record", "source": "case", "layout": "table", "heading": "Panel scores", "context": "Two highest scores", "rows": [{"label": "Guardsmark", "value": "134"}, {"label": "Cypress", "value": "121"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "Supporters of Cypress claimed the City could save $6 million.", "t0": 12.52, "t1": 16.06, "shot": "s3", "visual": {"type": "doc", "source": "case", "kicker": "The parties offered competing savings estimates", "text": "Incumbent estimate", "mark": "Incumbent"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "The City’s adjusted estimate favored Guardsmark by $481,314.", "t0": 16.18, "t1": 21.67, "shot": "s4", "visual": {"type": "record", "source": "case", "layout": "table", "heading": "Savings estimates", "context": "Different assumptions", "rows": [{"label": "Cypress", "value": "$6 million"}, {"label": "City", "value": "$481,314"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "Both figures were estimates.", "t0": 21.79, "t1": 23.15, "shot": "s5", "visual": {"type": "doc", "source": "case", "kicker": "The parties offered competing savings estimates", "text": "Savings estimates", "mark": "Savings"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The first authorization exceeded $21 million. A later ordinance changed the term and ceiling.", "t0": 23.27, "t1": 29.04, "shot": "s6", "visual": {"type": "doc", "source": "award", "kicker": "The Board approved different ceilings before and after litigation", "text": "Contract authorizations", "mark": "Contract"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "A separate emergency agreement covered the 2008 transition.", "t0": 29.16, "t1": 32.56, "shot": "s7", "visual": {"type": "doc", "source": "award", "kicker": "The Board approved different ceilings before and after litigation", "text": "Emergency agreement", "mark": "Emergency"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "In 2010, the Court of Appeal upheld the award.", "t0": 32.78, "t1": 35.3, "shot": "s8", "visual": {"type": "doc", "source": "case", "kicker": "The appeal upheld the award and the audit later counted payments", "text": "Appeal decision", "mark": "Appeal"}}, {"scene": "o", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "The Controller later counted $19,787,872 in payments, including that emergency agreement.", "t0": 35.42, "t1": 40.95, "shot": "s9", "visual": {"type": "record", "source": "payments", "layout": "table", "heading": "Actual payments", "context": "Two agreements", "rows": [{"label": "Through", "value": "June 2013"}, {"label": "Paid", "value": "$19,787,872"}]}}, {"scene": "o", "kind": "quote", "ref": ["suspicious[3]", "established[3]"], "text": "Those records cannot tell us what the other provider would have cost.", "t0": 41.07, "t1": 44.17, "shot": "s10", "visual": {"type": "quote", "line": "Payment scope"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 44.29, "t1": 46.51, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "Six qualified contractors proposed security services", "b": "The parties offered competing savings estimates", "o": "The appeal upheld the award and the audit later counted payments"}, "look": "kinetic", "hook": "contrast"}
+{
+ "id": "human-services-guard-bid-scoring",
+ "title": "Two competing estimates of savings in a City security contract",
+ "seconds": 53.1,
+ "voice": "elevenlabs:iPYqcpY8j8Ap4jUf28I3",
+ "narrator": "Michael",
+ "tempo": 1.085,
+ "made": "2026-11-28",
+ "key": "7cf684f0ccf99fdd",
+ "words": 133,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Six firms competed to guard San Francisco Human Services facilities.",
+   "t0": 0.2,
+   "t1": 4.15,
+   "shot": "s0",
+   "visual": {
+    "type": "bignum",
+    "value": "6",
+    "label": "Firms competing for the guard agreement"
+   },
+   "wt": [
+    0.0,
+    0.42,
+    0.87,
+    1.26,
+    1.35,
+    1.69,
+    1.95,
+    2.51,
+    2.79,
+    3.28
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The two finalists had signed the same collective bargaining agreement.",
+   "t0": 4.27,
+   "t1": 7.57,
+   "shot": "s1",
+   "visual": {
+    "type": "doc",
+    "source": "case",
+    "kicker": "Six qualified contractors proposed security services",
+    "text": "Collective bargaining",
+    "mark": "Collective"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.4,
+    0.92,
+    1.06,
+    1.36,
+    1.51,
+    1.97,
+    2.44,
+    2.84
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Guardsmark scored 134 points. Cypress scored 121.",
+   "t0": 7.69,
+   "t1": 12.67,
+   "shot": "s2",
+   "visual": {
+    "type": "record",
+    "source": "case",
+    "layout": "table",
+    "heading": "Panel scores",
+    "context": "Two highest scores",
+    "rows": [
+     {
+      "label": "Guardsmark",
+      "value": "134"
+     },
+     {
+      "label": "Cypress",
+      "value": "121"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.59,
+    0.96,
+    1.14,
+    1.42,
+    1.96,
+    2.86,
+    3.31,
+    3.67,
+    3.88,
+    4.26
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Supporters of Cypress claimed the City could save $6 million.",
+   "t0": 12.89,
+   "t1": 17.77,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "case",
+    "kicker": "The parties offered competing savings estimates",
+    "text": "Incumbent estimate",
+    "mark": "Incumbent"
+   },
+   "wt": [
+    0.0,
+    0.54,
+    0.67,
+    1.56,
+    1.94,
+    2.05,
+    2.34,
+    2.54,
+    2.98,
+    3.61,
+    4.27
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The City’s adjusted estimate favored Guardsmark by $481,314.",
+   "t0": 17.89,
+   "t1": 24.75,
+   "shot": "s4",
+   "visual": {
+    "type": "record",
+    "source": "case",
+    "layout": "table",
+    "heading": "Savings estimates",
+    "context": "Different assumptions",
+    "rows": [
+     {
+      "label": "Cypress",
+      "value": "$6 million"
+     },
+     {
+      "label": "City",
+      "value": "$481,314"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.17,
+    0.6,
+    1.1,
+    1.51,
+    1.87,
+    2.44,
+    2.68,
+    3.05,
+    3.4,
+    3.9,
+    4.7,
+    5.07,
+    5.51,
+    6.24
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Both figures were estimates.",
+   "t0": 24.87,
+   "t1": 26.31,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "case",
+    "kicker": "The parties offered competing savings estimates",
+    "text": "Savings estimates",
+    "mark": "Savings"
+   },
+   "wt": [
+    0.0,
+    0.35,
+    0.71,
+    0.89
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The first authorization exceeded $21 million. A later ordinance changed the term and ceiling.",
+   "t0": 26.43,
+   "t1": 32.29,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "award",
+    "kicker": "The Board approved different ceilings before and after litigation",
+    "text": "Contract authorizations",
+    "mark": "Contract"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.46,
+    1.24,
+    1.65,
+    2.23,
+    2.58,
+    3.52,
+    3.66,
+    3.93,
+    4.41,
+    4.9,
+    5.01,
+    5.29,
+    5.42
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "A separate emergency agreement covered the 2008 transition.",
+   "t0": 32.41,
+   "t1": 36.22,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "award",
+    "kicker": "The Board approved different ceilings before and after litigation",
+    "text": "Emergency agreement",
+    "mark": "Emergency"
+   },
+   "wt": [
+    0.0,
+    0.17,
+    0.59,
+    1.17,
+    1.64,
+    2.02,
+    2.13,
+    2.4,
+    2.84,
+    3.05
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "In 2010, the Court of Appeal upheld the award.",
+   "t0": 36.44,
+   "t1": 39.06,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "case",
+    "kicker": "The appeal upheld the award and the audit later counted payments",
+    "text": "Appeal decision",
+    "mark": "Appeal"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.47,
+    0.79,
+    0.91,
+    1.12,
+    1.22,
+    1.65,
+    2.0,
+    2.11
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The Controller later counted $19,787,872 in payments, including that emergency agreement.",
+   "t0": 39.18,
+   "t1": 45.48,
+   "shot": "s9",
+   "visual": {
+    "type": "record",
+    "source": "payments",
+    "layout": "table",
+    "heading": "Actual payments",
+    "context": "Two agreements",
+    "rows": [
+     {
+      "label": "Through",
+      "value": "June 2013"
+     },
+     {
+      "label": "Paid",
+      "value": "$19,787,872"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.64,
+    0.94,
+    1.32,
+    1.65,
+    2.24,
+    2.57,
+    2.87,
+    3.29,
+    3.66,
+    3.78,
+    4.62,
+    5.15,
+    5.3,
+    5.8
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "quote",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "Those records cannot tell us what the other provider would have cost.",
+   "t0": 45.6,
+   "t1": 49.68,
+   "shot": "s10",
+   "visual": {
+    "type": "quote",
+    "line": "Payment scope"
+   },
+   "wt": [
+    0.0,
+    0.3,
+    0.7,
+    1.05,
+    1.34,
+    1.52,
+    1.71,
+    1.87,
+    2.17,
+    3.16,
+    3.38,
+    3.52
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 49.8,
+   "t1": 52.24,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.42,
+    0.85,
+    1.02,
+    1.3,
+    1.37,
+    1.47,
+    1.72,
+    2.0
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "Six qualified contractors proposed security services",
+  "b": "The parties offered competing savings estimates",
+  "o": "The appeal upheld the award and the audit later counted payments"
+ },
+ "look": "kinetic",
+ "hook": "contrast"
+}

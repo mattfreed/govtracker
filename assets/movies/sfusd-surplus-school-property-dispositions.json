@@ -1,1 +1,472 @@
-{"id": "sfusd-surplus-school-property-dispositions", "title": "A $20.1 million bid for a school site fell through. What happened to the land?", "seconds": 56.5, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "0da70c26186f756f", "words": 170, "beats": [{"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "In 2007, the school district put a former campus on Font Boulevard up for auction.", "t0": 0.2, "t1": 5.14, "shot": "s0", "visual": {"type": "bignum", "value": "$20.1 million", "label": "School site bid"}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "One option was an all-cash sale. A conditional bid allowed a longer escrow.", "t0": 5.26, "t1": 9.62, "shot": "s1", "visual": {"type": "doc", "source": "auction", "kicker": "The school board opened bids for 700 Font Boulevard", "text": "Two different sale conditions", "mark": "Two"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "In 2009, a civil grand jury said the district had moved too slowly.", "t0": 9.84, "t1": 14.19, "shot": "s2", "visual": {"type": "doc", "source": "jury", "kicker": "The jury questioned how the district handled surplus property", "text": "The jury’s management finding", "mark": "The"}}, {"scene": "b", "kind": "bignum", "ref": ["suspicious[1]", "established[1]"], "text": "It described a conditional bid of $20.1 million. That sale did not close.", "t0": 14.31, "t1": 19.4, "shot": "s3", "visual": {"type": "bignum", "value": "$20.1 million", "label": "The jury questioned how the district handled surplus property"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The district opposed selling all its surplus land during a depressed market.", "t0": 19.52, "t1": 23.11, "shot": "s4", "visual": {"type": "doc", "source": "resolution", "kicker": "The school district and supervisors rejected the proposed immediate sales and funding pressure", "text": "The district’s response", "mark": "The"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The City said voters had protected its education funding from being withheld.", "t0": 23.23, "t1": 26.96, "shot": "s5", "visual": {"type": "doc", "source": "resolution", "kicker": "The school district and supervisors rejected the proposed immediate sales and funding pressure", "text": "The school funding restriction", "mark": "The"}}, {"scene": "b", "kind": "bignum", "ref": ["suspicious[3]", "established[3]"], "text": "In 2011, San Francisco State University bought the Font property for $11.1 million.", "t0": 27.08, "t1": 32.91, "shot": "s6", "visual": {"type": "bignum", "value": "$11.1 million", "label": "The district later documented a sale, reopened schools and a childcare lease"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "Those two prices alone cannot tell us what the earlier buyer would have paid.", "t0": 33.03, "t1": 36.64, "shot": "s7", "visual": {"type": "record", "source": "response", "layout": "table", "heading": "Two different Font records", "context": "School district surplus property", "rows": [{"label": "Conditional bid", "value": "$20.1 million"}, {"label": "2011 sale", "value": "$11.1 million"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The district also reopened schools at Jackson and Golden Gate.", "t0": 36.76, "t1": 40.0, "shot": "s8", "visual": {"type": "doc", "source": "response", "kicker": "The district later documented a sale, reopened schools and a childcare lease", "text": "Other sites returned to school use", "mark": "Other"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[4]", "established[4]"], "text": "Two other parcels became affordable housing, through separate City approvals.", "t0": 40.22, "t1": 44.04, "shot": "s9", "visual": {"type": "doc", "source": "exchange", "kicker": "Two sites became affordable housing through separate approvals", "text": "Two later acquisitions", "mark": "Two"}}, {"scene": "o", "kind": "record", "ref": ["suspicious[4]", "established[4]"], "text": "Connecticut Street delivered 72 homes. Mission Street delivered 157.", "t0": 44.16, "t1": 49.29, "shot": "s10", "visual": {"type": "record", "source": "housing21", "layout": "table", "heading": "Former school sites", "context": "School district surplus property", "rows": [{"label": "Connecticut Street", "value": "72 homes"}, {"label": "Mission Street", "value": "157 homes"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[4]", "established[4]"], "text": "The earlier escrow file could show what happened to the conditional bid and deposit.", "t0": 49.41, "t1": 53.27, "shot": "s11", "visual": {"type": "doc", "source": "exchange", "kicker": "Two sites became affordable housing through separate approvals", "text": "The missing Font escrow record", "mark": "The"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 53.39, "t1": 55.61, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "The school board opened bids for 700 Font Boulevard", "b": "The jury questioned how the district handled surplus property", "o": "Two sites became affordable housing through separate approvals"}, "look": "flow", "hook": "contrast"}
+{
+ "id": "sfusd-surplus-school-property-dispositions",
+ "title": "A $20.1 million bid for a school site fell through. What happened to the land?",
+ "seconds": 59.4,
+ "voice": "elevenlabs:exurTFaGNF2gnRcPNH8I",
+ "narrator": "Phil",
+ "made": "2026-11-28",
+ "key": "d8df53efb1fe66b0",
+ "words": 170,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "In 2007, the school district put a former campus on Font Boulevard up for auction.",
+   "t0": 0.2,
+   "t1": 5.64,
+   "shot": "s0",
+   "visual": {
+    "type": "bignum",
+    "value": "$20.1 million",
+    "label": "School site bid"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.32,
+    0.68,
+    1.6,
+    1.76,
+    2.09,
+    2.46,
+    2.63,
+    2.72,
+    3.06,
+    3.5,
+    3.7,
+    4.04,
+    4.63,
+    4.85,
+    5.01
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "One option was an all-cash sale. A conditional bid allowed a longer escrow.",
+   "t0": 5.76,
+   "t1": 10.09,
+   "shot": "s1",
+   "visual": {
+    "type": "doc",
+    "source": "auction",
+    "kicker": "The school board opened bids for 700 Font Boulevard",
+    "text": "Two different sale conditions",
+    "mark": "Two"
+   },
+   "wt": [
+    0.0,
+    0.22,
+    0.65,
+    0.81,
+    0.93,
+    1.49,
+    2.28,
+    2.42,
+    2.96,
+    3.15,
+    3.42,
+    3.5,
+    3.83
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "In 2009, a civil grand jury said the district had moved too slowly.",
+   "t0": 10.31,
+   "t1": 14.59,
+   "shot": "s2",
+   "visual": {
+    "type": "doc",
+    "source": "jury",
+    "kicker": "The jury questioned how the district handled surplus property",
+    "text": "The jury’s management finding",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.36,
+    0.76,
+    1.38,
+    1.55,
+    1.86,
+    2.15,
+    2.45,
+    2.65,
+    2.77,
+    3.13,
+    3.29,
+    3.56,
+    3.81
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "It described a conditional bid of $20.1 million. That sale did not close.",
+   "t0": 14.71,
+   "t1": 19.87,
+   "shot": "s3",
+   "visual": {
+    "type": "bignum",
+    "value": "$20.1 million",
+    "label": "The jury questioned how the district handled surplus property"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.69,
+    0.78,
+    1.25,
+    1.53,
+    1.66,
+    2.02,
+    2.32,
+    2.55,
+    2.9,
+    3.74,
+    3.98,
+    4.25,
+    4.41,
+    4.6
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The district opposed selling all its surplus land during a depressed market.",
+   "t0": 19.99,
+   "t1": 23.75,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "resolution",
+    "kicker": "The school district and supervisors rejected the proposed immediate sales and funding pressure",
+    "text": "The district’s response",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.58,
+    1.07,
+    1.47,
+    1.68,
+    1.83,
+    2.32,
+    2.65,
+    2.9,
+    2.97,
+    3.42
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The City said voters had protected its education funding from being withheld.",
+   "t0": 23.87,
+   "t1": 27.99,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "resolution",
+    "kicker": "The school district and supervisors rejected the proposed immediate sales and funding pressure",
+    "text": "The school funding restriction",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.45,
+    0.69,
+    1.05,
+    1.21,
+    1.7,
+    1.88,
+    2.46,
+    2.84,
+    3.04,
+    3.27
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "In 2011, San Francisco State University bought the Font property for $11.1 million.",
+   "t0": 28.11,
+   "t1": 34.67,
+   "shot": "s6",
+   "visual": {
+    "type": "bignum",
+    "value": "$11.1 million",
+    "label": "The district later documented a sale, reopened schools and a childcare lease"
+   },
+   "wt": [
+    0.0,
+    0.17,
+    0.5,
+    1.3,
+    1.61,
+    2.1,
+    2.39,
+    2.96,
+    3.22,
+    3.36,
+    3.67,
+    4.59,
+    4.81,
+    5.19,
+    5.51,
+    5.72,
+    6.05
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "Those two prices alone cannot tell us what the earlier buyer would have paid.",
+   "t0": 34.79,
+   "t1": 38.77,
+   "shot": "s7",
+   "visual": {
+    "type": "record",
+    "source": "response",
+    "layout": "table",
+    "heading": "Two different Font records",
+    "context": "School district surplus property",
+    "rows": [
+     {
+      "label": "Conditional bid",
+      "value": "$20.1 million"
+     },
+     {
+      "label": "2011 sale",
+      "value": "$11.1 million"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.27,
+    0.49,
+    0.92,
+    1.56,
+    1.94,
+    2.23,
+    2.36,
+    2.53,
+    2.66,
+    3.02,
+    3.28,
+    3.43,
+    3.57
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The district also reopened schools at Jackson and Golden Gate.",
+   "t0": 38.89,
+   "t1": 42.07,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "response",
+    "kicker": "The district later documented a sale, reopened schools and a childcare lease",
+    "text": "Other sites returned to school use",
+    "mark": "Other"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.57,
+    0.9,
+    1.31,
+    1.72,
+    1.87,
+    2.3,
+    2.44,
+    2.78
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[4]",
+    "established[4]"
+   ],
+   "text": "Two other parcels became affordable housing, through separate City approvals.",
+   "t0": 42.29,
+   "t1": 46.65,
+   "shot": "s9",
+   "visual": {
+    "type": "doc",
+    "source": "exchange",
+    "kicker": "Two sites became affordable housing through separate approvals",
+    "text": "Two later acquisitions",
+    "mark": "Two"
+   },
+   "wt": [
+    0.0,
+    0.2,
+    0.41,
+    0.83,
+    1.15,
+    1.66,
+    2.56,
+    2.85,
+    3.22,
+    3.49
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "record",
+   "ref": [
+    "suspicious[4]",
+    "established[4]"
+   ],
+   "text": "Connecticut Street delivered 72 homes. Mission Street delivered 157.",
+   "t0": 46.77,
+   "t1": 51.91,
+   "shot": "s10",
+   "visual": {
+    "type": "record",
+    "source": "housing21",
+    "layout": "table",
+    "heading": "Former school sites",
+    "context": "School district surplus property",
+    "rows": [
+     {
+      "label": "Connecticut Street",
+      "value": "72 homes"
+     },
+     {
+      "label": "Mission Street",
+      "value": "157 homes"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.54,
+    0.93,
+    1.41,
+    1.99,
+    2.82,
+    3.18,
+    3.46,
+    3.87,
+    4.06,
+    4.44
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[4]",
+    "established[4]"
+   ],
+   "text": "The earlier escrow file could show what happened to the conditional bid and deposit.",
+   "t0": 52.03,
+   "t1": 56.02,
+   "shot": "s11",
+   "visual": {
+    "type": "doc",
+    "source": "exchange",
+    "kicker": "Two sites became affordable housing through separate approvals",
+    "text": "The missing Font escrow record",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.53,
+    0.93,
+    1.3,
+    1.5,
+    1.69,
+    1.87,
+    2.18,
+    2.28,
+    2.39,
+    2.87,
+    3.21,
+    3.38
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 56.14,
+   "t1": 58.51,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.32,
+    0.72,
+    0.94,
+    1.27,
+    1.38,
+    1.49,
+    1.76,
+    2.01
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "The school board opened bids for 700 Font Boulevard",
+  "b": "The jury questioned how the district handled surplus property",
+  "o": "Two sites became affordable housing through separate approvals"
+ },
+ "look": "flow",
+ "hook": "contrast"
+}

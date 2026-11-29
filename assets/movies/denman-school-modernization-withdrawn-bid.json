@@ -1,1 +1,419 @@
-{"id": "denman-school-modernization-withdrawn-bid", "title": "Denman school’s $37.5 million low bid was withdrawn after two protests", "seconds": 48.9, "voice": "tinyvoca:F2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "d87a6d8a2286e999", "words": 128, "beats": [{"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "A school modernization bid changed hands. This is an investigative lead.", "t0": 0.2, "t1": 4.81, "shot": "s0", "visual": {"type": "bignum", "value": "$37.5 million", "label": "Withdrawn bid"}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "The district estimated forty-three million dollars for construction and interim classrooms.", "t0": 4.93, "t1": 9.55, "shot": "s1", "visual": {"type": "doc", "source": "call", "kicker": "The district estimated construction at $43 million", "text": "$43 million estimate", "mark": "$43"}}, {"scene": "b", "kind": "bignum", "ref": ["suspicious[1]", "established[1]"], "text": "Four firms bid. Cal Pacific came in lowest, at $37.5 million.", "t0": 9.77, "t1": 15.22, "shot": "s2", "visual": {"type": "bignum", "value": "$37.5 million", "label": "The preliminary result had a different low bidder"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "The final sheet puts the opening in December 2024.", "t0": 15.34, "t1": 18.6, "shot": "s3", "visual": {"type": "record", "source": "initial", "layout": "table", "heading": "Two lowest opening offers", "context": "School bond project 12344", "rows": [{"label": "Cal Pacific", "value": "$37,500,000"}, {"label": "E.F. Brett", "value": "$41,875,000"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "After two protests, Cal Pacific withdrew its offer.", "t0": 18.72, "t1": 22.0, "shot": "s4", "visual": {"type": "doc", "source": "final", "kicker": "Two protests preceded withdrawal", "text": "Two protests and a withdrawal", "mark": "Two"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The district approved E.F. Brett at $41,875,000.", "t0": 22.12, "t1": 26.26, "shot": "s5", "visual": {"type": "doc", "source": "final", "kicker": "Two protests preceded withdrawal", "text": "Accepted offer", "mark": "Accepted"}}, {"scene": "b", "kind": "bignum", "ref": ["suspicious[3]", "established[3]"], "text": "That was $4,375,000 above the withdrawn price.", "t0": 26.38, "t1": 29.92, "shot": "s6", "visual": {"type": "bignum", "value": "$4,375,000", "label": "The accepted price was $4.375 million higher and below estimate"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "The accepted price still fell below the original estimate.", "t0": 30.04, "t1": 33.06, "shot": "s7", "visual": {"type": "record", "source": "final", "layout": "table", "heading": "Two comparisons", "context": "School bond project 12344", "rows": [{"label": "Above withdrawn offer", "value": "$4,375,000"}, {"label": "Below district estimate", "value": "$1,125,000"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[4]", "established[4]"], "text": "Four modifications brought the authorized total to $42,798,739.", "t0": 33.28, "t1": 37.93, "shot": "s8", "visual": {"type": "doc", "source": "orders", "kicker": "The later dollar totals reconcile; a reported percentage does not", "text": "Authorized through April 2026", "mark": "Authorized"}}, {"scene": "o", "kind": "record", "ref": ["suspicious[4]", "established[4]"], "text": "The dollar totals work. The reported percentage does not.", "t0": 38.05, "t1": 41.66, "shot": "s9", "visual": {"type": "record", "source": "orders", "layout": "table", "heading": "Contract growth through modification 4", "context": "School bond project 12344", "rows": [{"label": "Board item", "value": "2.39%"}, {"label": "From the dollar totals", "value": "2.21%"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[4]", "established[4]"], "text": "The original protests and a final payment register would explain more.", "t0": 41.78, "t1": 45.5, "shot": "s10", "visual": {"type": "doc", "source": "orders", "kicker": "The later dollar totals reconcile; a reported percentage does not", "text": "Protests and final payments", "mark": "Protests"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "A lead is a question, not an accusation.", "t0": 45.62, "t1": 47.96, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "The district estimated construction at $43 million", "b": "The preliminary result had a different low bidder", "o": "The later dollar totals reconcile; a reported percentage does not"}, "look": "terminal", "hook": "timeline"}
+{
+ "id": "denman-school-modernization-withdrawn-bid",
+ "title": "Denman school’s $37.5 million low bid was withdrawn after two protests",
+ "seconds": 46.0,
+ "voice": "elevenlabs:9PVP7ENhDskL0KYHAKtD",
+ "narrator": "Jerry B.",
+ "made": "2026-11-28",
+ "key": "b0ba05f192b422d1",
+ "words": 128,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "A school modernization bid changed hands. This is an investigative lead.",
+   "t0": 0.2,
+   "t1": 4.16,
+   "shot": "s0",
+   "visual": {
+    "type": "bignum",
+    "value": "$37.5 million",
+    "label": "Withdrawn bid"
+   },
+   "wt": [
+    0.0,
+    0.11,
+    0.43,
+    1.23,
+    1.47,
+    1.84,
+    2.42,
+    2.67,
+    2.81,
+    2.92,
+    3.62
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The district estimated forty-three million dollars for construction and interim classrooms.",
+   "t0": 4.28,
+   "t1": 8.73,
+   "shot": "s1",
+   "visual": {
+    "type": "doc",
+    "source": "call",
+    "kicker": "The district estimated construction at $43 million",
+    "text": "$43 million estimate",
+    "mark": "$43"
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.59,
+    1.16,
+    1.8,
+    2.22,
+    2.58,
+    2.73,
+    3.32,
+    3.47,
+    3.8
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Four firms bid. Cal Pacific came in lowest, at $37.5 million.",
+   "t0": 8.95,
+   "t1": 14.35,
+   "shot": "s2",
+   "visual": {
+    "type": "bignum",
+    "value": "$37.5 million",
+    "label": "The preliminary result had a different low bidder"
+   },
+   "wt": [
+    0.0,
+    0.26,
+    0.64,
+    1.48,
+    1.74,
+    2.19,
+    2.45,
+    2.62,
+    3.19,
+    3.36,
+    4.02,
+    4.3,
+    4.66,
+    4.97
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The final sheet puts the opening in December 2024.",
+   "t0": 14.47,
+   "t1": 17.37,
+   "shot": "s3",
+   "visual": {
+    "type": "record",
+    "source": "initial",
+    "layout": "table",
+    "heading": "Two lowest opening offers",
+    "context": "School bond project 12344",
+    "rows": [
+     {
+      "label": "Cal Pacific",
+      "value": "$37,500,000"
+     },
+     {
+      "label": "E.F. Brett",
+      "value": "$41,875,000"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.43,
+    0.69,
+    0.92,
+    1.07,
+    1.43,
+    1.53,
+    1.97,
+    2.26
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "After two protests, Cal Pacific withdrew its offer.",
+   "t0": 17.49,
+   "t1": 20.26,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "final",
+    "kicker": "Two protests preceded withdrawal",
+    "text": "Two protests and a withdrawal",
+    "mark": "Two"
+   },
+   "wt": [
+    0.0,
+    0.33,
+    0.53,
+    1.22,
+    1.47,
+    1.92,
+    2.29,
+    2.45
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The district approved E.F. Brett at $41,875,000.",
+   "t0": 20.38,
+   "t1": 24.28,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "final",
+    "kicker": "Two protests preceded withdrawal",
+    "text": "Accepted offer",
+    "mark": "Accepted"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.5,
+    0.93,
+    1.29,
+    1.6,
+    1.71,
+    2.01,
+    2.58,
+    2.89,
+    3.15,
+    3.47
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "That was $4,375,000 above the withdrawn price.",
+   "t0": 24.4,
+   "t1": 27.85,
+   "shot": "s6",
+   "visual": {
+    "type": "bignum",
+    "value": "$4,375,000",
+    "label": "The accepted price was $4.375 million higher and below estimate"
+   },
+   "wt": [
+    0.0,
+    0.2,
+    0.36,
+    0.68,
+    0.92,
+    1.2,
+    1.48,
+    1.81,
+    2.17,
+    2.45,
+    2.56,
+    3.02
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The accepted price still fell below the original estimate.",
+   "t0": 27.97,
+   "t1": 30.7,
+   "shot": "s7",
+   "visual": {
+    "type": "record",
+    "source": "final",
+    "layout": "table",
+    "heading": "Two comparisons",
+    "context": "School bond project 12344",
+    "rows": [
+     {
+      "label": "Above withdrawn offer",
+      "value": "$4,375,000"
+     },
+     {
+      "label": "Below district estimate",
+      "value": "$1,125,000"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.11,
+    0.59,
+    0.89,
+    1.18,
+    1.41,
+    1.78,
+    1.92,
+    2.35
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[4]",
+    "established[4]"
+   ],
+   "text": "Four modifications brought the authorized total to $42,798,739.",
+   "t0": 30.92,
+   "t1": 35.91,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "orders",
+    "kicker": "The later dollar totals reconcile; a reported percentage does not",
+    "text": "Authorized through April 2026",
+    "mark": "Authorized"
+   },
+   "wt": [
+    0.0,
+    0.27,
+    1.06,
+    1.32,
+    1.45,
+    2.02,
+    2.34,
+    2.49,
+    2.82,
+    3.48,
+    3.87,
+    4.16,
+    4.55
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "record",
+   "ref": [
+    "suspicious[4]",
+    "established[4]"
+   ],
+   "text": "The dollar totals work. The reported percentage does not.",
+   "t0": 36.03,
+   "t1": 39.01,
+   "shot": "s9",
+   "visual": {
+    "type": "record",
+    "source": "orders",
+    "layout": "table",
+    "heading": "Contract growth through modification 4",
+    "context": "School bond project 12344",
+    "rows": [
+     {
+      "label": "Board item",
+      "value": "2.39%"
+     },
+     {
+      "label": "From the dollar totals",
+      "value": "2.21%"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.45,
+    0.81,
+    1.37,
+    1.56,
+    1.97,
+    2.49,
+    2.72
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[4]",
+    "established[4]"
+   ],
+   "text": "The original protests and a final payment register would explain more.",
+   "t0": 39.13,
+   "t1": 42.6,
+   "shot": "s10",
+   "visual": {
+    "type": "doc",
+    "source": "orders",
+    "kicker": "The later dollar totals reconcile; a reported percentage does not",
+    "text": "Protests and final payments",
+    "mark": "Protests"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.53,
+    1.01,
+    1.13,
+    1.22,
+    1.55,
+    1.91,
+    2.34,
+    2.56,
+    3.15
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "A lead is a question, not an accusation.",
+   "t0": 42.72,
+   "t1": 45.07,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.38,
+    0.5,
+    0.58,
+    1.3,
+    1.53,
+    1.63
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "The district estimated construction at $43 million",
+  "b": "The preliminary result had a different low bidder",
+  "o": "The later dollar totals reconcile; a reported percentage does not"
+ },
+ "look": "terminal",
+ "hook": "timeline"
+}

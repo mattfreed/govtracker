@@ -1,1 +1,411 @@
-{"id": "campaign-audit-contract-approval-dates", "title": "When the signature date becomes the contract approval date", "seconds": 48.7, "voice": "tinyvoca:F2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "4a4e3c443068ca22", "words": 131, "beats": [{"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "This is an investigative lead. Which date starts the clock for a campaign contribution?", "t0": 0.2, "t1": 5.21, "shot": "s0", "visual": {"type": "record", "source": "child", "layout": "table", "heading": "Two dates on one notice", "context": "Children’s Council contract", "rows": [{"label": "Contract approval", "value": "June 30, 2022"}, {"label": "Notice received", "value": "May 4, 2023"}]}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "Twelve audits listed 83 contributions worth $22,150.", "t0": 5.33, "t1": 10.42, "shot": "s1", "visual": {"type": "doc", "source": "a1463350", "kicker": "Twelve Commission audits list 83 contributions totaling $22,150", "text": "Twelve campaign audits", "mark": "Twelve"}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "For 57 entries, the audit date matched the signature on the notice.", "t0": 10.54, "t1": 14.59, "shot": "s2", "visual": {"type": "record", "source": "a1460439", "layout": "table", "heading": "Twelve audit tables", "context": "Campaign audits and contract approvals", "rows": [{"label": "Signature date", "value": "57"}, {"label": "Approval field", "value": "25"}, {"label": "Neither", "value": "1"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "One notice reached the Commission 308 days after its reported approval.", "t0": 14.81, "t1": 19.09, "shot": "s3", "visual": {"type": "doc", "source": "child", "kicker": "Two late signatures show how far the dates can diverge", "text": "The original notice", "mark": "The"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The $250 contribution still fell inside a year using either date.", "t0": 19.21, "t1": 23.69, "shot": "s4", "visual": {"type": "doc", "source": "child", "kicker": "Two late signatures show how far the dates can diverge", "text": "Two dates, same window", "mark": "Two"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "Another $500 contribution came exactly one year after the approval.", "t0": 23.81, "t1": 28.27, "shot": "s5", "visual": {"type": "record", "source": "maceo", "layout": "table", "heading": "Maceo May notice", "context": "Campaign audits and contract approvals", "rows": [{"label": "Approved", "value": "December 6, 2022"}, {"label": "Received", "value": "December 9, 2022"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The audit used a date three days later.", "t0": 28.39, "t1": 30.55, "shot": "s6", "visual": {"type": "doc", "source": "maceo", "kicker": "One contribution landed on the calendar anniversary of approval", "text": "Three days apart", "mark": "Three"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "Two signed campaign reports also place one September contribution on a different day.", "t0": 30.77, "t1": 35.19, "shot": "s7", "visual": {"type": "doc", "source": "sep", "kicker": "Two campaign statements disagree with one audit receipt date", "text": "September receipts", "mark": "September"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "They both report $150 entries. Together the entries total $300.", "t0": 35.31, "t1": 40.93, "shot": "s8", "visual": {"type": "doc", "source": "sep", "kicker": "Two campaign statements disagree with one audit receipt date", "text": "The contribution amounts", "mark": "The"}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "The downloadable comparison links the filings behind all 83 entries.", "t0": 41.15, "t1": 45.26, "shot": "s9", "visual": {"type": "doc", "source": "a1463350", "kicker": "Twelve Commission audits list 83 contributions totaling $22,150", "text": "Original filings", "mark": "Original"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "A lead is a question, not an accusation.", "t0": 45.48, "t1": 47.82, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "Twelve Commission audits list 83 contributions totaling $22,150", "b": "Two late signatures show how far the dates can diverge", "o": "Two campaign statements disagree with one audit receipt date"}, "look": "newsroom", "hook": "contrast"}
+{
+ "id": "campaign-audit-contract-approval-dates",
+ "title": "When the signature date becomes the contract approval date",
+ "seconds": 46.5,
+ "voice": "elevenlabs:9PVP7ENhDskL0KYHAKtD",
+ "narrator": "Jerry B.",
+ "made": "2026-11-28",
+ "key": "94b8528e758e64bb",
+ "words": 131,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "This is an investigative lead. Which date starts the clock for a campaign contribution?",
+   "t0": 0.2,
+   "t1": 5.99,
+   "shot": "s0",
+   "visual": {
+    "type": "record",
+    "source": "child",
+    "layout": "table",
+    "heading": "Two dates on one notice",
+    "context": "Children’s Council contract",
+    "rows": [
+     {
+      "label": "Contract approval",
+      "value": "June 30, 2022"
+     },
+     {
+      "label": "Notice received",
+      "value": "May 4, 2023"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.48,
+    0.71,
+    0.81,
+    1.6,
+    2.63,
+    2.92,
+    3.17,
+    3.47,
+    3.6,
+    3.9,
+    4.05,
+    4.12,
+    4.58
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Twelve audits listed 83 contributions worth $22,150.",
+   "t0": 5.99,
+   "t1": 10.95,
+   "shot": "s1",
+   "visual": {
+    "type": "doc",
+    "source": "a1463350",
+    "kicker": "Twelve Commission audits list 83 contributions totaling $22,150",
+    "text": "Twelve campaign audits",
+    "mark": "Twelve"
+   },
+   "wt": [
+    0.04,
+    0.4,
+    0.75,
+    1.12,
+    1.71,
+    2.48,
+    2.73,
+    3.28,
+    3.77,
+    3.95,
+    4.23,
+    4.53
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "For 57 entries, the audit date matched the signature on the notice.",
+   "t0": 11.07,
+   "t1": 14.68,
+   "shot": "s2",
+   "visual": {
+    "type": "record",
+    "source": "a1460439",
+    "layout": "table",
+    "heading": "Twelve audit tables",
+    "context": "Campaign audits and contract approvals",
+    "rows": [
+     {
+      "label": "Signature date",
+      "value": "57"
+     },
+     {
+      "label": "Approval field",
+      "value": "25"
+     },
+     {
+      "label": "Neither",
+      "value": "1"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.17,
+    0.82,
+    1.37,
+    1.54,
+    1.83,
+    2.11,
+    2.36,
+    2.48,
+    2.97,
+    3.07,
+    3.19
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "One notice reached the Commission 308 days after its reported approval.",
+   "t0": 14.9,
+   "t1": 18.92,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "child",
+    "kicker": "Two late signatures show how far the dates can diverge",
+    "text": "The original notice",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.24,
+    0.57,
+    0.8,
+    0.91,
+    1.38,
+    1.64,
+    1.95,
+    2.22,
+    2.6,
+    2.9,
+    3.05,
+    3.47
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The $250 contribution still fell inside a year using either date.",
+   "t0": 19.04,
+   "t1": 23.1,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "child",
+    "kicker": "Two late signatures show how far the dates can diverge",
+    "text": "Two dates, same window",
+    "mark": "Two"
+   },
+   "wt": [
+    0.0,
+    0.09,
+    0.3,
+    0.56,
+    0.83,
+    1.19,
+    1.88,
+    2.16,
+    2.4,
+    2.8,
+    2.92,
+    3.2,
+    3.49,
+    3.76
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "Another $500 contribution came exactly one year after the approval.",
+   "t0": 23.22,
+   "t1": 27.44,
+   "shot": "s5",
+   "visual": {
+    "type": "record",
+    "source": "maceo",
+    "layout": "table",
+    "heading": "Maceo May notice",
+    "context": "Campaign audits and contract approvals",
+    "rows": [
+     {
+      "label": "Approved",
+      "value": "December 6, 2022"
+     },
+     {
+      "label": "Received",
+      "value": "December 9, 2022"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.44,
+    0.71,
+    0.96,
+    1.29,
+    1.97,
+    2.28,
+    2.88,
+    3.16,
+    3.38,
+    3.62,
+    3.75
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The audit used a date three days later.",
+   "t0": 27.56,
+   "t1": 29.52,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "maceo",
+    "kicker": "One contribution landed on the calendar anniversary of approval",
+    "text": "Three days apart",
+    "mark": "Three"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.46,
+    0.74,
+    0.83,
+    1.11,
+    1.35,
+    1.61
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "Two signed campaign reports also place one September contribution on a different day.",
+   "t0": 29.74,
+   "t1": 33.92,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "sep",
+    "kicker": "Two campaign statements disagree with one audit receipt date",
+    "text": "September receipts",
+    "mark": "September"
+   },
+   "wt": [
+    0.0,
+    0.24,
+    0.55,
+    1.0,
+    1.4,
+    1.71,
+    2.05,
+    2.23,
+    2.72,
+    3.38,
+    3.51,
+    3.58,
+    3.89
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "They both report $150 entries. Together the entries total $300.",
+   "t0": 34.04,
+   "t1": 39.14,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "sep",
+    "kicker": "Two campaign statements disagree with one audit receipt date",
+    "text": "The contribution amounts",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.21,
+    0.46,
+    0.85,
+    1.03,
+    1.32,
+    1.64,
+    2.0,
+    2.85,
+    3.33,
+    3.47,
+    3.82,
+    4.17,
+    4.42,
+    4.68
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The downloadable comparison links the filings behind all 83 entries.",
+   "t0": 39.36,
+   "t1": 42.99,
+   "shot": "s9",
+   "visual": {
+    "type": "doc",
+    "source": "a1463350",
+    "kicker": "Twelve Commission audits list 83 contributions totaling $22,150",
+    "text": "Original filings",
+    "mark": "Original"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.75,
+    1.39,
+    1.65,
+    1.76,
+    2.18,
+    2.54,
+    2.74,
+    3.19
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "A lead is a question, not an accusation.",
+   "t0": 43.21,
+   "t1": 45.56,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.38,
+    0.5,
+    0.58,
+    1.3,
+    1.53,
+    1.63
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "Twelve Commission audits list 83 contributions totaling $22,150",
+  "b": "Two late signatures show how far the dates can diverge",
+  "o": "Two campaign statements disagree with one audit receipt date"
+ },
+ "look": "newsroom",
+ "hook": "contrast"
+}

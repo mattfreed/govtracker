@@ -1,1 +1,442 @@
-{"id": "college-board-late-statements-and-two-judgments", "title": "City College campaign filings arrived after the vote and led to two collection accounts", "seconds": 41.7, "voice": "tinyvoca:F2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "de340c8b24b431c2", "words": 114, "beats": [{"scene": "p", "kind": "hook", "ref": ["suspicious[0]", "established[0]"], "text": "Three campaign statements were still missing on election day.", "t0": 0.2, "t1": 3.21, "shot": "s0", "visual": {"type": "hook", "words": ["After", "the", "vote"], "sub": "Three statements were filed after the election"}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "Chris Jackson won reelection to the City College board.", "t0": 3.33, "t1": 6.28, "shot": "s1", "visual": {"type": "record", "source": "schedule", "layout": "table", "heading": "City College board election", "context": "Campaign records", "rows": [{"label": "Election", "value": "November 6, 2012"}, {"label": "Candidate", "value": "Chris Jackson"}]}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "The statements arrived 37 days later.", "t0": 6.4, "t1": 8.76, "shot": "s2", "visual": {"type": "record", "source": "schedule", "layout": "table", "heading": "Three overdue statements", "context": "Campaign disclosure and collections", "rows": [{"label": "July statement", "value": "135 days late"}, {"label": "First pre-election", "value": "69 days late"}, {"label": "Second pre-election", "value": "49 days late"}]}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "The year-end filing reported $4,726.70 in contributions.", "t0": 8.98, "t1": 14.76, "shot": "s3", "visual": {"type": "record", "source": "year", "layout": "table", "heading": "2012 campaign reports", "context": "Campaign disclosure and collections", "rows": [{"label": "Contributions", "value": "$4,726.70"}, {"label": "Expenditures", "value": "$8,241.67"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "Commission staff received only some of the supporting records.", "t0": 14.88, "t1": 18.05, "shot": "s4", "visual": {"type": "doc", "source": "records", "kicker": "The annual statement and the missing backup", "text": "Partial supporting records", "mark": "Partial"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "The signed order set an $8,000 penalty.", "t0": 18.17, "t1": 21.04, "shot": "s5", "visual": {"type": "record", "source": "order", "layout": "table", "heading": "Administrative penalty", "context": "Campaign disclosure and collections", "rows": [{"label": "Three late filings", "value": "$5,500"}, {"label": "Missing records", "value": "$2,500"}, {"label": "Penalty", "value": "$8,000"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "It set monthly installments of $100.", "t0": 21.16, "t1": 23.8, "shot": "s6", "visual": {"type": "doc", "source": "order", "kicker": "The administrative order set a payment plan", "text": "Payment plan", "mark": "Payment"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The City then tracked two different accounts.", "t0": 24.02, "t1": 26.06, "shot": "s7", "visual": {"type": "doc", "source": "balance", "kicker": "The collection ledger kept two judgments separate", "text": "Separate referrals", "mark": "Separate"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "One covered filing fees.", "t0": 26.18, "t1": 27.76, "shot": "s8", "visual": {"type": "doc", "source": "balance", "kicker": "The collection ledger kept two judgments separate", "text": "Filing fees", "mark": "Filing"}}, {"scene": "o", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "The other concerned the enforcement penalty. Its March 2021 balance was $6,100.", "t0": 27.88, "t1": 34.43, "shot": "s9", "visual": {"type": "record", "source": "balance", "layout": "table", "heading": "March 2021 balances", "context": "Campaign disclosure and collections", "rows": [{"label": "Campaign late fees", "value": "$5,101"}, {"label": "Enforcement penalty", "value": "$6,100"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "A later payment ledger would show how much the City ultimately collected.", "t0": 34.55, "t1": 38.25, "shot": "s10", "visual": {"type": "doc", "source": "balance", "kicker": "The collection ledger kept two judgments separate", "text": "Collection records", "mark": "Collection"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 38.37, "t1": 40.84, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "Three statements were filed after the election", "b": "The annual statement and the missing backup", "o": "The collection ledger kept two judgments separate"}, "look": "terminal", "hook": "number"}
+{
+ "id": "college-board-late-statements-and-two-judgments",
+ "title": "City College campaign filings arrived after the vote and led to two collection accounts",
+ "seconds": 43.4,
+ "voice": "elevenlabs:OUMCzFUTd0F4Q6lkLkco",
+ "narrator": "Roxy",
+ "tempo": 1.038,
+ "made": "2026-11-28",
+ "key": "165242f1fa7ed82e",
+ "words": 114,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "hook",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Three campaign statements were still missing on election day.",
+   "t0": 0.2,
+   "t1": 3.17,
+   "shot": "s0",
+   "visual": {
+    "type": "hook",
+    "words": [
+     "After",
+     "the",
+     "vote"
+    ],
+    "sub": "Three statements were filed after the election"
+   },
+   "wt": [
+    0.0,
+    0.34,
+    0.85,
+    1.32,
+    1.45,
+    1.71,
+    2.06,
+    2.18,
+    2.64
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Chris Jackson won reelection to the City College board.",
+   "t0": 3.29,
+   "t1": 6.19,
+   "shot": "s1",
+   "visual": {
+    "type": "record",
+    "source": "schedule",
+    "layout": "table",
+    "heading": "City College board election",
+    "context": "Campaign records",
+    "rows": [
+     {
+      "label": "Election",
+      "value": "November 6, 2012"
+     },
+     {
+      "label": "Candidate",
+      "value": "Chris Jackson"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.3,
+    0.79,
+    1.04,
+    1.62,
+    1.74,
+    1.83,
+    2.11,
+    2.52
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The statements arrived 37 days later.",
+   "t0": 6.31,
+   "t1": 8.66,
+   "shot": "s2",
+   "visual": {
+    "type": "record",
+    "source": "schedule",
+    "layout": "table",
+    "heading": "Three overdue statements",
+    "context": "Campaign disclosure and collections",
+    "rows": [
+     {
+      "label": "July statement",
+      "value": "135 days late"
+     },
+     {
+      "label": "First pre-election",
+      "value": "69 days late"
+     },
+     {
+      "label": "Second pre-election",
+      "value": "49 days late"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.6,
+    0.96,
+    1.58,
+    1.88
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The year-end filing reported $4,726.70 in contributions.",
+   "t0": 8.88,
+   "t1": 15.75,
+   "shot": "s3",
+   "visual": {
+    "type": "record",
+    "source": "year",
+    "layout": "table",
+    "heading": "2012 campaign reports",
+    "context": "Campaign disclosure and collections",
+    "rows": [
+     {
+      "label": "Contributions",
+      "value": "$4,726.70"
+     },
+     {
+      "label": "Expenditures",
+      "value": "$8,241.67"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.18,
+    0.79,
+    1.31,
+    1.77,
+    2.07,
+    2.6,
+    2.96,
+    3.33,
+    3.96,
+    4.47,
+    4.7,
+    5.18,
+    5.6,
+    5.79
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Commission staff received only some of the supporting records.",
+   "t0": 15.87,
+   "t1": 19.09,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "records",
+    "kicker": "The annual statement and the missing backup",
+    "text": "Partial supporting records",
+    "mark": "Partial"
+   },
+   "wt": [
+    0.0,
+    0.51,
+    0.9,
+    1.32,
+    1.63,
+    1.87,
+    1.95,
+    2.07,
+    2.6
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The signed order set an $8,000 penalty.",
+   "t0": 19.21,
+   "t1": 22.08,
+   "shot": "s5",
+   "visual": {
+    "type": "record",
+    "source": "order",
+    "layout": "table",
+    "heading": "Administrative penalty",
+    "context": "Campaign disclosure and collections",
+    "rows": [
+     {
+      "label": "Three late filings",
+      "value": "$5,500"
+     },
+     {
+      "label": "Missing records",
+      "value": "$2,500"
+     },
+     {
+      "label": "Penalty",
+      "value": "$8,000"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.54,
+    0.88,
+    1.08,
+    1.2,
+    1.45,
+    1.83,
+    2.22
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "It set monthly installments of $100.",
+   "t0": 22.2,
+   "t1": 24.91,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "order",
+    "kicker": "The administrative order set a payment plan",
+    "text": "Payment plan",
+    "mark": "Payment"
+   },
+   "wt": [
+    0.0,
+    0.17,
+    0.42,
+    0.81,
+    1.41,
+    1.57,
+    1.77,
+    2.09
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The City then tracked two different accounts.",
+   "t0": 25.13,
+   "t1": 27.36,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "balance",
+    "kicker": "The collection ledger kept two judgments separate",
+    "text": "Separate referrals",
+    "mark": "Separate"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.42,
+    0.62,
+    0.98,
+    1.22,
+    1.55
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "One covered filing fees.",
+   "t0": 27.48,
+   "t1": 28.97,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "balance",
+    "kicker": "The collection ledger kept two judgments separate",
+    "text": "Filing fees",
+    "mark": "Filing"
+   },
+   "wt": [
+    0.0,
+    0.24,
+    0.58,
+    1.0
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The other concerned the enforcement penalty. Its March 2021 balance was $6,100.",
+   "t0": 29.09,
+   "t1": 35.96,
+   "shot": "s9",
+   "visual": {
+    "type": "record",
+    "source": "balance",
+    "layout": "table",
+    "heading": "March 2021 balances",
+    "context": "Campaign disclosure and collections",
+    "rows": [
+     {
+      "label": "Campaign late fees",
+      "value": "$5,101"
+     },
+     {
+      "label": "Enforcement penalty",
+      "value": "$6,100"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.18,
+    0.44,
+    0.91,
+    1.03,
+    1.63,
+    2.92,
+    3.2,
+    3.54,
+    3.88,
+    4.37,
+    4.8,
+    4.97,
+    5.25,
+    5.72,
+    5.93,
+    6.25
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "A later payment ledger would show how much the City ultimately collected.",
+   "t0": 36.08,
+   "t1": 39.85,
+   "shot": "s10",
+   "visual": {
+    "type": "doc",
+    "source": "balance",
+    "kicker": "The collection ledger kept two judgments separate",
+    "text": "Collection records",
+    "mark": "Collection"
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.5,
+    0.87,
+    1.2,
+    1.36,
+    1.59,
+    1.76,
+    2.03,
+    2.15,
+    2.51,
+    3.09
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 39.97,
+   "t1": 42.49,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.4,
+    0.78,
+    0.93,
+    1.25,
+    1.34,
+    1.42,
+    1.72,
+    2.03
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "Three statements were filed after the election",
+  "b": "The annual statement and the missing backup",
+  "o": "The collection ledger kept two judgments separate"
+ },
+ "look": "terminal",
+ "hook": "number"
+}

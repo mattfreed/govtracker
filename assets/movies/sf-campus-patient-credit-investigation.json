@@ -1,1 +1,381 @@
-{"id": "sf-campus-patient-credit-investigation", "title": "A San Francisco care facility had about $800,000 in unresolved patient credits", "seconds": 42.7, "voice": "tinyvoca:F2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "4c7f590ac20e96b8", "words": 117, "beats": [{"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "The audit found about $800,000 in unresolved patient credits.", "t0": 0.2, "t1": 4.45, "shot": "s0", "visual": {"type": "bignum", "value": "$800,000", "label": "Unresolved patient credit balances"}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "The auditor did not identify how much was due to patients or payers.", "t0": 4.57, "t1": 8.18, "shot": "s1", "visual": {"type": "doc", "source": "ar", "kicker": "A separate patient accounting issue remained under investigation", "text": "Patient receivables", "mark": "Patient"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "Some reconciliations waited until the June 2025 close.", "t0": 8.4, "t1": 12.23, "shot": "s2", "visual": {"type": "doc", "source": "ar", "kicker": "Receivables and reserves were reconciled at year end", "text": "June 2025", "mark": "June"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "The organization lacked a check on the rates entered into its billing system.", "t0": 12.35, "t1": 16.08, "shot": "s3", "visual": {"type": "record", "source": "ar", "layout": "table", "heading": "Two accounting controls", "context": "San Francisco Campus for Jewish Living", "rows": [{"label": "Reconciliations", "value": "Year end"}, {"label": "Reimbursement rates", "value": "No check"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "A separate finding identified late adjustments to receivables and other accounts.", "t0": 16.2, "t1": 20.26, "shot": "s4", "visual": {"type": "doc", "source": "close", "kicker": "The close also required late adjustments", "text": "Finding 2025-001", "mark": "Finding"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "Several sample entries lacked evidence of timely preparation or approval.", "t0": 20.38, "t1": 24.34, "shot": "s5", "visual": {"type": "doc", "source": "close", "kicker": "The close also required late adjustments", "text": "Accounts receivable", "mark": "Accounts"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "Management reported corrective action by October 2025.", "t0": 24.56, "t1": 28.21, "shot": "s6", "visual": {"type": "doc", "source": "ar", "kicker": "Management reported changes, with implementation dates recorded separately", "text": "October 2025", "mark": "October"}}, {"scene": "o", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "Its written plan listed December 2025 for the patient accounts item.", "t0": 28.33, "t1": 32.4, "shot": "s7", "visual": {"type": "record", "source": "plan", "layout": "table", "heading": "Corrective action timeline", "context": "San Francisco Campus for Jewish Living", "rows": [{"label": "Finding response", "value": "October 2025"}, {"label": "Plan target", "value": "December 2025"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "A final breakdown would show how the credits were resolved.", "t0": 32.52, "t1": 35.47, "shot": "s8", "visual": {"type": "doc", "source": "ar", "kicker": "Management reported changes, with implementation dates recorded separately", "text": "Credit disposition", "mark": "Credit"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The report provides no final breakdown for those credit balances.", "t0": 35.59, "t1": 39.25, "shot": "s9", "visual": {"type": "doc", "source": "ar", "kicker": "Management reported changes, with implementation dates recorded separately", "text": "Final balances", "mark": "Final"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 39.37, "t1": 41.84, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "A separate patient accounting issue remained under investigation", "b": "Receivables and reserves were reconciled at year end", "o": "Management reported changes, with implementation dates recorded separately"}, "look": "newsroom", "hook": "number"}
+{
+ "id": "sf-campus-patient-credit-investigation",
+ "title": "A San Francisco care facility had about $800,000 in unresolved patient credits",
+ "seconds": 40.2,
+ "voice": "elevenlabs:9PVP7ENhDskL0KYHAKtD",
+ "narrator": "Jerry B.",
+ "made": "2026-11-28",
+ "key": "c789896b8418adc5",
+ "words": 117,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The audit found about $800,000 in unresolved patient credits.",
+   "t0": 0.2,
+   "t1": 3.81,
+   "shot": "s0",
+   "visual": {
+    "type": "bignum",
+    "value": "$800,000",
+    "label": "Unresolved patient credit balances"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.42,
+    0.68,
+    0.91,
+    1.09,
+    1.37,
+    1.76,
+    2.15,
+    2.3,
+    2.81,
+    3.14
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The auditor did not identify how much was due to patients or payers.",
+   "t0": 4.02,
+   "t1": 7.5,
+   "shot": "s1",
+   "visual": {
+    "type": "doc",
+    "source": "ar",
+    "kicker": "A separate patient accounting issue remained under investigation",
+    "text": "Patient receivables",
+    "mark": "Patient"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.52,
+    0.71,
+    0.92,
+    1.53,
+    1.71,
+    1.94,
+    2.14,
+    2.38,
+    2.5,
+    2.9,
+    3.01
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Some reconciliations waited until the June 2025 close.",
+   "t0": 7.81,
+   "t1": 11.38,
+   "shot": "s2",
+   "visual": {
+    "type": "doc",
+    "source": "ar",
+    "kicker": "Receivables and reserves were reconciled at year end",
+    "text": "June 2025",
+    "mark": "June"
+   },
+   "wt": [
+    0.0,
+    0.25,
+    1.19,
+    1.52,
+    1.78,
+    1.92,
+    2.19,
+    2.53,
+    3.17
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The organization lacked a check on the rates entered into its billing system.",
+   "t0": 11.59,
+   "t1": 15.09,
+   "shot": "s3",
+   "visual": {
+    "type": "record",
+    "source": "ar",
+    "layout": "table",
+    "heading": "Two accounting controls",
+    "context": "San Francisco Campus for Jewish Living",
+    "rows": [
+     {
+      "label": "Reconciliations",
+      "value": "Year end"
+     },
+     {
+      "label": "Reimbursement rates",
+      "value": "No check"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.87,
+    1.16,
+    1.24,
+    1.54,
+    1.66,
+    1.8,
+    2.09,
+    2.36,
+    2.6,
+    2.75,
+    3.05
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "A separate finding identified late adjustments to receivables and other accounts.",
+   "t0": 15.3,
+   "t1": 19.14,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "close",
+    "kicker": "The close also required late adjustments",
+    "text": "Finding 2025-001",
+    "mark": "Finding"
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.48,
+    0.88,
+    1.51,
+    1.71,
+    2.24,
+    2.39,
+    2.98,
+    3.12,
+    3.35
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "Several sample entries lacked evidence of timely preparation or approval.",
+   "t0": 19.35,
+   "t1": 22.99,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "close",
+    "kicker": "The close also required late adjustments",
+    "text": "Accounts receivable",
+    "mark": "Accounts"
+   },
+   "wt": [
+    0.0,
+    0.42,
+    0.8,
+    1.21,
+    1.51,
+    1.88,
+    1.99,
+    2.36,
+    3.02,
+    3.15
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "Management reported corrective action by October 2025.",
+   "t0": 23.3,
+   "t1": 26.72,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "ar",
+    "kicker": "Management reported changes, with implementation dates recorded separately",
+    "text": "October 2025",
+    "mark": "October"
+   },
+   "wt": [
+    0.0,
+    0.53,
+    0.95,
+    1.44,
+    1.77,
+    2.0,
+    2.48,
+    2.8
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "Its written plan listed December 2025 for the patient accounts item.",
+   "t0": 26.93,
+   "t1": 30.65,
+   "shot": "s7",
+   "visual": {
+    "type": "record",
+    "source": "plan",
+    "layout": "table",
+    "heading": "Corrective action timeline",
+    "context": "San Francisco Campus for Jewish Living",
+    "rows": [
+     {
+      "label": "Finding response",
+      "value": "October 2025"
+     },
+     {
+      "label": "Plan target",
+      "value": "December 2025"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.19,
+    0.48,
+    0.83,
+    1.14,
+    1.56,
+    1.84,
+    2.46,
+    2.6,
+    2.72,
+    3.06,
+    3.44
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "A final breakdown would show how the credits were resolved.",
+   "t0": 30.86,
+   "t1": 33.56,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "ar",
+    "kicker": "Management reported changes, with implementation dates recorded separately",
+    "text": "Credit disposition",
+    "mark": "Credit"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.46,
+    0.96,
+    1.15,
+    1.38,
+    1.52,
+    1.64,
+    2.0,
+    2.16
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The report provides no final breakdown for those credit balances.",
+   "t0": 33.77,
+   "t1": 37.01,
+   "shot": "s9",
+   "visual": {
+    "type": "doc",
+    "source": "ar",
+    "kicker": "Management reported changes, with implementation dates recorded separately",
+    "text": "Final balances",
+    "mark": "Final"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.48,
+    0.98,
+    1.21,
+    1.51,
+    2.01,
+    2.15,
+    2.36,
+    2.66
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 37.22,
+   "t1": 39.33,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.32,
+    0.63,
+    0.79,
+    1.03,
+    1.11,
+    1.21,
+    1.47,
+    1.75
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "A separate patient accounting issue remained under investigation",
+  "b": "Receivables and reserves were reconciled at year end",
+  "o": "Management reported changes, with implementation dates recorded separately"
+ },
+ "look": "newsroom",
+ "hook": "number"
+}

@@ -1,1 +1,436 @@
-{"id": "water-project-bid-qualification-decisions", "title": "Two low water-project bids failed. Only one project ran over its original time and price.", "seconds": 53.6, "voice": "tinyvoca:F2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "6aebafcd71ad1dd8", "words": 140, "beats": [{"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "Auditors reviewed 124 water utility contracts. Fourteen had bid protests.", "t0": 0.2, "t1": 5.76, "shot": "s0", "visual": {"type": "record", "source": "sample", "layout": "table", "heading": "Protest sample", "context": "Contracts reviewed", "rows": [{"label": "Reviewed", "value": "124"}, {"label": "Protests", "value": "14"}]}}, {"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "Two low bids failed qualification checks. Each project had four offers.", "t0": 5.88, "t1": 10.46, "shot": "s1", "visual": {"type": "bignum", "value": "4", "label": "Bids on each project"}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "One bid lacked proof of metal fabrication experience. The other failed a license check.", "t0": 10.58, "t1": 15.79, "shot": "s2", "visual": {"type": "doc", "source": "review", "kicker": "Two low bids failed different qualification checks", "text": "Qualification checks", "mark": "Qualification"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The tree project needed a licensed timber operator.", "t0": 16.01, "t1": 18.82, "shot": "s3", "visual": {"type": "doc", "source": "trees", "kicker": "The tree specifications recognized limited competition for licensed work", "text": "Timber license", "mark": "Timber"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "With few eligible local firms, the utility set its local participation target at 15%.", "t0": 18.94, "t1": 24.31, "shot": "s4", "visual": {"type": "doc", "source": "trees", "kicker": "The tree specifications recognized limited competition for licensed work", "text": "Local participation", "mark": "Local"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The contract was covered by a project labor agreement.", "t0": 24.43, "t1": 27.25, "shot": "s5", "visual": {"type": "doc", "source": "trees", "kicker": "The tree specifications recognized limited competition for licensed work", "text": "Project labor agreement", "mark": "Project"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "The final tree contract came in $67,839 below its original award.", "t0": 27.37, "t1": 33.0, "shot": "s6", "visual": {"type": "record", "source": "change", "layout": "table", "heading": "Trousdale Oaks", "context": "Final accepted contract", "rows": [{"label": "Amount", "value": "$2,587,187"}, {"label": "Duration", "value": "545 days"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "Its 545-day duration stayed the same.", "t0": 33.12, "t1": 35.96, "shot": "s7", "visual": {"type": "doc", "source": "change", "kicker": "The tree contract finished below its original award", "text": "Tree duration", "mark": "Tree"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "Sunol’s water plant work ran 240 days longer than initially awarded.", "t0": 36.18, "t1": 40.61, "shot": "s8", "visual": {"type": "doc", "source": "first", "kicker": "Sunol’s water plant contract lasted 240 days longer", "text": "Water plant", "mark": "Water"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "One extension gave the contractor time to obtain valve actuators.", "t0": 40.73, "t1": 44.41, "shot": "s9", "visual": {"type": "doc", "source": "first", "kicker": "Sunol’s water plant contract lasted 240 days longer", "text": "Valve procurement", "mark": "Valve"}}, {"scene": "o", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "The final accepted contract cost was $276,509 higher.", "t0": 44.53, "t1": 50.1, "shot": "s10", "visual": {"type": "record", "source": "accept", "layout": "table", "heading": "Sunol Valley", "context": "Final accepted contract", "rows": [{"label": "Amount", "value": "$2,045,523"}, {"label": "Duration", "value": "787 days"}]}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 50.22, "t1": 52.69, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "Two low bids failed different qualification checks", "b": "The tree specifications recognized limited competition for licensed work", "o": "Sunol’s water plant contract lasted 240 days longer"}, "look": "newsroom", "hook": "document"}
+{
+ "id": "water-project-bid-qualification-decisions",
+ "title": "Two low water-project bids failed. Only one project ran over its original time and price.",
+ "seconds": 56.5,
+ "voice": "elevenlabs:iPYqcpY8j8Ap4jUf28I3",
+ "narrator": "Michael",
+ "tempo": 1.103,
+ "made": "2026-11-28",
+ "key": "cc3d0fcca271721e",
+ "words": 140,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Auditors reviewed 124 water utility contracts. Fourteen had bid protests.",
+   "t0": 0.2,
+   "t1": 6.19,
+   "shot": "s0",
+   "visual": {
+    "type": "record",
+    "source": "sample",
+    "layout": "table",
+    "heading": "Protest sample",
+    "context": "Contracts reviewed",
+    "rows": [
+     {
+      "label": "Reviewed",
+      "value": "124"
+     },
+     {
+      "label": "Protests",
+      "value": "14"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.53,
+    1.02,
+    1.24,
+    1.59,
+    2.18,
+    2.49,
+    2.94,
+    4.14,
+    4.97,
+    5.15,
+    5.35
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Two low bids failed qualification checks. Each project had four offers.",
+   "t0": 6.31,
+   "t1": 10.82,
+   "shot": "s1",
+   "visual": {
+    "type": "bignum",
+    "value": "4",
+    "label": "Bids on each project"
+   },
+   "wt": [
+    0.0,
+    0.29,
+    0.55,
+    0.94,
+    1.28,
+    1.97,
+    2.85,
+    3.13,
+    3.6,
+    3.78,
+    4.05
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "One bid lacked proof of metal fabrication experience. The other failed a license check.",
+   "t0": 10.94,
+   "t1": 16.11,
+   "shot": "s2",
+   "visual": {
+    "type": "doc",
+    "source": "review",
+    "kicker": "Two low bids failed different qualification checks",
+    "text": "Qualification checks",
+    "mark": "Qualification"
+   },
+   "wt": [
+    0.0,
+    0.23,
+    0.51,
+    0.81,
+    1.14,
+    1.28,
+    1.53,
+    2.21,
+    3.54,
+    3.74,
+    4.01,
+    4.33,
+    4.41,
+    4.82
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The tree project needed a licensed timber operator.",
+   "t0": 16.33,
+   "t1": 18.95,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "trees",
+    "kicker": "The tree specifications recognized limited competition for licensed work",
+    "text": "Timber license",
+    "mark": "Timber"
+   },
+   "wt": [
+    0.0,
+    0.17,
+    0.52,
+    1.0,
+    1.28,
+    1.36,
+    1.8,
+    2.13
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "With few eligible local firms, the utility set its local participation target at 15%.",
+   "t0": 19.07,
+   "t1": 25.18,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "trees",
+    "kicker": "The tree specifications recognized limited competition for licensed work",
+    "text": "Local participation",
+    "mark": "Local"
+   },
+   "wt": [
+    0.0,
+    0.25,
+    0.64,
+    1.12,
+    1.44,
+    2.31,
+    2.49,
+    3.06,
+    3.28,
+    3.47,
+    3.79,
+    4.52,
+    4.91,
+    5.1,
+    5.62
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The contract was covered by a project labor agreement.",
+   "t0": 25.3,
+   "t1": 27.9,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "trees",
+    "kicker": "The tree specifications recognized limited competition for licensed work",
+    "text": "Project labor agreement",
+    "mark": "Project"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.66,
+    0.83,
+    1.15,
+    1.31,
+    1.4,
+    1.85,
+    2.14
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The final tree contract came in $67,839 below its original award.",
+   "t0": 28.02,
+   "t1": 34.56,
+   "shot": "s6",
+   "visual": {
+    "type": "record",
+    "source": "change",
+    "layout": "table",
+    "heading": "Trousdale Oaks",
+    "context": "Final accepted contract",
+    "rows": [
+     {
+      "label": "Amount",
+      "value": "$2,587,187"
+     },
+     {
+      "label": "Duration",
+      "value": "545 days"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.5,
+    0.77,
+    1.35,
+    1.7,
+    1.83,
+    2.57,
+    3.05,
+    3.34,
+    3.73,
+    4.33,
+    5.11,
+    5.44,
+    5.59,
+    6.03
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "Its 545-day duration stayed the same.",
+   "t0": 34.68,
+   "t1": 37.66,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "change",
+    "kicker": "The tree contract finished below its original award",
+    "text": "Tree duration",
+    "mark": "Tree"
+   },
+   "wt": [
+    0.0,
+    0.21,
+    0.48,
+    0.81,
+    1.64,
+    2.13,
+    2.39,
+    2.5
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "Sunol’s water plant work ran 240 days longer than initially awarded.",
+   "t0": 37.88,
+   "t1": 42.23,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "first",
+    "kicker": "Sunol’s water plant contract lasted 240 days longer",
+    "text": "Water plant",
+    "mark": "Water"
+   },
+   "wt": [
+    0.0,
+    0.56,
+    0.81,
+    1.09,
+    1.4,
+    1.66,
+    1.98,
+    2.31,
+    2.67,
+    2.99,
+    3.33,
+    3.48,
+    3.9
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "One extension gave the contractor time to obtain valve actuators.",
+   "t0": 42.35,
+   "t1": 46.05,
+   "shot": "s9",
+   "visual": {
+    "type": "doc",
+    "source": "first",
+    "kicker": "Sunol’s water plant contract lasted 240 days longer",
+    "text": "Valve procurement",
+    "mark": "Valve"
+   },
+   "wt": [
+    0.0,
+    0.21,
+    0.76,
+    1.03,
+    1.15,
+    1.73,
+    2.07,
+    2.2,
+    2.62,
+    2.98
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The final accepted contract cost was $276,509 higher.",
+   "t0": 46.17,
+   "t1": 53.04,
+   "shot": "s10",
+   "visual": {
+    "type": "record",
+    "source": "accept",
+    "layout": "table",
+    "heading": "Sunol Valley",
+    "context": "Final accepted contract",
+    "rows": [
+     {
+      "label": "Amount",
+      "value": "$2,045,523"
+     },
+     {
+      "label": "Duration",
+      "value": "787 days"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.53,
+    0.99,
+    1.48,
+    2.19,
+    2.45,
+    2.79,
+    3.32,
+    4.17,
+    5.04,
+    5.34,
+    5.71,
+    6.05,
+    6.49
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 53.16,
+   "t1": 55.56,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.42,
+    0.84,
+    1.0,
+    1.28,
+    1.35,
+    1.45,
+    1.69,
+    1.96
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "Two low bids failed different qualification checks",
+  "b": "The tree specifications recognized limited competition for licensed work",
+  "o": "Sunol’s water plant contract lasted 240 days longer"
+ },
+ "look": "newsroom",
+ "hook": "document"
+}

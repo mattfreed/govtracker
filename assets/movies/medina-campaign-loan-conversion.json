@@ -1,1 +1,353 @@
-{"id": "medina-campaign-loan-conversion", "title": "A campaign’s original loan filing resolves a discrepancy in its penalty order", "seconds": 40.3, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "fc9ce585394e8800", "words": 116, "beats": [{"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "Two loans added up to $25,000 in a supervisor’s campaign account.", "t0": 0.2, "t1": 4.43, "shot": "s0", "visual": {"type": "bignum", "value": "$25,000", "label": "Two campaign loans"}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "The order listed the first loan as $2,500.", "t0": 4.55, "t1": 7.94, "shot": "s1", "visual": {"type": "doc", "source": "original", "kicker": "The original form resolves an inconsistency in the penalty order", "text": "The order’s account", "mark": "The"}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "The original form shows $3,500. The second loan was $21,500.", "t0": 8.06, "t1": 14.53, "shot": "s2", "visual": {"type": "record", "source": "original", "layout": "table", "heading": "Original Schedule B", "context": "Candidate loan limits", "rows": [{"label": "July loan", "value": "$3,500"}, {"label": "September loan", "value": "$21,500"}, {"label": "Total", "value": "$25,000"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The limit for outstanding candidate loans was $15,000.", "t0": 14.75, "t1": 18.35, "shot": "s3", "visual": {"type": "doc", "source": "amend", "kicker": "The amendment gave up repayment of the excess amount", "text": "The 2004 limit", "mark": "The"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The candidate gave up repayment of $10,000 before the election.", "t0": 18.47, "t1": 22.01, "shot": "s4", "visual": {"type": "doc", "source": "amend", "kicker": "The amendment gave up repayment of the excess amount", "text": "The amendment", "mark": "The"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The contribution and the loan forgiveness describe the same money.", "t0": 22.13, "t1": 25.23, "shot": "s5", "visual": {"type": "doc", "source": "amend", "kicker": "The amendment gave up repayment of the excess amount", "text": "One conversion", "mark": "One"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The Commission imposed a $1,000 penalty.", "t0": 25.35, "t1": 27.96, "shot": "s6", "visual": {"type": "doc", "source": "amend", "kicker": "The amendment gave up repayment of the excess amount", "text": "The decision", "mark": "The"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "A separate audit questioned $1,617 in reimbursements.", "t0": 28.08, "t1": 32.42, "shot": "s7", "visual": {"type": "doc", "source": "audit", "kicker": "The audit separately questioned reimbursements and seven mailings", "text": "The wider audit", "mark": "The"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The order records cooperation. The candidate told auditors he paid the penalty.", "t0": 32.64, "t1": 37.08, "shot": "s8", "visual": {"type": "doc", "source": "order", "kicker": "The candidate acknowledged the error and filed corrections", "text": "The response", "mark": "The"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 37.2, "t1": 39.42, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "The original form resolves an inconsistency in the penalty order", "b": "The amendment gave up repayment of the excess amount", "o": "The candidate acknowledged the error and filed corrections"}, "look": "kinetic", "hook": "number"}
+{
+ "id": "medina-campaign-loan-conversion",
+ "title": "A campaign’s original loan filing resolves a discrepancy in its penalty order",
+ "seconds": 40.6,
+ "voice": "elevenlabs:exurTFaGNF2gnRcPNH8I",
+ "narrator": "Phil",
+ "made": "2026-11-28",
+ "key": "dfa58c2dafa6bac6",
+ "words": 116,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Two loans added up to $25,000 in a supervisor’s campaign account.",
+   "t0": 0.2,
+   "t1": 4.46,
+   "shot": "s0",
+   "visual": {
+    "type": "bignum",
+    "value": "$25,000",
+    "label": "Two campaign loans"
+   },
+   "wt": [
+    0.0,
+    0.28,
+    0.68,
+    1.0,
+    1.16,
+    1.28,
+    1.81,
+    2.19,
+    2.62,
+    2.77,
+    2.86,
+    3.5,
+    3.94
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The order listed the first loan as $2,500.",
+   "t0": 4.58,
+   "t1": 8.28,
+   "shot": "s1",
+   "visual": {
+    "type": "doc",
+    "source": "original",
+    "kicker": "The original form resolves an inconsistency in the penalty order",
+    "text": "The order’s account",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.26,
+    0.58,
+    0.89,
+    1.01,
+    1.32,
+    1.67,
+    1.9,
+    2.14,
+    2.58,
+    2.87,
+    3.15
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The original form shows $3,500. The second loan was $21,500.",
+   "t0": 8.4,
+   "t1": 14.6,
+   "shot": "s2",
+   "visual": {
+    "type": "record",
+    "source": "original",
+    "layout": "table",
+    "heading": "Original Schedule B",
+    "context": "Candidate loan limits",
+    "rows": [
+     {
+      "label": "July loan",
+      "value": "$3,500"
+     },
+     {
+      "label": "September loan",
+      "value": "$21,500"
+     },
+     {
+      "label": "Total",
+      "value": "$25,000"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.1,
+    0.52,
+    0.87,
+    1.16,
+    1.4,
+    1.82,
+    2.05,
+    2.31,
+    3.59,
+    3.78,
+    4.12,
+    4.37,
+    4.51,
+    4.94,
+    5.32,
+    5.52,
+    5.74
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The limit for outstanding candidate loans was $15,000.",
+   "t0": 14.82,
+   "t1": 18.11,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "amend",
+    "kicker": "The amendment gave up repayment of the excess amount",
+    "text": "The 2004 limit",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.18,
+    0.47,
+    0.6,
+    1.09,
+    1.55,
+    1.84,
+    2.02,
+    2.4,
+    2.78
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The candidate gave up repayment of $10,000 before the election.",
+   "t0": 18.23,
+   "t1": 21.99,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "amend",
+    "kicker": "The amendment gave up repayment of the excess amount",
+    "text": "The amendment",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.61,
+    0.83,
+    0.99,
+    1.53,
+    1.66,
+    1.89,
+    2.23,
+    2.57,
+    2.86,
+    2.96
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The contribution and the loan forgiveness describe the same money.",
+   "t0": 22.11,
+   "t1": 25.06,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "amend",
+    "kicker": "The amendment gave up repayment of the excess amount",
+    "text": "One conversion",
+    "mark": "One"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.82,
+    0.96,
+    1.06,
+    1.32,
+    1.8,
+    2.25,
+    2.36,
+    2.62
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The Commission imposed a $1,000 penalty.",
+   "t0": 25.18,
+   "t1": 27.81,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "amend",
+    "kicker": "The amendment gave up repayment of the excess amount",
+    "text": "The decision",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.56,
+    1.01,
+    1.14,
+    1.38,
+    1.77,
+    2.13
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "A separate audit questioned $1,617 in reimbursements.",
+   "t0": 27.93,
+   "t1": 32.34,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "audit",
+    "kicker": "The audit separately questioned reimbursements and seven mailings",
+    "text": "The wider audit",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.51,
+    0.83,
+    1.3,
+    1.47,
+    1.87,
+    2.14,
+    2.46,
+    2.91,
+    3.25,
+    3.38
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The order records cooperation. The candidate told auditors he paid the penalty.",
+   "t0": 32.56,
+   "t1": 37.19,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "order",
+    "kicker": "The candidate acknowledged the error and filed corrections",
+    "text": "The response",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.17,
+    0.53,
+    0.9,
+    2.15,
+    2.33,
+    2.82,
+    3.09,
+    3.56,
+    3.7,
+    3.99,
+    4.1
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 37.31,
+   "t1": 39.68,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.32,
+    0.72,
+    0.94,
+    1.27,
+    1.38,
+    1.49,
+    1.76,
+    2.01
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "The original form resolves an inconsistency in the penalty order",
+  "b": "The amendment gave up repayment of the excess amount",
+  "o": "The candidate acknowledged the error and filed corrections"
+ },
+ "look": "kinetic",
+ "hook": "number"
+}

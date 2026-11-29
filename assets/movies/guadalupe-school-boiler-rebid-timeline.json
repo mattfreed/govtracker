@@ -1,1 +1,437 @@
-{"id": "guadalupe-school-boiler-rebid-timeline", "title": "An urgent school boiler replacement went through two bid rounds in 127 days", "seconds": 49.3, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "5ebe912c4c7d5a43", "words": 147, "beats": [{"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "This is an investigative lead. A school boiler leaked steam and was shut down.", "t0": 0.2, "t1": 4.62, "shot": "s0", "visual": {"type": "bignum", "value": "127 days", "label": "First notice to the board vote"}}, {"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "The district called for immediate replacement. Its first estimate was $250,000.", "t0": 4.74, "t1": 10.11, "shot": "s1", "visual": {"type": "bignum", "value": "$250,000", "label": "A leaking boiler prompted a school replacement project"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The first bids opened in August. The district rejected them all.", "t0": 10.33, "t1": 13.93, "shot": "s2", "visual": {"type": "doc", "source": "reject", "kicker": "The estimate doubled when the district reopened bidding", "text": "First round rejected", "mark": "First"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "The second invitation doubled the estimate to $500,000.", "t0": 14.05, "t1": 17.78, "shot": "s3", "visual": {"type": "record", "source": "rebid", "layout": "table", "heading": "Published construction estimates", "context": "Guadalupe Elementary boiler", "rows": [{"label": "First invitation", "value": "$250,000"}, {"label": "Second invitation", "value": "$500,000"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "On October 1, the district ruled out other boiler makers under its standards.", "t0": 17.9, "t1": 22.16, "shot": "s4", "visual": {"type": "doc", "source": "answers", "kicker": "The rebid limited boiler substitution and assigned no temporary heat to the contractor", "text": "Equipment specification", "mark": "Equipment"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The contractor would not have to supply temporary heat.", "t0": 22.28, "t1": 24.82, "shot": "s5", "visual": {"type": "doc", "source": "answers", "kicker": "The rebid limited boiler substitution and assigned no temporary heat to the contractor", "text": "Temporary heating", "mark": "Temporary"}}, {"scene": "b", "kind": "bignum", "ref": ["suspicious[3]", "established[3]"], "text": "The two bid openings were 49 days apart.", "t0": 24.94, "t1": 27.3, "shot": "s6", "visual": {"type": "bignum", "value": "49 days", "label": "Two contractors bid and the lower price prevailed"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "The district denied the higher bidder’s protest. Stephens was selected at $504,500.", "t0": 27.42, "t1": 33.69, "shot": "s7", "visual": {"type": "record", "source": "results", "layout": "table", "heading": "October 7 base bids", "context": "Guadalupe Elementary boiler", "rows": [{"label": "Stephens · selected", "value": "$504,500"}, {"label": "City Mechanical", "value": "$528,700"}]}}, {"scene": "o", "kind": "bignum", "ref": ["suspicious[4]", "established[4]"], "text": "The board item came 127 days after the first online posting.", "t0": 33.91, "t1": 37.9, "shot": "s8", "visual": {"type": "bignum", "value": "127 days", "label": "The board item came 127 days after the first posting"}}, {"scene": "o", "kind": "record", "ref": ["suspicious[4]", "established[4]"], "text": "The contract allows 114 days from the notice to proceed.", "t0": 38.02, "t1": 41.48, "shot": "s9", "visual": {"type": "record", "source": "contract", "layout": "table", "heading": "Two different clocks", "context": "Guadalupe Elementary boiler", "rows": [{"label": "Posting to board item", "value": "127 days"}, {"label": "Time from notice to proceed", "value": "114 days"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[4]", "established[4]"], "text": "Maintenance records can show how classrooms were heated and when the new boiler began working.", "t0": 41.6, "t1": 45.89, "shot": "s10", "visual": {"type": "doc", "source": "meeting", "kicker": "The board item came 127 days after the first posting", "text": "Heating service records", "mark": "Heating"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "A lead is a question, not an accusation.", "t0": 46.01, "t1": 48.38, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "A leaking boiler prompted a school replacement project", "b": "The estimate doubled when the district reopened bidding", "o": "The board item came 127 days after the first posting"}, "look": "newsroom", "hook": "contrast"}
+{
+ "id": "guadalupe-school-boiler-rebid-timeline",
+ "title": "An urgent school boiler replacement went through two bid rounds in 127 days",
+ "seconds": 52.0,
+ "voice": "elevenlabs:iPYqcpY8j8Ap4jUf28I3",
+ "narrator": "Michael",
+ "tempo": 1.12,
+ "made": "2026-11-28",
+ "key": "dbcbe00f2a09fb27",
+ "words": 147,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "This is an investigative lead. A school boiler leaked steam and was shut down.",
+   "t0": 0.2,
+   "t1": 5.69,
+   "shot": "s0",
+   "visual": {
+    "type": "bignum",
+    "value": "127 days",
+    "label": "First notice to the board vote"
+   },
+   "wt": [
+    0.0,
+    0.64,
+    0.87,
+    0.97,
+    1.72,
+    2.7,
+    2.86,
+    3.25,
+    3.68,
+    4.0,
+    4.44,
+    4.58,
+    4.71,
+    4.99
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The district called for immediate replacement. Its first estimate was $250,000.",
+   "t0": 5.81,
+   "t1": 11.43,
+   "shot": "s1",
+   "visual": {
+    "type": "bignum",
+    "value": "$250,000",
+    "label": "A leaking boiler prompted a school replacement project"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.61,
+    0.96,
+    1.11,
+    1.52,
+    2.59,
+    2.81,
+    3.12,
+    3.51,
+    3.71,
+    3.95,
+    4.22,
+    4.62,
+    5.11
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The first bids opened in August. The district rejected them all.",
+   "t0": 11.65,
+   "t1": 15.24,
+   "shot": "s2",
+   "visual": {
+    "type": "doc",
+    "source": "reject",
+    "kicker": "The estimate doubled when the district reopened bidding",
+    "text": "First round rejected",
+    "mark": "First"
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.49,
+    0.89,
+    1.21,
+    1.33,
+    2.13,
+    2.31,
+    2.77,
+    3.16,
+    3.31
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The second invitation doubled the estimate to $500,000.",
+   "t0": 15.36,
+   "t1": 19.05,
+   "shot": "s3",
+   "visual": {
+    "type": "record",
+    "source": "rebid",
+    "layout": "table",
+    "heading": "Published construction estimates",
+    "context": "Guadalupe Elementary boiler",
+    "rows": [
+     {
+      "label": "First invitation",
+      "value": "$250,000"
+     },
+     {
+      "label": "Second invitation",
+      "value": "$500,000"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.48,
+    1.09,
+    1.43,
+    1.57,
+    1.97,
+    2.11,
+    2.45,
+    2.78,
+    3.17
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "On October 1, the district ruled out other boiler makers under its standards.",
+   "t0": 19.17,
+   "t1": 23.27,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "answers",
+    "kicker": "The rebid limited boiler substitution and assigned no temporary heat to the contractor",
+    "text": "Equipment specification",
+    "mark": "Equipment"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.54,
+    1.24,
+    1.37,
+    1.77,
+    2.05,
+    2.24,
+    2.5,
+    2.82,
+    3.17,
+    3.35,
+    3.48
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The contractor would not have to supply temporary heat.",
+   "t0": 23.39,
+   "t1": 26.34,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "answers",
+    "kicker": "The rebid limited boiler substitution and assigned no temporary heat to the contractor",
+    "text": "Temporary heating",
+    "mark": "Temporary"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.73,
+    0.94,
+    1.19,
+    1.37,
+    1.47,
+    2.04,
+    2.61
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The two bid openings were 49 days apart.",
+   "t0": 26.46,
+   "t1": 29.11,
+   "shot": "s6",
+   "visual": {
+    "type": "bignum",
+    "value": "49 days",
+    "label": "Two contractors bid and the lower price prevailed"
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.46,
+    0.72,
+    1.13,
+    1.32,
+    1.89,
+    2.18
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The district denied the higher bidder’s protest. Stephens was selected at $504,500.",
+   "t0": 29.23,
+   "t1": 36.16,
+   "shot": "s7",
+   "visual": {
+    "type": "record",
+    "source": "results",
+    "layout": "table",
+    "heading": "October 7 base bids",
+    "context": "Guadalupe Elementary boiler",
+    "rows": [
+     {
+      "label": "Stephens · selected",
+      "value": "$504,500"
+     },
+     {
+      "label": "City Mechanical",
+      "value": "$528,700"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.6,
+    1.08,
+    1.19,
+    1.45,
+    1.75,
+    3.28,
+    3.69,
+    3.82,
+    4.22,
+    4.34,
+    4.67,
+    4.98,
+    5.26,
+    5.71,
+    6.02,
+    6.37
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[4]",
+    "established[4]"
+   ],
+   "text": "The board item came 127 days after the first online posting.",
+   "t0": 36.38,
+   "t1": 40.63,
+   "shot": "s8",
+   "visual": {
+    "type": "bignum",
+    "value": "127 days",
+    "label": "The board item came 127 days after the first posting"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.43,
+    0.7,
+    1.06,
+    1.3,
+    1.68,
+    2.34,
+    2.74,
+    2.96,
+    3.06,
+    3.38,
+    3.74
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "record",
+   "ref": [
+    "suspicious[4]",
+    "established[4]"
+   ],
+   "text": "The contract allows 114 days from the notice to proceed.",
+   "t0": 40.75,
+   "t1": 44.26,
+   "shot": "s9",
+   "visual": {
+    "type": "record",
+    "source": "contract",
+    "layout": "table",
+    "heading": "Two different clocks",
+    "context": "Guadalupe Elementary boiler",
+    "rows": [
+     {
+      "label": "Posting to board item",
+      "value": "127 days"
+     },
+     {
+      "label": "Time from notice to proceed",
+      "value": "114 days"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.64,
+    1.04,
+    1.21,
+    1.5,
+    2.01,
+    2.34,
+    2.49,
+    2.58,
+    2.86,
+    2.97
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[4]",
+    "established[4]"
+   ],
+   "text": "Maintenance records can show how classrooms were heated and when the new boiler began working.",
+   "t0": 44.38,
+   "t1": 48.74,
+   "shot": "s10",
+   "visual": {
+    "type": "doc",
+    "source": "meeting",
+    "kicker": "The board item came 127 days after the first posting",
+    "text": "Heating service records",
+    "mark": "Heating"
+   },
+   "wt": [
+    0.0,
+    0.5,
+    0.9,
+    1.05,
+    1.27,
+    1.45,
+    2.02,
+    2.17,
+    2.54,
+    2.68,
+    2.83,
+    2.95,
+    3.18,
+    3.57,
+    3.9
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "A lead is a question, not an accusation.",
+   "t0": 48.86,
+   "t1": 51.1,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.33,
+    0.43,
+    0.5,
+    1.26,
+    1.46,
+    1.55
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "A leaking boiler prompted a school replacement project",
+  "b": "The estimate doubled when the district reopened bidding",
+  "o": "The board item came 127 days after the first posting"
+ },
+ "look": "newsroom",
+ "hook": "contrast"
+}

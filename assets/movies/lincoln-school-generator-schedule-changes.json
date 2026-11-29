@@ -1,1 +1,536 @@
-{"id": "lincoln-school-generator-schedule-changes", "title": "Lincoln High’s generator contract gives two finish dates after a year of extensions", "seconds": 64.1, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "dcc0980e3cef5a4a", "words": 180, "beats": [{"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "This is an investigative lead. Lincoln High School’s generator project had two final dates.", "t0": 0.2, "t1": 5.31, "shot": "s0", "visual": {"type": "bignum", "value": "121 days", "label": "Contract extension"}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "The district rejected a sole offer, then attracted three bids.", "t0": 5.43, "t1": 8.85, "shot": "s1", "visual": {"type": "doc", "source": "rebid", "kicker": "The district rejected a sole offer and reopened competition", "text": "The rebid drew three firms", "mark": "The"}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "The winner bid $1,178,000. The work was scheduled to finish in September 2025.", "t0": 8.97, "t1": 14.88, "shot": "s2", "visual": {"type": "record", "source": "rebid", "layout": "table", "heading": "February competition", "context": "Lincoln High School · contract 6245", "rows": [{"label": "Lowest offer", "value": "$1,178,000"}, {"label": "Original scheduled finish", "value": "September 25, 2025"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The district cited underground utilities. The first extension added 66 days at no extra cost.", "t0": 15.1, "t1": 21.12, "shot": "s3", "visual": {"type": "doc", "source": "board25", "kicker": "Earlier extensions documented conditions encountered on site", "text": "First extension", "mark": "First"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "Later, investigations and revised work pushed the schedule into July.", "t0": 21.24, "t1": 24.91, "shot": "s4", "visual": {"type": "doc", "source": "board25", "kicker": "Earlier extensions documented conditions encountered on site", "text": "Site conditions and revised work", "mark": "Site"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "Seven changes raised the construction price by $225,393.", "t0": 25.03, "t1": 30.58, "shot": "s5", "visual": {"type": "record", "source": "mod7", "layout": "table", "heading": "Prime construction contract", "context": "Lincoln High School · contract 6245", "rows": [{"label": "Original", "value": "$1,178,000"}, {"label": "After change 7", "value": "$1,403,393"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The school board approved the seventh change in October.", "t0": 30.7, "t1": 33.33, "shot": "s6", "visual": {"type": "doc", "source": "mod7", "kicker": "Seven modifications increased the construction sum by $225,393", "text": "Consent calendar and vote", "mark": "Consent"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "The order started at August first and added 121 days. That reaches November thirtieth.", "t0": 33.45, "t1": 39.07, "shot": "s7", "visual": {"type": "record", "source": "mod7", "layout": "table", "heading": "Change order 7, page 2", "context": "Lincoln High School · contract 6245", "rows": [{"label": "Date before change", "value": "August 1, 2026"}, {"label": "Extension", "value": "121 days"}]}}, {"scene": "b", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "Yet the same page gives September thirtieth as the final date.", "t0": 39.19, "t1": 42.22, "shot": "s8", "visual": {"type": "record", "source": "mod7", "layout": "table", "heading": "Final dates in October", "context": "Lincoln High School · contract 6245", "rows": [{"label": "Change order, page 2", "value": "September 30, 2026"}, {"label": "Board service heading", "value": "November 30, 2026"}]}}, {"scene": "b", "kind": "bignum", "ref": ["suspicious[3]", "established[3]"], "text": "Even the earlier date was 370 days beyond the original target.", "t0": 42.34, "t1": 46.16, "shot": "s9", "visual": {"type": "bignum", "value": "370 days", "label": "The approved item points to two final dates, 61 days apart"}}, {"scene": "o", "kind": "record", "ref": ["suspicious[4]", "established[4]"], "text": "The state recorded two suspensions. The last restart was November tenth.", "t0": 46.38, "t1": 50.4, "shot": "s10", "visual": {"type": "record", "source": "field", "layout": "table", "heading": "State field review notices", "context": "Lincoln High School · contract 6245", "rows": [{"label": "June 1 to June 16", "value": "Suspension and restart"}, {"label": "October 20 to November 10", "value": "Suspension and restart"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[4]", "established[4]"], "text": "A separate inspection agreement allowed $11,440 for final checks and closeout.", "t0": 50.52, "t1": 56.0, "shot": "s11", "visual": {"type": "doc", "source": "field", "kicker": "A state field log records work restarting after the September date", "text": "Inspection agreement", "mark": "Inspection"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[4]", "established[4]"], "text": "The acceptance certificate and final payment ledger would show when construction actually finished.", "t0": 56.12, "t1": 60.72, "shot": "s12", "visual": {"type": "doc", "source": "field", "kicker": "A state field log records work restarting after the September date", "text": "Final acceptance and payment", "mark": "Final"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "A lead is a question, not an accusation.", "t0": 60.84, "t1": 63.2, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "The district rejected a sole offer and reopened competition", "b": "Earlier extensions documented conditions encountered on site", "o": "A state field log records work restarting after the September date"}, "look": "terminal", "hook": "person"}
+{
+ "id": "lincoln-school-generator-schedule-changes",
+ "title": "Lincoln High’s generator contract gives two finish dates after a year of extensions",
+ "seconds": 69.2,
+ "voice": "elevenlabs:iPYqcpY8j8Ap4jUf28I3",
+ "narrator": "Michael",
+ "tempo": 1.171,
+ "made": "2026-11-28",
+ "key": "00ad27b285a1b58f",
+ "words": 180,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "This is an investigative lead. Lincoln High School’s generator project had two final dates.",
+   "t0": 0.2,
+   "t1": 5.85,
+   "shot": "s0",
+   "visual": {
+    "type": "bignum",
+    "value": "121 days",
+    "label": "Contract extension"
+   },
+   "wt": [
+    0.0,
+    0.54,
+    0.73,
+    0.83,
+    1.48,
+    2.54,
+    2.87,
+    3.02,
+    3.41,
+    3.86,
+    4.27,
+    4.45,
+    4.85,
+    5.22
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The district rejected a sole offer, then attracted three bids.",
+   "t0": 5.97,
+   "t1": 9.08,
+   "shot": "s1",
+   "visual": {
+    "type": "doc",
+    "source": "rebid",
+    "kicker": "The district rejected a sole offer and reopened competition",
+    "text": "The rebid drew three firms",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.1,
+    0.46,
+    0.92,
+    1.0,
+    1.28,
+    1.82,
+    1.99,
+    2.39,
+    2.65
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The winner bid $1,178,000. The work was scheduled to finish in September 2025.",
+   "t0": 9.2,
+   "t1": 15.57,
+   "shot": "s2",
+   "visual": {
+    "type": "record",
+    "source": "rebid",
+    "layout": "table",
+    "heading": "February competition",
+    "context": "Lincoln High School · contract 6245",
+    "rows": [
+     {
+      "label": "Lowest offer",
+      "value": "$1,178,000"
+     },
+     {
+      "label": "Original scheduled finish",
+      "value": "September 25, 2025"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.43,
+    0.81,
+    1.19,
+    1.49,
+    1.77,
+    2.06,
+    2.42,
+    3.41,
+    3.57,
+    3.82,
+    3.96,
+    4.34,
+    4.43,
+    4.72,
+    4.81,
+    5.31,
+    5.67
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The district cited underground utilities. The first extension added 66 days at no extra cost.",
+   "t0": 15.79,
+   "t1": 22.66,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "board25",
+    "kicker": "Earlier extensions documented conditions encountered on site",
+    "text": "First extension",
+    "mark": "First"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.53,
+    0.97,
+    1.62,
+    2.69,
+    2.85,
+    3.1,
+    3.58,
+    3.9,
+    4.56,
+    5.2,
+    5.45,
+    5.92,
+    6.35
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Later, investigations and revised work pushed the schedule into July.",
+   "t0": 22.78,
+   "t1": 26.77,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "board25",
+    "kicker": "Earlier extensions documented conditions encountered on site",
+    "text": "Site conditions and revised work",
+    "mark": "Site"
+   },
+   "wt": [
+    0.0,
+    0.82,
+    1.62,
+    1.74,
+    2.23,
+    2.54,
+    2.86,
+    2.97,
+    3.37,
+    3.54
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "Seven changes raised the construction price by $225,393.",
+   "t0": 26.89,
+   "t1": 32.5,
+   "shot": "s5",
+   "visual": {
+    "type": "record",
+    "source": "mod7",
+    "layout": "table",
+    "heading": "Prime construction contract",
+    "context": "Lincoln High School · contract 6245",
+    "rows": [
+     {
+      "label": "Original",
+      "value": "$1,178,000"
+     },
+     {
+      "label": "After change 7",
+      "value": "$1,403,393"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.36,
+    0.8,
+    1.07,
+    1.16,
+    1.64,
+    1.91,
+    2.06,
+    2.28,
+    2.65,
+    3.18,
+    3.9,
+    4.14,
+    4.46,
+    5.11
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The school board approved the seventh change in October.",
+   "t0": 32.62,
+   "t1": 35.01,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "mod7",
+    "kicker": "Seven modifications increased the construction sum by $225,393",
+    "text": "Consent calendar and vote",
+    "mark": "Consent"
+   },
+   "wt": [
+    0.0,
+    0.11,
+    0.4,
+    0.65,
+    1.0,
+    1.09,
+    1.44,
+    1.83,
+    1.93
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The order started at August first and added 121 days. That reaches November thirtieth.",
+   "t0": 35.13,
+   "t1": 41.62,
+   "shot": "s7",
+   "visual": {
+    "type": "record",
+    "source": "mod7",
+    "layout": "table",
+    "heading": "Change order 7, page 2",
+    "context": "Lincoln High School · contract 6245",
+    "rows": [
+     {
+      "label": "Date before change",
+      "value": "August 1, 2026"
+     },
+     {
+      "label": "Extension",
+      "value": "121 days"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.47,
+    0.84,
+    0.97,
+    1.29,
+    1.86,
+    2.19,
+    2.5,
+    2.8,
+    3.2,
+    3.83,
+    5.07,
+    5.29,
+    5.63,
+    6.02
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "Yet the same page gives September thirtieth as the final date.",
+   "t0": 41.74,
+   "t1": 45.92,
+   "shot": "s8",
+   "visual": {
+    "type": "record",
+    "source": "mod7",
+    "layout": "table",
+    "heading": "Final dates in October",
+    "context": "Lincoln High School · contract 6245",
+    "rows": [
+     {
+      "label": "Change order, page 2",
+      "value": "September 30, 2026"
+     },
+     {
+      "label": "Board service heading",
+      "value": "November 30, 2026"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.21,
+    0.37,
+    0.76,
+    1.19,
+    1.43,
+    1.95,
+    2.83,
+    3.11,
+    3.3,
+    3.8
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "Even the earlier date was 370 days beyond the original target.",
+   "t0": 46.04,
+   "t1": 49.92,
+   "shot": "s9",
+   "visual": {
+    "type": "bignum",
+    "value": "370 days",
+    "label": "The approved item points to two final dates, 61 days apart"
+   },
+   "wt": [
+    0.0,
+    0.28,
+    0.42,
+    0.79,
+    1.04,
+    1.24,
+    1.57,
+    1.97,
+    2.31,
+    2.67,
+    2.98,
+    3.1,
+    3.48
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "record",
+   "ref": [
+    "suspicious[4]",
+    "established[4]"
+   ],
+   "text": "The state recorded two suspensions. The last restart was November tenth.",
+   "t0": 50.14,
+   "t1": 54.42,
+   "shot": "s10",
+   "visual": {
+    "type": "record",
+    "source": "field",
+    "layout": "table",
+    "heading": "State field review notices",
+    "context": "Lincoln High School · contract 6245",
+    "rows": [
+     {
+      "label": "June 1 to June 16",
+      "value": "Suspension and restart"
+     },
+     {
+      "label": "October 20 to November 10",
+      "value": "Suspension and restart"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.54,
+    0.99,
+    1.26,
+    2.41,
+    2.58,
+    2.89,
+    3.36,
+    3.52,
+    3.9
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[4]",
+    "established[4]"
+   ],
+   "text": "A separate inspection agreement allowed $11,440 for final checks and closeout.",
+   "t0": 54.54,
+   "t1": 60.86,
+   "shot": "s11",
+   "visual": {
+    "type": "doc",
+    "source": "field",
+    "kicker": "A state field log records work restarting after the September date",
+    "text": "Inspection agreement",
+    "mark": "Inspection"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.51,
+    1.03,
+    1.66,
+    2.12,
+    2.56,
+    3.0,
+    3.37,
+    3.8,
+    4.16,
+    4.88,
+    5.07,
+    5.39,
+    5.71,
+    5.82
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[4]",
+    "established[4]"
+   ],
+   "text": "The acceptance certificate and final payment ledger would show when construction actually finished.",
+   "t0": 60.98,
+   "t1": 66.06,
+   "shot": "s12",
+   "visual": {
+    "type": "doc",
+    "source": "field",
+    "kicker": "A state field log records work restarting after the September date",
+    "text": "Final acceptance and payment",
+    "mark": "Final"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.6,
+    1.12,
+    1.32,
+    1.71,
+    2.08,
+    2.8,
+    3.02,
+    3.3,
+    3.47,
+    4.09,
+    4.61
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "A lead is a question, not an accusation.",
+   "t0": 66.18,
+   "t1": 68.32,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.31,
+    0.41,
+    0.48,
+    1.21,
+    1.39,
+    1.48
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "The district rejected a sole offer and reopened competition",
+  "b": "Earlier extensions documented conditions encountered on site",
+  "o": "A state field log records work restarting after the September date"
+ },
+ "look": "terminal",
+ "hook": "person"
+}

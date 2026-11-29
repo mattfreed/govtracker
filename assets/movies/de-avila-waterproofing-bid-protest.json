@@ -1,1 +1,424 @@
-{"id": "de-avila-waterproofing-bid-protest", "title": "A bidder’s protest changed a school waterproofing award by $353,991", "seconds": 45.5, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "eac860bc28ed6d7a", "words": 133, "beats": [{"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "A school waterproofing project came in far above its original estimate.", "t0": 0.2, "t1": 3.81, "shot": "s0", "visual": {"type": "bignum", "value": "$353,991", "label": "Difference between bids"}}, {"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "The district’s estimate for two phases was $1,000,000.", "t0": 3.93, "t1": 7.31, "shot": "s1", "visual": {"type": "bignum", "value": "$1 million", "label": "The district estimated $1 million for two phases"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "Eight firms bid. Urban challenged Bana’s $1,560,389 offer.", "t0": 7.53, "t1": 12.3, "shot": "s2", "visual": {"type": "doc", "source": "ruling", "kicker": "Eight bidders responded, and the second bidder protested", "text": "Eight firms and one challenge", "mark": "Eight"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The district checked the evidence on sealant work and concrete repairs.", "t0": 12.42, "t1": 15.75, "shot": "s3", "visual": {"type": "doc", "source": "ruling", "kicker": "The district identified two missing qualifications", "text": "Specialist qualifications", "mark": "Specialist"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "It found missing proof of five years of comparable sealant experience.", "t0": 15.87, "t1": 19.33, "shot": "s4", "visual": {"type": "record", "source": "ruling", "layout": "table", "heading": "Bidder qualifications", "context": "School project 12367", "rows": [{"label": "Sealant installation", "value": "5 years required"}, {"label": "Concrete maintenance", "value": "Specialist evidence required"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "Other objections failed. The district accepted the veteran-business outreach evidence.", "t0": 19.45, "t1": 24.01, "shot": "s5", "visual": {"type": "doc", "source": "ruling", "kicker": "The district identified two missing qualifications", "text": "Outreach documentation accepted", "mark": "Outreach"}}, {"scene": "b", "kind": "bignum", "ref": ["suspicious[3]", "established[3]"], "text": "Urban won at $1,914,380.", "t0": 24.13, "t1": 26.73, "shot": "s6", "visual": {"type": "bignum", "value": "$1,914,380", "label": "The awarded bid exceeded the rejected one by $353,991"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "That was $353,991 above the rejected price.", "t0": 26.85, "t1": 31.55, "shot": "s7", "visual": {"type": "record", "source": "ruling", "layout": "table", "heading": "Bid prices", "context": "School project 12367", "rows": [{"label": "Bana · nonresponsive", "value": "$1,560,389"}, {"label": "Urban · accepted", "value": "$1,914,380"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[4]", "established[4]"], "text": "The district later moved $1,500,000 to a different maintenance fund.", "t0": 31.77, "t1": 36.06, "shot": "s8", "visual": {"type": "doc", "source": "board", "kicker": "The funding correction preserved the price as work continued", "text": "September funding correction", "mark": "September"}}, {"scene": "o", "kind": "record", "ref": ["suspicious[4]", "established[4]"], "text": "The total authorization stayed the same.", "t0": 36.18, "t1": 38.14, "shot": "s9", "visual": {"type": "record", "source": "board", "layout": "table", "heading": "September funding correction", "context": "School project 12367", "rows": [{"label": "Deferred Maintenance", "value": "$414,380"}, {"label": "Ongoing and Major Maintenance", "value": "$1,500,000"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[4]", "established[4]"], "text": "Work continued during the school year. The final payment remains to be checked.", "t0": 38.26, "t1": 42.28, "shot": "s10", "visual": {"type": "doc", "source": "board", "kicker": "The funding correction preserved the price as work continued", "text": "Project update", "mark": "Project"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 42.4, "t1": 44.62, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "The district estimated $1 million for two phases", "b": "Eight bidders responded, and the second bidder protested", "o": "The funding correction preserved the price as work continued"}, "look": "newsroom", "hook": "person"}
+{
+ "id": "de-avila-waterproofing-bid-protest",
+ "title": "A bidder’s protest changed a school waterproofing award by $353,991",
+ "seconds": 45.6,
+ "voice": "elevenlabs:exurTFaGNF2gnRcPNH8I",
+ "narrator": "Phil",
+ "made": "2026-11-28",
+ "key": "63933e009b08908d",
+ "words": 133,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "A school waterproofing project came in far above its original estimate.",
+   "t0": 0.2,
+   "t1": 3.89,
+   "shot": "s0",
+   "visual": {
+    "type": "bignum",
+    "value": "$353,991",
+    "label": "Difference between bids"
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.55,
+    1.18,
+    1.61,
+    1.85,
+    2.04,
+    2.34,
+    2.61,
+    2.76,
+    3.21
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The district’s estimate for two phases was $1,000,000.",
+   "t0": 4.01,
+   "t1": 7.43,
+   "shot": "s1",
+   "visual": {
+    "type": "bignum",
+    "value": "$1 million",
+    "label": "The district estimated $1 million for two phases"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.59,
+    1.01,
+    1.16,
+    1.38,
+    1.84,
+    2.0,
+    2.29,
+    2.52,
+    2.87
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Eight firms bid. Urban challenged Bana’s $1,560,389 offer.",
+   "t0": 7.65,
+   "t1": 11.91,
+   "shot": "s2",
+   "visual": {
+    "type": "doc",
+    "source": "ruling",
+    "kicker": "Eight bidders responded, and the second bidder protested",
+    "text": "Eight firms and one challenge",
+    "mark": "Eight"
+   },
+   "wt": [
+    0.0,
+    0.21,
+    0.53,
+    1.36,
+    1.7,
+    2.08,
+    2.38,
+    2.64,
+    2.84,
+    3.09,
+    3.34,
+    3.63,
+    3.95
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The district checked the evidence on sealant work and concrete repairs.",
+   "t0": 12.03,
+   "t1": 15.44,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "ruling",
+    "kicker": "The district identified two missing qualifications",
+    "text": "Specialist qualifications",
+    "mark": "Specialist"
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.55,
+    0.82,
+    0.94,
+    1.33,
+    1.5,
+    1.9,
+    2.15,
+    2.31,
+    2.8
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "It found missing proof of five years of comparable sealant experience.",
+   "t0": 15.56,
+   "t1": 19.45,
+   "shot": "s4",
+   "visual": {
+    "type": "record",
+    "source": "ruling",
+    "layout": "table",
+    "heading": "Bidder qualifications",
+    "context": "School project 12367",
+    "rows": [
+     {
+      "label": "Sealant installation",
+      "value": "5 years required"
+     },
+     {
+      "label": "Concrete maintenance",
+      "value": "Specialist evidence required"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.2,
+    0.51,
+    0.84,
+    1.18,
+    1.3,
+    1.59,
+    1.85,
+    1.98,
+    2.52,
+    2.93
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "Other objections failed. The district accepted the veteran-business outreach evidence.",
+   "t0": 19.57,
+   "t1": 24.33,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "ruling",
+    "kicker": "The district identified two missing qualifications",
+    "text": "Outreach documentation accepted",
+    "mark": "Outreach"
+   },
+   "wt": [
+    0.0,
+    0.25,
+    0.77,
+    1.73,
+    1.93,
+    2.37,
+    2.85,
+    2.95,
+    3.64,
+    4.02
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "Urban won at $1,914,380.",
+   "t0": 24.45,
+   "t1": 26.74,
+   "shot": "s6",
+   "visual": {
+    "type": "bignum",
+    "value": "$1,914,380",
+    "label": "The awarded bid exceeded the rejected one by $353,991"
+   },
+   "wt": [
+    0.0,
+    0.32,
+    0.51,
+    0.61,
+    0.87,
+    1.07,
+    1.33,
+    1.52,
+    1.81
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "That was $353,991 above the rejected price.",
+   "t0": 26.86,
+   "t1": 31.56,
+   "shot": "s7",
+   "visual": {
+    "type": "record",
+    "source": "ruling",
+    "layout": "table",
+    "heading": "Bid prices",
+    "context": "School project 12367",
+    "rows": [
+     {
+      "label": "Bana · nonresponsive",
+      "value": "$1,560,389"
+     },
+     {
+      "label": "Urban · accepted",
+      "value": "$1,914,380"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.18,
+    0.35,
+    0.61,
+    0.92,
+    1.47,
+    1.98,
+    2.2,
+    2.45,
+    2.93,
+    3.31,
+    3.57,
+    3.69,
+    4.17
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[4]",
+    "established[4]"
+   ],
+   "text": "The district later moved $1,500,000 to a different maintenance fund.",
+   "t0": 31.78,
+   "t1": 36.31,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "board",
+    "kicker": "The funding correction preserved the price as work continued",
+    "text": "September funding correction",
+    "mark": "September"
+   },
+   "wt": [
+    0.0,
+    0.22,
+    0.6,
+    0.85,
+    1.07,
+    1.33,
+    1.56,
+    1.86,
+    2.17,
+    2.48,
+    2.82,
+    2.96,
+    3.04,
+    3.37,
+    3.85
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "record",
+   "ref": [
+    "suspicious[4]",
+    "established[4]"
+   ],
+   "text": "The total authorization stayed the same.",
+   "t0": 36.43,
+   "t1": 38.29,
+   "shot": "s9",
+   "visual": {
+    "type": "record",
+    "source": "board",
+    "layout": "table",
+    "heading": "September funding correction",
+    "context": "School project 12367",
+    "rows": [
+     {
+      "label": "Deferred Maintenance",
+      "value": "$414,380"
+     },
+     {
+      "label": "Ongoing and Major Maintenance",
+      "value": "$1,500,000"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.44,
+    1.09,
+    1.36,
+    1.47
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[4]",
+    "established[4]"
+   ],
+   "text": "Work continued during the school year. The final payment remains to be checked.",
+   "t0": 38.41,
+   "t1": 42.25,
+   "shot": "s10",
+   "visual": {
+    "type": "doc",
+    "source": "board",
+    "kicker": "The funding correction preserved the price as work continued",
+    "text": "Project update",
+    "mark": "Project"
+   },
+   "wt": [
+    0.0,
+    0.29,
+    0.77,
+    1.0,
+    1.11,
+    1.42,
+    1.98,
+    2.16,
+    2.49,
+    2.86,
+    3.2,
+    3.3,
+    3.42
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 42.37,
+   "t1": 44.74,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.32,
+    0.72,
+    0.94,
+    1.27,
+    1.38,
+    1.49,
+    1.76,
+    2.01
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "The district estimated $1 million for two phases",
+  "b": "Eight bidders responded, and the second bidder protested",
+  "o": "The funding correction preserved the price as work continued"
+ },
+ "look": "newsroom",
+ "hook": "person"
+}

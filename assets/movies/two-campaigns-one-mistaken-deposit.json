@@ -1,1 +1,398 @@
-{"id": "two-campaigns-one-mistaken-deposit", "title": "Seven checks for Breed went into another campaign’s bank account for two days", "seconds": 46.3, "voice": "tinyvoca:F2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "7cf5b91b3cad5caa", "words": 128, "beats": [{"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "Seven contributions totaling $2,350 went into the wrong San Francisco campaign account.", "t0": 0.2, "t1": 6.39, "shot": "s0", "visual": {"type": "record", "source": "deposit", "layout": "table", "heading": "Seven contributions", "context": "One deposit", "rows": [{"label": "Amount", "value": "$2,350"}]}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "They were intended for London Breed and deposited in Vallie Brown’s campaign account.", "t0": 6.51, "t1": 10.69, "shot": "s1", "visual": {"type": "doc", "source": "deposit", "kicker": "Seven checks landed in the wrong campaign account", "text": "Campaign accounts", "mark": "Campaign"}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "Both committees used the same firm.", "t0": 10.81, "t1": 12.62, "shot": "s2", "visual": {"type": "doc", "source": "deposit", "kicker": "Seven checks landed in the wrong campaign account", "text": "Same firm", "mark": "Same"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "The bank records show $2,350 left that account within 48 hours.", "t0": 12.84, "t1": 17.94, "shot": "s3", "visual": {"type": "record", "source": "deposit", "layout": "table", "heading": "Campaign bank account", "context": "Two dated movements", "rows": [{"label": "Deposit", "value": "November 4"}, {"label": "Withdrawal", "value": "November 6"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The auditor accepted the explanation that the deposit was a mistake.", "t0": 18.06, "t1": 21.51, "shot": "s4", "visual": {"type": "doc", "source": "deposit", "kicker": "The bank records showed a withdrawal two days later", "text": "Deposit error", "mark": "Deposit"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "Ethics said the deposit and its return had to be disclosed by January 31, 2020.", "t0": 21.63, "t1": 26.81, "shot": "s5", "visual": {"type": "record", "source": "law", "layout": "table", "heading": "Campaign disclosures", "context": "Reporting requirements", "rows": [{"label": "Deposit", "value": "Schedule A"}, {"label": "Return", "value": "Schedule E"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The campaign said reporting the money as contributions would misrepresent donor intent.", "t0": 26.93, "t1": 31.31, "shot": "s6", "visual": {"type": "doc", "source": "law", "kicker": "The campaign and auditor disagreed about what had to be reported", "text": "Campaign response", "mark": "Campaign"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "A separate mailing disclosure was due October 27 and appeared October 28.", "t0": 31.53, "t1": 36.19, "shot": "s7", "visual": {"type": "doc", "source": "response", "kicker": "A separate mailing was late by one day", "text": "Mailing disclosure", "mark": "Mailing"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The auditor otherwise found substantial compliance.", "t0": 36.31, "t1": 39.13, "shot": "s8", "visual": {"type": "doc", "source": "response", "kicker": "A separate mailing was late by one day", "text": "Audit conclusion", "mark": "Audit"}}, {"scene": "o", "kind": "quote", "ref": ["suspicious[3]", "established[3]"], "text": "The public audit identified no penalty or public funding loss.", "t0": 39.25, "t1": 42.77, "shot": "s9", "visual": {"type": "quote", "line": "Public funds"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 42.89, "t1": 45.37, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "Seven checks landed in the wrong campaign account", "b": "The bank records showed a withdrawal two days later", "o": "A separate mailing was late by one day"}, "look": "midnight", "hook": "question"}
+{
+ "id": "two-campaigns-one-mistaken-deposit",
+ "title": "Seven checks for Breed went into another campaign’s bank account for two days",
+ "seconds": 52.7,
+ "voice": "elevenlabs:iPYqcpY8j8Ap4jUf28I3",
+ "narrator": "Michael",
+ "tempo": 1.035,
+ "made": "2026-11-28",
+ "key": "4545cd812574ce82",
+ "words": 128,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Seven contributions totaling $2,350 went into the wrong San Francisco campaign account.",
+   "t0": 0.2,
+   "t1": 7.05,
+   "shot": "s0",
+   "visual": {
+    "type": "record",
+    "source": "deposit",
+    "layout": "table",
+    "heading": "Seven contributions",
+    "context": "One deposit",
+    "rows": [
+     {
+      "label": "Amount",
+      "value": "$2,350"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.39,
+    1.09,
+    1.51,
+    1.75,
+    2.15,
+    2.42,
+    2.74,
+    3.1,
+    4.04,
+    4.29,
+    4.48,
+    4.62,
+    5.13,
+    5.39,
+    5.98,
+    6.45
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "They were intended for London Breed and deposited in Vallie Brown’s campaign account.",
+   "t0": 7.17,
+   "t1": 11.36,
+   "shot": "s1",
+   "visual": {
+    "type": "doc",
+    "source": "deposit",
+    "kicker": "Seven checks landed in the wrong campaign account",
+    "text": "Campaign accounts",
+    "mark": "Campaign"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.3,
+    0.72,
+    0.87,
+    1.2,
+    1.66,
+    1.86,
+    2.44,
+    2.56,
+    2.87,
+    3.3,
+    3.75
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Both committees used the same firm.",
+   "t0": 11.48,
+   "t1": 13.49,
+   "shot": "s2",
+   "visual": {
+    "type": "doc",
+    "source": "deposit",
+    "kicker": "Seven checks landed in the wrong campaign account",
+    "text": "Same firm",
+    "mark": "Same"
+   },
+   "wt": [
+    0.0,
+    0.34,
+    0.81,
+    1.04,
+    1.17,
+    1.52
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The bank records show $2,350 left that account within 48 hours.",
+   "t0": 13.71,
+   "t1": 20.53,
+   "shot": "s3",
+   "visual": {
+    "type": "record",
+    "source": "deposit",
+    "layout": "table",
+    "heading": "Campaign bank account",
+    "context": "Two dated movements",
+    "rows": [
+     {
+      "label": "Deposit",
+      "value": "November 4"
+     },
+     {
+      "label": "Withdrawal",
+      "value": "November 6"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.47,
+    0.92,
+    1.3,
+    1.6,
+    2.08,
+    2.39,
+    2.74,
+    3.13,
+    3.93,
+    4.26,
+    4.41,
+    5.33,
+    5.76,
+    6.3
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The auditor accepted the explanation that the deposit was a mistake.",
+   "t0": 20.65,
+   "t1": 24.75,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "deposit",
+    "kicker": "The bank records showed a withdrawal two days later",
+    "text": "Deposit error",
+    "mark": "Deposit"
+   },
+   "wt": [
+    0.0,
+    0.17,
+    0.57,
+    1.07,
+    1.2,
+    2.29,
+    2.51,
+    2.63,
+    3.22,
+    3.41,
+    3.49
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "Ethics said the deposit and its return had to be disclosed by January 31, 2020.",
+   "t0": 24.87,
+   "t1": 31.48,
+   "shot": "s5",
+   "visual": {
+    "type": "record",
+    "source": "law",
+    "layout": "table",
+    "heading": "Campaign disclosures",
+    "context": "Reporting requirements",
+    "rows": [
+     {
+      "label": "Deposit",
+      "value": "Schedule A"
+     },
+     {
+      "label": "Return",
+      "value": "Schedule E"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.43,
+    1.14,
+    1.31,
+    1.87,
+    2.05,
+    2.18,
+    3.0,
+    3.19,
+    3.28,
+    3.38,
+    4.05,
+    4.24,
+    4.72,
+    5.92,
+    6.31
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The campaign said reporting the money as contributions would misrepresent donor intent.",
+   "t0": 31.6,
+   "t1": 36.48,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "law",
+    "kicker": "The campaign and auditor disagreed about what had to be reported",
+    "text": "Campaign response",
+    "mark": "Campaign"
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.79,
+    1.12,
+    1.65,
+    1.76,
+    2.04,
+    2.2,
+    3.0,
+    3.2,
+    3.98,
+    4.35
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "A separate mailing disclosure was due October 27 and appeared October 28.",
+   "t0": 36.7,
+   "t1": 42.35,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "response",
+    "kicker": "A separate mailing was late by one day",
+    "text": "Mailing disclosure",
+    "mark": "Mailing"
+   },
+   "wt": [
+    0.0,
+    0.18,
+    0.66,
+    1.06,
+    1.69,
+    1.92,
+    2.22,
+    2.78,
+    3.69,
+    3.88,
+    4.4,
+    4.98
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The auditor otherwise found substantial compliance.",
+   "t0": 42.47,
+   "t1": 45.44,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "response",
+    "kicker": "A separate mailing was late by one day",
+    "text": "Audit conclusion",
+    "mark": "Audit"
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.64,
+    1.19,
+    1.52,
+    2.22
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "quote",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The public audit identified no penalty or public funding loss.",
+   "t0": 45.56,
+   "t1": 49.16,
+   "shot": "s9",
+   "visual": {
+    "type": "quote",
+    "line": "Public funds"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.49,
+    0.85,
+    1.54,
+    1.79,
+    2.27,
+    2.45,
+    2.82,
+    3.17
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 49.28,
+   "t1": 51.83,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.44,
+    0.89,
+    1.07,
+    1.36,
+    1.44,
+    1.54,
+    1.8,
+    2.09
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "Seven checks landed in the wrong campaign account",
+  "b": "The bank records showed a withdrawal two days later",
+  "o": "A separate mailing was late by one day"
+ },
+ "look": "midnight",
+ "hook": "question"
+}

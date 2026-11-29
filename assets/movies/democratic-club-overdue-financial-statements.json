@@ -1,1 +1,465 @@
-{"id": "democratic-club-overdue-financial-statements", "title": "Three missing campaign reports led to a $3 penalty and an order to explain the cash", "seconds": 48.2, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "261f60dd6d99a751", "words": 134, "beats": [{"scene": "p", "kind": "hook", "ref": ["suspicious[0]", "established[0]"], "text": "The club’s last timely campaign report showed more than five thousand dollars in cash.", "t0": 0.2, "t1": 4.53, "shot": "s0", "visual": {"type": "hook", "words": ["Three", "missing", "statements"], "sub": "The last timely filing showed cash still on hand"}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "It filed before the election in October 2012.", "t0": 4.65, "t1": 7.26, "shot": "s1", "visual": {"type": "record", "source": "last", "layout": "table", "heading": "October 2012 report", "context": "Campaign records", "rows": [{"label": "Reported cash", "value": "$5,216.51"}, {"label": "Filed", "value": "Before the election"}]}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "By January 2014, three deadlines had passed without the required financial statements.", "t0": 7.48, "t1": 12.37, "shot": "s2", "visual": {"type": "record", "source": "order", "layout": "table", "heading": "Three filing deadlines", "context": "Campaign records", "rows": [{"label": "First report", "value": "January 31, 2013"}, {"label": "Second report", "value": "July 31, 2013"}, {"label": "Third report", "value": "January 31, 2014"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The treasurer said she had resigned verbally. The committee remained registered.", "t0": 12.49, "t1": 16.52, "shot": "s3", "visual": {"type": "doc", "source": "charges", "kicker": "Three semiannual deadlines passed", "text": "The registration stayed open", "mark": "The"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "At the hearing, the enforcement staff requested $3,000.", "t0": 16.64, "t1": 20.42, "shot": "s4", "visual": {"type": "doc", "source": "hearing", "kicker": "Commissioners credited the treasurer’s efforts", "text": "The staff recommendation", "mark": "The"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "Commissioners found all three violations. They credited the treasurer’s good-faith efforts.", "t0": 20.54, "t1": 25.21, "shot": "s5", "visual": {"type": "record", "source": "brief", "layout": "table", "heading": "At the hearing", "context": "Campaign records", "rows": [{"label": "Requested per count", "value": "$1,000"}, {"label": "Requested total", "value": "$3,000"}]}}, {"scene": "b", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "They assessed $3 in total, and ordered the missing paperwork.", "t0": 25.33, "t1": 28.61, "shot": "s6", "visual": {"type": "record", "source": "order", "layout": "table", "heading": "Final decision", "context": "Campaign records", "rows": [{"label": "Violations", "value": "3"}, {"label": "Penalty per count", "value": "$1"}, {"label": "Assessed total", "value": "$3"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[4]", "established[4]"], "text": "Seven days after the vote, two financial statements appeared.", "t0": 28.83, "t1": 32.02, "shot": "s7", "visual": {"type": "doc", "source": "june", "kicker": "The committee filed a financial and organizational closeout", "text": "January 30, 2017", "mark": "January"}}, {"scene": "o", "kind": "record", "ref": ["suspicious[4]", "established[4]"], "text": "The closing statement grouped the entire balance under payments smaller than one hundred dollars.", "t0": 32.14, "t1": 36.71, "shot": "s8", "visual": {"type": "record", "source": "june", "layout": "table", "heading": "Closing financial statement", "context": "Campaign records", "rows": [{"label": "Cash carried forward", "value": "$5,216.51"}, {"label": "Unitemized payments", "value": "$5,216.51"}, {"label": "Cash at termination", "value": "Zero"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[4]", "established[4]"], "text": "The closing form showed zero cash and zero outstanding debt.", "t0": 36.83, "t1": 40.18, "shot": "s9", "visual": {"type": "doc", "source": "june", "kicker": "The committee filed a financial and organizational closeout", "text": "June 2013 closing statement", "mark": "June"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[4]", "established[4]"], "text": "The filing gives one total. Individual receipts would show who received those payments.", "t0": 40.3, "t1": 44.95, "shot": "s10", "visual": {"type": "doc", "source": "june", "kicker": "The committee filed a financial and organizational closeout", "text": "What the filing leaves open", "mark": "What"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 45.07, "t1": 47.29, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "The last timely filing showed cash still on hand", "b": "Three semiannual deadlines passed", "o": "The committee filed a financial and organizational closeout"}, "look": "terminal", "hook": "document"}
+{
+ "id": "democratic-club-overdue-financial-statements",
+ "title": "Three missing campaign reports led to a $3 penalty and an order to explain the cash",
+ "seconds": 46.9,
+ "voice": "elevenlabs:9PVP7ENhDskL0KYHAKtD",
+ "narrator": "Jerry B.",
+ "made": "2026-11-28",
+ "key": "720419e57b62bdb7",
+ "words": 134,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "hook",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The club’s last timely campaign report showed more than five thousand dollars in cash.",
+   "t0": 0.2,
+   "t1": 4.39,
+   "shot": "s0",
+   "visual": {
+    "type": "hook",
+    "words": [
+     "Three",
+     "missing",
+     "statements"
+    ],
+    "sub": "The last timely filing showed cash still on hand"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.51,
+    0.81,
+    1.17,
+    1.62,
+    1.98,
+    2.26,
+    2.42,
+    2.61,
+    2.92,
+    3.31,
+    3.65,
+    3.77
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "It filed before the election in October 2012.",
+   "t0": 4.51,
+   "t1": 7.09,
+   "shot": "s1",
+   "visual": {
+    "type": "record",
+    "source": "last",
+    "layout": "table",
+    "heading": "October 2012 report",
+    "context": "Campaign records",
+    "rows": [
+     {
+      "label": "Reported cash",
+      "value": "$5,216.51"
+     },
+     {
+      "label": "Filed",
+      "value": "Before the election"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.45,
+    0.73,
+    0.85,
+    1.28,
+    1.42,
+    1.89,
+    2.17
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "By January 2014, three deadlines had passed without the required financial statements.",
+   "t0": 7.31,
+   "t1": 12.5,
+   "shot": "s2",
+   "visual": {
+    "type": "record",
+    "source": "order",
+    "layout": "table",
+    "heading": "Three filing deadlines",
+    "context": "Campaign records",
+    "rows": [
+     {
+      "label": "First report",
+      "value": "January 31, 2013"
+     },
+     {
+      "label": "Second report",
+      "value": "July 31, 2013"
+     },
+     {
+      "label": "Third report",
+      "value": "January 31, 2014"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.18,
+    0.69,
+    0.99,
+    2.01,
+    2.32,
+    2.81,
+    2.95,
+    3.27,
+    3.59,
+    3.73,
+    4.17,
+    4.67
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The treasurer said she had resigned verbally. The committee remained registered.",
+   "t0": 12.62,
+   "t1": 16.54,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "charges",
+    "kicker": "Three semiannual deadlines passed",
+    "text": "The registration stayed open",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.63,
+    0.85,
+    0.99,
+    1.11,
+    1.55,
+    2.48,
+    2.65,
+    3.04,
+    3.42
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "At the hearing, the enforcement staff requested $3,000.",
+   "t0": 16.66,
+   "t1": 20.29,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "hearing",
+    "kicker": "Commissioners credited the treasurer’s efforts",
+    "text": "The staff recommendation",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.18,
+    0.29,
+    0.85,
+    0.99,
+    1.53,
+    1.87,
+    2.37,
+    2.7,
+    3.16
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "Commissioners found all three violations. They credited the treasurer’s good-faith efforts.",
+   "t0": 20.41,
+   "t1": 24.83,
+   "shot": "s5",
+   "visual": {
+    "type": "record",
+    "source": "brief",
+    "layout": "table",
+    "heading": "At the hearing",
+    "context": "Campaign records",
+    "rows": [
+     {
+      "label": "Requested per count",
+      "value": "$1,000"
+     },
+     {
+      "label": "Requested total",
+      "value": "$3,000"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.6,
+    0.91,
+    1.08,
+    1.32,
+    2.31,
+    2.51,
+    2.94,
+    3.06,
+    3.53,
+    4.04
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "They assessed $3 in total, and ordered the missing paperwork.",
+   "t0": 24.95,
+   "t1": 28.02,
+   "shot": "s6",
+   "visual": {
+    "type": "record",
+    "source": "order",
+    "layout": "table",
+    "heading": "Final decision",
+    "context": "Campaign records",
+    "rows": [
+     {
+      "label": "Violations",
+      "value": "3"
+     },
+     {
+      "label": "Penalty per count",
+      "value": "$1"
+     },
+     {
+      "label": "Assessed total",
+      "value": "$3"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.52,
+    0.76,
+    1.11,
+    1.22,
+    1.64,
+    1.89,
+    2.14,
+    2.26,
+    2.56
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[4]",
+    "established[4]"
+   ],
+   "text": "Seven days after the vote, two financial statements appeared.",
+   "t0": 28.24,
+   "t1": 31.58,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "june",
+    "kicker": "The committee filed a financial and organizational closeout",
+    "text": "January 30, 2017",
+    "mark": "January"
+   },
+   "wt": [
+    0.0,
+    0.35,
+    0.59,
+    0.85,
+    0.97,
+    1.67,
+    1.93,
+    2.46,
+    2.89
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "record",
+   "ref": [
+    "suspicious[4]",
+    "established[4]"
+   ],
+   "text": "The closing statement grouped the entire balance under payments smaller than one hundred dollars.",
+   "t0": 31.7,
+   "t1": 35.95,
+   "shot": "s8",
+   "visual": {
+    "type": "record",
+    "source": "june",
+    "layout": "table",
+    "heading": "Closing financial statement",
+    "context": "Campaign records",
+    "rows": [
+     {
+      "label": "Cash carried forward",
+      "value": "$5,216.51"
+     },
+     {
+      "label": "Unitemized payments",
+      "value": "$5,216.51"
+     },
+     {
+      "label": "Cash at termination",
+      "value": "Zero"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.52,
+    0.91,
+    1.18,
+    1.31,
+    1.76,
+    2.13,
+    2.37,
+    2.75,
+    3.14,
+    3.34,
+    3.54,
+    3.8
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[4]",
+    "established[4]"
+   ],
+   "text": "The closing form showed zero cash and zero outstanding debt.",
+   "t0": 36.07,
+   "t1": 39.02,
+   "shot": "s9",
+   "visual": {
+    "type": "doc",
+    "source": "june",
+    "kicker": "The committee filed a financial and organizational closeout",
+    "text": "June 2013 closing statement",
+    "mark": "June"
+   },
+   "wt": [
+    0.0,
+    0.11,
+    0.49,
+    0.77,
+    1.02,
+    1.36,
+    1.7,
+    1.84,
+    2.17,
+    2.71
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[4]",
+    "established[4]"
+   ],
+   "text": "The filing gives one total. Individual receipts would show who received those payments.",
+   "t0": 39.14,
+   "t1": 43.74,
+   "shot": "s10",
+   "visual": {
+    "type": "doc",
+    "source": "june",
+    "kicker": "The committee filed a financial and organizational closeout",
+    "text": "What the filing leaves open",
+    "mark": "What"
+   },
+   "wt": [
+    0.0,
+    0.1,
+    0.48,
+    0.74,
+    0.95,
+    1.87,
+    2.48,
+    2.92,
+    3.12,
+    3.39,
+    3.57,
+    3.93,
+    4.14
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 43.86,
+   "t1": 45.97,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.32,
+    0.63,
+    0.79,
+    1.03,
+    1.11,
+    1.21,
+    1.47,
+    1.75
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "The last timely filing showed cash still on hand",
+  "b": "Three semiannual deadlines passed",
+  "o": "The committee filed a financial and organizational closeout"
+ },
+ "look": "terminal",
+ "hook": "document"
+}

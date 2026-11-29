@@ -1,1 +1,405 @@
-{"id": "leno-campaign-forfeiture-and-mailings", "title": "Mark Leno’s campaign reported a $750 forfeiture and $650 for late mailing disclosures", "seconds": 45.8, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "b21d360ceb862d0e", "words": 140, "beats": [{"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "Two donors exceeded the $500 limit in Mark Leno’s mayoral campaign.", "t0": 0.2, "t1": 4.29, "shot": "s0", "visual": {"type": "bignum", "value": "$750", "label": "Contribution forfeiture"}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "Their combined excess was $750.", "t0": 4.41, "t1": 7.08, "shot": "s1", "visual": {"type": "record", "source": "limits", "layout": "table", "heading": "Contribution cap", "context": "Two contributors", "rows": [{"label": "First excess", "value": "$500"}, {"label": "Second excess", "value": "$250"}]}}, {"scene": "b", "kind": "bignum", "ref": ["suspicious[1]", "established[1]"], "text": "Two mass mailing reports were late. The auditor counted 25 days for one.", "t0": 7.3, "t1": 11.6, "shot": "s2", "visual": {"type": "bignum", "value": "25 days", "label": "Late mailing report"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The other was one day late. The auditor calculated a $650 fee.", "t0": 11.72, "t1": 16.3, "shot": "s3", "visual": {"type": "doc", "source": "limits", "kicker": "Two mass mailing reports missed their deadlines", "text": "Filing fee", "mark": "Filing"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The committee said it sent two checks to San Francisco’s General Fund.", "t0": 16.42, "t1": 19.86, "shot": "s4", "visual": {"type": "doc", "source": "forfeit", "kicker": "The committee reported both payments to the General Fund", "text": "General Fund", "mark": "General"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "Its public filing shows $750 and $650 going to the same payee.", "t0": 19.98, "t1": 25.27, "shot": "s5", "visual": {"type": "record", "source": "payments", "layout": "table", "heading": "General Fund", "context": "October 16, 2020", "rows": [{"label": "Forfeiture", "value": "$750"}, {"label": "Late fee", "value": "$650"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "Together they total $1,400. A City deposit record would show when the checks cleared.", "t0": 25.39, "t1": 31.04, "shot": "s6", "visual": {"type": "doc", "source": "forfeit", "kicker": "The committee reported both payments to the General Fund", "text": "Deposit record", "mark": "Deposit"}}, {"scene": "o", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "A separate $1,000 agreement concerned a campaign sign.", "t0": 31.26, "t1": 34.56, "shot": "s7", "visual": {"type": "record", "source": "sign", "layout": "table", "heading": "Separate sign agreement", "context": "2018", "rows": [{"label": "Penalty", "value": "$1,000"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The sign omitted the reference to the City’s financial-disclosures website.", "t0": 34.68, "t1": 38.24, "shot": "s8", "visual": {"type": "doc", "source": "sign", "kicker": "A separate agreement concerned a campaign sign", "text": "Sign disclaimer", "mark": "Sign"}}, {"scene": "o", "kind": "quote", "ref": ["suspicious[3]", "established[3]"], "text": "The disclosure shows another $1,000 payment to the City without its purpose.", "t0": 38.36, "t1": 42.58, "shot": "s9", "visual": {"type": "quote", "line": "City payment"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 42.7, "t1": 44.92, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "Two donors exceeded the 2018 contribution cap", "b": "Two mass mailing reports missed their deadlines", "o": "A separate agreement concerned a campaign sign"}, "look": "newsroom", "hook": "number"}
+{
+ "id": "leno-campaign-forfeiture-and-mailings",
+ "title": "Mark Leno’s campaign reported a $750 forfeiture and $650 for late mailing disclosures",
+ "seconds": 45.7,
+ "voice": "elevenlabs:9PVP7ENhDskL0KYHAKtD",
+ "narrator": "Jerry B.",
+ "made": "2026-11-28",
+ "key": "282afdcb94d40e61",
+ "words": 140,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Two donors exceeded the $500 limit in Mark Leno’s mayoral campaign.",
+   "t0": 0.2,
+   "t1": 4.11,
+   "shot": "s0",
+   "visual": {
+    "type": "bignum",
+    "value": "$750",
+    "label": "Contribution forfeiture"
+   },
+   "wt": [
+    0.0,
+    0.21,
+    0.6,
+    1.01,
+    1.14,
+    1.43,
+    1.69,
+    2.06,
+    2.31,
+    2.42,
+    2.7,
+    3.04,
+    3.36
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Their combined excess was $750.",
+   "t0": 4.23,
+   "t1": 6.85,
+   "shot": "s1",
+   "visual": {
+    "type": "record",
+    "source": "limits",
+    "layout": "table",
+    "heading": "Contribution cap",
+    "context": "Two contributors",
+    "rows": [
+     {
+      "label": "First excess",
+      "value": "$500"
+     },
+     {
+      "label": "Second excess",
+      "value": "$250"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.17,
+    0.67,
+    1.11,
+    1.28,
+    1.61,
+    1.88,
+    2.19
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Two mass mailing reports were late. The auditor counted 25 days for one.",
+   "t0": 7.07,
+   "t1": 11.3,
+   "shot": "s2",
+   "visual": {
+    "type": "bignum",
+    "value": "25 days",
+    "label": "Late mailing report"
+   },
+   "wt": [
+    0.0,
+    0.25,
+    0.53,
+    0.84,
+    1.18,
+    1.34,
+    2.01,
+    2.19,
+    2.56,
+    2.88,
+    3.51,
+    3.77,
+    3.95
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The other was one day late. The auditor calculated a $650 fee.",
+   "t0": 11.42,
+   "t1": 15.93,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "limits",
+    "kicker": "Two mass mailing reports missed their deadlines",
+    "text": "Filing fee",
+    "mark": "Filing"
+   },
+   "wt": [
+    0.0,
+    0.17,
+    0.4,
+    0.58,
+    0.78,
+    1.01,
+    1.73,
+    1.91,
+    2.28,
+    2.88,
+    2.96,
+    3.22,
+    3.5,
+    3.81,
+    4.17
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The committee said it sent two checks to San Francisco’s General Fund.",
+   "t0": 16.05,
+   "t1": 19.41,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "forfeit",
+    "kicker": "The committee reported both payments to the General Fund",
+    "text": "General Fund",
+    "mark": "General"
+   },
+   "wt": [
+    0.0,
+    0.11,
+    0.5,
+    0.71,
+    0.85,
+    1.09,
+    1.33,
+    1.66,
+    1.79,
+    2.01,
+    2.63,
+    2.96
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "Its public filing shows $750 and $650 going to the same payee.",
+   "t0": 19.53,
+   "t1": 24.91,
+   "shot": "s5",
+   "visual": {
+    "type": "record",
+    "source": "payments",
+    "layout": "table",
+    "heading": "General Fund",
+    "context": "October 16, 2020",
+    "rows": [
+     {
+      "label": "Forfeiture",
+      "value": "$750"
+     },
+     {
+      "label": "Late fee",
+      "value": "$650"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.21,
+    0.55,
+    0.95,
+    1.19,
+    1.51,
+    1.78,
+    2.1,
+    2.55,
+    2.79,
+    3.07,
+    3.34,
+    3.62,
+    4.02,
+    4.32,
+    4.42,
+    4.55,
+    4.85
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "Together they total $1,400. A City deposit record would show when the checks cleared.",
+   "t0": 25.03,
+   "t1": 30.54,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "forfeit",
+    "kicker": "The committee reported both payments to the General Fund",
+    "text": "Deposit record",
+    "mark": "Deposit"
+   },
+   "wt": [
+    0.0,
+    0.42,
+    0.6,
+    0.95,
+    1.15,
+    1.57,
+    1.8,
+    2.07,
+    2.92,
+    3.09,
+    3.34,
+    3.81,
+    4.12,
+    4.32,
+    4.57,
+    4.74,
+    4.84,
+    5.17
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "A separate $1,000 agreement concerned a campaign sign.",
+   "t0": 30.76,
+   "t1": 34.18,
+   "shot": "s7",
+   "visual": {
+    "type": "record",
+    "source": "sign",
+    "layout": "table",
+    "heading": "Separate sign agreement",
+    "context": "2018",
+    "rows": [
+     {
+      "label": "Penalty",
+      "value": "$1,000"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.53,
+    0.72,
+    1.11,
+    1.46,
+    1.9,
+    2.38,
+    2.47,
+    3.01
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The sign omitted the reference to the City’s financial-disclosures website.",
+   "t0": 34.3,
+   "t1": 37.9,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "sign",
+    "kicker": "A separate agreement concerned a campaign sign",
+    "text": "Sign disclaimer",
+    "mark": "Sign"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.43,
+    0.77,
+    0.91,
+    1.3,
+    1.43,
+    1.56,
+    1.91,
+    3.04
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "quote",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The disclosure shows another $1,000 payment to the City without its purpose.",
+   "t0": 38.02,
+   "t1": 42.52,
+   "shot": "s9",
+   "visual": {
+    "type": "quote",
+    "line": "City payment"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.73,
+    1.02,
+    1.41,
+    1.64,
+    2.05,
+    2.41,
+    2.75,
+    2.87,
+    3.0,
+    3.49,
+    3.88,
+    4.04
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 42.64,
+   "t1": 44.75,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.32,
+    0.63,
+    0.79,
+    1.03,
+    1.11,
+    1.21,
+    1.47,
+    1.75
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "Two donors exceeded the 2018 contribution cap",
+  "b": "Two mass mailing reports missed their deadlines",
+  "o": "A separate agreement concerned a campaign sign"
+ },
+ "look": "newsroom",
+ "hook": "number"
+}

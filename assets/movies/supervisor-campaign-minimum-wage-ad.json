@@ -1,1 +1,379 @@
-{"id": "supervisor-campaign-minimum-wage-ad", "title": "A supervisor’s campaign spent $28,042 on a minimum wage ballot ad", "seconds": 47.2, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "63c915a0130cc35b", "words": 143, "beats": [{"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "A supervisor’s campaign spent $28,042 on a minimum wage television ad.", "t0": 0.2, "t1": 5.24, "shot": "s0", "visual": {"type": "bignum", "value": "$28,042", "label": "Minimum wage television advertising"}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "Production cost $7,500. Airing the ad cost $20,542.", "t0": 5.36, "t1": 11.7, "shot": "s1", "visual": {"type": "record", "source": "order", "layout": "table", "heading": "Cost of the television ad", "context": "Campaign spending and ballot measures", "rows": [{"label": "Production", "value": "$7,500"}, {"label": "Airing", "value": "$20,542"}, {"label": "Two expenses", "value": "$28,042"}]}}, {"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "The commercial ran about 114 times. It identified the campaign that paid for it.", "t0": 11.82, "t1": 16.89, "shot": "s2", "visual": {"type": "bignum", "value": "114", "label": "Television airings"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The campaign was formed to elect a supervisor. The ad asked voters to pass Proposition J.", "t0": 17.11, "t1": 22.38, "shot": "s3", "visual": {"type": "doc", "source": "order", "kicker": "The Commission applied the rule tied to the declared candidate election", "text": "Two different contests", "mark": "Two"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "In 2015, the Ethics Commission approved a $2,500 penalty.", "t0": 22.5, "t1": 27.07, "shot": "s4", "visual": {"type": "doc", "source": "order", "kicker": "The Commission applied the rule tied to the declared candidate election", "text": "The Commission decision", "mark": "The"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "Kim said she believed she could fund the ad because she authored the measure.", "t0": 27.19, "t1": 30.46, "shot": "s5", "visual": {"type": "doc", "source": "response", "kicker": "The order recorded the candidate’s explanation", "text": "The candidate response", "mark": "The"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The order described the violation as isolated and negligent.", "t0": 30.58, "t1": 33.61, "shot": "s6", "visual": {"type": "doc", "source": "response", "kicker": "The order recorded the candidate’s explanation", "text": "The signed order", "mark": "The"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The campaign later reported a $2,500 payment to the City and Ethics Commission.", "t0": 33.83, "t1": 38.79, "shot": "s7", "visual": {"type": "doc", "source": "form", "kicker": "A filing shows a payment matching the penalty", "text": "The July payment", "mark": "The"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The original filing shows the payee and amount. A City receipt would confirm how it was applied.", "t0": 38.91, "t1": 43.99, "shot": "s8", "visual": {"type": "doc", "source": "form", "kicker": "A filing shows a payment matching the penalty", "text": "The City receipt", "mark": "The"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 44.11, "t1": 46.33, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "The candidate committee financed a television advertisement for a ballot measure", "b": "The Commission applied the rule tied to the declared candidate election", "o": "A filing shows a payment matching the penalty"}, "look": "newsroom", "hook": "person"}
+{
+ "id": "supervisor-campaign-minimum-wage-ad",
+ "title": "A supervisor’s campaign spent $28,042 on a minimum wage ballot ad",
+ "seconds": 53.2,
+ "voice": "elevenlabs:OUMCzFUTd0F4Q6lkLkco",
+ "narrator": "Roxy",
+ "tempo": 1.015,
+ "made": "2026-11-28",
+ "key": "007ebf8d8de8e6c0",
+ "words": 143,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "A supervisor’s campaign spent $28,042 on a minimum wage television ad.",
+   "t0": 0.2,
+   "t1": 5.93,
+   "shot": "s0",
+   "visual": {
+    "type": "bignum",
+    "value": "$28,042",
+    "label": "Minimum wage television advertising"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.88,
+    1.48,
+    1.76,
+    2.33,
+    2.79,
+    3.33,
+    3.81,
+    3.96,
+    4.03,
+    4.43,
+    4.8,
+    5.41
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Production cost $7,500. Airing the ad cost $20,542.",
+   "t0": 6.05,
+   "t1": 12.9,
+   "shot": "s1",
+   "visual": {
+    "type": "record",
+    "source": "order",
+    "layout": "table",
+    "heading": "Cost of the television ad",
+    "context": "Campaign spending and ballot measures",
+    "rows": [
+     {
+      "label": "Production",
+      "value": "$7,500"
+     },
+     {
+      "label": "Airing",
+      "value": "$20,542"
+     },
+     {
+      "label": "Two expenses",
+      "value": "$28,042"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.57,
+    0.87,
+    1.19,
+    1.65,
+    1.93,
+    2.23,
+    3.26,
+    3.67,
+    3.81,
+    4.08,
+    4.37,
+    4.73,
+    5.16,
+    5.43,
+    5.75,
+    6.3
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The commercial ran about 114 times. It identified the campaign that paid for it.",
+   "t0": 13.02,
+   "t1": 18.74,
+   "shot": "s2",
+   "visual": {
+    "type": "bignum",
+    "value": "114",
+    "label": "Television airings"
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.65,
+    0.89,
+    1.18,
+    1.38,
+    1.76,
+    2.3,
+    3.34,
+    3.55,
+    4.1,
+    4.22,
+    4.77,
+    4.93,
+    5.24,
+    5.49
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The campaign was formed to elect a supervisor. The ad asked voters to pass Proposition J.",
+   "t0": 18.96,
+   "t1": 25.0,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "order",
+    "kicker": "The Commission applied the rule tied to the declared candidate election",
+    "text": "Two different contests",
+    "mark": "Two"
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.65,
+    0.86,
+    1.22,
+    1.34,
+    1.66,
+    1.73,
+    3.02,
+    3.27,
+    3.65,
+    4.06,
+    4.49,
+    4.61,
+    4.95,
+    5.67
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "In 2015, the Ethics Commission approved a $2,500 penalty.",
+   "t0": 25.12,
+   "t1": 30.24,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "order",
+    "kicker": "The Commission applied the rule tied to the declared candidate election",
+    "text": "The Commission decision",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.51,
+    1.06,
+    1.19,
+    1.58,
+    2.05,
+    2.47,
+    2.54,
+    2.78,
+    3.28,
+    3.63,
+    3.98,
+    4.44
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "Kim said she believed she could fund the ad because she authored the measure.",
+   "t0": 30.36,
+   "t1": 34.01,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "response",
+    "kicker": "The order recorded the candidate’s explanation",
+    "text": "The candidate response",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.28,
+    0.5,
+    0.66,
+    1.04,
+    1.16,
+    1.34,
+    1.61,
+    1.77,
+    2.11,
+    2.4,
+    2.61,
+    3.01,
+    3.12
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The order described the violation as isolated and negligent.",
+   "t0": 34.13,
+   "t1": 37.62,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "response",
+    "kicker": "The order recorded the candidate’s explanation",
+    "text": "The signed order",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.18,
+    0.49,
+    0.96,
+    1.05,
+    1.69,
+    1.91,
+    2.62,
+    2.8
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The campaign later reported a $2,500 payment to the City and Ethics Commission.",
+   "t0": 37.84,
+   "t1": 43.55,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "form",
+    "kicker": "A filing shows a payment matching the penalty",
+    "text": "The July payment",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.71,
+    1.02,
+    1.52,
+    1.61,
+    1.85,
+    2.33,
+    2.69,
+    3.03,
+    3.44,
+    3.89,
+    3.99,
+    4.11,
+    4.46,
+    4.62,
+    5.04
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The original filing shows the payee and amount. A City receipt would confirm how it was applied.",
+   "t0": 43.67,
+   "t1": 49.59,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "form",
+    "kicker": "A filing shows a payment matching the penalty",
+    "text": "The City receipt",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.6,
+    1.06,
+    1.41,
+    1.53,
+    2.04,
+    2.18,
+    3.15,
+    3.34,
+    3.66,
+    4.08,
+    4.24,
+    4.81,
+    5.01,
+    5.15,
+    5.31
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 49.71,
+   "t1": 52.28,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.4,
+    0.79,
+    0.95,
+    1.27,
+    1.37,
+    1.46,
+    1.75,
+    2.07
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "The candidate committee financed a television advertisement for a ballot measure",
+  "b": "The Commission applied the rule tied to the declared candidate election",
+  "o": "A filing shows a payment matching the penalty"
+ },
+ "look": "newsroom",
+ "hook": "person"
+}

@@ -1,1 +1,410 @@
-{"id": "city-attorney-campaign-termination-cash", "title": "A City Attorney campaign reported $8,500 when it closed", "seconds": 46.0, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "f53721e492629584", "words": 141, "beats": [{"scene": "b", "kind": "bignum", "ref": ["suspicious[1]", "established[1]"], "text": "This is an investigative lead. A campaign filed its final statement with $8,500 in cash.", "t0": 0.2, "t1": 6.36, "shot": "s0", "visual": {"type": "bignum", "value": "$8,500", "label": "Reported closing cash"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "The form said the closing balance had to be zero.", "t0": 6.48, "t1": 9.0, "shot": "s1", "visual": {"type": "record", "source": "balance", "layout": "table", "heading": "Closing cash", "context": "Termination statement", "rows": [{"label": "Form requirement", "value": "Zero"}, {"label": "Reported balance", "value": "$8,500"}]}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "Two copies show the same $8,500. The June statement had it too.", "t0": 9.12, "t1": 13.97, "shot": "s2", "visual": {"type": "record", "source": "balance", "layout": "table", "heading": "Termination statement", "context": "Campaign reporting and closing balances", "rows": [{"label": "Beginning cash", "value": "$8,500"}, {"label": "Cash receipts", "value": "$0"}, {"label": "Ending cash", "value": "$8,500"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "Schedule A lists $164,742.57.", "t0": 14.09, "t1": 19.19, "shot": "s3", "visual": {"type": "doc", "source": "money", "kicker": "Eleven forgiven loans explain $164,742.57 of apparent new receipts", "text": "The contribution schedule", "mark": "The"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "Eleven loans on another schedule match those amounts exactly.", "t0": 19.31, "t1": 22.38, "shot": "s4", "visual": {"type": "doc", "source": "money", "kicker": "Eleven forgiven loans explain $164,742.57 of apparent new receipts", "text": "Eleven matching amounts", "mark": "Eleven"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The candidate forgave those loans. Cash receipts for the period were zero.", "t0": 22.5, "t1": 26.58, "shot": "s5", "visual": {"type": "doc", "source": "money", "kicker": "Eleven forgiven loans explain $164,742.57 of apparent new receipts", "text": "The cash reconciliation", "mark": "The"}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "A 2005 audit had already found the earlier campaign books incomplete.", "t0": 26.8, "t1": 30.73, "shot": "s6", "visual": {"type": "doc", "source": "audit", "kicker": "The Commission could not fully audit the 2001 campaign", "text": "The earlier audit", "mark": "The"}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "The candidate said a box of check copies went missing when the office closed.", "t0": 30.85, "t1": 34.48, "shot": "s7", "visual": {"type": "doc", "source": "audit", "kicker": "The Commission could not fully audit the 2001 campaign", "text": "The candidate response", "mark": "The"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The earlier year-end filing and audit also give different spending totals.", "t0": 34.7, "t1": 38.29, "shot": "s8", "visual": {"type": "doc", "source": "year", "kicker": "The 2001 year-end form and the audit quote different totals", "text": "The election-year records", "mark": "The"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The final bank record could show what happened to the $8,500.", "t0": 38.51, "t1": 42.52, "shot": "s9", "visual": {"type": "doc", "source": "earlier", "kicker": "Two termination statements show the same $8,500 on line 16", "text": "The outstanding question", "mark": "The"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "A lead is a question, not an accusation.", "t0": 42.74, "t1": 45.1, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "The Commission could not fully audit the 2001 campaign", "b": "Two termination statements show the same $8,500 on line 16", "o": "The 2001 year-end form and the audit quote different totals"}, "look": "newsroom", "hook": "contrast"}
+{
+ "id": "city-attorney-campaign-termination-cash",
+ "title": "A City Attorney campaign reported $8,500 when it closed",
+ "seconds": 50.8,
+ "voice": "elevenlabs:OUMCzFUTd0F4Q6lkLkco",
+ "narrator": "Roxy",
+ "tempo": 1.041,
+ "made": "2026-11-28",
+ "key": "a4be70fce7072298",
+ "words": 141,
+ "beats": [
+  {
+   "scene": "b",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "This is an investigative lead. A campaign filed its final statement with $8,500 in cash.",
+   "t0": 0.2,
+   "t1": 7.05,
+   "shot": "s0",
+   "visual": {
+    "type": "bignum",
+    "value": "$8,500",
+    "label": "Reported closing cash"
+   },
+   "wt": [
+    0.0,
+    0.22,
+    0.37,
+    0.49,
+    1.2,
+    2.02,
+    2.2,
+    2.77,
+    3.15,
+    3.33,
+    3.72,
+    4.14,
+    4.32,
+    4.58,
+    5.05,
+    5.36,
+    5.68,
+    6.11,
+    6.25
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The form said the closing balance had to be zero.",
+   "t0": 7.17,
+   "t1": 9.86,
+   "shot": "s1",
+   "visual": {
+    "type": "record",
+    "source": "balance",
+    "layout": "table",
+    "heading": "Closing cash",
+    "context": "Termination statement",
+    "rows": [
+     {
+      "label": "Form requirement",
+      "value": "Zero"
+     },
+     {
+      "label": "Reported balance",
+      "value": "$8,500"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.47,
+    0.67,
+    0.76,
+    1.2,
+    1.67,
+    1.87,
+    1.96,
+    2.12
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Two copies show the same $8,500. The June statement had it too.",
+   "t0": 9.98,
+   "t1": 15.37,
+   "shot": "s2",
+   "visual": {
+    "type": "record",
+    "source": "balance",
+    "layout": "table",
+    "heading": "Termination statement",
+    "context": "Campaign reporting and closing balances",
+    "rows": [
+     {
+      "label": "Beginning cash",
+      "value": "$8,500"
+     },
+     {
+      "label": "Cash receipts",
+      "value": "$0"
+     },
+     {
+      "label": "Ending cash",
+      "value": "$8,500"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.25,
+    0.66,
+    0.87,
+    0.98,
+    1.31,
+    1.56,
+    2.01,
+    2.29,
+    2.58,
+    3.74,
+    3.95,
+    4.27,
+    4.7,
+    4.9,
+    5.03
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "Schedule A lists $164,742.57.",
+   "t0": 15.49,
+   "t1": 21.71,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "money",
+    "kicker": "Eleven forgiven loans explain $164,742.57 of apparent new receipts",
+    "text": "The contribution schedule",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.58,
+    0.9,
+    1.16,
+    1.36,
+    1.7,
+    2.36,
+    3.01,
+    3.41,
+    3.77,
+    4.3,
+    4.79,
+    4.99,
+    5.7
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "Eleven loans on another schedule match those amounts exactly.",
+   "t0": 21.83,
+   "t1": 25.17,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "money",
+    "kicker": "Eleven forgiven loans explain $164,742.57 of apparent new receipts",
+    "text": "Eleven matching amounts",
+    "mark": "Eleven"
+   },
+   "wt": [
+    0.0,
+    0.46,
+    0.84,
+    0.98,
+    1.31,
+    1.74,
+    2.04,
+    2.29,
+    2.67
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The candidate forgave those loans. Cash receipts for the period were zero.",
+   "t0": 25.29,
+   "t1": 29.88,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "money",
+    "kicker": "Eleven forgiven loans explain $164,742.57 of apparent new receipts",
+    "text": "The cash reconciliation",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.67,
+    1.12,
+    1.4,
+    2.37,
+    2.8,
+    3.27,
+    3.44,
+    3.56,
+    3.92,
+    4.08
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "A 2005 audit had already found the earlier campaign books incomplete.",
+   "t0": 30.1,
+   "t1": 34.71,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "audit",
+    "kicker": "The Commission could not fully audit the 2001 campaign",
+    "text": "The earlier audit",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.37,
+    0.8,
+    1.16,
+    1.57,
+    1.74,
+    2.07,
+    2.33,
+    2.47,
+    2.88,
+    3.4,
+    3.77
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The candidate said a box of check copies went missing when the office closed.",
+   "t0": 34.83,
+   "t1": 38.8,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "audit",
+    "kicker": "The Commission could not fully audit the 2001 campaign",
+    "text": "The candidate response",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.67,
+    0.85,
+    0.93,
+    1.24,
+    1.34,
+    1.63,
+    2.05,
+    2.3,
+    2.65,
+    2.81,
+    2.94,
+    3.32
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The earlier year-end filing and audit also give different spending totals.",
+   "t0": 39.02,
+   "t1": 43.13,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "year",
+    "kicker": "The 2001 year-end form and the audit quote different totals",
+    "text": "The election-year records",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.18,
+    0.61,
+    1.04,
+    1.55,
+    1.69,
+    2.08,
+    2.41,
+    2.65,
+    3.03,
+    3.48
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The final bank record could show what happened to the $8,500.",
+   "t0": 43.35,
+   "t1": 47.45,
+   "shot": "s9",
+   "visual": {
+    "type": "doc",
+    "source": "earlier",
+    "kicker": "Two termination statements show the same $8,500 on line 16",
+    "text": "The outstanding question",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.48,
+    0.75,
+    1.09,
+    1.24,
+    1.45,
+    1.63,
+    1.99,
+    2.08,
+    2.2,
+    2.45,
+    2.89,
+    3.17,
+    3.5
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "A lead is a question, not an accusation.",
+   "t0": 47.67,
+   "t1": 49.89,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.17,
+    0.44,
+    0.55,
+    0.62,
+    1.11,
+    1.31,
+    1.4
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "The Commission could not fully audit the 2001 campaign",
+  "b": "Two termination statements show the same $8,500 on line 16",
+  "o": "The 2001 year-end form and the audit quote different totals"
+ },
+ "look": "newsroom",
+ "hook": "contrast"
+}

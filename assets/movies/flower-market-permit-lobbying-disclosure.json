@@ -1,1 +1,430 @@
-{"id": "flower-market-permit-lobbying-disclosure", "title": "The missing Flower Mart lobbying contact and Kilroy’s $1,200 promise", "seconds": 42.4, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "f6ecd08ba0810c9f", "words": 133, "beats": [{"scene": "p", "kind": "hook", "ref": ["suspicious[0]", "established[0]"], "text": "A timely lobbying report left out a meeting with San Francisco’s Planning director.", "t0": 0.2, "t1": 4.41, "shot": "s0", "visual": {"type": "hook", "words": ["The", "missing", "meeting"], "sub": "The timely original omitted the Planning director contact"}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "James Reuben filed his original report in November 2014.", "t0": 4.53, "t1": 7.98, "shot": "s1", "visual": {"type": "record", "source": "original", "layout": "table", "heading": "November 10, 2014", "context": "Original report", "rows": [{"label": "Contact entries", "value": "6"}, {"label": "Payment promises", "value": "4"}]}}, {"scene": "b", "kind": "bignum", "ref": ["suspicious[1]", "established[1]"], "text": "His amendment came 105 days later.", "t0": 8.2, "t1": 10.48, "shot": "s2", "visual": {"type": "bignum", "value": "105", "label": "Days to the amendment"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "It names Kilroy Realty Corporation and a request for approval.", "t0": 10.6, "t1": 13.9, "shot": "s3", "visual": {"type": "doc", "source": "amended", "kicker": "The amendment names the property and the client’s $1,200 promise", "text": "The named client", "mark": "The"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "Kilroy promised $1,200 on the day of the meeting.", "t0": 14.02, "t1": 17.33, "shot": "s4", "visual": {"type": "record", "source": "amended", "layout": "table", "heading": "The new Kilroy entry", "context": "San Francisco Ethics Commission", "rows": [{"label": "Date", "value": "October 8, 2014"}, {"label": "Promise", "value": "$1,200"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The Commission imposed a $500 penalty for one omission.", "t0": 17.45, "t1": 20.76, "shot": "s5", "visual": {"type": "doc", "source": "order", "kicker": "The Commission imposed a $500 penalty for one omission", "text": "One omission", "mark": "One"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "It found no intent to conceal and said Reuben cooperated.", "t0": 20.88, "t1": 23.91, "shot": "s6", "visual": {"type": "doc", "source": "order", "kicker": "The Commission imposed a $500 penalty for one omission", "text": "The Commission’s finding", "mark": "The"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The City separately negotiated developer reimbursement for its staff time.", "t0": 24.13, "t1": 27.93, "shot": "s7", "visual": {"type": "doc", "source": "mou", "kicker": "The project proceeded through separate public decisions", "text": "The reimbursement agreement", "mark": "The"}}, {"scene": "o", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "The $250,000 staffing estimate was subject to a revised budget.", "t0": 28.05, "t1": 32.31, "shot": "s8", "visual": {"type": "record", "source": "mou", "layout": "table", "heading": "Developer reimbursement", "context": "San Francisco Ethics Commission", "rows": [{"label": "Estimate", "value": "$250,000"}, {"label": "Invoicing", "value": "Quarterly"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The Board approved a Flower Mart agreement more than five years after the meeting.", "t0": 32.43, "t1": 36.08, "shot": "s9", "visual": {"type": "doc", "source": "mou", "kicker": "The project proceeded through separate public decisions", "text": "The later public decision", "mark": "The"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The ordinance provided for a wholesale market on or off site.", "t0": 36.2, "t1": 39.15, "shot": "s10", "visual": {"type": "doc", "source": "mou", "kicker": "The project proceeded through separate public decisions", "text": "The project agreement", "mark": "The"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 39.27, "t1": 41.49, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "The timely original omitted the Planning director contact", "b": "The amendment names the property and the client’s $1,200 promise", "o": "The project proceeded through separate public decisions"}, "look": "terminal", "hook": "person"}
+{
+ "id": "flower-market-permit-lobbying-disclosure",
+ "title": "The missing Flower Mart lobbying contact and Kilroy’s $1,200 promise",
+ "seconds": 41.4,
+ "voice": "elevenlabs:9PVP7ENhDskL0KYHAKtD",
+ "narrator": "Jerry B.",
+ "made": "2026-11-28",
+ "key": "6d7fcea3cebed98b",
+ "words": 133,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "hook",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "A timely lobbying report left out a meeting with San Francisco’s Planning director.",
+   "t0": 0.2,
+   "t1": 4.2,
+   "shot": "s0",
+   "visual": {
+    "type": "hook",
+    "words": [
+     "The",
+     "missing",
+     "meeting"
+    ],
+    "sub": "The timely original omitted the Planning director contact"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.53,
+    0.96,
+    1.36,
+    1.61,
+    1.78,
+    1.86,
+    2.16,
+    2.32,
+    2.52,
+    3.14,
+    3.5
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "James Reuben filed his original report in November 2014.",
+   "t0": 4.32,
+   "t1": 7.56,
+   "shot": "s1",
+   "visual": {
+    "type": "record",
+    "source": "original",
+    "layout": "table",
+    "heading": "November 10, 2014",
+    "context": "Original report",
+    "rows": [
+     {
+      "label": "Contact entries",
+      "value": "6"
+     },
+     {
+      "label": "Payment promises",
+      "value": "4"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.34,
+    0.69,
+    0.99,
+    1.12,
+    1.53,
+    1.86,
+    1.98,
+    2.43,
+    2.72
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "His amendment came 105 days later.",
+   "t0": 7.78,
+   "t1": 9.98,
+   "shot": "s2",
+   "visual": {
+    "type": "bignum",
+    "value": "105",
+    "label": "Days to the amendment"
+   },
+   "wt": [
+    0.0,
+    0.19,
+    0.63,
+    0.89,
+    1.06,
+    1.34,
+    1.62,
+    1.89
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "It names Kilroy Realty Corporation and a request for approval.",
+   "t0": 10.1,
+   "t1": 13.47,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "amended",
+    "kicker": "The amendment names the property and the client’s $1,200 promise",
+    "text": "The named client",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.44,
+    0.93,
+    1.28,
+    2.05,
+    2.27,
+    2.37,
+    2.75,
+    2.9
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Kilroy promised $1,200 on the day of the meeting.",
+   "t0": 13.59,
+   "t1": 16.85,
+   "shot": "s4",
+   "visual": {
+    "type": "record",
+    "source": "amended",
+    "layout": "table",
+    "heading": "The new Kilroy entry",
+    "context": "San Francisco Ethics Commission",
+    "rows": [
+     {
+      "label": "Date",
+      "value": "October 8, 2014"
+     },
+     {
+      "label": "Promise",
+      "value": "$1,200"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.51,
+    0.89,
+    1.09,
+    1.46,
+    1.66,
+    1.92,
+    2.31,
+    2.41,
+    2.53,
+    2.7,
+    2.77,
+    2.88
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The Commission imposed a $500 penalty for one omission.",
+   "t0": 16.97,
+   "t1": 20.34,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "order",
+    "kicker": "The Commission imposed a $500 penalty for one omission",
+    "text": "One omission",
+    "mark": "One"
+   },
+   "wt": [
+    0.0,
+    0.11,
+    0.54,
+    0.99,
+    1.07,
+    1.36,
+    1.64,
+    2.0,
+    2.43,
+    2.65,
+    2.88
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "It found no intent to conceal and said Reuben cooperated.",
+   "t0": 20.46,
+   "t1": 23.34,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "order",
+    "kicker": "The Commission imposed a $500 penalty for one omission",
+    "text": "The Commission’s finding",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.17,
+    0.42,
+    0.6,
+    0.91,
+    1.02,
+    1.48,
+    1.6,
+    1.84,
+    2.15
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The City separately negotiated developer reimbursement for its staff time.",
+   "t0": 23.56,
+   "t1": 27.34,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "mou",
+    "kicker": "The project proceeded through separate public decisions",
+    "text": "The reimbursement agreement",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.45,
+    0.92,
+    1.63,
+    2.14,
+    2.84,
+    3.0,
+    3.13,
+    3.46
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The $250,000 staffing estimate was subject to a revised budget.",
+   "t0": 27.46,
+   "t1": 31.59,
+   "shot": "s8",
+   "visual": {
+    "type": "record",
+    "source": "mou",
+    "layout": "table",
+    "heading": "Developer reimbursement",
+    "context": "San Francisco Ethics Commission",
+    "rows": [
+     {
+      "label": "Estimate",
+      "value": "$250,000"
+     },
+     {
+      "label": "Invoicing",
+      "value": "Quarterly"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.35,
+    0.63,
+    0.94,
+    1.32,
+    1.66,
+    2.1,
+    2.51,
+    2.67,
+    3.07,
+    3.22,
+    3.33,
+    3.8
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The Board approved a Flower Mart agreement more than five years after the meeting.",
+   "t0": 31.71,
+   "t1": 35.31,
+   "shot": "s9",
+   "visual": {
+    "type": "doc",
+    "source": "mou",
+    "kicker": "The project proceeded through separate public decisions",
+    "text": "The later public decision",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.37,
+    0.77,
+    0.84,
+    1.22,
+    1.43,
+    1.87,
+    2.06,
+    2.25,
+    2.61,
+    2.9,
+    3.16,
+    3.26
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The ordinance provided for a wholesale market on or off site.",
+   "t0": 35.43,
+   "t1": 38.24,
+   "shot": "s10",
+   "visual": {
+    "type": "doc",
+    "source": "mou",
+    "kicker": "The project proceeded through separate public decisions",
+    "text": "The project agreement",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.47,
+    0.91,
+    1.08,
+    1.15,
+    1.66,
+    2.02,
+    2.19,
+    2.34,
+    2.52
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 38.36,
+   "t1": 40.47,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.32,
+    0.63,
+    0.79,
+    1.03,
+    1.11,
+    1.21,
+    1.47,
+    1.75
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "The timely original omitted the Planning director contact",
+  "b": "The amendment names the property and the client’s $1,200 promise",
+  "o": "The project proceeded through separate public decisions"
+ },
+ "look": "terminal",
+ "hook": "person"
+}

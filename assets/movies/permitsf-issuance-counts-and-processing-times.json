@@ -1,1 +1,425 @@
-{"id": "permitsf-issuance-counts-and-processing-times", "title": "San Francisco’s permit slide counted active permits and left out 130 already complete", "seconds": 52.6, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "3b8d5d978ba4b1ee", "words": 146, "beats": [{"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "San Francisco counted active permits, then described them as all the permits received.", "t0": 0.2, "t1": 4.8, "shot": "s0", "visual": {"type": "bignum", "value": "130", "label": "completed permits"}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "The May slide listed 443 issued permits and another 130 already complete.", "t0": 4.92, "t1": 10.05, "shot": "s1", "visual": {"type": "record", "source": "may", "layout": "table", "heading": "May 15 status", "context": "723 submissions", "rows": [{"label": "Active issued", "value": "443"}, {"label": "Complete", "value": "130"}]}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "It reported 61 percent. Including the completed permits gives 79 percent.", "t0": 10.17, "t1": 15.2, "shot": "s2", "visual": {"type": "doc", "source": "may", "kicker": "A completed permit disappeared from the slide’s issuance percentage", "text": "61% and 79%", "mark": "61%"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "We matched all 723 applications. The later data come within three permits of that total issued.", "t0": 15.42, "t1": 21.43, "shot": "s3", "visual": {"type": "doc", "source": "rows", "kicker": "The dated records reproduce the cohort and the reported median", "text": "723 applications", "mark": "723"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The median of three business days also checks out.", "t0": 21.55, "t1": 24.09, "shot": "s4", "visual": {"type": "doc", "source": "rows", "kicker": "The dated records reproduce the cohort and the reported median", "text": "3 business days", "mark": "3"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "A September trade rollout had 614 applications. By Friday, 308 had permits.", "t0": 24.21, "t1": 30.02, "shot": "s5", "visual": {"type": "doc", "source": "launch", "kicker": "A later launch claim reproduces when the denominator is issued permits", "text": "Trade rollout", "mark": "Trade"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "Of those, 175 were issued the same day. That reproduces the reported 57 percent.", "t0": 30.14, "t1": 36.13, "shot": "s6", "visual": {"type": "record", "source": "launch", "layout": "table", "heading": "Trade rollout", "context": "614 submissions", "rows": [{"label": "Issued by Friday", "value": "308"}, {"label": "Same day", "value": "175"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "By late November, the portal median was two business days.", "t0": 36.35, "t1": 39.39, "shot": "s7", "visual": {"type": "doc", "source": "groups", "kicker": "Portal-wide median time hides differences between permit types", "text": "2 business days", "mark": "2"}}, {"scene": "o", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "Standard electrical permits took one day at the median. Sign or awning permits took 22.", "t0": 39.51, "t1": 44.72, "shot": "s8", "visual": {"type": "record", "source": "groups", "layout": "table", "heading": "Median business days", "context": "Issued records", "rows": [{"label": "Standard electrical", "value": "1"}, {"label": "Doors and windows", "value": "4"}, {"label": "Sign or awning", "value": "22"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "These clocks include time with the applicant. Open permits are outside the medians.", "t0": 44.84, "t1": 49.34, "shot": "s9", "visual": {"type": "doc", "source": "groups", "kicker": "Portal-wide median time hides differences between permit types", "text": "Processing time", "mark": "Processing"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 49.46, "t1": 51.68, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "A completed permit disappeared from the slide’s issuance percentage", "b": "The dated records reproduce the cohort and the reported median", "o": "Portal-wide median time hides differences between permit types"}, "look": "midnight", "hook": "document"}
+{
+ "id": "permitsf-issuance-counts-and-processing-times",
+ "title": "San Francisco’s permit slide counted active permits and left out 130 already complete",
+ "seconds": 57.9,
+ "voice": "elevenlabs:iPYqcpY8j8Ap4jUf28I3",
+ "narrator": "Michael",
+ "tempo": 1.115,
+ "made": "2026-11-28",
+ "key": "f23ba89102f0dc9c",
+ "words": 146,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "San Francisco counted active permits, then described them as all the permits received.",
+   "t0": 0.2,
+   "t1": 5.28,
+   "shot": "s0",
+   "visual": {
+    "type": "bignum",
+    "value": "130",
+    "label": "completed permits"
+   },
+   "wt": [
+    0.0,
+    0.29,
+    0.9,
+    1.33,
+    1.74,
+    2.57,
+    2.75,
+    3.21,
+    3.37,
+    3.54,
+    3.85,
+    3.99,
+    4.44
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The May slide listed 443 issued permits and another 130 already complete.",
+   "t0": 5.4,
+   "t1": 12.18,
+   "shot": "s1",
+   "visual": {
+    "type": "record",
+    "source": "may",
+    "layout": "table",
+    "heading": "May 15 status",
+    "context": "723 submissions",
+    "rows": [
+     {
+      "label": "Active issued",
+      "value": "443"
+     },
+     {
+      "label": "Complete",
+      "value": "130"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.44,
+    0.91,
+    1.32,
+    1.68,
+    2.05,
+    2.64,
+    3.03,
+    3.79,
+    4.11,
+    4.51,
+    4.74,
+    5.03,
+    5.73,
+    6.26
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "It reported 61 percent. Including the completed permits gives 79 percent.",
+   "t0": 12.3,
+   "t1": 17.28,
+   "shot": "s2",
+   "visual": {
+    "type": "doc",
+    "source": "may",
+    "kicker": "A completed permit disappeared from the slide’s issuance percentage",
+    "text": "61% and 79%",
+    "mark": "61%"
+   },
+   "wt": [
+    0.0,
+    0.17,
+    0.65,
+    1.25,
+    2.26,
+    2.75,
+    2.85,
+    3.28,
+    3.66,
+    3.92,
+    4.55
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "We matched all 723 applications. The later data come within three permits of that total issued.",
+   "t0": 17.5,
+   "t1": 24.13,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "rows",
+    "kicker": "The dated records reproduce the cohort and the reported median",
+    "text": "723 applications",
+    "mark": "723"
+   },
+   "wt": [
+    0.0,
+    0.18,
+    0.52,
+    0.74,
+    1.09,
+    1.51,
+    2.11,
+    3.56,
+    3.75,
+    4.02,
+    4.29,
+    4.49,
+    4.81,
+    5.21,
+    5.65,
+    5.74,
+    5.9,
+    6.23
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The median of three business days also checks out.",
+   "t0": 24.25,
+   "t1": 26.76,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "rows",
+    "kicker": "The dated records reproduce the cohort and the reported median",
+    "text": "3 business days",
+    "mark": "3"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.5,
+    0.59,
+    0.87,
+    1.27,
+    1.58,
+    1.89,
+    2.22
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "A September trade rollout had 614 applications. By Friday, 308 had permits.",
+   "t0": 26.88,
+   "t1": 33.75,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "launch",
+    "kicker": "A later launch claim reproduces when the denominator is issued permits",
+    "text": "Trade rollout",
+    "mark": "Trade"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.62,
+    0.91,
+    1.35,
+    1.57,
+    1.92,
+    2.27,
+    2.7,
+    3.94,
+    4.16,
+    5.06,
+    5.44,
+    5.79,
+    6.09,
+    6.29
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "Of those, 175 were issued the same day. That reproduces the reported 57 percent.",
+   "t0": 33.87,
+   "t1": 40.54,
+   "shot": "s6",
+   "visual": {
+    "type": "record",
+    "source": "launch",
+    "layout": "table",
+    "heading": "Trade rollout",
+    "context": "614 submissions",
+    "rows": [
+     {
+      "label": "Issued by Friday",
+      "value": "308"
+     },
+     {
+      "label": "Same day",
+      "value": "175"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.18,
+    1.16,
+    1.32,
+    1.68,
+    2.41,
+    2.59,
+    2.88,
+    2.99,
+    3.29,
+    4.18,
+    4.42,
+    5.04,
+    5.18,
+    5.62,
+    6.2
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "By late November, the portal median was two business days.",
+   "t0": 40.76,
+   "t1": 43.66,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "groups",
+    "kicker": "Portal-wide median time hides differences between permit types",
+    "text": "2 business days",
+    "mark": "2"
+   },
+   "wt": [
+    0.0,
+    0.17,
+    0.37,
+    0.81,
+    0.96,
+    1.3,
+    1.65,
+    1.83,
+    2.06,
+    2.47
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "Standard electrical permits took one day at the median. Sign or awning permits took 22.",
+   "t0": 43.78,
+   "t1": 49.59,
+   "shot": "s8",
+   "visual": {
+    "type": "record",
+    "source": "groups",
+    "layout": "table",
+    "heading": "Median business days",
+    "context": "Issued records",
+    "rows": [
+     {
+      "label": "Standard electrical",
+      "value": "1"
+     },
+     {
+      "label": "Doors and windows",
+      "value": "4"
+     },
+     {
+      "label": "Sign or awning",
+      "value": "22"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.5,
+    0.97,
+    1.42,
+    1.66,
+    1.95,
+    2.17,
+    2.26,
+    2.38,
+    3.34,
+    3.81,
+    3.96,
+    4.28,
+    4.91,
+    5.15
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "These clocks include time with the applicant. Open permits are outside the medians.",
+   "t0": 49.71,
+   "t1": 54.48,
+   "shot": "s9",
+   "visual": {
+    "type": "doc",
+    "source": "groups",
+    "kicker": "Portal-wide median time hides differences between permit types",
+    "text": "Processing time",
+    "mark": "Processing"
+   },
+   "wt": [
+    0.0,
+    0.22,
+    0.57,
+    0.94,
+    1.35,
+    1.49,
+    1.61,
+    2.62,
+    3.0,
+    3.44,
+    3.58,
+    4.11,
+    4.21
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 54.6,
+   "t1": 56.97,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.41,
+    0.83,
+    0.99,
+    1.26,
+    1.34,
+    1.43,
+    1.67,
+    1.94
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "A completed permit disappeared from the slide’s issuance percentage",
+  "b": "The dated records reproduce the cohort and the reported median",
+  "o": "Portal-wide median time hides differences between permit types"
+ },
+ "look": "midnight",
+ "hook": "document"
+}

@@ -1,1 +1,363 @@
-{"id": "district-six-2002-spending-ceiling", "title": "How a candidate’s fundraising lifted a spending cap for an entire district", "seconds": 46.7, "voice": "tinyvoca:F2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "852c5fe2849ebf8a", "words": 129, "beats": [{"scene": "p", "kind": "hook", "ref": ["suspicious[0]", "established[0]"], "text": "In 2002, one candidate could lift a spending limit for an entire district.", "t0": 0.2, "t1": 4.53, "shot": "s0", "visual": {"type": "hook", "words": ["The", "2002", "election"], "sub": "A candidate’s fundraising could lift the ceiling for an entire district"}}, {"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "District 6 had a $75,000 ceiling. Raising enough money could lift it.", "t0": 4.65, "t1": 9.82, "shot": "s1", "visual": {"type": "bignum", "value": "$75,000", "label": "District 6 ceiling"}}, {"scene": "b", "kind": "bignum", "ref": ["suspicious[1]", "established[1]"], "text": "Auditors found spending had passed $75,000 by October 25.", "t0": 10.04, "t1": 14.45, "shot": "s2", "visual": {"type": "bignum", "value": "October 25", "label": "Spending passed the district ceiling"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The Commission lifted the limit four days later. The campaign disputed the notice date.", "t0": 14.57, "t1": 19.41, "shot": "s3", "visual": {"type": "doc", "source": "audit", "kicker": "Auditors found spending crossed the ceiling before it was lifted", "text": "The disputed notice", "mark": "The"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "Two $20,000 contributions also required rapid disclosure.", "t0": 19.53, "t1": 23.66, "shot": "s4", "visual": {"type": "record", "source": "filing", "layout": "table", "heading": "Filed contribution schedule", "context": "Election timing and spending limits", "rows": [{"label": "October 28", "value": "$20,000"}, {"label": "October 31", "value": "$20,000"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The campaign filing places both in 2002. The audit printed one date three years late.", "t0": 23.78, "t1": 29.66, "shot": "s5", "visual": {"type": "doc", "source": "filing", "kicker": "The filed contribution schedule corrects a three-year date error", "text": "The filed dates", "mark": "The"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The audit calculated $13,150 in potential late fees. Collection is unverified.", "t0": 29.78, "t1": 36.42, "shot": "s6", "visual": {"type": "doc", "source": "filing", "kicker": "The filed contribution schedule corrects a three-year date error", "text": "The fee calculation", "mark": "The"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The City changed the rule in 2003.", "t0": 36.64, "t1": 39.08, "shot": "s7", "visual": {"type": "doc", "source": "reform", "kicker": "The City changed the rule after its first public-financing election", "text": "The amendment", "mark": "The"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "Fundraising alone could no longer lift the limit for a candidate who had accepted it.", "t0": 39.2, "t1": 43.23, "shot": "s8", "visual": {"type": "doc", "source": "reform", "kicker": "The City changed the rule after its first public-financing election", "text": "How the rule changed", "mark": "How"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 43.35, "t1": 45.83, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "A candidate’s fundraising could lift the ceiling for an entire district", "b": "Auditors found spending crossed the ceiling before it was lifted", "o": "The City changed the rule after its first public-financing election"}, "look": "midnight", "hook": "contrast"}
+{
+ "id": "district-six-2002-spending-ceiling",
+ "title": "How a candidate’s fundraising lifted a spending cap for an entire district",
+ "seconds": 47.6,
+ "voice": "elevenlabs:OUMCzFUTd0F4Q6lkLkco",
+ "narrator": "Roxy",
+ "tempo": 1.052,
+ "made": "2026-11-28",
+ "key": "7f903f641c4c183f",
+ "words": 129,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "hook",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "In 2002, one candidate could lift a spending limit for an entire district.",
+   "t0": 0.2,
+   "t1": 4.56,
+   "shot": "s0",
+   "visual": {
+    "type": "hook",
+    "words": [
+     "The",
+     "2002",
+     "election"
+    ],
+    "sub": "A candidate’s fundraising could lift the ceiling for an entire district"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.35,
+    0.76,
+    1.12,
+    1.37,
+    1.81,
+    1.97,
+    2.19,
+    2.26,
+    2.7,
+    2.98,
+    3.14,
+    3.26,
+    3.76
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "District 6 had a $75,000 ceiling. Raising enough money could lift it.",
+   "t0": 4.68,
+   "t1": 9.8,
+   "shot": "s1",
+   "visual": {
+    "type": "bignum",
+    "value": "$75,000",
+    "label": "District 6 ceiling"
+   },
+   "wt": [
+    0.0,
+    0.45,
+    0.8,
+    0.97,
+    1.04,
+    1.68,
+    2.06,
+    2.43,
+    3.37,
+    3.79,
+    4.12,
+    4.39,
+    4.59,
+    4.89
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Auditors found spending had passed $75,000 by October 25.",
+   "t0": 10.02,
+   "t1": 14.49,
+   "shot": "s2",
+   "visual": {
+    "type": "bignum",
+    "value": "October 25",
+    "label": "Spending passed the district ceiling"
+   },
+   "wt": [
+    0.0,
+    0.58,
+    0.86,
+    1.3,
+    1.45,
+    1.73,
+    2.39,
+    2.78,
+    3.17,
+    3.32,
+    3.77
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The Commission lifted the limit four days later. The campaign disputed the notice date.",
+   "t0": 14.61,
+   "t1": 19.57,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "audit",
+    "kicker": "Auditors found spending crossed the ceiling before it was lifted",
+    "text": "The disputed notice",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.58,
+    0.95,
+    1.07,
+    1.41,
+    1.71,
+    2.0,
+    2.88,
+    3.06,
+    3.61,
+    4.15,
+    4.26,
+    4.59
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "Two $20,000 contributions also required rapid disclosure.",
+   "t0": 19.69,
+   "t1": 23.71,
+   "shot": "s4",
+   "visual": {
+    "type": "record",
+    "source": "filing",
+    "layout": "table",
+    "heading": "Filed contribution schedule",
+    "context": "Election timing and spending limits",
+    "rows": [
+     {
+      "label": "October 28",
+      "value": "$20,000"
+     },
+     {
+      "label": "October 31",
+      "value": "$20,000"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.23,
+    0.53,
+    0.9,
+    1.27,
+    2.02,
+    2.42,
+    2.89,
+    3.26
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The campaign filing places both in 2002. The audit printed one date three years late.",
+   "t0": 23.83,
+   "t1": 30.07,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "filing",
+    "kicker": "The filed contribution schedule corrects a three-year date error",
+    "text": "The filed dates",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.65,
+    1.08,
+    1.56,
+    1.86,
+    1.97,
+    2.18,
+    2.61,
+    3.58,
+    3.82,
+    4.22,
+    4.67,
+    4.91,
+    5.25,
+    5.55,
+    5.87
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The audit calculated $13,150 in potential late fees. Collection is unverified.",
+   "t0": 30.19,
+   "t1": 37.04,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "filing",
+    "kicker": "The filed contribution schedule corrects a three-year date error",
+    "text": "The fee calculation",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.18,
+    0.51,
+    1.09,
+    1.61,
+    2.13,
+    2.34,
+    2.67,
+    3.0,
+    3.4,
+    3.49,
+    3.97,
+    4.23,
+    5.38,
+    5.94,
+    6.07
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The City changed the rule in 2003.",
+   "t0": 37.26,
+   "t1": 39.56,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "reform",
+    "kicker": "The City changed the rule after its first public-financing election",
+    "text": "The amendment",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.43,
+    0.8,
+    0.91,
+    1.19,
+    1.28,
+    1.46,
+    1.88
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "Fundraising alone could no longer lift the limit for a candidate who had accepted it.",
+   "t0": 39.68,
+   "t1": 44.06,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "reform",
+    "kicker": "The City changed the rule after its first public-financing election",
+    "text": "How the rule changed",
+    "mark": "How"
+   },
+   "wt": [
+    0.0,
+    0.67,
+    1.08,
+    1.32,
+    1.49,
+    1.84,
+    2.09,
+    2.21,
+    2.53,
+    2.71,
+    2.79,
+    3.33,
+    3.48,
+    3.59,
+    4.13
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 44.18,
+   "t1": 46.66,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.39,
+    0.77,
+    0.92,
+    1.23,
+    1.32,
+    1.41,
+    1.69,
+    2.0
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "A candidate’s fundraising could lift the ceiling for an entire district",
+  "b": "Auditors found spending crossed the ceiling before it was lifted",
+  "o": "The City changed the rule after its first public-financing election"
+ },
+ "look": "midnight",
+ "hook": "contrast"
+}

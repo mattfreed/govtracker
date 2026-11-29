@@ -1,1 +1,514 @@
-{"id": "school-board-mailer-disclosures-and-enforcement-register", "title": "Four school-election mailer settlements and a mistake in the public register", "seconds": 58.2, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "4840cf9b3e8ba638", "words": 169, "beats": [{"scene": "p", "kind": "hook", "ref": ["suspicious[0]", "established[0]"], "text": "What did voters miss on an election mailer sent across San Francisco?", "t0": 0.2, "t1": 3.75, "shot": "s0", "visual": {"type": "hook", "words": ["Who", "paid", "for", "the", "election", "mail?"], "sub": "One school campaign left off the sponsor statement"}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "Mendoza’s campaign sent 36,857 pieces without the required sponsor statement.", "t0": 3.87, "t1": 9.49, "shot": "s1", "visual": {"type": "record", "source": "mendoza", "layout": "table", "heading": "Sponsor statement", "context": "Mendoza campaign", "rows": [{"label": "Copies", "value": "36,857"}, {"label": "Required statement", "value": "Missing"}]}}, {"scene": "b", "kind": "bignum", "ref": ["suspicious[1]", "established[1]"], "text": "Murphy’s campaign sent 45,000. It named the sponsor, but used type that was too small.", "t0": 9.71, "t1": 15.06, "shot": "s2", "visual": {"type": "bignum", "value": "45,000", "label": "Murphy campaign copies"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "Murase’s committee also used undersized type on two mailings.", "t0": 15.18, "t1": 18.48, "shot": "s3", "visual": {"type": "record", "source": "murase", "layout": "table", "heading": "Murase mailings", "context": "Four January 2015 settlements", "rows": [{"label": "Fundraising letters", "value": "480"}, {"label": "Absentee pieces", "value": "28,655"}]}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "Santos ran for the College Board. His committee reported 66,500 copies of each of two mailings.", "t0": 18.6, "t1": 25.15, "shot": "s4", "visual": {"type": "record", "source": "santoscounts", "layout": "table", "heading": "Santos reported mailings", "context": "Four January 2015 settlements", "rows": [{"label": "Meet", "value": "66,500"}, {"label": "Stories", "value": "66,500"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The required address was missing from the disclosure, and the type was too small.", "t0": 25.27, "t1": 29.29, "shot": "s5", "visual": {"type": "doc", "source": "santos", "kicker": "Two College Board mailings had a different defect", "text": "What the two counts covered", "mark": "What"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "The four settlements totaled $3,750.", "t0": 29.41, "t1": 32.84, "shot": "s6", "visual": {"type": "record", "source": "register", "layout": "table", "heading": "Agreed penalties", "context": "Four January 2015 settlements", "rows": [{"label": "Four agreements", "value": "$3,750"}, {"label": "School Board", "value": "Three campaigns"}, {"label": "College Board", "value": "One campaign"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "Murphy’s campaign reported paying $500 and identified the complaint by number.", "t0": 32.96, "t1": 37.48, "shot": "s7", "visual": {"type": "doc", "source": "mendozapay", "kicker": "The commission recorded four settlements on the same date", "text": "One payment names the case", "mark": "One"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "Two other payments match the amounts. The filings do not identify the complaints.", "t0": 37.6, "t1": 41.97, "shot": "s8", "visual": {"type": "doc", "source": "mendozapay", "kicker": "The commission recorded four settlements on the same date", "text": "Two other reported payments", "mark": "Two"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[4]", "established[4]"], "text": "The public register gets one offense wrong.", "t0": 42.19, "t1": 44.32, "shot": "s9", "visual": {"type": "doc", "source": "register", "kicker": "The register describes the wrong offense for Mendoza", "text": "The register and the order", "mark": "The"}}, {"scene": "o", "kind": "record", "ref": ["suspicious[4]", "established[4]"], "text": "For Mendoza it lists a filing violation. The signed order finds a missing sponsor statement.", "t0": 44.44, "t1": 49.43, "shot": "s10", "visual": {"type": "record", "source": "mendoza", "layout": "table", "heading": "Mendoza’s enforcement record", "context": "Four January 2015 settlements", "rows": [{"label": "Register", "value": "Failure to file"}, {"label": "Signed order", "value": "Missing sponsor statement"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[4]", "established[4]"], "text": "The records agree on the $750 penalty. They disagree on why the commission imposed it.", "t0": 49.55, "t1": 54.99, "shot": "s11", "visual": {"type": "doc", "source": "register", "kicker": "The register describes the wrong offense for Mendoza", "text": "Same penalty, different offense", "mark": "Same"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 55.11, "t1": 57.33, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "One school campaign left off the sponsor statement", "b": "Two school campaigns used undersized type", "o": "The register describes the wrong offense for Mendoza"}, "look": "map", "hook": "timeline"}
+{
+ "id": "school-board-mailer-disclosures-and-enforcement-register",
+ "title": "Four school-election mailer settlements and a mistake in the public register",
+ "seconds": 60.7,
+ "voice": "elevenlabs:exurTFaGNF2gnRcPNH8I",
+ "narrator": "Phil",
+ "made": "2026-11-28",
+ "key": "f6a054bd633eb055",
+ "words": 169,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "hook",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "What did voters miss on an election mailer sent across San Francisco?",
+   "t0": 0.2,
+   "t1": 4.66,
+   "shot": "s0",
+   "visual": {
+    "type": "hook",
+    "words": [
+     "Who",
+     "paid",
+     "for",
+     "the",
+     "election",
+     "mail?"
+    ],
+    "sub": "One school campaign left off the sponsor statement"
+   },
+   "wt": [
+    0.0,
+    0.19,
+    0.36,
+    0.72,
+    1.03,
+    1.19,
+    1.3,
+    1.71,
+    2.09,
+    2.31,
+    2.62,
+    2.82
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Mendoza’s campaign sent 36,857 pieces without the required sponsor statement.",
+   "t0": 4.66,
+   "t1": 10.48,
+   "shot": "s1",
+   "visual": {
+    "type": "record",
+    "source": "mendoza",
+    "layout": "table",
+    "heading": "Sponsor statement",
+    "context": "Mendoza campaign",
+    "rows": [
+     {
+      "label": "Copies",
+      "value": "36,857"
+     },
+     {
+      "label": "Required statement",
+      "value": "Missing"
+     }
+    ]
+   },
+   "wt": [
+    0.04,
+    0.62,
+    1.24,
+    1.5,
+    2.08,
+    2.55,
+    2.76,
+    3.07,
+    3.66,
+    4.09,
+    4.43,
+    4.56,
+    5.0,
+    5.44
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Murphy’s campaign sent 45,000. It named the sponsor, but used type that was too small.",
+   "t0": 10.7,
+   "t1": 16.16,
+   "shot": "s2",
+   "visual": {
+    "type": "bignum",
+    "value": "45,000",
+    "label": "Murphy campaign copies"
+   },
+   "wt": [
+    0.0,
+    0.37,
+    0.93,
+    1.19,
+    1.74,
+    2.85,
+    3.04,
+    3.28,
+    3.39,
+    3.9,
+    4.09,
+    4.29,
+    4.61,
+    4.75,
+    4.87,
+    5.06
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Murase’s committee also used undersized type on two mailings.",
+   "t0": 16.28,
+   "t1": 19.37,
+   "shot": "s3",
+   "visual": {
+    "type": "record",
+    "source": "murase",
+    "layout": "table",
+    "heading": "Murase mailings",
+    "context": "Four January 2015 settlements",
+    "rows": [
+     {
+      "label": "Fundraising letters",
+      "value": "480"
+     },
+     {
+      "label": "Absentee pieces",
+      "value": "28,655"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.41,
+    0.75,
+    1.09,
+    1.35,
+    1.85,
+    2.18,
+    2.33,
+    2.54
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "Santos ran for the College Board. His committee reported 66,500 copies of each of two mailings.",
+   "t0": 19.49,
+   "t1": 26.45,
+   "shot": "s4",
+   "visual": {
+    "type": "record",
+    "source": "santoscounts",
+    "layout": "table",
+    "heading": "Santos reported mailings",
+    "context": "Four January 2015 settlements",
+    "rows": [
+     {
+      "label": "Meet",
+      "value": "66,500"
+     },
+     {
+      "label": "Stories",
+      "value": "66,500"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.58,
+    0.82,
+    0.95,
+    1.06,
+    1.43,
+    2.4,
+    2.65,
+    3.07,
+    3.54,
+    4.24,
+    4.7,
+    4.98,
+    5.25,
+    5.71,
+    5.85,
+    6.08,
+    6.19,
+    6.41
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The required address was missing from the disclosure, and the type was too small.",
+   "t0": 26.57,
+   "t1": 30.47,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "santos",
+    "kicker": "Two College Board mailings had a different defect",
+    "text": "What the two counts covered",
+    "mark": "What"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.52,
+    0.88,
+    1.07,
+    1.39,
+    1.56,
+    1.66,
+    2.53,
+    2.69,
+    2.81,
+    3.1,
+    3.27,
+    3.51
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The four settlements totaled $3,750.",
+   "t0": 30.59,
+   "t1": 34.01,
+   "shot": "s6",
+   "visual": {
+    "type": "record",
+    "source": "register",
+    "layout": "table",
+    "heading": "Agreed penalties",
+    "context": "Four January 2015 settlements",
+    "rows": [
+     {
+      "label": "Four agreements",
+      "value": "$3,750"
+     },
+     {
+      "label": "School Board",
+      "value": "Three campaigns"
+     },
+     {
+      "label": "College Board",
+      "value": "One campaign"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.39,
+    0.86,
+    1.27,
+    1.56,
+    2.04,
+    2.32,
+    2.61,
+    2.91
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "Murphy’s campaign reported paying $500 and identified the complaint by number.",
+   "t0": 34.13,
+   "t1": 39.2,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "mendozapay",
+    "kicker": "The commission recorded four settlements on the same date",
+    "text": "One payment names the case",
+    "mark": "One"
+   },
+   "wt": [
+    0.0,
+    0.44,
+    1.02,
+    1.46,
+    1.8,
+    2.09,
+    2.36,
+    3.16,
+    3.42,
+    3.96,
+    4.07,
+    4.54,
+    4.73
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "Two other payments match the amounts. The filings do not identify the complaints.",
+   "t0": 39.32,
+   "t1": 43.94,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "mendozapay",
+    "kicker": "The commission recorded four settlements on the same date",
+    "text": "Two other reported payments",
+    "mark": "Two"
+   },
+   "wt": [
+    0.0,
+    0.24,
+    0.46,
+    0.86,
+    1.14,
+    1.25,
+    2.21,
+    2.38,
+    2.93,
+    3.07,
+    3.24,
+    3.81,
+    3.93
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[4]",
+    "established[4]"
+   ],
+   "text": "The public register gets one offense wrong.",
+   "t0": 44.16,
+   "t1": 46.0,
+   "shot": "s9",
+   "visual": {
+    "type": "doc",
+    "source": "register",
+    "kicker": "The register describes the wrong offense for Mendoza",
+    "text": "The register and the order",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.48,
+    0.87,
+    1.07,
+    1.22,
+    1.54
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "record",
+   "ref": [
+    "suspicious[4]",
+    "established[4]"
+   ],
+   "text": "For Mendoza it lists a filing violation. The signed order finds a missing sponsor statement.",
+   "t0": 46.12,
+   "t1": 51.23,
+   "shot": "s10",
+   "visual": {
+    "type": "record",
+    "source": "mendoza",
+    "layout": "table",
+    "heading": "Mendoza’s enforcement record",
+    "context": "Four January 2015 settlements",
+    "rows": [
+     {
+      "label": "Register",
+      "value": "Failure to file"
+     },
+     {
+      "label": "Signed order",
+      "value": "Missing sponsor statement"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.17,
+    0.69,
+    0.82,
+    1.05,
+    1.14,
+    1.5,
+    2.58,
+    2.77,
+    3.12,
+    3.47,
+    3.76,
+    3.84,
+    4.15,
+    4.62
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[4]",
+    "established[4]"
+   ],
+   "text": "The records agree on the $750 penalty. They disagree on why the commission imposed it.",
+   "t0": 51.35,
+   "t1": 57.35,
+   "shot": "s11",
+   "visual": {
+    "type": "doc",
+    "source": "register",
+    "kicker": "The register describes the wrong offense for Mendoza",
+    "text": "Same penalty, different offense",
+    "mark": "Same"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.46,
+    0.82,
+    0.95,
+    1.07,
+    1.37,
+    1.64,
+    1.93,
+    2.25,
+    3.69,
+    3.92,
+    4.38,
+    4.5,
+    4.74,
+    4.86,
+    5.3,
+    5.78
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 57.47,
+   "t1": 59.84,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.32,
+    0.72,
+    0.94,
+    1.27,
+    1.38,
+    1.49,
+    1.76,
+    2.01
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "One school campaign left off the sponsor statement",
+  "b": "Two school campaigns used undersized type",
+  "o": "The register describes the wrong offense for Mendoza"
+ },
+ "look": "map",
+ "hook": "timeline"
+}

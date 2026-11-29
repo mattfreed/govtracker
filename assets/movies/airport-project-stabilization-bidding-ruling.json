@@ -1,1 +1,429 @@
-{"id": "airport-project-stabilization-bidding-ruling", "title": "California upheld the airport labor pact that contractors challenged", "seconds": 50.3, "voice": "tinyvoca:F2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "25635a1635cdda44", "words": 137, "beats": [{"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "San Francisco’s $2.4 billion airport expansion came with a labor agreement.", "t0": 0.2, "t1": 5.17, "shot": "s0", "visual": {"type": "bignum", "value": "$2.4 billion", "label": "Airport expansion"}}, {"scene": "p", "kind": "record", "ref": ["suspicious[0]", "established[0]"], "text": "Employers could keep their core workforce but had to use union hiring halls for additional workers.", "t0": 5.29, "t1": 10.35, "shot": "s1", "visual": {"type": "record", "source": "ruling", "layout": "table", "heading": "Workforce rules", "context": "Project labor agreement", "rows": [{"label": "Core workforce", "value": "Could retain"}, {"label": "Additional workers", "value": "Union hiring halls"}]}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "In return, the unions promised uninterrupted work and arbitration of disputes.", "t0": 10.47, "t1": 15.02, "shot": "s2", "visual": {"type": "doc", "source": "ruling", "kicker": "The airport and trades council negotiated a project-wide labor condition", "text": "Uninterrupted work", "mark": "Uninterrupted"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "In 1996, two contractor associations challenged the bidding condition.", "t0": 15.24, "t1": 19.69, "shot": "s3", "visual": {"type": "doc", "source": "opinion", "kicker": "An association said seven members declined to bid", "text": "Contractor challenge", "mark": "Contractor"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "Their declaration said seven members declined to bid.", "t0": 19.81, "t1": 22.67, "shot": "s4", "visual": {"type": "record", "source": "opinion", "layout": "table", "heading": "Contractor declaration", "context": "Reported by the associations", "rows": [{"label": "Members", "value": "Seven"}, {"label": "Decision", "value": "Declined to bid"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The airport disputed whether those firms qualified for the work.", "t0": 22.79, "t1": 26.01, "shot": "s5", "visual": {"type": "doc", "source": "opinion", "kicker": "An association said seven members declined to bid", "text": "Bid qualifications", "mark": "Bid"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The California Supreme Court upheld the agreement in 1999.", "t0": 26.13, "t1": 29.85, "shot": "s6", "visual": {"type": "doc", "source": "ruling", "kicker": "The California Supreme Court upheld this specification", "text": "Court ruling", "mark": "Court"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The record included 77 interrelated contracts and the risk of costly delays.", "t0": 29.97, "t1": 34.6, "shot": "s7", "visual": {"type": "doc", "source": "ruling", "kicker": "The California Supreme Court upheld this specification", "text": "Interrelated contracts", "mark": "Interrelated"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "In 2000, the airport rebid a police substation outside the agreement.", "t0": 34.82, "t1": 38.76, "shot": "s8", "visual": {"type": "doc", "source": "minutes", "kicker": "A later police substation rebid shows where the agreement stopped", "text": "Substation rebid", "mark": "Substation"}}, {"scene": "o", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "Only two bids came in. The low bid was close to 80% above an earlier estimate.", "t0": 38.88, "t1": 44.05, "shot": "s9", "visual": {"type": "record", "source": "minutes", "layout": "table", "heading": "Police substation", "context": "Separate rebid", "rows": [{"label": "Estimate", "value": "$1.99 million"}, {"label": "Low base bid", "value": "$3.5 million"}]}}, {"scene": "o", "kind": "quote", "ref": ["suspicious[3]", "established[3]"], "text": "Prevailing wage still applied to that separate job.", "t0": 44.17, "t1": 46.84, "shot": "s10", "visual": {"type": "quote", "line": "Prevailing wage"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 46.96, "t1": 49.43, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "The airport and trades council negotiated a project-wide labor condition", "b": "An association said seven members declined to bid", "o": "A later police substation rebid shows where the agreement stopped"}, "look": "map", "hook": "contrast"}
+{
+ "id": "airport-project-stabilization-bidding-ruling",
+ "title": "California upheld the airport labor pact that contractors challenged",
+ "seconds": 44.5,
+ "voice": "elevenlabs:OtHu0lbpdNTqJVqaxDtR",
+ "narrator": "Maven",
+ "made": "2026-11-28",
+ "key": "c5a0c7eef141c249",
+ "words": 137,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "San Francisco’s $2.4 billion airport expansion came with a labor agreement.",
+   "t0": 0.2,
+   "t1": 4.48,
+   "shot": "s0",
+   "visual": {
+    "type": "bignum",
+    "value": "$2.4 billion",
+    "label": "Airport expansion"
+   },
+   "wt": [
+    0.0,
+    0.25,
+    0.8,
+    1.02,
+    1.25,
+    1.49,
+    1.82,
+    2.19,
+    2.58,
+    3.16,
+    3.39,
+    3.52,
+    3.59,
+    3.88
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "record",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Employers could keep their core workforce but had to use union hiring halls for additional workers.",
+   "t0": 4.6,
+   "t1": 9.47,
+   "shot": "s1",
+   "visual": {
+    "type": "record",
+    "source": "ruling",
+    "layout": "table",
+    "heading": "Workforce rules",
+    "context": "Project labor agreement",
+    "rows": [
+     {
+      "label": "Core workforce",
+      "value": "Could retain"
+     },
+     {
+      "label": "Additional workers",
+      "value": "Union hiring halls"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.58,
+    0.74,
+    0.95,
+    1.16,
+    1.46,
+    2.03,
+    2.2,
+    2.35,
+    2.46,
+    2.71,
+    3.0,
+    3.36,
+    3.72,
+    3.86,
+    4.27
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "In return, the unions promised uninterrupted work and arbitration of disputes.",
+   "t0": 9.59,
+   "t1": 13.45,
+   "shot": "s2",
+   "visual": {
+    "type": "doc",
+    "source": "ruling",
+    "kicker": "The airport and trades council negotiated a project-wide labor condition",
+    "text": "Uninterrupted work",
+    "mark": "Uninterrupted"
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.56,
+    0.71,
+    1.06,
+    1.51,
+    2.15,
+    2.45,
+    2.57,
+    3.12,
+    3.22
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "In 1996, two contractor associations challenged the bidding condition.",
+   "t0": 13.67,
+   "t1": 17.42,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "opinion",
+    "kicker": "An association said seven members declined to bid",
+    "text": "Contractor challenge",
+    "mark": "Contractor"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.51,
+    1.21,
+    1.48,
+    1.96,
+    2.62,
+    2.98,
+    3.08,
+    3.31
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Their declaration said seven members declined to bid.",
+   "t0": 17.54,
+   "t1": 19.9,
+   "shot": "s4",
+   "visual": {
+    "type": "record",
+    "source": "opinion",
+    "layout": "table",
+    "heading": "Contractor declaration",
+    "context": "Reported by the associations",
+    "rows": [
+     {
+      "label": "Members",
+      "value": "Seven"
+     },
+     {
+      "label": "Decision",
+      "value": "Declined to bid"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.17,
+    0.77,
+    0.97,
+    1.25,
+    1.58,
+    1.94,
+    2.03
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The airport disputed whether those firms qualified for the work.",
+   "t0": 20.02,
+   "t1": 22.68,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "opinion",
+    "kicker": "An association said seven members declined to bid",
+    "text": "Bid qualifications",
+    "mark": "Bid"
+   },
+   "wt": [
+    0.0,
+    0.09,
+    0.46,
+    0.91,
+    1.15,
+    1.35,
+    1.64,
+    2.14,
+    2.24,
+    2.35
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The California Supreme Court upheld the agreement in 1999.",
+   "t0": 22.8,
+   "t1": 26.2,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "ruling",
+    "kicker": "The California Supreme Court upheld this specification",
+    "text": "Court ruling",
+    "mark": "Court"
+   },
+   "wt": [
+    0.0,
+    0.09,
+    0.61,
+    1.03,
+    1.42,
+    1.76,
+    1.87,
+    2.36,
+    2.5,
+    2.82
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The record included 77 interrelated contracts and the risk of costly delays.",
+   "t0": 26.32,
+   "t1": 30.58,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "ruling",
+    "kicker": "The California Supreme Court upheld this specification",
+    "text": "Interrelated contracts",
+    "mark": "Interrelated"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.5,
+    0.88,
+    1.6,
+    2.16,
+    2.74,
+    2.86,
+    2.97,
+    3.24,
+    3.35,
+    3.71
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "In 2000, the airport rebid a police substation outside the agreement.",
+   "t0": 30.8,
+   "t1": 34.36,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "minutes",
+    "kicker": "A later police substation rebid shows where the agreement stopped",
+    "text": "Substation rebid",
+    "mark": "Substation"
+   },
+   "wt": [
+    0.0,
+    0.11,
+    0.29,
+    0.87,
+    1.02,
+    1.41,
+    1.82,
+    1.89,
+    2.18,
+    2.72,
+    3.03,
+    3.13
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "Only two bids came in. The low bid was close to 80% above an earlier estimate.",
+   "t0": 34.48,
+   "t1": 38.9,
+   "shot": "s9",
+   "visual": {
+    "type": "record",
+    "source": "minutes",
+    "layout": "table",
+    "heading": "Police substation",
+    "context": "Separate rebid",
+    "rows": [
+     {
+      "label": "Estimate",
+      "value": "$1.99 million"
+     },
+     {
+      "label": "Low base bid",
+      "value": "$3.5 million"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.26,
+    0.43,
+    0.67,
+    0.89,
+    1.63,
+    1.82,
+    2.01,
+    2.19,
+    2.3,
+    2.57,
+    2.69,
+    2.95,
+    3.31,
+    3.57,
+    3.66,
+    4.01
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "quote",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "Prevailing wage still applied to that separate job.",
+   "t0": 39.02,
+   "t1": 41.33,
+   "shot": "s10",
+   "visual": {
+    "type": "quote",
+    "line": "Prevailing wage"
+   },
+   "wt": [
+    0.0,
+    0.5,
+    0.8,
+    1.01,
+    1.32,
+    1.43,
+    1.6,
+    1.94
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 41.45,
+   "t1": 43.59,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.31,
+    0.65,
+    0.8,
+    1.06,
+    1.17,
+    1.26,
+    1.5,
+    1.76
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "The airport and trades council negotiated a project-wide labor condition",
+  "b": "An association said seven members declined to bid",
+  "o": "A later police substation rebid shows where the agreement stopped"
+ },
+ "look": "map",
+ "hook": "contrast"
+}

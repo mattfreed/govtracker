@@ -1,1 +1,351 @@
-{"id": "district-nine-campaign-subvendors-and-refund", "title": "A campaign omitted fourteen payments from its subvendor schedule", "seconds": 40.8, "voice": "tinyvoca:F2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "a8dad39429e04a30", "words": 116, "beats": [{"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "Fourteen campaign payments were missing from a public subvendor schedule.", "t0": 0.2, "t1": 3.74, "shot": "s0", "visual": {"type": "bignum", "value": "14", "label": "Payments missing from the subvendor schedule"}}, {"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "Printing, mail services and postage came to $18,498.36.", "t0": 3.86, "t1": 9.7, "shot": "s1", "visual": {"type": "bignum", "value": "$18,498.36", "label": "Printing, mail services and postage"}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "The treasurer said the consultant reported the payments separately.", "t0": 9.82, "t1": 13.0, "shot": "s2", "visual": {"type": "doc", "source": "audit", "kicker": "A consultant’s payments did not appear on the campaign’s subvendor schedule", "text": "The treasurer’s response", "mark": "The"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "A different question turned on a $250 check for a gala.", "t0": 13.22, "t1": 16.91, "shot": "s3", "visual": {"type": "doc", "source": "form", "kicker": "Whether the campaign exceeded the ceiling depends on a $250 expense", "text": "The gala payment", "mark": "The"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The form called it campaign literature. The treasurer called it charity.", "t0": 17.03, "t1": 21.12, "shot": "s4", "visual": {"type": "doc", "source": "form", "kicker": "Whether the campaign exceeded the ceiling depends on a $250 expense", "text": "Two descriptions", "mark": "Two"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "The audit put spending $100 above the ceiling with that check included.", "t0": 21.24, "t1": 25.29, "shot": "s5", "visual": {"type": "record", "source": "audit", "layout": "table", "heading": "The spending ceiling", "context": "Campaign vendors and public grant reconciliation", "rows": [{"label": "With the check", "value": "$83,100"}, {"label": "Excluding check", "value": "$82,850"}, {"label": "Spending limit", "value": "$83,000"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The campaign had received $35,000 in public financing.", "t0": 25.51, "t1": 29.22, "shot": "s6", "visual": {"type": "doc", "source": "audit", "kicker": "The committee returned the full balance identified by the auditors", "text": "The four grant receipts", "mark": "The"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The auditor confirmed the campaign returned $2,016.50.", "t0": 29.34, "t1": 33.72, "shot": "s7", "visual": {"type": "doc", "source": "audit", "kicker": "The committee returned the full balance identified by the auditors", "text": "The public fund refund", "mark": "The"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The confirmed refund resolves the balance identified in the audit.", "t0": 33.84, "t1": 37.3, "shot": "s8", "visual": {"type": "doc", "source": "audit", "kicker": "The committee returned the full balance identified by the auditors", "text": "The closed balance", "mark": "The"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 37.42, "t1": 39.89, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "A consultant’s payments did not appear on the campaign’s subvendor schedule", "b": "Whether the campaign exceeded the ceiling depends on a $250 expense", "o": "The committee returned the full balance identified by the auditors"}, "look": "newsroom", "hook": "timeline"}
+{
+ "id": "district-nine-campaign-subvendors-and-refund",
+ "title": "A campaign omitted fourteen payments from its subvendor schedule",
+ "seconds": 40.2,
+ "voice": "elevenlabs:OtHu0lbpdNTqJVqaxDtR",
+ "narrator": "Maven",
+ "made": "2026-11-28",
+ "key": "ee70031bbe994c1a",
+ "words": 116,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Fourteen campaign payments were missing from a public subvendor schedule.",
+   "t0": 0.2,
+   "t1": 3.62,
+   "shot": "s0",
+   "visual": {
+    "type": "bignum",
+    "value": "14",
+    "label": "Payments missing from the subvendor schedule"
+   },
+   "wt": [
+    0.0,
+    0.53,
+    0.94,
+    1.29,
+    1.44,
+    1.81,
+    2.0,
+    2.08,
+    2.42,
+    2.92
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Printing, mail services and postage came to $18,498.36.",
+   "t0": 4.08,
+   "t1": 9.87,
+   "shot": "s1",
+   "visual": {
+    "type": "bignum",
+    "value": "$18,498.36",
+    "label": "Printing, mail services and postage"
+   },
+   "wt": [
+    0.0,
+    0.74,
+    1.01,
+    1.53,
+    1.66,
+    2.15,
+    2.34,
+    2.45,
+    2.83,
+    3.28,
+    3.53,
+    3.83,
+    4.28,
+    4.68,
+    4.79,
+    5.32
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The treasurer said the consultant reported the payments separately.",
+   "t0": 10.33,
+   "t1": 12.89,
+   "shot": "s2",
+   "visual": {
+    "type": "doc",
+    "source": "audit",
+    "kicker": "A consultant’s payments did not appear on the campaign’s subvendor schedule",
+    "text": "The treasurer’s response",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.11,
+    0.54,
+    0.73,
+    0.83,
+    1.26,
+    1.58,
+    1.68,
+    2.0
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "A different question turned on a $250 check for a gala.",
+   "t0": 13.45,
+   "t1": 16.72,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "form",
+    "kicker": "Whether the campaign exceeded the ceiling depends on a $250 expense",
+    "text": "The gala payment",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.43,
+    0.83,
+    1.09,
+    1.21,
+    1.28,
+    1.49,
+    1.74,
+    2.03,
+    2.37,
+    2.65,
+    2.79,
+    2.85
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The form called it campaign literature. The treasurer called it charity.",
+   "t0": 17.18,
+   "t1": 20.52,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "form",
+    "kicker": "Whether the campaign exceeded the ceiling depends on a $250 expense",
+    "text": "Two descriptions",
+    "mark": "Two"
+   },
+   "wt": [
+    0.0,
+    0.1,
+    0.39,
+    0.64,
+    0.72,
+    1.14,
+    2.08,
+    2.25,
+    2.68,
+    2.87,
+    2.94
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The audit put spending $100 above the ceiling with that check included.",
+   "t0": 20.98,
+   "t1": 24.68,
+   "shot": "s5",
+   "visual": {
+    "type": "record",
+    "source": "audit",
+    "layout": "table",
+    "heading": "The spending ceiling",
+    "context": "Campaign vendors and public grant reconciliation",
+    "rows": [
+     {
+      "label": "With the check",
+      "value": "$83,100"
+     },
+     {
+      "label": "Excluding check",
+      "value": "$82,850"
+     },
+     {
+      "label": "Spending limit",
+      "value": "$83,000"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.44,
+    0.63,
+    1.01,
+    1.19,
+    1.42,
+    1.73,
+    1.95,
+    2.06,
+    2.49,
+    2.71,
+    2.92,
+    3.16
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The campaign had received $35,000 in public financing.",
+   "t0": 25.24,
+   "t1": 28.52,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "audit",
+    "kicker": "The committee returned the full balance identified by the auditors",
+    "text": "The four grant receipts",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.11,
+    0.54,
+    0.67,
+    1.03,
+    1.61,
+    1.96,
+    2.28,
+    2.37,
+    2.65
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The auditor confirmed the campaign returned $2,016.50.",
+   "t0": 28.98,
+   "t1": 33.06,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "audit",
+    "kicker": "The committee returned the full balance identified by the auditors",
+    "text": "The public fund refund",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.54,
+    0.97,
+    1.07,
+    1.51,
+    1.89,
+    2.1,
+    2.46,
+    2.86,
+    3.19,
+    3.31,
+    3.62
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The confirmed refund resolves the balance identified in the audit.",
+   "t0": 33.52,
+   "t1": 36.7,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "audit",
+    "kicker": "The committee returned the full balance identified by the auditors",
+    "text": "The closed balance",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.11,
+    0.61,
+    1.1,
+    1.51,
+    1.62,
+    2.0,
+    2.61,
+    2.7,
+    2.83
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 37.16,
+   "t1": 39.3,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.31,
+    0.65,
+    0.8,
+    1.06,
+    1.17,
+    1.26,
+    1.5,
+    1.76
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "A consultant’s payments did not appear on the campaign’s subvendor schedule",
+  "b": "Whether the campaign exceeded the ceiling depends on a $250 expense",
+  "o": "The committee returned the full balance identified by the auditors"
+ },
+ "look": "newsroom",
+ "hook": "timeline"
+}

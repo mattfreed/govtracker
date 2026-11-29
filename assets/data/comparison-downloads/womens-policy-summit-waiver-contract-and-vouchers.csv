@@ -1,0 +1,11 @@
+record,period,agreement,purchase_order_line,voucher,amount_usd,context,source
+Waiver request,2022-12,1000028117,,,350000,Original request,https://media.api.sf.gov/documents/8._Signed.12.7.22Final.P-21G.8_Grant_Solicitation_Waiver_Form_01-2022_0_0.pdf#page=2
+Commission vote,2022-12,1000028117,,,350000,Four ayes on original request according to draft minutes,https://media.api.sf.gov/documents/2a._DRAFT_COSW_Meeting_Minutes_12_13_2022_v2.pdf#page=2
+Reported ceiling,2023-07,1000028117,,,515000,Ceiling in the department report; term ends June 1 2024,https://media.api.sf.gov/documents/4._WOM_FY_22-23_Sole_Source_Contracts_Report.pdf#page=1
+Contract register ceiling,2026-11,1000028117,,,515000,Same ceiling; register term ends June 1 2023,https://data.sf.gov/resource/cqi5-hm2d.csv?%24where=contract_no%3D%271000028117%27&%24limit=50
+Voucher allocation,FY2023,1000028117,000069484701,0240819601,175000,Paid to named grantee,https://data.sf.gov/resource/n9pm-xkyq.csv?%24where=contract_number%3D%271000028117%27&%24limit=500
+Voucher allocation,FY2023,1000028117,000069484701,0242454201,125000.21,Paid to named grantee,https://data.sf.gov/resource/n9pm-xkyq.csv?%24where=contract_number%3D%271000028117%27&%24limit=500
+Voucher allocation,FY2023,1000028117,000069484701,0247358001,110000,Paid to named grantee,https://data.sf.gov/resource/n9pm-xkyq.csv?%24where=contract_number%3D%271000028117%27&%24limit=500
+Voucher allocation,FY2024,1000028117,000069484702,0262147901,72412.55,Paid to named grantee,https://data.sf.gov/resource/n9pm-xkyq.csv?%24where=contract_number%3D%271000028117%27&%24limit=500
+Total paid,FY2023–FY2024,1000028117,,,482412.76,Four voucher allocations match the contract register,https://data.sf.gov/resource/cqi5-hm2d.csv?%24where=contract_no%3D%271000028117%27&%24limit=50
+Balance below ceiling,2026-11,1000028117,,,32587.24,Unused against reported ceiling,https://data.sf.gov/resource/cqi5-hm2d.csv?%24where=contract_no%3D%271000028117%27&%24limit=50

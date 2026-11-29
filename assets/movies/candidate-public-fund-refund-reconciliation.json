@@ -1,1 +1,410 @@
-{"id": "candidate-public-fund-refund-reconciliation", "title": "Two campaigns’ reported refunds differed from their audit estimates", "seconds": 48.3, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "bb72f3d3e86af95c", "words": 148, "beats": [{"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "What happens to public campaign money left after an election?", "t0": 0.2, "t1": 3.14, "shot": "s0", "visual": {"type": "bignum", "value": "2018", "label": "Public financing returns"}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "In 2018, the rules allowed certain closing costs before the balance went back to the City.", "t0": 3.26, "t1": 8.2, "shot": "s1", "visual": {"type": "doc", "source": "sheehy", "kicker": "The 2018 campaign rules allowed specified closeout costs", "text": "The 2018 rules", "mark": "The"}}, {"scene": "b", "kind": "bignum", "ref": ["suspicious[1]", "established[1]"], "text": "The assessor estimated the Kim campaign owed $21,835.", "t0": 8.42, "t1": 12.97, "shot": "s2", "visual": {"type": "bignum", "value": "$21,835", "label": "Estimated Kim refund"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "Its treasurer expected about $11,000 in closing costs.", "t0": 13.09, "t1": 16.7, "shot": "s3", "visual": {"type": "record", "source": "response", "layout": "table", "heading": "Kim campaign records", "context": "Campaign public financing", "rows": [{"label": "Estimated to return", "value": "$21,835"}, {"label": "Estimated later costs", "value": "$11,000"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The campaign later reported returning $10,593.02 to the City.", "t0": 16.82, "t1": 22.06, "shot": "s4", "visual": {"type": "doc", "source": "kim", "kicker": "The Kim campaign reported returning $10,593.02", "text": "The reported return", "mark": "The"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "For the Sheehy campaign, the audit estimate was $1,381.", "t0": 22.18, "t1": 26.56, "shot": "s5", "visual": {"type": "doc", "source": "sheehy", "kicker": "The Sheehy campaign reported returning more than the audit estimate", "text": "Another audit estimate", "mark": "Another"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "It later reported returning $1,891.46, more than the estimate.", "t0": 26.68, "t1": 32.14, "shot": "s6", "visual": {"type": "record", "source": "sheehyfiling", "layout": "table", "heading": "Sheehy campaign records", "context": "Campaign public financing", "rows": [{"label": "Audit estimate", "value": "$1,381"}, {"label": "Reported repayment", "value": "$1,891.46"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "Both filings named the City and identified the payments as returns of public funds.", "t0": 32.36, "t1": 36.34, "shot": "s7", "visual": {"type": "doc", "source": "kimfiling", "kicker": "Both returns can be traced without inferring a City loss", "text": "The campaign filings", "mark": "The"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The two returns totaled $12,484.48.", "t0": 36.46, "t1": 40.92, "shot": "s8", "visual": {"type": "doc", "source": "kimfiling", "kicker": "Both returns can be traced without inferring a City loss", "text": "Reported payments", "mark": "Reported"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "Final City assessments would show which expenses were allowed and when the money cleared.", "t0": 41.04, "t1": 45.01, "shot": "s9", "visual": {"type": "doc", "source": "kimfiling", "kicker": "Both returns can be traced without inferring a City loss", "text": "The final records", "mark": "The"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 45.13, "t1": 47.35, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "The 2018 campaign rules allowed specified closeout costs", "b": "The Kim campaign reported returning $10,593.02", "o": "Both returns can be traced without inferring a City loss"}, "look": "midnight", "hook": "contrast"}
+{
+ "id": "candidate-public-fund-refund-reconciliation",
+ "title": "Two campaigns’ reported refunds differed from their audit estimates",
+ "seconds": 50.1,
+ "voice": "elevenlabs:9PVP7ENhDskL0KYHAKtD",
+ "narrator": "Jerry B.",
+ "made": "2026-11-28",
+ "key": "b560c9798275c2ea",
+ "words": 148,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "What happens to public campaign money left after an election?",
+   "t0": 0.2,
+   "t1": 3.72,
+   "shot": "s0",
+   "visual": {
+    "type": "bignum",
+    "value": "2018",
+    "label": "Public financing returns"
+   },
+   "wt": [
+    0.0,
+    0.2,
+    0.53,
+    0.65,
+    0.97,
+    1.44,
+    1.72,
+    1.98,
+    2.24,
+    2.35
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "In 2018, the rules allowed certain closing costs before the balance went back to the City.",
+   "t0": 3.72,
+   "t1": 8.64,
+   "shot": "s1",
+   "visual": {
+    "type": "doc",
+    "source": "sheehy",
+    "kicker": "The 2018 campaign rules allowed specified closeout costs",
+    "text": "The 2018 rules",
+    "mark": "The"
+   },
+   "wt": [
+    0.04,
+    0.23,
+    0.54,
+    1.27,
+    1.43,
+    1.74,
+    2.08,
+    2.4,
+    2.8,
+    3.15,
+    3.45,
+    3.58,
+    3.92,
+    4.14,
+    4.35,
+    4.46,
+    4.58
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The assessor estimated the Kim campaign owed $21,835.",
+   "t0": 8.86,
+   "t1": 13.59,
+   "shot": "s2",
+   "visual": {
+    "type": "bignum",
+    "value": "$21,835",
+    "label": "Estimated Kim refund"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.65,
+    1.17,
+    1.29,
+    1.55,
+    2.11,
+    2.25,
+    2.83,
+    3.27,
+    3.46,
+    3.73,
+    4.29
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Its treasurer expected about $11,000 in closing costs.",
+   "t0": 13.71,
+   "t1": 17.28,
+   "shot": "s3",
+   "visual": {
+    "type": "record",
+    "source": "response",
+    "layout": "table",
+    "heading": "Kim campaign records",
+    "context": "Campaign public financing",
+    "rows": [
+     {
+      "label": "Estimated to return",
+      "value": "$21,835"
+     },
+     {
+      "label": "Estimated later costs",
+      "value": "$11,000"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.21,
+    0.73,
+    1.24,
+    1.49,
+    1.87,
+    2.27,
+    2.64,
+    2.76,
+    3.14
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The campaign later reported returning $10,593.02 to the City.",
+   "t0": 17.4,
+   "t1": 22.6,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "kim",
+    "kicker": "The Kim campaign reported returning $10,593.02",
+    "text": "The reported return",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.67,
+    0.95,
+    1.4,
+    1.85,
+    2.09,
+    2.5,
+    2.8,
+    3.09,
+    3.6,
+    3.98,
+    4.08,
+    4.32,
+    4.59,
+    4.71,
+    4.83
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "For the Sheehy campaign, the audit estimate was $1,381.",
+   "t0": 22.72,
+   "t1": 27.39,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "sheehy",
+    "kicker": "The Sheehy campaign reported returning more than the audit estimate",
+    "text": "Another audit estimate",
+    "mark": "Another"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.26,
+    0.56,
+    1.32,
+    1.49,
+    1.8,
+    2.21,
+    2.39,
+    2.61,
+    3.03,
+    3.36,
+    3.68,
+    4.2
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "It later reported returning $1,891.46, more than the estimate.",
+   "t0": 27.51,
+   "t1": 33.15,
+   "shot": "s6",
+   "visual": {
+    "type": "record",
+    "source": "sheehyfiling",
+    "layout": "table",
+    "heading": "Sheehy campaign records",
+    "context": "Campaign public financing",
+    "rows": [
+     {
+      "label": "Audit estimate",
+      "value": "$1,381"
+     },
+     {
+      "label": "Reported repayment",
+      "value": "$1,891.46"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.17,
+    0.45,
+    0.9,
+    1.37,
+    1.57,
+    2.03,
+    2.26,
+    2.56,
+    3.06,
+    3.46,
+    3.59,
+    4.15,
+    4.76,
+    4.96,
+    5.1,
+    5.24
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "Both filings named the City and identified the payments as returns of public funds.",
+   "t0": 33.37,
+   "t1": 37.59,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "kimfiling",
+    "kicker": "Both returns can be traced without inferring a City loss",
+    "text": "The campaign filings",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.26,
+    0.71,
+    0.92,
+    1.04,
+    1.45,
+    1.69,
+    2.3,
+    2.42,
+    2.81,
+    2.96,
+    3.36,
+    3.46,
+    3.8
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The two returns totaled $12,484.48.",
+   "t0": 37.71,
+   "t1": 42.59,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "kimfiling",
+    "kicker": "Both returns can be traced without inferring a City loss",
+    "text": "Reported payments",
+    "mark": "Reported"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.4,
+    0.87,
+    1.21,
+    1.56,
+    2.03,
+    2.31,
+    2.59,
+    3.09,
+    3.58,
+    3.88,
+    4.45
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "Final City assessments would show which expenses were allowed and when the money cleared.",
+   "t0": 42.71,
+   "t1": 46.98,
+   "shot": "s9",
+   "visual": {
+    "type": "doc",
+    "source": "kimfiling",
+    "kicker": "Both returns can be traced without inferring a City loss",
+    "text": "The final records",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.34,
+    0.61,
+    1.17,
+    1.34,
+    1.57,
+    1.81,
+    2.33,
+    2.53,
+    2.97,
+    3.22,
+    3.47,
+    3.59,
+    3.86
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 47.1,
+   "t1": 49.21,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.32,
+    0.63,
+    0.79,
+    1.03,
+    1.11,
+    1.21,
+    1.47,
+    1.75
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "The 2018 campaign rules allowed specified closeout costs",
+  "b": "The Kim campaign reported returning $10,593.02",
+  "o": "Both returns can be traced without inferring a City loss"
+ },
+ "look": "midnight",
+ "hook": "contrast"
+}

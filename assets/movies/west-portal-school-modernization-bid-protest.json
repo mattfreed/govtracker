@@ -1,1 +1,435 @@
-{"id": "west-portal-school-modernization-bid-protest", "title": "A school rejected a $17.027 million bid after a protest", "seconds": 46.5, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "9f7837ed2d97be23", "words": 130, "beats": [{"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "Three builders bid on West Portal Elementary. This is an investigative lead.", "t0": 0.2, "t1": 4.5, "shot": "s0", "visual": {"type": "bignum", "value": "$17.027 million", "label": "Low bid"}}, {"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "The district’s estimate was seventeen million dollars.", "t0": 4.62, "t1": 7.23, "shot": "s1", "visual": {"type": "bignum", "value": "$17 million", "label": "The district advertised a $17 million project"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The board table leaves one price out. The original bid still has it.", "t0": 7.45, "t1": 11.34, "shot": "s2", "visual": {"type": "doc", "source": "low", "kicker": "The lowest submitted price appears in the original bid", "text": "Cal Pacific price sheet", "mark": "Cal"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "With the alternate and allowance, Cal Pacific offered $17,027,000.", "t0": 11.46, "t1": 15.9, "shot": "s3", "visual": {"type": "record", "source": "low", "layout": "table", "heading": "Cal Pacific’s written bid", "context": "School construction bids", "rows": [{"label": "Base", "value": "$16,660,000"}, {"label": "Corridor alternate", "value": "$347,000"}, {"label": "Allowance", "value": "$20,000"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The district upheld a protest and marked that bid nonresponsive.", "t0": 16.02, "t1": 19.25, "shot": "s4", "visual": {"type": "doc", "source": "board", "kicker": "The district upheld one protest and awarded the responsive bid", "text": "District protest determination", "mark": "District"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "Bana won the award. Its offer was $275,000 higher.", "t0": 19.37, "t1": 23.91, "shot": "s5", "visual": {"type": "record", "source": "board", "layout": "table", "heading": "Original bids and award", "context": "School construction bids", "rows": [{"label": "Cal Pacific · nonresponsive", "value": "$17,027,000"}, {"label": "Bana · accepted", "value": "$17,302,000"}, {"label": "Buhler", "value": "$19,930,000"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The public summary does not identify the protester or explain the defect.", "t0": 24.03, "t1": 27.92, "shot": "s6", "visual": {"type": "doc", "source": "board", "kicker": "The district upheld one protest and awarded the responsive bid", "text": "Protest and decision", "mark": "Protest"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The bidder filed a labor agreement assent before the September 2026 vote.", "t0": 28.04, "t1": 32.4, "shot": "s7", "visual": {"type": "doc", "source": "low", "kicker": "The earlier file already required labor assent", "text": "Existing project labor assent", "mark": "Existing"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[4]", "established[4]"], "text": "Three later change orders raised the authorized contract total.", "t0": 32.62, "t1": 35.83, "shot": "s8", "visual": {"type": "doc", "source": "amend3", "kicker": "Later changes increased the authorized contract sum", "text": "Three signed change orders", "mark": "Three"}}, {"scene": "o", "kind": "record", "ref": ["suspicious[4]", "established[4]"], "text": "The increase was $388,020.", "t0": 35.95, "t1": 38.94, "shot": "s9", "visual": {"type": "record", "source": "amend3", "layout": "table", "heading": "Authorized through change order 3", "context": "School construction bids", "rows": [{"label": "Original award", "value": "$17,302,000"}, {"label": "Three changes", "value": "$388,020"}, {"label": "Authorized total", "value": "$17,690,020"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[4]", "established[4]"], "text": "The bid comparison and the later construction changes answer separate questions.", "t0": 39.06, "t1": 43.11, "shot": "s10", "visual": {"type": "doc", "source": "amend3", "kicker": "Later changes increased the authorized contract sum", "text": "Original bid and later changes", "mark": "Original"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "A lead is a question, not an accusation.", "t0": 43.23, "t1": 45.59, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "The district advertised a $17 million project", "b": "The lowest submitted price appears in the original bid", "o": "Later changes increased the authorized contract sum"}, "look": "newsroom", "hook": "number"}
+{
+ "id": "west-portal-school-modernization-bid-protest",
+ "title": "A school rejected a $17.027 million bid after a protest",
+ "seconds": 42.3,
+ "voice": "elevenlabs:OtHu0lbpdNTqJVqaxDtR",
+ "narrator": "Maven",
+ "made": "2026-11-28",
+ "key": "1dde7c3ea6fbdba4",
+ "words": 130,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "Three builders bid on West Portal Elementary. This is an investigative lead.",
+   "t0": 0.2,
+   "t1": 4.22,
+   "shot": "s0",
+   "visual": {
+    "type": "bignum",
+    "value": "$17.027 million",
+    "label": "Low bid"
+   },
+   "wt": [
+    0.0,
+    0.28,
+    0.7,
+    0.97,
+    1.11,
+    1.34,
+    1.66,
+    2.57,
+    2.8,
+    2.92,
+    3.03,
+    3.7
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The district’s estimate was seventeen million dollars.",
+   "t0": 4.34,
+   "t1": 6.62,
+   "shot": "s1",
+   "visual": {
+    "type": "bignum",
+    "value": "$17 million",
+    "label": "The district advertised a $17 million project"
+   },
+   "wt": [
+    0.0,
+    0.09,
+    0.51,
+    0.94,
+    1.07,
+    1.47,
+    1.74
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The board table leaves one price out. The original bid still has it.",
+   "t0": 6.84,
+   "t1": 10.15,
+   "shot": "s2",
+   "visual": {
+    "type": "doc",
+    "source": "low",
+    "kicker": "The lowest submitted price appears in the original bid",
+    "text": "Cal Pacific price sheet",
+    "mark": "Cal"
+   },
+   "wt": [
+    0.0,
+    0.11,
+    0.34,
+    0.63,
+    0.88,
+    1.04,
+    1.33,
+    1.9,
+    2.1,
+    2.48,
+    2.71,
+    2.96,
+    3.19
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "With the alternate and allowance, Cal Pacific offered $17,027,000.",
+   "t0": 10.27,
+   "t1": 14.26,
+   "shot": "s3",
+   "visual": {
+    "type": "record",
+    "source": "low",
+    "layout": "table",
+    "heading": "Cal Pacific’s written bid",
+    "context": "School construction bids",
+    "rows": [
+     {
+      "label": "Base",
+      "value": "$16,660,000"
+     },
+     {
+      "label": "Corridor alternate",
+      "value": "$347,000"
+     },
+     {
+      "label": "Allowance",
+      "value": "$20,000"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.3,
+    0.81,
+    0.94,
+    1.61,
+    1.89,
+    2.32,
+    2.6,
+    2.83,
+    3.23,
+    3.5
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The district upheld a protest and marked that bid nonresponsive.",
+   "t0": 14.38,
+   "t1": 17.52,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "board",
+    "kicker": "The district upheld one protest and awarded the responsive bid",
+    "text": "District protest determination",
+    "mark": "District"
+   },
+   "wt": [
+    0.0,
+    0.09,
+    0.45,
+    0.77,
+    0.83,
+    1.33,
+    1.45,
+    1.67,
+    1.86,
+    2.35
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "Bana won the award. Its offer was $275,000 higher.",
+   "t0": 17.64,
+   "t1": 21.62,
+   "shot": "s5",
+   "visual": {
+    "type": "record",
+    "source": "board",
+    "layout": "table",
+    "heading": "Original bids and award",
+    "context": "School construction bids",
+    "rows": [
+     {
+      "label": "Cal Pacific · nonresponsive",
+      "value": "$17,027,000"
+     },
+     {
+      "label": "Bana · accepted",
+      "value": "$17,302,000"
+     },
+     {
+      "label": "Buhler",
+      "value": "$19,930,000"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.25,
+    0.39,
+    0.5,
+    1.31,
+    1.53,
+    1.81,
+    1.97,
+    2.19,
+    2.51,
+    3.05,
+    3.37,
+    3.66
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The public summary does not identify the protester or explain the defect.",
+   "t0": 21.74,
+   "t1": 25.16,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "board",
+    "kicker": "The district upheld one protest and awarded the responsive bid",
+    "text": "Protest and decision",
+    "mark": "Protest"
+   },
+   "wt": [
+    0.0,
+    0.09,
+    0.41,
+    0.77,
+    0.93,
+    1.11,
+    1.56,
+    1.66,
+    2.28,
+    2.45,
+    2.78,
+    2.88
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The bidder filed a labor agreement assent before the September 2026 vote.",
+   "t0": 25.28,
+   "t1": 29.37,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "low",
+    "kicker": "The earlier file already required labor assent",
+    "text": "Existing project labor assent",
+    "mark": "Existing"
+   },
+   "wt": [
+    0.0,
+    0.1,
+    0.35,
+    0.64,
+    0.71,
+    1.01,
+    1.39,
+    1.76,
+    2.08,
+    2.19,
+    2.75,
+    2.96,
+    3.3,
+    3.83
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[4]",
+    "established[4]"
+   ],
+   "text": "Three later change orders raised the authorized contract total.",
+   "t0": 29.59,
+   "t1": 32.46,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "amend3",
+    "kicker": "Later changes increased the authorized contract sum",
+    "text": "Three signed change orders",
+    "mark": "Three"
+   },
+   "wt": [
+    0.0,
+    0.27,
+    0.53,
+    0.82,
+    1.11,
+    1.35,
+    1.48,
+    1.99,
+    2.44
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "record",
+   "ref": [
+    "suspicious[4]",
+    "established[4]"
+   ],
+   "text": "The increase was $388,020.",
+   "t0": 32.58,
+   "t1": 35.78,
+   "shot": "s9",
+   "visual": {
+    "type": "record",
+    "source": "amend3",
+    "layout": "table",
+    "heading": "Authorized through change order 3",
+    "context": "School construction bids",
+    "rows": [
+     {
+      "label": "Original award",
+      "value": "$17,302,000"
+     },
+     {
+      "label": "Three changes",
+      "value": "$388,020"
+     },
+     {
+      "label": "Authorized total",
+      "value": "$17,690,020"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.77,
+    0.97,
+    1.19,
+    1.5,
+    1.97,
+    2.39,
+    2.67
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[4]",
+    "established[4]"
+   ],
+   "text": "The bid comparison and the later construction changes answer separate questions.",
+   "t0": 35.9,
+   "t1": 39.29,
+   "shot": "s10",
+   "visual": {
+    "type": "doc",
+    "source": "amend3",
+    "kicker": "Later changes increased the authorized contract sum",
+    "text": "Original bid and later changes",
+    "mark": "Original"
+   },
+   "wt": [
+    0.0,
+    0.11,
+    0.3,
+    0.82,
+    0.93,
+    1.03,
+    1.29,
+    1.79,
+    2.16,
+    2.42,
+    2.72
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "A lead is a question, not an accusation.",
+   "t0": 39.41,
+   "t1": 41.37,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.35,
+    0.45,
+    0.52,
+    1.06,
+    1.26,
+    1.35
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "The district advertised a $17 million project",
+  "b": "The lowest submitted price appears in the original bid",
+  "o": "Later changes increased the authorized contract sum"
+ },
+ "look": "newsroom",
+ "hook": "number"
+}

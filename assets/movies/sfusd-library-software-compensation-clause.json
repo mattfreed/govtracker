@@ -1,1 +1,391 @@
-{"id": "sfusd-library-software-compensation-clause", "title": "A school library software contract names two prices $36,000 apart", "seconds": 48.6, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "570eb589a00606d7", "words": 136, "beats": [{"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "This is an investigative lead about two school software contracts.", "t0": 0.2, "t1": 3.61, "shot": "s0", "visual": {"type": "bignum", "value": "$395,564.25", "label": "Amount in digits"}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "The September board minutes list the asset software under item 40.", "t0": 3.73, "t1": 7.21, "shot": "s1", "visual": {"type": "doc", "source": "follett-eR7zDFnVs", "kicker": "The board voted on two different software products", "text": "Different products", "mark": "Different"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The library contract gives two different prices in a single sentence.", "t0": 7.43, "t1": 10.96, "shot": "s2", "visual": {"type": "doc", "source": "follett-three-years", "kicker": "The library compensation clause displays conflicting figures", "text": "Compensation clause", "mark": "Compensation"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "In words, the price is $359,564.25.", "t0": 11.08, "t1": 16.63, "shot": "s3", "visual": {"type": "doc", "source": "follett-three-years", "kicker": "The library compensation clause displays conflicting figures", "text": "Amount in words", "mark": "Amount"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The number in parentheses reads $395,564.25.", "t0": 16.75, "t1": 22.54, "shot": "s4", "visual": {"type": "doc", "source": "follett-three-years", "kicker": "The library compensation clause displays conflicting figures", "text": "Printed figure", "mark": "Printed"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "That discrepancy is $36,000. Both posted copies show it.", "t0": 22.66, "t1": 27.07, "shot": "s5", "visual": {"type": "record", "source": "follett-three-years", "layout": "table", "heading": "Library compensation", "context": "School software contracting", "rows": [{"label": "In words", "value": "$359,564.25"}, {"label": "In parentheses", "value": "$395,564.25"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The contract also lists three annual fees.", "t0": 27.29, "t1": 29.74, "shot": "s6", "visual": {"type": "doc", "source": "follett-qInkW4mo8", "kicker": "The three annual charges add to the lower amount", "text": "Annual price schedule", "mark": "Annual"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "Together they reach $359,564.25, matching the board agenda.", "t0": 29.86, "t1": 36.12, "shot": "s7", "visual": {"type": "doc", "source": "follett-qInkW4mo8", "kicker": "The three annual charges add to the lower amount", "text": "Board agenda", "mark": "Board"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The purchase order and invoices would show which figure the district used.", "t0": 36.24, "t1": 39.64, "shot": "s8", "visual": {"type": "doc", "source": "follett-qInkW4mo8", "kicker": "The three annual charges add to the lower amount", "text": "Follow the payments", "mark": "Follow"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The contract discrepancy alone does not show that the district paid an extra $36,000.", "t0": 39.86, "t1": 45.14, "shot": "s9", "visual": {"type": "doc", "source": "follett-three-years", "kicker": "The library compensation clause displays conflicting figures", "text": "What the evidence shows", "mark": "What"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "A lead is a question, not an accusation.", "t0": 45.36, "t1": 47.72, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "The board voted on two different software products", "b": "The library compensation clause displays conflicting figures", "o": "The three annual charges add to the lower amount"}, "look": "terminal", "hook": "contrast"}
+{
+ "id": "sfusd-library-software-compensation-clause",
+ "title": "A school library software contract names two prices $36,000 apart",
+ "seconds": 52.2,
+ "voice": "elevenlabs:OUMCzFUTd0F4Q6lkLkco",
+ "narrator": "Roxy",
+ "tempo": 1.08,
+ "made": "2026-11-28",
+ "key": "9adf4ced46b549cc",
+ "words": 136,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "This is an investigative lead about two school software contracts.",
+   "t0": 0.2,
+   "t1": 3.66,
+   "shot": "s0",
+   "visual": {
+    "type": "bignum",
+    "value": "$395,564.25",
+    "label": "Amount in digits"
+   },
+   "wt": [
+    0.0,
+    0.18,
+    0.32,
+    0.44,
+    1.12,
+    1.36,
+    1.59,
+    1.84,
+    2.18,
+    2.64
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The September board minutes list the asset software under item 40.",
+   "t0": 3.78,
+   "t1": 7.46,
+   "shot": "s1",
+   "visual": {
+    "type": "doc",
+    "source": "follett-eR7zDFnVs",
+    "kicker": "The board voted on two different software products",
+    "text": "Different products",
+    "mark": "Different"
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.6,
+    0.9,
+    1.28,
+    1.55,
+    1.68,
+    2.07,
+    2.58,
+    2.87,
+    3.21
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The library contract gives two different prices in a single sentence.",
+   "t0": 7.68,
+   "t1": 11.32,
+   "shot": "s2",
+   "visual": {
+    "type": "doc",
+    "source": "follett-three-years",
+    "kicker": "The library compensation clause displays conflicting figures",
+    "text": "Compensation clause",
+    "mark": "Compensation"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.55,
+    1.07,
+    1.34,
+    1.56,
+    1.88,
+    2.39,
+    2.52,
+    2.59,
+    2.97
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "In words, the price is $359,564.25.",
+   "t0": 11.44,
+   "t1": 18.29,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "follett-three-years",
+    "kicker": "The library compensation clause displays conflicting figures",
+    "text": "Amount in words",
+    "mark": "Amount"
+   },
+   "wt": [
+    0.0,
+    0.19,
+    0.76,
+    0.92,
+    1.25,
+    1.4,
+    1.7,
+    2.08,
+    2.68,
+    3.72,
+    4.08,
+    4.45,
+    5.08,
+    5.55,
+    5.75,
+    6.37
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The number in parentheses reads $395,564.25.",
+   "t0": 18.41,
+   "t1": 25.2,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "follett-three-years",
+    "kicker": "The library compensation clause displays conflicting figures",
+    "text": "Printed figure",
+    "mark": "Printed"
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.4,
+    0.5,
+    1.2,
+    1.53,
+    1.81,
+    2.16,
+    2.76,
+    3.8,
+    4.12,
+    4.44,
+    5.07,
+    5.5,
+    5.67,
+    6.28
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "That discrepancy is $36,000. Both posted copies show it.",
+   "t0": 25.32,
+   "t1": 30.1,
+   "shot": "s5",
+   "visual": {
+    "type": "record",
+    "source": "follett-three-years",
+    "layout": "table",
+    "heading": "Library compensation",
+    "context": "School software contracting",
+    "rows": [
+     {
+      "label": "In words",
+      "value": "$359,564.25"
+     },
+     {
+      "label": "In parentheses",
+      "value": "$395,564.25"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.23,
+    1.0,
+    1.17,
+    1.79,
+    2.19,
+    3.09,
+    3.43,
+    3.85,
+    4.27,
+    4.55
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The contract also lists three annual fees.",
+   "t0": 30.32,
+   "t1": 32.76,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "follett-qInkW4mo8",
+    "kicker": "The three annual charges add to the lower amount",
+    "text": "Annual price schedule",
+    "mark": "Annual"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.62,
+    0.97,
+    1.23,
+    1.54,
+    1.94
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "Together they reach $359,564.25, matching the board agenda.",
+   "t0": 32.88,
+   "t1": 39.7,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "follett-qInkW4mo8",
+    "kicker": "The three annual charges add to the lower amount",
+    "text": "Board agenda",
+    "mark": "Board"
+   },
+   "wt": [
+    0.0,
+    0.41,
+    0.58,
+    0.89,
+    1.17,
+    1.49,
+    2.08,
+    2.61,
+    2.92,
+    3.24,
+    3.89,
+    4.32,
+    4.47,
+    5.08,
+    5.57,
+    5.96,
+    6.04,
+    6.29
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The purchase order and invoices would show which figure the district used.",
+   "t0": 39.82,
+   "t1": 43.48,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "follett-qInkW4mo8",
+    "kicker": "The three annual charges add to the lower amount",
+    "text": "Follow the payments",
+    "mark": "Follow"
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.56,
+    0.83,
+    0.96,
+    1.53,
+    1.7,
+    1.94,
+    2.2,
+    2.54,
+    2.65,
+    3.13
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The contract discrepancy alone does not show that the district paid an extra $36,000.",
+   "t0": 43.7,
+   "t1": 48.93,
+   "shot": "s9",
+   "visual": {
+    "type": "doc",
+    "source": "follett-three-years",
+    "kicker": "The library compensation clause displays conflicting figures",
+    "text": "What the evidence shows",
+    "mark": "What"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.62,
+    1.28,
+    1.67,
+    1.89,
+    2.1,
+    2.35,
+    2.51,
+    2.61,
+    3.02,
+    3.26,
+    3.35,
+    3.64,
+    4.21,
+    4.62
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "A lead is a question, not an accusation.",
+   "t0": 49.15,
+   "t1": 51.29,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.42,
+    0.53,
+    0.59,
+    1.07,
+    1.26,
+    1.35
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "The board voted on two different software products",
+  "b": "The library compensation clause displays conflicting figures",
+  "o": "The three annual charges add to the lower amount"
+ },
+ "look": "terminal",
+ "hook": "contrast"
+}

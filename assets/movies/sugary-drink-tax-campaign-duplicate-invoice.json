@@ -1,1 +1,388 @@
-{"id": "sugary-drink-tax-campaign-duplicate-invoice", "title": "One $44,521.79 printing invoice appeared under two campaign checks", "seconds": 42.4, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "ef832177c607ddab", "words": 129, "beats": [{"scene": "p", "kind": "hook", "ref": ["suspicious[0]", "established[0]"], "text": "A sugary-drink tax campaign paid a printing invoice under two checks.", "t0": 0.2, "t1": 3.73, "shot": "s0", "visual": {"type": "hook", "words": ["One", "printer", "invoice"], "sub": "Auditors traced one $44,521.79 invoice to two checks"}}, {"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "The invoice was for $44,521.79 and 190,000 walk cards.", "t0": 3.85, "t1": 10.22, "shot": "s1", "visual": {"type": "bignum", "value": "$44,521.79", "label": "Printing invoice"}}, {"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "The auditors traced the checks to November 8 and November 15.", "t0": 10.34, "t1": 13.68, "shot": "s2", "visual": {"type": "bignum", "value": "November 15", "label": "Second check"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The second check also covered other spending.", "t0": 13.9, "t1": 16.08, "shot": "s3", "visual": {"type": "doc", "source": "form", "kicker": "The second check covered several lines on the expense disclosure", "text": "The filed payments", "mark": "The"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "Its two public entries totaled $92,894.08.", "t0": 16.2, "t1": 20.73, "shot": "s4", "visual": {"type": "record", "source": "form", "layout": "table", "heading": "Second check’s reported entries", "context": "Ballot campaign procurement and payments", "rows": [{"label": "Literature", "value": "$84,864.08"}, {"label": "Postage", "value": "$8,030"}, {"label": "Together", "value": "$92,894.08"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "The full check amount cannot be assigned to the same invoice.", "t0": 20.85, "t1": 23.65, "shot": "s5", "visual": {"type": "doc", "source": "form", "kicker": "The second check covered several lines on the expense disclosure", "text": "The unresolved allocation", "mark": "The"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "A later $10,163 penalty covered contribution records and two postcards.", "t0": 23.77, "t1": 29.26, "shot": "s6", "visual": {"type": "doc", "source": "order", "kicker": "The later penalty covered three different violations", "text": "The signed settlement", "mark": "The"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The order did not resolve the printer invoice.", "t0": 29.38, "t1": 31.58, "shot": "s7", "visual": {"type": "doc", "source": "order", "kicker": "The later penalty covered three different violations", "text": "What was decided", "mark": "What"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The opposing campaign’s 2019 audit found no material findings.", "t0": 31.8, "t1": 35.42, "shot": "s8", "visual": {"type": "doc", "source": "opposition", "kicker": "The opposing committee had a separate audit and outcome", "text": "The opposing campaign", "mark": "The"}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "A vendor credit or a cleared refund could show what the campaign recovered.", "t0": 35.64, "t1": 39.1, "shot": "s9", "visual": {"type": "doc", "source": "audit", "kicker": "Auditors traced one $44,521.79 invoice to two checks", "text": "Records still needed", "mark": "Records"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 39.32, "t1": 41.54, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "Auditors traced one $44,521.79 invoice to two checks", "b": "The second check covered several lines on the expense disclosure", "o": "The opposing committee had a separate audit and outcome"}, "look": "dossier", "hook": "document"}
+{
+ "id": "sugary-drink-tax-campaign-duplicate-invoice",
+ "title": "One $44,521.79 printing invoice appeared under two campaign checks",
+ "seconds": 42.5,
+ "voice": "elevenlabs:9PVP7ENhDskL0KYHAKtD",
+ "narrator": "Jerry B.",
+ "tempo": 1.021,
+ "made": "2026-11-28",
+ "key": "41dae7828569d937",
+ "words": 129,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "hook",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "A sugary-drink tax campaign paid a printing invoice under two checks.",
+   "t0": 0.2,
+   "t1": 3.57,
+   "shot": "s0",
+   "visual": {
+    "type": "hook",
+    "words": [
+     "One",
+     "printer",
+     "invoice"
+    ],
+    "sub": "Auditors traced one $44,521.79 invoice to two checks"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.76,
+    1.04,
+    1.54,
+    1.74,
+    1.82,
+    2.15,
+    2.56,
+    2.78,
+    2.97
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The invoice was for $44,521.79 and 190,000 walk cards.",
+   "t0": 3.69,
+   "t1": 10.54,
+   "shot": "s1",
+   "visual": {
+    "type": "bignum",
+    "value": "$44,521.79",
+    "label": "Printing invoice"
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.57,
+    0.71,
+    0.87,
+    1.4,
+    1.82,
+    2.09,
+    2.36,
+    2.81,
+    3.28,
+    3.57,
+    4.24,
+    4.67,
+    4.99,
+    5.2,
+    5.5,
+    5.81,
+    6.21,
+    6.45
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The auditors traced the checks to November 8 and November 15.",
+   "t0": 10.66,
+   "t1": 13.94,
+   "shot": "s2",
+   "visual": {
+    "type": "bignum",
+    "value": "November 15",
+    "label": "Second check"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.56,
+    0.85,
+    0.96,
+    1.3,
+    1.45,
+    1.91,
+    2.16,
+    2.27,
+    2.71
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The second check also covered other spending.",
+   "t0": 14.16,
+   "t1": 16.15,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "form",
+    "kicker": "The second check covered several lines on the expense disclosure",
+    "text": "The filed payments",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.47,
+    0.75,
+    1.06,
+    1.37,
+    1.57
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Its two public entries totaled $92,894.08.",
+   "t0": 16.27,
+   "t1": 21.15,
+   "shot": "s4",
+   "visual": {
+    "type": "record",
+    "source": "form",
+    "layout": "table",
+    "heading": "Second check’s reported entries",
+    "context": "Ballot campaign procurement and payments",
+    "rows": [
+     {
+      "label": "Literature",
+      "value": "$84,864.08"
+     },
+     {
+      "label": "Postage",
+      "value": "$8,030"
+     },
+     {
+      "label": "Together",
+      "value": "$92,894.08"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.19,
+    0.39,
+    0.75,
+    1.1,
+    1.51,
+    2.08,
+    2.54,
+    2.77,
+    3.07,
+    3.58,
+    4.04,
+    4.29,
+    4.5
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The full check amount cannot be assigned to the same invoice.",
+   "t0": 21.27,
+   "t1": 24.11,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "form",
+    "kicker": "The second check covered several lines on the expense disclosure",
+    "text": "The unresolved allocation",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.36,
+    0.62,
+    0.97,
+    1.31,
+    1.46,
+    1.85,
+    1.94,
+    2.05,
+    2.32
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "A later $10,163 penalty covered contribution records and two postcards.",
+   "t0": 24.23,
+   "t1": 29.64,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "order",
+    "kicker": "The later penalty covered three different violations",
+    "text": "The signed settlement",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.45,
+    0.68,
+    1.12,
+    1.3,
+    1.56,
+    2.17,
+    2.52,
+    2.89,
+    3.2,
+    3.83,
+    4.24,
+    4.51,
+    4.74
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The order did not resolve the printer invoice.",
+   "t0": 29.76,
+   "t1": 31.95,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "order",
+    "kicker": "The later penalty covered three different violations",
+    "text": "What was decided",
+    "mark": "What"
+   },
+   "wt": [
+    0.0,
+    0.17,
+    0.46,
+    0.66,
+    0.86,
+    1.26,
+    1.37,
+    1.71
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The opposing campaign’s 2019 audit found no material findings.",
+   "t0": 32.17,
+   "t1": 35.73,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "opposition",
+    "kicker": "The opposing committee had a separate audit and outcome",
+    "text": "The opposing campaign",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.57,
+    1.12,
+    1.42,
+    1.87,
+    2.17,
+    2.43,
+    2.59,
+    3.06
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "A vendor credit or a cleared refund could show what the campaign recovered.",
+   "t0": 35.95,
+   "t1": 39.32,
+   "shot": "s9",
+   "visual": {
+    "type": "doc",
+    "source": "audit",
+    "kicker": "Auditors traced one $44,521.79 invoice to two checks",
+    "text": "Records still needed",
+    "mark": "Records"
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.44,
+    0.75,
+    0.89,
+    0.99,
+    1.31,
+    1.73,
+    1.93,
+    2.14,
+    2.29,
+    2.39,
+    2.88
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 39.54,
+   "t1": 41.62,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.31,
+    0.62,
+    0.78,
+    1.0,
+    1.08,
+    1.19,
+    1.44,
+    1.71
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "Auditors traced one $44,521.79 invoice to two checks",
+  "b": "The second check covered several lines on the expense disclosure",
+  "o": "The opposing committee had a separate audit and outcome"
+ },
+ "look": "dossier",
+ "hook": "document"
+}

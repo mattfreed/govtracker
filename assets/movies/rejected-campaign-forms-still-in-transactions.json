@@ -1,1 +1,381 @@
-{"id": "rejected-campaign-forms-still-in-transactions", "title": "Rejected reports still appear in the City’s campaign transaction data", "seconds": 40.7, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "fc4fba892f3f94ae", "words": 111, "beats": [{"scene": "p", "kind": "hook", "ref": ["suspicious[0]", "established[0]"], "text": "This is an investigative lead. Rejected filings still appear in the transaction data.", "t0": 0.2, "t1": 5.08, "shot": "s0", "visual": {"type": "hook", "words": ["The", "filing", "status"], "sub": "Twelve rejected filings still have 35 entries in the public extract"}}, {"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "We traced 35 entries to twelve rejected filings.", "t0": 5.2, "t1": 8.12, "shot": "s1", "visual": {"type": "bignum", "value": "35", "label": "Transaction and summary rows"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "Six estimates were later reported as six advertising expenses.", "t0": 8.34, "t1": 11.98, "shot": "s2", "visual": {"type": "record", "source": "filed", "layout": "table", "heading": "Advertising expenses", "context": "Campaign filing comparison", "rows": [{"label": "Estimates", "value": "6"}, {"label": "Filed expenses", "value": "6"}]}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "The accepted costs were $1,080 higher.", "t0": 12.1, "t1": 14.87, "shot": "s3", "visual": {"type": "record", "source": "filed", "layout": "table", "heading": "Six advertising expenses", "context": "Campaign filing status and public money", "rows": [{"label": "Estimate", "value": "$206,922.68"}, {"label": "Later expenses", "value": "$208,002.68"}, {"label": "Difference", "value": "$1,080"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "Three forms describe one $50,000 field campaign.", "t0": 14.99, "t1": 18.21, "shot": "s4", "visual": {"type": "doc", "source": "register", "kicker": "Three forms describe the same $50,000 labor field campaign", "text": "The field campaign", "mark": "The"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The candidate, date and work match across the accepted reports.", "t0": 18.33, "t1": 21.67, "shot": "s5", "visual": {"type": "doc", "source": "register", "kicker": "Three forms describe the same $50,000 labor field campaign", "text": "The same activity", "mark": "The"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "A rejected notice also included $60,000 of public financing.", "t0": 21.89, "t1": 25.91, "shot": "s6", "visual": {"type": "doc", "source": "register", "kicker": "The $60,000 public financing receipt survives the filing-status check", "text": "The public financing", "mark": "The"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The accepted April 7 receipt is on the campaign statement.", "t0": 26.03, "t1": 28.96, "shot": "s7", "visual": {"type": "doc", "source": "register", "kicker": "The $60,000 public financing receipt survives the filing-status check", "text": "The accepted receipt", "mark": "The"}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "A rejected form can still describe a transaction supported by other evidence.", "t0": 29.18, "t1": 33.33, "shot": "s8", "visual": {"type": "doc", "source": "register", "kicker": "Twelve rejected filings still have 35 entries in the public extract", "text": "The record check", "mark": "The"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The original notices and itemized statements show what belongs in the count.", "t0": 33.55, "t1": 37.2, "shot": "s9", "visual": {"type": "doc", "source": "register", "kicker": "Three forms describe the same $50,000 labor field campaign", "text": "The original schedules", "mark": "The"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "A lead is a question, not an accusation.", "t0": 37.42, "t1": 39.79, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "Twelve rejected filings still have 35 entries in the public extract", "b": "Six advertising estimates can be checked against six later filed expenses", "o": "The $60,000 public financing receipt survives the filing-status check"}, "look": "map", "hook": "question"}
+{
+ "id": "rejected-campaign-forms-still-in-transactions",
+ "title": "Rejected reports still appear in the City’s campaign transaction data",
+ "seconds": 40.2,
+ "voice": "elevenlabs:OtHu0lbpdNTqJVqaxDtR",
+ "narrator": "Maven",
+ "made": "2026-11-28",
+ "key": "d86dab85f5cc1b2f",
+ "words": 111,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "hook",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "This is an investigative lead. Rejected filings still appear in the transaction data.",
+   "t0": 0.2,
+   "t1": 4.28,
+   "shot": "s0",
+   "visual": {
+    "type": "hook",
+    "words": [
+     "The",
+     "filing",
+     "status"
+    ],
+    "sub": "Twelve rejected filings still have 35 entries in the public extract"
+   },
+   "wt": [
+    0.0,
+    0.18,
+    0.31,
+    0.41,
+    1.04,
+    1.75,
+    2.2,
+    2.63,
+    2.84,
+    3.06,
+    3.13,
+    3.22,
+    3.75
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "We traced 35 entries to twelve rejected filings.",
+   "t0": 4.68,
+   "t1": 7.44,
+   "shot": "s1",
+   "visual": {
+    "type": "bignum",
+    "value": "35",
+    "label": "Transaction and summary rows"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.45,
+    0.97,
+    1.32,
+    1.44,
+    1.74,
+    2.13
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Six estimates were later reported as six advertising expenses.",
+   "t0": 7.94,
+   "t1": 11.35,
+   "shot": "s2",
+   "visual": {
+    "type": "record",
+    "source": "filed",
+    "layout": "table",
+    "heading": "Advertising expenses",
+    "context": "Campaign filing comparison",
+    "rows": [
+     {
+      "label": "Estimates",
+      "value": "6"
+     },
+     {
+      "label": "Filed expenses",
+      "value": "6"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.41,
+    0.88,
+    1.04,
+    1.3,
+    1.78,
+    1.9,
+    2.18,
+    2.73
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The accepted costs were $1,080 higher.",
+   "t0": 11.75,
+   "t1": 14.27,
+   "shot": "s3",
+   "visual": {
+    "type": "record",
+    "source": "filed",
+    "layout": "table",
+    "heading": "Six advertising expenses",
+    "context": "Campaign filing status and public money",
+    "rows": [
+     {
+      "label": "Estimate",
+      "value": "$206,922.68"
+     },
+     {
+      "label": "Later expenses",
+      "value": "$208,002.68"
+     },
+     {
+      "label": "Difference",
+      "value": "$1,080"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.1,
+    0.5,
+    0.88,
+    1.08,
+    1.25,
+    1.64,
+    1.87,
+    2.16
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "Three forms describe one $50,000 field campaign.",
+   "t0": 14.67,
+   "t1": 17.61,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "register",
+    "kicker": "Three forms describe the same $50,000 labor field campaign",
+    "text": "The field campaign",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.26,
+    0.61,
+    1.03,
+    1.25,
+    1.54,
+    1.87,
+    2.15,
+    2.41
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The candidate, date and work match across the accepted reports.",
+   "t0": 18.01,
+   "t1": 21.11,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "register",
+    "kicker": "Three forms describe the same $50,000 labor field campaign",
+    "text": "The same activity",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.11,
+    0.67,
+    1.02,
+    1.15,
+    1.41,
+    1.69,
+    1.99,
+    2.1,
+    2.51
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "A rejected notice also included $60,000 of public financing.",
+   "t0": 21.61,
+   "t1": 25.36,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "register",
+    "kicker": "The $60,000 public financing receipt survives the filing-status check",
+    "text": "The public financing",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.11,
+    0.54,
+    0.92,
+    1.25,
+    1.7,
+    2.06,
+    2.43,
+    2.74,
+    2.84,
+    3.13
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The accepted April 7 receipt is on the campaign statement.",
+   "t0": 25.76,
+   "t1": 28.68,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "register",
+    "kicker": "The $60,000 public financing receipt survives the filing-status check",
+    "text": "The accepted receipt",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.63,
+    0.97,
+    1.28,
+    1.65,
+    1.79,
+    1.89,
+    1.99,
+    2.39
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "A rejected form can still describe a transaction supported by other evidence.",
+   "t0": 29.18,
+   "t1": 32.9,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "register",
+    "kicker": "Twelve rejected filings still have 35 entries in the public extract",
+    "text": "The record check",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.6,
+    0.95,
+    1.11,
+    1.34,
+    1.69,
+    1.75,
+    2.35,
+    2.8,
+    2.96,
+    3.2
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The original notices and itemized statements show what belongs in the count.",
+   "t0": 33.4,
+   "t1": 36.8,
+   "shot": "s9",
+   "visual": {
+    "type": "doc",
+    "source": "register",
+    "kicker": "Three forms describe the same $50,000 labor field campaign",
+    "text": "The original schedules",
+    "mark": "The"
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.54,
+    1.03,
+    1.18,
+    1.62,
+    2.1,
+    2.38,
+    2.56,
+    2.92,
+    3.01,
+    3.12
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "A lead is a question, not an accusation.",
+   "t0": 37.3,
+   "t1": 39.27,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.12,
+    0.35,
+    0.45,
+    0.52,
+    1.06,
+    1.26,
+    1.35
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "Twelve rejected filings still have 35 entries in the public extract",
+  "b": "Six advertising estimates can be checked against six later filed expenses",
+  "o": "The $60,000 public financing receipt survives the filing-status check"
+ },
+ "look": "map",
+ "hook": "question"
+}

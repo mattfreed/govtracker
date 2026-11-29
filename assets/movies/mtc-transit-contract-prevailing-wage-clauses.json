@@ -1,1 +1,386 @@
-{"id": "mtc-transit-contract-prevailing-wage-clauses", "title": "MTC signed a $3.61 million transit contract without required prevailing wage clauses", "seconds": 44.9, "voice": "tinyvoca:F2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "a8ccdb2b7c42f472", "words": 126, "beats": [{"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "The 2017 audit traced a federal transit grant through San Francisco to the Metropolitan Transportation Commission.", "t0": 0.2, "t1": 6.69, "shot": "s0", "visual": {"type": "bignum", "value": "2017", "label": "Transit grant audit"}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "The commission used the grant for a contract involving a public work.", "t0": 6.81, "t1": 10.25, "shot": "s1", "visual": {"type": "doc", "source": "award", "kicker": "San Francisco passed a federal transit capital award to the regional commission", "text": "Public work", "mark": "Public"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "The contract was worth $3,610,246.", "t0": 10.47, "t1": 13.66, "shot": "s2", "visual": {"type": "record", "source": "finding", "layout": "table", "heading": "Contract review", "context": "Signed contract", "rows": [{"label": "Value", "value": "$3,610,246"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "When the commission signed, the required prevailing wage clauses were missing.", "t0": 13.78, "t1": 17.6, "shot": "s3", "visual": {"type": "doc", "source": "finding", "kicker": "The $3,610,246 contract was signed without required prevailing wage clauses", "text": "Missing clauses", "mark": "Missing"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "No covered construction had been performed at the time.", "t0": 17.72, "t1": 20.43, "shot": "s4", "visual": {"type": "doc", "source": "finding", "kicker": "The $3,610,246 contract was signed without required prevailing wage clauses", "text": "Work to date", "mark": "Work"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "In 2018, the commission said it was adding the wage clauses by change order.", "t0": 20.55, "t1": 25.01, "shot": "s5", "visual": {"type": "record", "source": "later", "layout": "table", "heading": "FY2018 status", "context": "Wage provisions", "rows": [{"label": "Action", "value": "Change order"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "Management considered the finding closed.", "t0": 25.13, "t1": 27.22, "shot": "s6", "visual": {"type": "doc", "source": "later", "kicker": "MTC said it was adding federal and California wage language by change order", "text": "Management response", "mark": "Management"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The same federal grant number appeared again in 2024.", "t0": 27.44, "t1": 30.79, "shot": "s7", "visual": {"type": "doc", "source": "further", "kicker": "The grant number appeared in MTC’s FY2024 accounts", "text": "Later grant schedule", "mark": "Later"}}, {"scene": "o", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "It showed $27,322 in annual spending, with no specific contractor identified.", "t0": 30.91, "t1": 37.43, "shot": "s8", "visual": {"type": "record", "source": "further", "layout": "table", "heading": "FY2024 award 20.500", "context": "SFMTA pass-through", "rows": [{"label": "Annual expenditures", "value": "$27,322"}]}}, {"scene": "o", "kind": "quote", "ref": ["suspicious[3]", "established[3]"], "text": "The auditors questioned no costs and did not document a wage underpayment.", "t0": 37.55, "t1": 41.38, "shot": "s9", "visual": {"type": "quote", "line": "Audit outcome"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 41.5, "t1": 43.97, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "San Francisco passed a federal transit capital award to the regional commission", "b": "The $3,610,246 contract was signed without required prevailing wage clauses", "o": "The grant number appeared in MTC’s FY2024 accounts"}, "look": "newsroom", "hook": "person"}
+{
+ "id": "mtc-transit-contract-prevailing-wage-clauses",
+ "title": "MTC signed a $3.61 million transit contract without required prevailing wage clauses",
+ "seconds": 43.1,
+ "voice": "elevenlabs:OtHu0lbpdNTqJVqaxDtR",
+ "narrator": "Maven",
+ "tempo": 1.038,
+ "made": "2026-11-28",
+ "key": "2c981be7438fd8f0",
+ "words": 126,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The 2017 audit traced a federal transit grant through San Francisco to the Metropolitan Transportation Commission.",
+   "t0": 0.2,
+   "t1": 5.83,
+   "shot": "s0",
+   "visual": {
+    "type": "bignum",
+    "value": "2017",
+    "label": "Transit grant audit"
+   },
+   "wt": [
+    0.0,
+    0.11,
+    0.35,
+    0.82,
+    1.12,
+    1.46,
+    1.58,
+    1.9,
+    2.29,
+    2.56,
+    2.73,
+    2.91,
+    3.52,
+    3.66,
+    3.82,
+    4.44,
+    5.13
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The commission used the grant for a contract involving a public work.",
+   "t0": 5.95,
+   "t1": 9.26,
+   "shot": "s1",
+   "visual": {
+    "type": "doc",
+    "source": "award",
+    "kicker": "San Francisco passed a federal transit capital award to the regional commission",
+    "text": "Public work",
+    "mark": "Public"
+   },
+   "wt": [
+    0.0,
+    0.03,
+    0.45,
+    0.71,
+    0.82,
+    1.12,
+    1.27,
+    1.38,
+    1.96,
+    2.35,
+    2.44,
+    2.85
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The contract was worth $3,610,246.",
+   "t0": 9.48,
+   "t1": 12.35,
+   "shot": "s2",
+   "visual": {
+    "type": "record",
+    "source": "finding",
+    "layout": "table",
+    "heading": "Contract review",
+    "context": "Signed contract",
+    "rows": [
+     {
+      "label": "Value",
+      "value": "$3,610,246"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.11,
+    0.49,
+    0.64,
+    0.87,
+    1.11,
+    1.35,
+    1.64,
+    1.81,
+    2.21
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "When the commission signed, the required prevailing wage clauses were missing.",
+   "t0": 12.47,
+   "t1": 16.17,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "finding",
+    "kicker": "The $3,610,246 contract was signed without required prevailing wage clauses",
+    "text": "Missing clauses",
+    "mark": "Missing"
+   },
+   "wt": [
+    0.0,
+    0.17,
+    0.27,
+    0.68,
+    1.17,
+    1.29,
+    1.81,
+    2.3,
+    2.6,
+    3.05,
+    3.28
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "No covered construction had been performed at the time.",
+   "t0": 16.29,
+   "t1": 18.74,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "finding",
+    "kicker": "The $3,610,246 contract was signed without required prevailing wage clauses",
+    "text": "Work to date",
+    "mark": "Work"
+   },
+   "wt": [
+    0.0,
+    0.1,
+    0.48,
+    1.09,
+    1.22,
+    1.33,
+    1.8,
+    1.92,
+    2.06
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "In 2018, the commission said it was adding the wage clauses by change order.",
+   "t0": 18.86,
+   "t1": 22.64,
+   "shot": "s5",
+   "visual": {
+    "type": "record",
+    "source": "later",
+    "layout": "table",
+    "heading": "FY2018 status",
+    "context": "Wage provisions",
+    "rows": [
+     {
+      "label": "Action",
+      "value": "Change order"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.1,
+    0.34,
+    0.85,
+    0.95,
+    1.33,
+    1.48,
+    1.59,
+    1.8,
+    2.09,
+    2.21,
+    2.5,
+    2.92,
+    3.11,
+    3.44
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "Management considered the finding closed.",
+   "t0": 22.76,
+   "t1": 24.66,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "later",
+    "kicker": "MTC said it was adding federal and California wage language by change order",
+    "text": "Management response",
+    "mark": "Management"
+   },
+   "wt": [
+    0.0,
+    0.39,
+    0.83,
+    0.93,
+    1.34
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The same federal grant number appeared again in 2024.",
+   "t0": 24.88,
+   "t1": 28.3,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "further",
+    "kicker": "The grant number appeared in MTC’s FY2024 accounts",
+    "text": "Later grant schedule",
+    "mark": "Later"
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.46,
+    0.84,
+    1.15,
+    1.45,
+    1.86,
+    2.23,
+    2.38,
+    2.68
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "It showed $27,322 in annual spending, with no specific contractor identified.",
+   "t0": 28.42,
+   "t1": 35.27,
+   "shot": "s8",
+   "visual": {
+    "type": "record",
+    "source": "further",
+    "layout": "table",
+    "heading": "FY2024 award 20.500",
+    "context": "SFMTA pass-through",
+    "rows": [
+     {
+      "label": "Annual expenditures",
+      "value": "$27,322"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.1,
+    0.33,
+    0.89,
+    1.38,
+    1.8,
+    2.13,
+    2.66,
+    3.05,
+    3.2,
+    3.52,
+    4.49,
+    4.72,
+    4.98,
+    5.51,
+    6.07
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "quote",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The auditors questioned no costs and did not document a wage underpayment.",
+   "t0": 35.39,
+   "t1": 39.62,
+   "shot": "s9",
+   "visual": {
+    "type": "quote",
+    "line": "Audit outcome"
+   },
+   "wt": [
+    0.0,
+    0.06,
+    0.58,
+    1.1,
+    1.41,
+    1.96,
+    2.12,
+    2.29,
+    2.53,
+    3.08,
+    3.22,
+    3.52
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 39.74,
+   "t1": 42.22,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.28,
+    0.69,
+    0.88,
+    1.2,
+    1.32,
+    1.44,
+    1.75,
+    2.06
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "San Francisco passed a federal transit capital award to the regional commission",
+  "b": "The $3,610,246 contract was signed without required prevailing wage clauses",
+  "o": "The grant number appeared in MTC’s FY2024 accounts"
+ },
+ "look": "newsroom",
+ "hook": "person"
+}

@@ -1,1 +1,389 @@
-{"id": "sfusd-prepared-meal-emergency-replacement", "title": "A school meal competition ended in a $3 million emergency replacement for 36 sites", "seconds": 49.0, "voice": "tinyvoca:F2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "c75581575f1a623a", "words": 135, "beats": [{"scene": "p", "kind": "bignum", "ref": ["suspicious[0]", "established[0]"], "text": "A San Francisco school meal competition ended without an award in March 2026.", "t0": 0.2, "t1": 5.18, "shot": "s0", "visual": {"type": "bignum", "value": "About 36", "label": "Schools or programs"}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "The district sought bids again and announced The LunchMaster as its choice in June.", "t0": 5.3, "t1": 9.31, "shot": "s1", "visual": {"type": "doc", "source": "prepared-meals-march-no-award", "kicker": "The first procurement ended without an award", "text": "Second competition", "mark": "Second"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "Other proposers objected. The planned three-year award was delayed.", "t0": 9.53, "t1": 13.57, "shot": "s2", "visual": {"type": "doc", "source": "prepared-meals-september-resolution", "kicker": "Objections delayed the three-year award", "text": "Award objections", "mark": "Award"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[1]", "established[1]"], "text": "A six-month agreement put The LunchMaster in about 122 schools.", "t0": 13.69, "t1": 17.79, "shot": "s3", "visual": {"type": "doc", "source": "prepared-meals-september-resolution", "kicker": "Objections delayed the three-year award", "text": "Interim agreement", "mark": "Interim"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The district reported late deliveries, moldy fruit and concerns about choking hazards for preschoolers.", "t0": 17.91, "t1": 23.43, "shot": "s4", "visual": {"type": "doc", "source": "prepared-meals-september-resolution", "kicker": "The district documented delivery and food-quality problems", "text": "Documented service problems", "mark": "Documented"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "Staff asked for replacement services at about 36 schools or programs.", "t0": 23.55, "t1": 27.86, "shot": "s5", "visual": {"type": "doc", "source": "prepared-meals-september-resolution", "kicker": "The district documented delivery and food-quality problems", "text": "Replacement inventory", "mark": "Replacement"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The board brought back Revolution Foods to serve about 36 schools or programs.", "t0": 28.08, "t1": 32.81, "shot": "s6", "visual": {"type": "doc", "source": "prepared-meals-september-resolution", "kicker": "The board authorized up to $3 million in replacement services", "text": "Emergency coverage", "mark": "Emergency"}}, {"scene": "o", "kind": "record", "ref": ["suspicious[3]", "established[3]"], "text": "On September 22 it approved up to $3 million for the replacement.", "t0": 32.93, "t1": 37.19, "shot": "s7", "visual": {"type": "record", "source": "prepared-meals-september-resolution", "layout": "table", "heading": "School meals", "context": "School food procurement", "rows": [{"label": "Interim agreement", "value": "about 122 schools"}, {"label": "Emergency service", "value": "about 36 sites"}]}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The district said its earlier vendor could restart quickly to keep meals available.", "t0": 37.31, "t1": 41.41, "shot": "s8", "visual": {"type": "doc", "source": "prepared-meals-september-resolution", "kicker": "The board authorized up to $3 million in replacement services", "text": "District justification", "mark": "District"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "Invoices, credits and meal counts would show how much the switch actually cost.", "t0": 41.53, "t1": 45.49, "shot": "s9", "visual": {"type": "doc", "source": "prepared-meals-september-resolution", "kicker": "The board authorized up to $3 million in replacement services", "text": "Meal counts", "mark": "Meal"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 45.61, "t1": 48.08, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "The first procurement ended without an award", "b": "Objections delayed the three-year award", "o": "The board authorized up to $3 million in replacement services"}, "look": "terminal", "hook": "document"}
+{
+ "id": "sfusd-prepared-meal-emergency-replacement",
+ "title": "A school meal competition ended in a $3 million emergency replacement for 36 sites",
+ "seconds": 54.1,
+ "voice": "elevenlabs:OUMCzFUTd0F4Q6lkLkco",
+ "narrator": "Roxy",
+ "made": "2026-11-28",
+ "key": "6164932d66650d3d",
+ "words": 135,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "A San Francisco school meal competition ended without an award in March 2026.",
+   "t0": 0.2,
+   "t1": 5.47,
+   "shot": "s0",
+   "visual": {
+    "type": "bignum",
+    "value": "About 36",
+    "label": "Schools or programs"
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.42,
+    0.99,
+    1.38,
+    1.64,
+    2.35,
+    2.66,
+    3.04,
+    3.13,
+    3.55,
+    3.71,
+    4.06,
+    4.41
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The district sought bids again and announced The LunchMaster as its choice in June.",
+   "t0": 5.59,
+   "t1": 10.4,
+   "shot": "s1",
+   "visual": {
+    "type": "doc",
+    "source": "prepared-meals-march-no-award",
+    "kicker": "The first procurement ended without an award",
+    "text": "Second competition",
+    "mark": "Second"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.61,
+    0.93,
+    1.24,
+    1.7,
+    1.92,
+    2.37,
+    2.49,
+    3.31,
+    3.5,
+    3.72,
+    4.17,
+    4.33
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Other proposers objected. The planned three-year award was delayed.",
+   "t0": 10.62,
+   "t1": 15.21,
+   "shot": "s2",
+   "visual": {
+    "type": "doc",
+    "source": "prepared-meals-september-resolution",
+    "kicker": "Objections delayed the three-year award",
+    "text": "Award objections",
+    "mark": "Award"
+   },
+   "wt": [
+    0.0,
+    0.32,
+    0.97,
+    2.12,
+    2.32,
+    2.79,
+    3.32,
+    3.77,
+    3.99
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "A six-month agreement put The LunchMaster in about 122 schools.",
+   "t0": 15.33,
+   "t1": 20.14,
+   "shot": "s3",
+   "visual": {
+    "type": "doc",
+    "source": "prepared-meals-september-resolution",
+    "kicker": "Objections delayed the three-year award",
+    "text": "Interim agreement",
+    "mark": "Interim"
+   },
+   "wt": [
+    0.0,
+    0.17,
+    0.77,
+    1.31,
+    1.51,
+    1.63,
+    2.43,
+    2.55,
+    2.86,
+    3.07,
+    3.45,
+    4.14
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The district reported late deliveries, moldy fruit and concerns about choking hazards for preschoolers.",
+   "t0": 20.26,
+   "t1": 26.4,
+   "shot": "s4",
+   "visual": {
+    "type": "doc",
+    "source": "prepared-meals-september-resolution",
+    "kicker": "The district documented delivery and food-quality problems",
+    "text": "Documented service problems",
+    "mark": "Documented"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.59,
+    1.04,
+    1.31,
+    2.15,
+    2.62,
+    3.03,
+    3.2,
+    3.79,
+    4.06,
+    4.53,
+    5.05,
+    5.23
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "Staff asked for replacement services at about 36 schools or programs.",
+   "t0": 26.52,
+   "t1": 31.33,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "prepared-meals-september-resolution",
+    "kicker": "The district documented delivery and food-quality problems",
+    "text": "Replacement inventory",
+    "mark": "Replacement"
+   },
+   "wt": [
+    0.0,
+    0.53,
+    0.86,
+    1.07,
+    1.68,
+    2.28,
+    2.42,
+    2.71,
+    3.35,
+    3.88,
+    4.01
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The board brought back Revolution Foods to serve about 36 schools or programs.",
+   "t0": 31.55,
+   "t1": 36.61,
+   "shot": "s6",
+   "visual": {
+    "type": "doc",
+    "source": "prepared-meals-september-resolution",
+    "kicker": "The board authorized up to $3 million in replacement services",
+    "text": "Emergency coverage",
+    "mark": "Emergency"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.5,
+    0.82,
+    1.1,
+    1.74,
+    2.2,
+    2.39,
+    2.68,
+    2.97,
+    3.61,
+    4.11,
+    4.24
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "record",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "On September 22 it approved up to $3 million for the replacement.",
+   "t0": 36.73,
+   "t1": 41.03,
+   "shot": "s7",
+   "visual": {
+    "type": "record",
+    "source": "prepared-meals-september-resolution",
+    "layout": "table",
+    "heading": "School meals",
+    "context": "School food procurement",
+    "rows": [
+     {
+      "label": "Interim agreement",
+      "value": "about 122 schools"
+     },
+     {
+      "label": "Emergency service",
+      "value": "about 36 sites"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.17,
+    0.62,
+    1.32,
+    1.41,
+    1.85,
+    1.99,
+    2.11,
+    2.41,
+    2.81,
+    3.26,
+    3.4,
+    3.51
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The district said its earlier vendor could restart quickly to keep meals available.",
+   "t0": 41.15,
+   "t1": 45.43,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "prepared-meals-september-resolution",
+    "kicker": "The board authorized up to $3 million in replacement services",
+    "text": "District justification",
+    "mark": "District"
+   },
+   "wt": [
+    0.0,
+    0.14,
+    0.58,
+    0.79,
+    0.99,
+    1.42,
+    1.78,
+    1.98,
+    2.45,
+    2.89,
+    3.0,
+    3.28,
+    3.63
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "Invoices, credits and meal counts would show how much the switch actually cost.",
+   "t0": 45.55,
+   "t1": 50.45,
+   "shot": "s9",
+   "visual": {
+    "type": "doc",
+    "source": "prepared-meals-september-resolution",
+    "kicker": "The board authorized up to $3 million in replacement services",
+    "text": "Meal counts",
+    "mark": "Meal"
+   },
+   "wt": [
+    0.0,
+    0.82,
+    1.37,
+    1.58,
+    1.89,
+    2.27,
+    2.43,
+    2.66,
+    2.84,
+    3.1,
+    3.23,
+    3.66,
+    4.27
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 50.57,
+   "t1": 53.18,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.41,
+    0.8,
+    0.97,
+    1.29,
+    1.39,
+    1.48,
+    1.78,
+    2.11
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "The first procurement ended without an award",
+  "b": "Objections delayed the three-year award",
+  "o": "The board authorized up to $3 million in replacement services"
+ },
+ "look": "terminal",
+ "hook": "document"
+}
