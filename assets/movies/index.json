@@ -3212,5 +3212,20 @@
   "seconds": 41.7,
   "passages": 12,
   "audioStatus": "temporary-local"
+ },
+ "district-attorney-campaign-employee-solicitations": {
+  "seconds": 49.6,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "golden-gate-bus-operator-vacancies-and-late-service": {
+  "seconds": 41.2,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "golden-gate-bus-pension-contributions-and-returns": {
+  "seconds": 46.7,
+  "passages": 13,
+  "audioStatus": "temporary-local"
  }
 }
