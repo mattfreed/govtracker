@@ -1,0 +1,7 @@
+permit_holder,period,measure,trips,USD,meaning,source
+Lyft,Oct 2014–Sep 2015,Reported by company,321459,1237617,Payment on reported trips,https://media.api.sf.gov/documents/Airport_Commission_Transportation_Network_Company_Operating_Permit_A_jZXy20u._Complied.pdf#page=9
+Lyft,Oct 2014–Mar 2015,Missed outside terminal boundary,6482,24956,Auditor’s whole-dollar amount,https://media.api.sf.gov/documents/Airport_Commission_Transportation_Network_Company_Operating_Permit_A_jZXy20u._Complied.pdf#page=13
+Lyft,July–Aug 2015,Missed during outages,1321,5086,Auditor’s whole-dollar amount,https://media.api.sf.gov/documents/Airport_Commission_Transportation_Network_Company_Operating_Permit_A_jZXy20u._Complied.pdf#page=14
+Lyft,Oct 2014–Sep 2015,Total omitted,7803,30042,Subtotal of preceding two rows; separate from amount already paid,https://media.api.sf.gov/documents/Airport_Commission_Transportation_Network_Company_Operating_Permit_A_jZXy20u._Complied.pdf#page=13
+Rasier-CA,Oct 2014–Sep 2015,Separate audited permit,2.2 million,8.5 million,Rounded amounts and verified payment,https://media.api.sf.gov/documents/Airport_Commission_Transportation_Network_Company_Operating_Permit_Audit__Rasi_f1Hv3oa.pdf#page=3
+Wingz,Apr–Sep 2015,Separate audited permit,8562,32964,Verified fee; separate inspection findings for commercial drivers,https://media.api.sf.gov/documents/Airport_Transportation_Network_Company_Operating_Permit_Audit__Wingz_Correctly_qePmiut.pdf#page=3

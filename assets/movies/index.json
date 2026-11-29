@@ -3422,7 +3422,7 @@
   "audioStatus": "temporary-local"
  },
  "air-canada-landing-weight-fee-reconciliation": {
-  "seconds": 51.7,
+  "seconds": 53.1,
   "passages": 13,
   "audioStatus": "temporary-local"
  },
@@ -3509,6 +3509,21 @@
  "sfo-ground-transport-fee-deposit-times": {
   "seconds": 43.2,
   "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "regional-groundwater-power-design-and-schedule": {
+  "seconds": 53.8,
+  "passages": 13,
+  "audioStatus": "temporary-local"
+ },
+ "sfo-ride-hailing-trip-fee-reconciliation": {
+  "seconds": 45.0,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "sfo-terminal-two-tenant-investment-closeout": {
+  "seconds": 60.0,
+  "passages": 13,
   "audioStatus": "temporary-local"
  }
 }

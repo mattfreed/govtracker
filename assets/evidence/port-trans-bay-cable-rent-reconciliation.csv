@@ -1,0 +1,8 @@
+scope,measure,reported_or_required_usd,verified_usd,rent_variance_usd,interpretation,original_download
+2022,Commercial rent,1971782,1971782,0,Annual amount received by the Port,https://media.api.sf.gov/documents/PRT_Trans_Bay_Cable_Audit_Report_11.24.26.pdf#page=9
+2023,Commercial rent,2011218,2011218,0,Annual amount received by the Port,https://media.api.sf.gov/documents/PRT_Trans_Bay_Cable_Audit_Report_11.24.26.pdf#page=9
+2024,Commercial rent,2051442,2051442,0,Annual amount received by the Port,https://media.api.sf.gov/documents/PRT_Trans_Bay_Cable_Audit_Report_11.24.26.pdf#page=9
+2022–24,"Commercial rent, total",6034442,6034442,0,Includes the three annual entries and must not be added again,https://media.api.sf.gov/documents/PRT_Trans_Bay_Cable_Audit_Report_11.24.26.pdf#page=9
+One-time,Public Trust Benefit Payment,5500000,5500000,,"Separate non-rent obligation, verified paid; actual cash date not specified",https://media.api.sf.gov/documents/PRT_Trans_Bay_Cable_Audit_Report_11.24.26.pdf#page=9
+2022–24,Required security deposit,,,,Maintained in compliance; amount not stated in the conclusion,https://media.api.sf.gov/documents/PRT_Trans_Bay_Cable_Audit_Report_11.24.26.pdf#page=9
+2022–24,Port administration and monitoring,,,,"Auditor reported compliance for the applicable oversight, rent-invoicing, and tracking requirements",https://media.api.sf.gov/documents/PRT_Trans_Bay_Cable_Audit_Report_11.24.26.pdf#page=9
