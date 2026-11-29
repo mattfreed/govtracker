@@ -1,0 +1,30 @@
+basis,measure,value,unit,source
+Contract award,Construction contract,14756135,USD,https://media.api.sf.gov/documents/CMD_14B_LBE_Ordinance_Compliance_Audit_Report_11.18.25.pdf#page=12
+Original local commitment,LBE portion,4491296,USD,https://media.api.sf.gov/documents/CMD_14B_LBE_Ordinance_Compliance_Audit_Report_11.18.25.pdf#page=12
+Original local commitment,LBE percentage,30.44,percent,https://media.api.sf.gov/documents/CMD_14B_LBE_Ordinance_Compliance_Audit_Report_11.18.25.pdf#page=12
+CMD closeout,Total project payments,16886669,USD,https://media.api.sf.gov/documents/CMD_14B_LBE_Ordinance_Compliance_Audit_Report_11.18.25.pdf#page=12
+CMD closeout,LBE participation credited,5107989,USD credit,https://media.api.sf.gov/documents/CMD_14B_LBE_Ordinance_Compliance_Audit_Report_11.18.25.pdf#page=12
+CMD closeout,Reported participating share,30.25,percent,https://media.api.sf.gov/documents/CMD_14B_LBE_Ordinance_Compliance_Audit_Report_11.18.25.pdf#page=12
+Audit,Minimum credit overstatement,319793,USD credit,https://media.api.sf.gov/documents/CMD_14B_LBE_Ordinance_Compliance_Audit_Report_11.18.25.pdf#page=13
+Audit,Disclosed noncertified lower-tier work,269794,USD credit,https://media.api.sf.gov/documents/CMD_14B_LBE_Ordinance_Compliance_Audit_Report_11.18.25.pdf#page=13
+Audit,Unexplained form-to-payment difference,67639,USD difference,https://media.api.sf.gov/documents/CMD_14B_LBE_Ordinance_Compliance_Audit_Report_11.18.25.pdf#page=13
+Independent arithmetic,Two printed line items added,337433,USD arithmetic,https://media.api.sf.gov/documents/CMD_14B_LBE_Ordinance_Compliance_Audit_Report_11.18.25.pdf#page=13
+Independent arithmetic,Sum above stated minimum,17640,USD arithmetic,https://media.api.sf.gov/documents/CMD_14B_LBE_Ordinance_Compliance_Audit_Report_11.18.25.pdf#page=13
+Audit sample,Prime applications,35,applications,https://media.api.sf.gov/documents/CMD_14B_LBE_Ordinance_Compliance_Audit_Report_11.18.25.pdf#page=12
+Audit sample,Applications with missing information,9,applications,https://media.api.sf.gov/documents/CMD_14B_LBE_Ordinance_Compliance_Audit_Report_11.18.25.pdf#page=12
+Audit sample,Applications with available information,26,applications,https://media.api.sf.gov/documents/CMD_14B_LBE_Ordinance_Compliance_Audit_Report_11.18.25.pdf#page=12
+Audit sample,Total contracts,5,contracts,https://media.api.sf.gov/documents/CMD_14B_LBE_Ordinance_Compliance_Audit_Report_11.18.25.pdf#page=9
+Audit sample,Other contracts compliant with tests,4,contracts,https://media.api.sf.gov/documents/CMD_14B_LBE_Ordinance_Compliance_Audit_Report_11.18.25.pdf#page=9
+2025 issuance,Recommendations open,4,recommendations,https://media.api.sf.gov/documents/CMD_14B_LBE_Ordinance_Compliance_Audit_Report_11.18.25.pdf#page=17
+First half 2026,Recommendations closed,4,recommendations,https://media.api.sf.gov/documents/GAO_-_CSA_Follow_Up_Status_Jan-June_2026_10.06.26.pdf#page=5
+2020 staff report,Original contingency,1520000,USD budget authority,https://sfrecpark.org/DocumentCenter/View/15042/Item-2-Garfield-Pool-Staff-Report-Final-050620?bidId=
+2020 staff report,Requested construction contingency increase,480000,USD proposal,https://sfrecpark.org/DocumentCenter/View/15042/Item-2-Garfield-Pool-Staff-Report-Final-050620?bidId=
+Supplier-contract register,Contract team rows,19,rows,https://data.sfgov.org/resource/cqi5-hm2d.csv?contract_no=1000009586
+Supplier-contract register,Agreed amounts total,16886669.28,USD agreed,https://data.sfgov.org/resource/cqi5-hm2d.csv?contract_no=1000009586
+Supplier-contract register,Payment fields total,14727864.72,USD,https://data.sfgov.org/resource/cqi5-hm2d.csv?contract_no=1000009586
+Supplier-contract register,Agreed amount less posted payments,2158804.56,USD arithmetic,https://data.sfgov.org/resource/cqi5-hm2d.csv?contract_no=1000009586
+Supplier-contract register,Five local subcontractor rows: agreed,3064226,USD agreed,https://data.sfgov.org/resource/cqi5-hm2d.csv?contract_no=1000009586
+Supplier-contract register,Five local subcontractor rows: payment allocation,1699317.78,USD allocated,https://data.sfgov.org/resource/cqi5-hm2d.csv?contract_no=1000009586
+City vendor ledger,Prime voucher rows,43,lines,https://data.sfgov.org/resource/n9pm-xkyq.csv?%24where=contract_number%3D%271000009586%27&%24limit=50000&%24order=fiscal_year%2Cvoucher%2Cvendor%2Cpurchase_order
+City vendor ledger,Distinct Build Group vouchers,31,vouchers,https://data.sfgov.org/resource/n9pm-xkyq.csv?%24where=contract_number%3D%271000009586%27&%24limit=50000&%24order=fiscal_year%2Cvoucher%2Cvendor%2Cpurchase_order
+City vendor ledger,Paid to Build Group,14727864.72,USD paid,https://data.sfgov.org/resource/n9pm-xkyq.csv?%24where=contract_number%3D%271000009586%27&%24limit=50000&%24order=fiscal_year%2Cvoucher%2Cvendor%2Cpurchase_order
