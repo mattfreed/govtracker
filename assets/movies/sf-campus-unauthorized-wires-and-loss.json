@@ -1,1 +1,407 @@
-{"id": "sf-campus-unauthorized-wires-and-loss", "title": "A San Francisco care facility recorded a $2.05 million net loss after a breach", "seconds": 42.3, "voice": "tinyvoca:M2", "narrator": "Temporary local narration", "made": "2026-11-28", "key": "799c6132f5649c12", "words": 122, "beats": [{"scene": "p", "kind": "hook", "ref": ["suspicious[0]", "established[0]"], "text": "A San Francisco care facility disclosed a $3,709,987 loss after a cybersecurity breach.", "t0": 0.2, "t1": 6.64, "shot": "s0", "visual": {"type": "hook", "words": ["$3,709,987", "gross", "loss"], "sub": "A cybersecurity breach produced a gross financial loss"}}, {"scene": "p", "kind": "doc", "ref": ["suspicious[0]", "established[0]"], "text": "The facility is at 302 Silver Avenue.", "t0": 6.76, "t1": 9.23, "shot": "s1", "visual": {"type": "doc", "source": "loss", "kicker": "A cybersecurity breach produced a gross financial loss", "text": "302 Silver Avenue", "mark": "302"}}, {"scene": "b", "kind": "bignum", "ref": ["suspicious[1]", "established[1]"], "text": "Its bank recovered $1,159,830.", "t0": 9.45, "t1": 12.2, "shot": "s2", "visual": {"type": "bignum", "value": "$1,159,830", "label": "Two documented recoveries reduced the expense"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[1]", "established[1]"], "text": "Insurance covered another $500,000.", "t0": 12.32, "t1": 15.08, "shot": "s3", "visual": {"type": "record", "source": "loss", "layout": "table", "heading": "Two recoveries", "context": "San Francisco Campus for Jewish Living", "rows": [{"label": "Bank", "value": "$1,159,830"}, {"label": "Insurance", "value": "$500,000"}]}}, {"scene": "b", "kind": "bignum", "ref": ["suspicious[1]", "established[1]"], "text": "The organization recorded a net expense of $2,050,157.", "t0": 15.2, "t1": 19.13, "shot": "s4", "visual": {"type": "bignum", "value": "$2,050,157", "label": "Two documented recoveries reduced the expense"}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The same audit separately identified two wires sent to unauthorized vendors.", "t0": 19.25, "t1": 23.25, "shot": "s5", "visual": {"type": "doc", "source": "wires", "kicker": "The auditor separately documented two unauthorized wires", "text": "Finding 2025-003", "mark": "Finding"}}, {"scene": "b", "kind": "record", "ref": ["suspicious[2]", "established[2]"], "text": "The auditor described an isolated failure to follow payment procedures.", "t0": 23.37, "t1": 27.01, "shot": "s6", "visual": {"type": "record", "source": "wires", "layout": "table", "heading": "Disbursement controls", "context": "San Francisco Campus for Jewish Living", "rows": [{"label": "Wires", "value": "2"}, {"label": "Federal findings", "value": "None"}]}}, {"scene": "b", "kind": "doc", "ref": ["suspicious[2]", "established[2]"], "text": "The report gives no amount for each wire.", "t0": 27.13, "t1": 29.2, "shot": "s7", "visual": {"type": "doc", "source": "wires", "kicker": "The auditor separately documented two unauthorized wires", "text": "Wire amounts undisclosed", "mark": "Wire"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "Management reported new approvals and staff training.", "t0": 29.42, "t1": 32.15, "shot": "s8", "visual": {"type": "doc", "source": "wires", "kicker": "Management reported changes to vendor and payment approval", "text": "October 2025", "mark": "October"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The audit does not identify a public award that absorbed the loss.", "t0": 32.27, "t1": 35.68, "shot": "s9", "visual": {"type": "doc", "source": "wires", "kicker": "Management reported changes to vendor and payment approval", "text": "Funding source", "mark": "Funding"}}, {"scene": "o", "kind": "doc", "ref": ["suspicious[3]", "established[3]"], "text": "The facility reported that it had strengthened its approval procedures.", "t0": 35.8, "t1": 39.05, "shot": "s10", "visual": {"type": "doc", "source": "wires", "kicker": "Management reported changes to vendor and payment approval", "text": "Revised approvals", "mark": "Revised"}}, {"scene": "o", "kind": "end", "ref": ["status"], "text": "Every source is linked in the case file below.", "t0": 39.17, "t1": 41.39, "shot": "end", "visual": {"type": "end"}}], "audioStatus": "temporary-local", "audioProvider": "tiny-voca", "format": 6, "chapters": {"p": "A cybersecurity breach produced a gross financial loss", "b": "Two documented recoveries reduced the expense", "o": "Management reported changes to vendor and payment approval"}, "look": "flow", "hook": "timeline"}
+{
+ "id": "sf-campus-unauthorized-wires-and-loss",
+ "title": "A San Francisco care facility recorded a $2.05 million net loss after a breach",
+ "seconds": 46.3,
+ "voice": "elevenlabs:OUMCzFUTd0F4Q6lkLkco",
+ "narrator": "Roxy",
+ "made": "2026-11-28",
+ "key": "ae9ae27187654b76",
+ "words": 122,
+ "beats": [
+  {
+   "scene": "p",
+   "kind": "hook",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "A San Francisco care facility disclosed a $3,709,987 loss after a cybersecurity breach.",
+   "t0": 0.2,
+   "t1": 6.81,
+   "shot": "s0",
+   "visual": {
+    "type": "hook",
+    "words": [
+     "$3,709,987",
+     "gross",
+     "loss"
+    ],
+    "sub": "A cybersecurity breach produced a gross financial loss"
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.42,
+    1.05,
+    1.33,
+    1.91,
+    2.47,
+    2.54,
+    2.84,
+    3.12,
+    3.42,
+    3.73,
+    4.06,
+    4.46,
+    4.86,
+    5.15,
+    5.22,
+    6.09
+   ]
+  },
+  {
+   "scene": "p",
+   "kind": "doc",
+   "ref": [
+    "suspicious[0]",
+    "established[0]"
+   ],
+   "text": "The facility is at 302 Silver Avenue.",
+   "t0": 6.93,
+   "t1": 9.53,
+   "shot": "s1",
+   "visual": {
+    "type": "doc",
+    "source": "loss",
+    "kicker": "A cybersecurity breach produced a gross financial loss",
+    "text": "302 Silver Avenue",
+    "mark": "302"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.69,
+    0.84,
+    0.98,
+    1.27,
+    1.67,
+    2.05
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Its bank recovered $1,159,830.",
+   "t0": 9.75,
+   "t1": 12.81,
+   "shot": "s2",
+   "visual": {
+    "type": "bignum",
+    "value": "$1,159,830",
+    "label": "Two documented recoveries reduced the expense"
+   },
+   "wt": [
+    0.0,
+    0.25,
+    0.55,
+    1.0,
+    1.3,
+    1.52,
+    1.81,
+    2.06,
+    2.44
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "Insurance covered another $500,000.",
+   "t0": 12.93,
+   "t1": 15.88,
+   "shot": "s3",
+   "visual": {
+    "type": "record",
+    "source": "loss",
+    "layout": "table",
+    "heading": "Two recoveries",
+    "context": "San Francisco Campus for Jewish Living",
+    "rows": [
+     {
+      "label": "Bank",
+      "value": "$1,159,830"
+     },
+     {
+      "label": "Insurance",
+      "value": "$500,000"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.58,
+    0.93,
+    1.27,
+    1.59,
+    1.9,
+    2.33
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "bignum",
+   "ref": [
+    "suspicious[1]",
+    "established[1]"
+   ],
+   "text": "The organization recorded a net expense of $2,050,157.",
+   "t0": 16.0,
+   "t1": 20.34,
+   "shot": "s4",
+   "visual": {
+    "type": "bignum",
+    "value": "$2,050,157",
+    "label": "Two documented recoveries reduced the expense"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.8,
+    1.29,
+    1.38,
+    1.6,
+    2.13,
+    2.23,
+    2.5,
+    2.74,
+    3.05,
+    3.26,
+    3.68
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The same audit separately identified two wires sent to unauthorized vendors.",
+   "t0": 20.46,
+   "t1": 25.2,
+   "shot": "s5",
+   "visual": {
+    "type": "doc",
+    "source": "wires",
+    "kicker": "The auditor separately documented two unauthorized wires",
+    "text": "Finding 2025-003",
+    "mark": "Finding"
+   },
+   "wt": [
+    0.0,
+    0.15,
+    0.5,
+    0.92,
+    1.42,
+    2.04,
+    2.32,
+    2.82,
+    3.11,
+    3.29,
+    4.05
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "record",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The auditor described an isolated failure to follow payment procedures.",
+   "t0": 25.32,
+   "t1": 29.34,
+   "shot": "s6",
+   "visual": {
+    "type": "record",
+    "source": "wires",
+    "layout": "table",
+    "heading": "Disbursement controls",
+    "context": "San Francisco Campus for Jewish Living",
+    "rows": [
+     {
+      "label": "Wires",
+      "value": "2"
+     },
+     {
+      "label": "Federal findings",
+      "value": "None"
+     }
+    ]
+   },
+   "wt": [
+    0.0,
+    0.16,
+    0.61,
+    1.08,
+    1.24,
+    1.88,
+    2.33,
+    2.45,
+    2.81,
+    3.23
+   ]
+  },
+  {
+   "scene": "b",
+   "kind": "doc",
+   "ref": [
+    "suspicious[2]",
+    "established[2]"
+   ],
+   "text": "The report gives no amount for each wire.",
+   "t0": 29.46,
+   "t1": 31.69,
+   "shot": "s7",
+   "visual": {
+    "type": "doc",
+    "source": "wires",
+    "kicker": "The auditor separately documented two unauthorized wires",
+    "text": "Wire amounts undisclosed",
+    "mark": "Wire"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.5,
+    0.77,
+    0.94,
+    1.28,
+    1.46,
+    1.72
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "Management reported new approvals and staff training.",
+   "t0": 31.91,
+   "t1": 35.0,
+   "shot": "s8",
+   "visual": {
+    "type": "doc",
+    "source": "wires",
+    "kicker": "Management reported changes to vendor and payment approval",
+    "text": "October 2025",
+    "mark": "October"
+   },
+   "wt": [
+    0.0,
+    0.62,
+    1.08,
+    1.26,
+    1.91,
+    2.12,
+    2.54
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The audit does not identify a public award that absorbed the loss.",
+   "t0": 35.12,
+   "t1": 38.82,
+   "shot": "s9",
+   "visual": {
+    "type": "doc",
+    "source": "wires",
+    "kicker": "Management reported changes to vendor and payment approval",
+    "text": "Funding source",
+    "mark": "Funding"
+   },
+   "wt": [
+    0.0,
+    0.18,
+    0.51,
+    0.72,
+    0.93,
+    1.5,
+    1.58,
+    1.97,
+    2.39,
+    2.58,
+    3.05,
+    3.17
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "doc",
+   "ref": [
+    "suspicious[3]",
+    "established[3]"
+   ],
+   "text": "The facility reported that it had strengthened its approval procedures.",
+   "t0": 38.94,
+   "t1": 42.72,
+   "shot": "s10",
+   "visual": {
+    "type": "doc",
+    "source": "wires",
+    "kicker": "Management reported changes to vendor and payment approval",
+    "text": "Revised approvals",
+    "mark": "Revised"
+   },
+   "wt": [
+    0.0,
+    0.13,
+    0.67,
+    1.14,
+    1.3,
+    1.44,
+    1.61,
+    2.25,
+    2.43,
+    2.93
+   ]
+  },
+  {
+   "scene": "o",
+   "kind": "end",
+   "ref": [
+    "status"
+   ],
+   "text": "Every source is linked in the case file below.",
+   "t0": 42.84,
+   "t1": 45.45,
+   "shot": "end",
+   "visual": {
+    "type": "end"
+   },
+   "wt": [
+    0.0,
+    0.41,
+    0.8,
+    0.97,
+    1.29,
+    1.39,
+    1.48,
+    1.78,
+    2.11
+   ]
+  }
+ ],
+ "format": 6,
+ "chapters": {
+  "p": "A cybersecurity breach produced a gross financial loss",
+  "b": "Two documented recoveries reduced the expense",
+  "o": "Management reported changes to vendor and payment approval"
+ },
+ "look": "flow",
+ "hook": "timeline"
+}

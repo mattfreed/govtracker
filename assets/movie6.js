@@ -38,7 +38,7 @@
   K.hook = (bs, c) => {
     const v = bs[0].visual, r = rng(7), dots = Array.from({ length: 179 }, () => [r() * 1280, r() * 720, 1.5 + r() * 3, r()]);
     const el = node(`<div class="s6 s6-hook"><div class="cam"><svg class="field" viewBox="0 0 1280 720">${dots.map(d => `<circle cx="${d[0].toFixed(0)}" cy="${d[1].toFixed(0)}" r="${d[2].toFixed(1)}" style="opacity:${(.15 + d[3] * .5).toFixed(2)}"/>`).join('')}</svg>
-      <div class="f-big ${(v.words || []).join(' ').length > 22 ? 'xl' : (v.words || []).join(' ').length > 14 ? 'l' : ''}">${(v.words || []).map(w => `<span class="w">${esc(w)}</span>`).join(' ')}</div><div class="f-sub">${esc(v.sub || '')}</div></div><div class="tag6"><b>SF Money Trail · ${tierTag(c.tier)}</b><span>${esc(c.title)}</span></div></div>`);
+      <div class="f-big ${(v.words || []).join(' ').length > 22 ? 'xl' : (v.words || []).join(' ').length > 14 ? 'l' : ''}">${(v.words || []).map(w => `<span class="w">${esc(w)}</span>`).join(' ')}</div><div class="f-sub">${esc(v.sub || '')}</div></div><div class="tag6"><b>SF Money Trail · ${esc(c.proof?.label || tierTag(c.tier))}</b><span>${esc(c.title)}</span></div></div>`);
     const ws = [...el.querySelectorAll('.f-big .w')], sub = el.querySelector('.f-sub'), field = el.querySelector('.field'), tag = el.querySelector('.tag6');
     return { el, update: st => { ws.forEach((w, i) => { const o = E((st.lt - .05 - i * .35) / .5); w.style.opacity = o; w.style.transform = `translateY(${(1 - o) * 50}px) scale(${1.35 - .35 * o})`; w.style.filter = `blur(${(1 - o) * 14}px)`; });
       show(sub, E((st.lt - 1.1) / .6)); show(tag, E((st.lt - .2) / .5), 10); field.style.transform = `translate(${-st.lt * 4}px, ${-st.lt * 2}px) scale(${1 + st.lt * .006})`; } };
@@ -775,13 +775,13 @@
       const stops = type==='span' ? [[v.from,v.fromLab,'calendar'],[v.to,v.toLab,'calendar']] : type==='chain' ? (v.steps || []).map(s=>[s.name,[s.sub,s.late].filter(Boolean).join(' · '),s.art]) : [v.a || [],v.b || []].map(s=>[s[0],s[1],glyph]);
       body = '<div class="plate-sequence" style="--stops:'+stops.length+'">'+stops.map((s,i)=>'<article>'+plateIcon(s[2] || glyph)+plateTitle(s[0])+plateNote(s[1])+(i<stops.length-1 && type!=='versus'?'<i aria-hidden="true">→</i>':'')+'</article>').join('')+'</div>'+plateNote(type==='span' && v.days ? [v.days,Number(v.days)===1 ? (v.unit || 'days').replace(/s$/,'') : v.unit || 'days'].join(' ') : v.mid);
     } else if (type === 'quote' || type === 'caveat' || type==='explain') {
-      style='statement'; glyph=type==='caveat'?'magnifier':'document'; heading ||= type==='caveat'?tierTag(c.tier):cat;
+      style='statement'; glyph=type==='caveat'?'magnifier':'document'; heading ||= type==='caveat'?(c.proof?.label || tierTag(c.tier)):cat;
       body='<div class="plate-statement">'+plateIcon(glyph)+plateTitle(v.line || note)+plateNote(v.sub)+'</div>';
     } else if (type === 'unknowns' || type === 'settle') {
       style='table'; glyph=type==='unknowns'?'gap':'magnifier'; heading=type==='unknowns'?'Not established':'Records to request';
       body=listPlate('',(v.cards || []).map(r => typeof r==='string'?row(r,'',glyph):row(r.what,r.who,glyph)));
     } else if (type==='status' || type==='end') {
-      style='closing'; heading=tierTag(c.tier); glyph='file';
+      style='closing'; heading=(c.proof?.label || tierTag(c.tier)); glyph='file';
       body=type==='status' ? plateTitle(c.status || note) : plateTitle(c.title)+'<div class="plate-actions"><button type="button" data-act="replay">Play again</button><button type="button" data-act="close">Read the case file</button></div>';
     } else if (type==='line' || type==='sfmap' || type==='bars') {
       style = type==='line' ? 'trend' : type==='sfmap' ? 'place' : 'table';

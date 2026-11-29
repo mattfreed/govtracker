@@ -848,10 +848,8 @@
   "passages": 40
  },
  "nuru-public-works-web": {
-  "seconds": 130.3,
-  "passages": 34,
-  "audioStatus": "mixed-narration",
-  "narrator": "Phil and temporary local narration"
+  "seconds": 130.2,
+  "passages": 34
  },
  "oakes-closed-debts-to-the-city-address": {
   "seconds": 135.1,
@@ -2333,9 +2331,8 @@
   "audioStatus": "temporary-local"
  },
  "sf-campus-unauthorized-wires-and-loss": {
-  "seconds": 42.3,
-  "passages": 12,
-  "audioStatus": "temporary-local"
+  "seconds": 46.3,
+  "passages": 12
  },
  "sf-community-health-center-patient-discounts": {
   "seconds": 43.7,
@@ -3405,6 +3402,21 @@
  "school-board-mailer-disclosures-and-enforcement-register": {
   "seconds": 58.2,
   "passages": 13,
+  "audioStatus": "temporary-local"
+ },
+ "cannabis-equity-grant-funds-returned": {
+  "seconds": 47.7,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "laguna-honda-patient-gift-fund-and-accounting": {
+  "seconds": 51.7,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "sunol-water-project-change-order-pricing": {
+  "seconds": 48.4,
+  "passages": 12,
   "audioStatus": "temporary-local"
  }
 }

@@ -6,18 +6,18 @@
 
   /* ---------- vocabulary ---------- */
   const TIER = {
-    PROVEN: { label: 'Proven', long: 'Proven', help: 'A conviction, a guilty plea, or conduct formally admitted.', icon: '<path d="M8 1.2a6.8 6.8 0 1 0 0 13.6A6.8 6.8 0 0 0 8 1.2Zm3.4 5.3-4 4.1a.8.8 0 0 1-1.1 0L4.5 8.8l1.1-1.1 1.2 1.2 3.5-3.5 1.1 1.1Z" fill="currentColor"/>' },
+    PROVEN: { label: 'Proven', long: 'Proven', help: 'A court decided the specified conduct or a party formally admitted it. SF Money Trail identifies the decision or agreement, its scope and the latest documented outcome.', icon: '<path d="M8 1.2a6.8 6.8 0 1 0 0 13.6A6.8 6.8 0 0 0 8 1.2Zm3.4 5.3-4 4.1a.8.8 0 0 1-1.1 0L4.5 8.8l1.1-1.1 1.2 1.2 3.5-3.5 1.1 1.1Z" fill="currentColor"/>' },
     CHARGED: { label: 'Charged', long: 'Charged — not proven', help: 'A prosecutor or the City Attorney filed allegations. The case file identifies any verified outcome.', icon: '<path d="M8 1.3 15 14H1L8 1.3Zm-.8 4.9v4h1.6v-4H7.2Zm0 5v1.5h1.6v-1.5H7.2Z" fill="currentColor"/>' },
-    OFFICIAL: { label: 'Official finding', long: 'Official finding', help: 'Found by an auditor, the Controller, the Ethics Commission or a grand jury. Not a criminal finding.', icon: '<path d="M3 1.5h7l3 3v10H3v-13Zm2 5v1.4h6V6.5H5Zm0 3v1.4h6V9.5H5Z" fill="currentColor"/>' },
+    OFFICIAL: { label: 'Official finding', long: 'Official finding', help: 'An auditor, regulator or other public body documented a finding, decision or underlying figures. SF Money Trail cites that record and identifies its own comparisons. An open investigation requires separate evidence.', icon: '<path d="M3 1.5h7l3 3v10H3v-13Zm2 5v1.4h6V6.5H5Zm0 3v1.4h6V9.5H5Z" fill="currentColor"/>' },
     REDFLAG: { label: 'Lead', long: 'Lead — unexplained', help: 'An anomaly in the records that no authority has ruled on. A question, not an accusation.', icon: '<path d="M6.8 1.5a5.3 5.3 0 0 1 4.2 8.6l3.5 3.5-1.3 1.3-3.5-3.5A5.3 5.3 0 1 1 6.8 1.5Zm0 1.8a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Z" fill="currentColor"/>' },
     CLEARED: { label: 'Checked — nothing unusual', long: 'Checked — nothing unusual', help: 'A test that was run on the records and turned up nothing out of the ordinary.', icon: '<path d="M8 1.2a6.8 6.8 0 1 0 0 13.6A6.8 6.8 0 0 0 8 1.2Zm0 1.6a5.2 5.2 0 1 1 0 10.4A5.2 5.2 0 0 1 8 2.8Zm2.5 2.9L7 9.2 5.6 7.8 4.5 8.9 7 11.4l4.6-4.6-1.1-1.1Z" fill="currentColor"/>' },
   };
-  const tier = (t, long) => `<span class="tier ${esc(t)}" title="${esc(TIER[t]?.help || '')}"><svg viewBox="0 0 16 16" aria-hidden="true">${TIER[t]?.icon || ''}</svg>${esc(long ? TIER[t].long : TIER[t]?.label || t)}</span>`;
+  const tier = (t, long, qualifier) => `<span class="tier ${esc(t)}" title="${esc(TIER[t]?.help || '')}"><svg viewBox="0 0 16 16" aria-hidden="true">${TIER[t]?.icon || ''}</svg>${esc(long ? TIER[t].long : TIER[t]?.label || t)}${qualifier ? ' · ' + esc(qualifier) : ''}</span>`;
   const PHASE = {
-    convicted: { label: 'Convicted or admitted', mark: '✓', help: 'A court, or the person themselves, has settled it. This one has been found.' },
+    convicted: { label: 'Decision or admission', mark: '✓', help: 'A decision or formal admission is on record. The case explains the disposition for each party.' },
     'in-court': { label: 'In court', mark: '◐', help: 'Charged and not yet decided.' },
     'outcome-unknown': { label: 'Outcome unverified', mark: '◌', help: 'A court or prosecutor recorded charges. The latest available case records leave the outcome unverified.' },
-    active: { label: 'Active', mark: '●', help: 'The pattern is still in the latest records, or the finding is recent. It may be happening now. Nobody has been accused by this label.' },
+    active: { label: 'Recent records', mark: '●', help: 'Recent records document the activity or finding. Investigation status appears separately in the case.' },
     past: { label: 'Past', mark: '○', help: 'The underlying activity is historical. The case file gives any later findings or follow-up.' },
   };
   const phase = (c, long) => PHASE[c.phase] ? `<span class="phase ph-${esc(c.phase)}" title="${esc(PHASE[c.phase].help)}"><i aria-hidden="true">${PHASE[c.phase].mark}</i>${esc(PHASE[c.phase].label)}${long && c.phase === 'active' ? ' — still in the latest records' : ''}</span>` : '';
@@ -31,7 +31,54 @@
         <td>${esc(x.disposition || 'Outcome unverified')}${x.date ? `<small>${esc(fmtDate(x.date))}</small>` : ''}</td><td>${esc(sent(x.sentence || {}) || 'Not on file')}</td>
         <td>${esc(x.status || 'Not on file')}${(x.sources || []).filter(q => /^https:/.test(q.u || '')).slice(0, 2).map(q => `<small><a href="${esc(q.u)}" target="_blank" rel="noopener">${esc(q.t || 'Source')} ↗</a></small>`).join('')}</td></tr>`).join('')}
       </tbody></table></div>${o.note ? `<p class="small muted">${esc(o.note)}</p>` : ''}</section>`; };
-  const outcomeNote = c => '';
+  function officialEvidence(c) {
+    const records = (c.established || []).filter(row => row.sourceIds?.length);
+    const sources = new Map(c.sources.map(s => [s.id, s]));
+    const primary = row => row.sourceIds.some(id => {
+      const s = sources.get(id);
+      return s && !/KQED|Chronicle|Examiner|San Francisco Standard|Mission Local|Bay City News/i.test(s.publisher || '');
+    });
+    const findings = records.filter(row => row.tier === 'OFFICIAL' && primary(row));
+    const finding = /(?:audit(?:or)?s?|inspector general|commission|hearing officer|jury|court|district|controller|department|review|investigators?) (?:also |later |specifically )?(?:found|identified|determined|concluded|ordered|approved|questioned|reported|recommended|documented)|finding [A-Z0-9]*[-–][0-9]+/i;
+    return findings.find(row => finding.test(row.text)) || findings[0] || records[0];
+  }
+
+  function findingLabel(c) {
+    if (c.proof) return c.proof.label;
+    if (c.tier !== 'OFFICIAL') return '';
+    const row = officialEvidence(c);
+    const source = row && c.sources.find(s => s.id === row.sourceIds[0]);
+    const title = source?.title || '';
+    const by = source?.publisher || '';
+    if (/inspector general/i.test(by + ' ' + title)) return 'Inspector general report';
+    if (/audit|auditor/i.test(title) || /state auditor|independent audit/i.test(by)) return 'Audit record';
+    if (/stipulat|signed order|decision and order|adopted order/i.test(title)) return 'Administrative order';
+    if (/judgment|trial findings|appellate opinion|court order/i.test(title)) return 'Court record';
+    if (/resolution|ordinance/i.test(title)) return 'Legislative record';
+    return 'Documents and figures';
+  }
+  window.FDFindings = { label: findingLabel, evidence: officialEvidence };
+
+  function evidenceSummary(c, refs) {
+    const proven = c.tier === 'PROVEN';
+    if (!proven && c.tier !== 'OFFICIAL') return '';
+    const row = proven && c.proof ? {text: c.proof.finding, sourceIds: c.proof.sourceIds} : officialEvidence(c);
+    if (!row) return '';
+    const records = c.sources.filter(s => row.sourceIds.includes(s.id));
+    const publishers = [...new Set(records.map(s => s.publisher).filter(Boolean))];
+    const status = c.proof?.latest || c.status;
+    const statusRow = [...(c.timeline || []), ...(c.established || [])].find(r => r.text === status);
+    const followup = c.investigationStatus;
+    const dated = !c.proof && !statusRow && (c.timeline || []).filter(r => r.date && r.date <= c.asOf && r.sourceIds?.length).sort((a,b) => b.date.localeCompare(a.date))[0];
+    return `<section class="case-finding" aria-label="Finding and follow-up"><h2>${proven ? 'What was proven?' : 'What do the official records establish?'}</h2>
+      <p>${esc(row.text)} ${refs(row.sourceIds)}</p>
+      ${publishers.length ? `<p class="small muted"><b>Source of this record</b> · ${esc(publishers.join(' · '))}</p>` : ''}
+      ${proven ? '' : '<p class="small">The citations identify what each source documents. SF Money Trail is responsible for comparisons it draws across records.</p>'}
+      <h3>Latest documented outcome</h3><p>${esc(status)} ${refs(c.proof?.latestSourceIds || statusRow?.sourceIds)}</p>
+      ${dated ? `<details><summary>Latest dated entry · ${esc(fmtDate(dated.date))}</summary><p>${esc(dated.text)} ${refs(dated.sourceIds)}</p></details>` : ''}
+      <h3>Investigation status</h3><p>${followup ? esc(followup.text) + ' ' + refs(followup.sourceIds) : 'SF Money Trail has not verified a currently open investigation into this specific finding.'}</p>
+      <p class="small muted">Case reviewed through ${esc(fmtDate(c.asOf))}.</p></section>`;
+  }
   const KIND = { money: 'Money', gift: 'Gift or benefit', decision: 'Official decision', control: 'Controls', family: 'Family tie', employment: 'Employs / paid by', ownership: 'Owns', information: 'Information passed' };
   const SIG = { 'new-large': 'New and large', rocket: 'Rapid growth', cliff: 'Sudden stop', nobid: 'Mostly no-bid', 'near-10m': 'Contracts just under $10M', 'monitoring-repeat': 'Repeat audit findings', 'approval-window': 'Officer gave to approver', 'political-direct': 'Funds political committees', gifts: 'Gifts to its funders', standing: 'Not in good standing', 'audit-weakness': 'Auditors flagged its controls', tier: 'On the Controller’s watch list', debarred: 'Suspended or debarred', 'insider-deals': 'Deals with insiders', diversion: 'Reported a diversion of assets', 'no-staff': 'No employees of its own', 'one-vendor': 'One contractor takes most of the budget', 'late-return': 'Tax return missing or late', ppp: 'Federal PPP loan too', 'federal-direct': 'Also paid directly by federal agencies', outcomes: 'Outcome data on file' };
   const DEPT = { DPH: 'Public Health', HOM: 'Homelessness & Supportive Housing', HSA: 'Human Services', CHF: 'Children, Youth & Families', MYR: "Mayor's Office (housing & community development)", ECN: 'Economic & Workforce Development', ADM: 'City Administrator', DEC: 'Early Childhood', HRC: 'Human Rights Commission', REC: 'Recreation & Park', POL: 'Police', DPW: 'Public Works', PUC: 'Public Utilities', MTA: 'Municipal Transportation', AIR: 'Airport', ART: 'Arts Commission', SHF: 'Sheriff', FIR: 'Fire', LIB: 'Library', HRD: 'Human Resources', PRT: 'Port', JUV: 'Juvenile Probation', ADP: 'Adult Probation', DAT: 'District Attorney', WOM: 'Status of Women', ENV: 'Environment', CFC: 'Children & Families Commission', TIS: 'Technology', CAT: 'City Attorney', CPC: 'Planning', DPA: 'Police Accountability', HSS: 'Health Service System', DBI: 'Building Inspection', RNT: 'Rent Board', DEM: 'Emergency Management', CON: 'Controller', TTX: 'Treasurer & Tax Collector', REG: 'Elections', ASR: 'Assessor-Recorder', BOS: 'Board of Supervisors', WAR: 'War Memorial', FAM: 'Fine Arts Museums', AAM: 'Asian Art Museum', SCI: 'Academy of Sciences', RET: 'Retirement System', PDR: 'Public Defender', CSS: 'Child Support Services', ETH: 'Ethics Commission', LLB: 'Law Library' };
@@ -50,7 +97,7 @@
   const need = name => loaded[name] || (loaded[name] = new Promise((res, rej) => { const s = document.createElement('script'); s.src = `assets/data/${name}.js?v=${String(C.built || '').replace(/\D/g, '')}`; s.onload = () => res(window['FD_' + name.toUpperCase()]); s.onerror = () => rej(new Error('Could not load ' + name)); document.head.appendChild(s); }));
 
   /* ---------- small renderers ---------- */
-  const caseCard = c => `<a class="card case-card bar-${esc(c.tier)}" href="#case/${esc(c.id)}"><div class="row">${tier(c.tier)}${phase(c)}<span class="tag">${esc(c.category)}</span></div><h3>${esc(c.title)}</h3><p>${esc(c.oneLine)}</p>${c.movie ? `<span class="film">film · ${Math.round(c.movie.s / 60)} min</span>` : ''}
+  const caseCard = c => `<a class="card case-card bar-${esc(c.tier)}" href="#case/${esc(c.id)}"><div class="row">${tier(c.tier, false, findingLabel(c))}${phase(c)}<span class="tag">${esc(c.category)}</span></div><h3>${esc(c.title)}</h3><p>${esc(c.oneLine)}</p>${c.movie ? `<span class="film">film · ${Math.round(c.movie.s / 60)} min</span>` : ''}
     <div class="point"><span class="pin">1</span><span><b>${esc(c.suspicious[0].title)}.</b> ${esc(c.suspicious[0].what)}</span></div>
     <div class="meta">${amount(c) ? `<span class="amt">${esc(amount(c))}</span><span>${esc(c.amount.label)}</span>` : ''}</div></a>`;
   const head = (eyebrow, title, lede) => `<div class="page-h"><div class="eyebrow">${esc(eyebrow)}</div><h1>${title}</h1>${lede ? `<p class="lede">${lede}</p>` : ''}</div>`;
@@ -69,7 +116,7 @@
     const ok = picks.filter(Boolean), lead = ok.filter(c => c.tier !== 'REDFLAG').slice(0, 6), fresh = ok.filter(c => c.tier === 'REDFLAG').slice(-3).reverse();
     return `<section class="hero"><div><div class="eyebrow">San Francisco public money · edition ${esc(fmtDate(C.edition))}</div>
       <h1>Where the money goes wrong — <em>and how sure we are.</em></h1>
-      <p class="lede">Every case names the exact record that looks wrong, draws the money trail around it, and says how strong the evidence is: proven in court, charged, found by auditors, or still an unexplained lead.</p>
+      <p class="lede">Every case names the exact record that looks wrong, draws the money trail around it, and says how strong the evidence is: decided in court or formally admitted, charged, documented in an official record, or still an unexplained lead.</p>
       <div class="row"><a class="btn primary" href="#cases">Open the case files</a>${C.hasMap ? '<a class="btn" href="#map">See it on the map</a>' : ''}${FDY ? '<a class="btn" href="#topics">Browse by topic</a>' : ''}<a class="btn" href="#orgs">Look up a name</a></div></div>
       <div class="ladder" aria-label="Cases by strength of evidence">${['PROVEN', 'CHARGED', 'OFFICIAL', 'REDFLAG'].map(t => `<a class="bar-${t}" href="#cases?tier=${t}"><b>${st.tiers[t] || 0}</b><span><strong>${esc(TIER[t].long)}</strong>${esc(TIER[t].help)}</span></a>`).join('')}</div></section>
     ${st.phases ? `<section class="phases" aria-label="Cases by where they stand"><span class="ph-h">Where the cases stand</span>${Object.keys(PHASE).map(k => `<a href="#cases?phase=${k}" class="ph-b ph-${k}" title="${esc(PHASE[k].help)}"><b>${st.phases[k] || 0}</b><span><i aria-hidden="true">${PHASE[k].mark}</i>${esc(PHASE[k].label)}</span></a>`).join('')}<span class="ph-n">“Active” means the pattern is still in the latest records. It is not an accusation.</span></section>` : ''}
@@ -94,7 +141,7 @@
     ${FDY ? `<section class="section"><h2>Pick a thread</h2><p class="sub">Everything on this site sits under one of these topics. Coloured counts are case files by level of proof.</p></section>${FDY.topicsGrid()}<p class="row" style="margin-top:14px"><a class="btn primary" href="#plan">Every test and its status</a><a class="btn" href="#trace">Follow one name through every channel</a><a class="btn" href="#patterns">How the schemes work</a></p>` : ''}
     ${C.changes.length ? `<section class="section"><h2>Latest findings</h2><div class="card pad">${C.changes.map(x => `<div class="change"><time>${esc(fmtDate(x.date))}</time><div>${x.tier ? tier(x.tier) + ' ' : ''}${esc(x.text)} ${x.caseId && byId[x.caseId] ? `<a href="#case/${esc(x.caseId)}">Open case →</a>` : ''}</div></div>`).join('')}</div></section>` : ''}
     <section class="section"><h2>The same few moves, again and again</h2><p class="sub">Different departments and decades, the same handful of methods. Pick one to see every case that uses it.</p><div class="grid g3">${C.patterns.filter(p => pc[p.id]).sort((a, b) => pc[b.id] - pc[a.id]).map(p => `<a class="card pad" style="text-decoration:none;color:inherit" href="#pattern/${esc(p.id)}"><div class="row" style="justify-content:space-between"><b>${esc(p.name)}</b><span class="tag">${pc[p.id]} case${pc[p.id] > 1 ? 's' : ''}</span></div><p class="small muted" style="margin:8px 0 0">${esc(p.plain)}</p></a>`).join('')}</div></section>
-    <section class="section"><div class="note"><b>How to read this site.</b> A red flag is not a finding of fraud, and a charge is not a conviction. Every claim carries its source; every lead lists what the records do not show and the record that would settle it. <a href="#method">Method and data →</a></div></section>`;
+    <section class="section"><div class="note"><b>How to read this site.</b> A lead raises a question. A charge records a formal accusation. The case names the authority behind any decision. Every claim carries its source; every lead lists what the records do not show and the record that would settle it. <a href="#method">Method and data →</a></div></section>`;
   }
 
   /* ---------- case list ---------- */
@@ -111,9 +158,9 @@
     return `${head('Case files', 'Every case, strongest evidence first', 'Filter by how solid the evidence is, by where the case stands, by subject, or by the method used.')}
       <details class="note labels"><summary><b>What the labels mean</b></summary>
         <p><b>Two labels on every case.</b> The first says how strong the evidence is. The second says where the matter stands in time.</p>
-        <p><b>Proven</b> means a court convicted someone, someone pleaded guilty, or someone formally admitted the conduct, for example in a signed agreement with the Ethics Commission. <b>Charged</b> means a prosecutor or the City Attorney formally accused someone. A charge alone does not establish guilt. Each proven or charged case lists the charges, the plea or verdict, and the sentence or penalty where the documents on file record them.</p>
-        <p><b>Official finding</b> means an auditor, the Controller, a grand jury or a regulator put it in writing; it is not a criminal finding. <b>Lead</b> means a pattern in the records that no authority has ruled on.</p>
-        <p><b>In court</b> means the latest verified court records describe pending proceedings. <b>Outcome unverified</b> means charges are documented and the later disposition is unknown. <b>Active</b> means the records behind the case reach 2024 or later, so the pattern is still in the latest data or the finding is recent; it may be happening now. <b>Past</b> identifies historical activity. Active is a statement about dates, not an accusation.</p></details>
+        <p><b>Proven</b> applies to the specific conduct a court decided or a party formally admitted. A civil liability ruling, a criminal conviction and an administrative settlement each mean something different. The case names the decision-maker and links the decision. <b>Charged</b> means a prosecutor or the City Attorney formally accused someone. A charge alone does not establish guilt. Each proven or charged case lists the charges, the plea or verdict, and the sentence or penalty where the documents on file record them.</p>
+        <p><b>Official finding</b> covers a documented public finding, decision or result. The case identifies the source and explains any comparison SF Money Trail made from the figures. <b>Lead</b> means a pattern in the records that no authority has ruled on.</p>
+        <p><b>In court</b> means the latest verified court records describe pending proceedings. <b>Outcome unverified</b> means charges are documented and the later disposition is unknown. <b>Recent records</b> means the records behind the case reach 2024 or later. <b>Past</b> identifies historical activity. The case reports any documented investigation separately.</p></details>
       <form class="filters" id="cf" onsubmit="return false"><input id="cq" type="search" placeholder="Search a name, organization or topic" value="${esc(S.q)}" aria-label="Search cases">
         ${['PROVEN', 'CHARGED', 'OFFICIAL', 'REDFLAG'].map(t => `<button type="button" class="chip" data-tier="${t}" aria-pressed="${S.tier === t}">${esc(TIER[t].label)} · ${C.stats.tiers[t] || 0}</button>`).join('')}
         <span class="filter-sep" aria-hidden="true"></span>${Object.keys(PHASE).map(k => `<button type="button" class="chip" data-phase="${k}" aria-pressed="${S.phase === k}" title="${esc(PHASE[k].help)}">${PHASE[k].mark} ${esc(PHASE[k].label)} · ${(C.stats.phases || {})[k] || 0}</button>`).join('')}
@@ -158,7 +205,7 @@
       main.querySelectorAll('[data-go]').forEach(b => b.addEventListener('click', () => document.getElementById(b.dataset.go)?.scrollIntoView()));
     });
     return `<p class="small"><a href="#cases">← All cases</a></p>
-    ${outcomeNote(c)}<header class="case-head bar-${esc(c.tier)}"><div class="row">${tier(c.tier, true)}${phase(c, true)}<span class="tag">${esc(c.category)}</span></div><h1>${esc(c.title)}</h1><p class="lede">${esc(c.oneLine)}</p><p class="status"><b>Where it stands:</b> ${esc(c.status)}</p>${c.movie && window.FDMOVIE ? `<button type="button" class="playmovie" id="playmovie" title="A narrated film of this case file: the story, who is in it, the numbered points, the timeline, what is and is not established, and what would settle it"><span class="tri" aria-hidden="true"></span><span>Play the film of this case<small> · ${Math.floor(c.movie.s / 60)} min ${String(Math.round(c.movie.s % 60)).padStart(2, '0')} s · ${esc(window.FDMOVIE.narrationCredit(c.movie) || 'with sound')}</small></span></button>` : ''}</header>
+    <header class="case-head bar-${esc(c.tier)}"><div class="row">${tier(c.tier, true, findingLabel(c))}${phase(c, true)}<span class="tag">${esc(c.category)}</span></div><h1>${esc(c.title)}</h1><p class="lede">${esc(c.oneLine)}</p>${['PROVEN','OFFICIAL'].includes(c.tier) ? evidenceSummary(c, refs) : `<p class="status"><b>Where it stands</b> · ${esc(c.status)}</p>`}${c.movie && window.FDMOVIE ? `<button type="button" class="playmovie" id="playmovie" title="A narrated film of this case file: the story, who is in it, the numbered points, the timeline, what is and is not established, and what would settle it"><span class="tri" aria-hidden="true"></span><span>Play the film of this case<small> · ${Math.floor(c.movie.s / 60)} min ${String(Math.round(c.movie.s % 60)).padStart(2, '0')} s · ${esc(window.FDMOVIE.narrationCredit(c.movie) || 'with sound')}</small></span></button>` : ''}</header>
     <div class="glance">
       <div class="card pad bar-${esc(c.tier)}" style="border-left:5px solid var(--t)"><h3>Strength of evidence</h3>${tier(c.tier, true)}<p class="small" style="margin:8px 0 0">${esc(TIER[c.tier].help)}</p></div>
       ${amount(c) ? `<div class="card pad"><h3>The number</h3><div class="big">${esc(amount(c))}</div><p class="small" style="margin:6px 0 0">${esc(c.amount.label)}</p></div>` : ''}
@@ -466,6 +513,8 @@
         <section class="section"><h2>Laguna Honda emergency cart-wash repairs</h2><p>The <a href="assets/data/comparison-downloads/laguna-honda-emergency-repair-invoices-and-voucher.csv" download>invoice and voucher register (CSV)</a> shows the procurement, invoice and payment records, including the same voucher’s pending and paid entries in successive fiscal years.</p></section>
         <section class="section"><h2>Laguna Honda hospital construction closeout</h2><p>The <a href="assets/data/comparison-downloads/laguna-honda-rebuild-budgets-delays-and-changes.csv" download>construction records table (CSV)</a> traces budgets, delivery dates and contract changes to the original audits. Each amount identifies its period and its scope.</p></section>
         <section class="section"><h2>Laguna Honda transfer citations</h2><p><a href="assets/data/comparison-downloads/laguna-honda-transfer-citation-collections.csv" download>Review citation and collection records (CSV)</a>. The 12 state records distinguish assessments, collections, remaining balances and appeal status.</p></section>
+        <section class="section"><h2>Laguna Honda patient gift fund</h2><p><a href="assets/data/comparison-downloads/laguna-honda-patient-gift-fund-budget-reconciliation.csv" download>Review the patient gift fund budget and balances (CSV)</a>. The comparison links each fiscal year and funding measure to its hospital or Controller record.</p></section>
+        <section class="section"><h2>Cannabis equity grant balances and returns</h2><p><a href="assets/data/comparison-downloads/sf-cannabis-equity-grant-cycles-and-returns.csv" download>Compare equity grant cycles and returns (CSV)</a>. The 15 measures identify the reporting dates, grant cycles and definitions used in the City and state records.</p></section>
         <section class="section"><h2>Historical campaign audits</h2><p>The <a href="assets/data/comparison-downloads/historical-election-audit-source-register.csv" download>historical election audit source register (CSV)</a> links 354 Ethics Commission publications across 23 election categories and 93 directly linked PDFs. Each of the 447 source rows includes a content hash.</p></section>
         <section class="section"><h2>2018 campaign audits</h2><p>The <a href="assets/data/comparison-downloads/ethics-2018-campaign-audit-register.csv" download>25-committee audit register (CSV)</a> links each committee to the Ethics Commission’s report or closure notice. The review matched 34,683 unique campaign transaction records to the archived filings.</p></section>
         <section class="section"><h2>Campaign donor late-fee checks</h2><p>For each of three donors, the <a href="assets/data/comparison-downloads/building-owner-donor-fee-payments.csv" download>campaign fee register (CSV)</a> pairs the reported contribution with the separate check the committee issued for that donor’s late fee.</p></section>
