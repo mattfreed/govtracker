@@ -3413,8 +3413,28 @@
   "audioStatus": "temporary-local"
  },
  "sfo-shuttle-contract-profit-and-expenses": {
-  "seconds": 44.1,
-  "passages": 10,
+  "seconds": 53.7,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "air-canada-landing-weight-fee-reconciliation": {
+  "seconds": 51.7,
+  "passages": 13,
+  "audioStatus": "temporary-local"
+ },
+ "bernal-heights-grant-hour-at-campaign-rally": {
+  "seconds": 45.4,
+  "passages": 13,
+  "audioStatus": "temporary-local"
+ },
+ "parks-alliance-ballot-campaign-staff-time": {
+  "seconds": 61.8,
+  "passages": 13,
+  "audioStatus": "temporary-local"
+ },
+ "sfo-luggage-cart-rent-reconciliation": {
+  "seconds": 44.6,
+  "passages": 11,
   "audioStatus": "temporary-local"
  }
 }

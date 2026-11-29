@@ -1,0 +1,13 @@
+period,measure,amount,unit,auditor_pdf_page,primary_source
+February 2009,Gross revenue reported,232913,USD revenue,8,https://sfcontroller.org/sites/default/files/FileCenter/Documents/1209-SC_Final_Report.pdf#page=8
+February 2009,Gross revenue found by audit,158599,USD revenue,8,https://sfcontroller.org/sites/default/files/FileCenter/Documents/1209-SC_Final_Report.pdf#page=8
+February 2009,Revenue overstatement,74314,USD revenue,8,https://sfcontroller.org/sites/default/files/FileCenter/Documents/1209-SC_Final_Report.pdf#page=8
+February 2009,Rent paid,58228,USD rent,8,https://sfcontroller.org/sites/default/files/FileCenter/Documents/1209-SC_Final_Report.pdf#page=8
+February 2009,Minimum rent due,47551,USD rent,8,https://sfcontroller.org/sites/default/files/FileCenter/Documents/1209-SC_Final_Report.pdf#page=8
+February 2009,Rent overpaid by Smarte Carte,10677,USD rent,8,https://sfcontroller.org/sites/default/files/FileCenter/Documents/1209-SC_Final_Report.pdf#page=8
+Year ending March 31 2008,Omitted card transactions,10923,USD revenue,16,https://sfcontroller.org/sites/default/files/FileCenter/Documents/1209-SC_Final_Report.pdf#page=16
+Year ending March 31 2009,Omitted card transactions,21566,USD revenue,16,https://sfcontroller.org/sites/default/files/FileCenter/Documents/1209-SC_Final_Report.pdf#page=16
+Two lease years,Total omitted card transactions,32489,USD revenue,8,https://sfcontroller.org/sites/default/files/FileCenter/Documents/1209-SC_Final_Report.pdf#page=8
+Two lease years,Rent underpayment from omitted transactions,8122,USD rent,8,https://sfcontroller.org/sites/default/files/FileCenter/Documents/1209-SC_Final_Report.pdf#page=8
+Year ending March 31 2008,Credit missed without annual reconciliation,2448,USD rent credit,11,https://sfcontroller.org/sites/default/files/FileCenter/Documents/1209-SC_Final_Report.pdf#page=11
+Year ending March 31 2009,Credit issued using erroneous annual figures,16592,USD rent credit,8,https://sfcontroller.org/sites/default/files/FileCenter/Documents/1209-SC_Final_Report.pdf#page=8
