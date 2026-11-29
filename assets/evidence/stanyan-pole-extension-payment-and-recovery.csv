@@ -1,0 +1,13 @@
+date_or_period,measure,amount,unit,source
+2016,Original substantial completion allowance,270,days,https://www.sfmta.com/media/5591/download?inline=#page=1
+2016,Original award,5254455.42,USD,https://www.sfmta.com/media/5591/download?inline=#page=1
+2017–19,"Service relocation, compensable",618,days,https://www.sfmta.com/media/23088/download?inline=#page=9
+2019,"Scheduling conflict, noncompensable",106,days,https://www.sfmta.com/media/23088/download?inline=#page=9
+2019,Additional time to final completion,30,days,https://www.sfmta.com/media/23088/download?inline=#page=5
+2019,Final completion,2019-12-23,date,https://www.sfmta.com/media/23088/download?inline=#page=3
+2020,Approved modification,773068.45,USD,https://www.sfmta.com/media/23371/download?inline=#page=9
+FY2020–21,Matching paid voucher 0151177901,773068.45,USD,https://data.sfgov.org/resource/n9pm-xkyq.csv?%24where=contract_number%3D%271000005430%27&%24limit=50000&%24order=fiscal_year%2Cvoucher%2Cvendor%2Cpurchase_order
+FY2019–20 to FY2020–21,"Total paid for identified contract, includes matching voucher",3875983,USD,https://data.sfgov.org/resource/n9pm-xkyq.csv?%24where=contract_number%3D%271000005430%27&%24limit=50000&%24order=fiscal_year%2Cvoucher%2Cvendor%2Cpurchase_order
+2021 account,Estimated City administrative costs,160000,USD,https://sfcontroller.org/sites/default/files/Documents/Auditing/BOS%20PGE%20Franchise%20Fee%20Audit%20Report%20%202.23.21.pdf#page=14
+2021 account,Additional redesign costs asserted by City,190000,USD,https://sfcontroller.org/sites/default/files/Documents/Auditing/BOS%20PGE%20Franchise%20Fee%20Audit%20Report%20%202.23.21.pdf#page=14
+2024,"Four-project settlement payable to City, project allocation undisclosed",3650000,USD,https://www.sfmta.com/media/40477/download?inline=#page=1

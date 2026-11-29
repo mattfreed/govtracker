@@ -1,0 +1,14 @@
+garage,period,measure,value,unit,source
+Japan Center,March 2024,Discounts recorded,11217,USD,https://media.api.sf.gov/documents/SFMTA_Japan_Center_Garages_Audit_Report_01.23.26.pdf#page=10
+Japan Center,March 2024,Implied vendor billing,4956,USD,https://media.api.sf.gov/documents/SFMTA_Japan_Center_Garages_Audit_Report_01.23.26.pdf#page=10
+Japan Center,September 2024,Discounts recorded,9586,USD,https://media.api.sf.gov/documents/SFMTA_Japan_Center_Garages_Audit_Report_01.23.26.pdf#page=10
+Japan Center,September 2024,Implied vendor billing,4195,USD,https://media.api.sf.gov/documents/SFMTA_Japan_Center_Garages_Audit_Report_01.23.26.pdf#page=10
+Japan Center,two months,Difference,11652,USD,https://media.api.sf.gov/documents/SFMTA_Japan_Center_Garages_Audit_Report_01.23.26.pdf#page=10
+Fifth and Mission,December 2024,Baseline plus 45 additional spaces,28800,USD,https://media.api.sf.gov/documents/SFMTA_Fifth_and_Mission_Audit_Report_01.23.26.pdf#page=13
+Fifth and Mission,December 2024,Invoiced overages,8150,USD,https://media.api.sf.gov/documents/SFMTA_Fifth_and_Mission_Audit_Report_01.23.26.pdf#page=13
+Fifth and Mission,December 2024,Total invoiced,36950,USD,https://media.api.sf.gov/documents/SFMTA_Fifth_and_Mission_Audit_Report_01.23.26.pdf#page=13
+Fifth and Mission,four dates,System count,642,vehicle observations,https://media.api.sf.gov/documents/SFMTA_Fifth_and_Mission_Audit_Report_01.23.26.pdf#page=14
+Fifth and Mission,four dates,Fleet count,569,vehicle observations,https://media.api.sf.gov/documents/SFMTA_Fifth_and_Mission_Audit_Report_01.23.26.pdf#page=14
+Fifth and Mission,four dates,Estimated understated bill,730,USD,https://media.api.sf.gov/documents/SFMTA_Fifth_and_Mission_Audit_Report_01.23.26.pdf#page=14
+Japan Center,June 2026,Open monthly access recommendations,2,recommendations,https://media.api.sf.gov/documents/GAO_-_CSA_Follow_Up_Status_Jan-June_2026_10.06.26.pdf#page=8
+Fifth and Mission,June 2026,Open monthly access recommendations,1,recommendation,https://media.api.sf.gov/documents/GAO_-_CSA_Follow_Up_Status_Jan-June_2026_10.06.26.pdf#page=8
