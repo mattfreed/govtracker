@@ -27,9 +27,9 @@
     return `<section class="block" id="outcome"><h2>${c.tier === 'PROVEN' ? 'What the record establishes and what happened next' : 'What they are charged with, and where it stands'}</h2>
       <p class="sub">${c.tier === 'PROVEN' ? 'The linked court records, agreements and orders identify the outcome for each party.' : 'A charge is an accusation. Nothing here has been decided by a court unless the row says so.'}</p>
       <div class="table-wrap"><table class="outcome"><thead><tr><th>Who</th><th>Charges</th><th>Plea or verdict</th><th>Sentence or penalty</th><th>Where it stands</th></tr></thead><tbody>
-      ${o.parties.map(x => `<tr><td><b>${esc(x.name)}</b>${x.role ? `<small>${esc(x.role)}</small>` : ''}</td><td>${(x.charges || []).length ? `<ul>${x.charges.map(ch => `<li>${esc(ch)}</li>`).join('')}</ul>` : '<span class="muted">Not on file</span>'}</td>
+      ${o.parties.map(x => `<tr><td><b>${esc(x.name)}</b>${x.role ? `<small>${esc(x.role)}</small>` : ''}${x.forum ? `<small>${esc(x.forum)}</small>` : ''}</td><td>${(x.charges || []).length ? `<ul>${x.charges.map(ch => `<li>${esc(ch)}</li>`).join('')}</ul>` : '<span class="muted">Not on file</span>'}</td>
         <td>${esc(x.disposition || 'Outcome unverified')}${x.date ? `<small>${esc(fmtDate(x.date))}</small>` : ''}</td><td>${esc(sent(x.sentence || {}) || 'Not on file')}</td>
-        <td>${esc(x.status || 'Not on file')}${(x.sources || []).filter(q => /^https:/.test(q.u || '')).slice(0, 2).map(q => `<small><a href="${esc(q.u)}" target="_blank" rel="noopener">${esc(q.t || 'Source')} ↗</a></small>`).join('')}</td></tr>`).join('')}
+        <td>${esc(x.status || 'Not on file')}${(x.sources || []).filter(q => /^https:\/\//.test(q.u || '')).map(q => `<small><a href="${esc(q.u)}" target="_blank" rel="noopener">${esc(q.t || 'Source')} ↗</a></small>`).join('')}</td></tr>`).join('')}
       </tbody></table></div>${o.note ? `<p class="small muted">${esc(o.note)}</p>` : ''}</section>`; };
   function newsSource(source) {
     return /KQED|Chronicle|Examiner|San Francisco Standard|Mission Local|Bay City News|The Potrero View|48 hills/i.test(source.publisher || '');
@@ -166,6 +166,11 @@
   window.FDFindings = {label: findingLabel, evidence: officialEvidence, sources: findingSources, publisher: findingPublisher, attribution: findingAttribution, outcome: findingOutcome, investigationText};
 
   function evidenceSummary(c, refs) {
+    if (c.tier === 'CHARGED' && c.investigationStatus) {
+      return `<section class="case-finding" aria-label="Proceeding status"><h2>Latest verified proceeding status</h2>
+        <p>${esc(c.investigationStatus.text)} ${refs(c.investigationStatus.sourceIds)}</p>
+        <p class="small muted">Case reviewed through ${esc(fmtDate(c.asOf))}.</p></section>`;
+    }
     const proven = c.tier === 'PROVEN';
     if (!proven && c.tier !== 'OFFICIAL') return '';
     const row = officialEvidence(c);
@@ -308,7 +313,7 @@
       main.querySelectorAll('[data-go]').forEach(b => b.addEventListener('click', () => document.getElementById(b.dataset.go)?.scrollIntoView()));
     });
     return `<p class="small"><a href="#cases">← All cases</a></p>
-    <header class="case-head bar-${esc(c.tier)}"><div class="row">${tier(c.tier, true, findingLabel(c))}${phase(c, true)}<span class="tag">${esc(c.category)}</span></div><h1>${esc(c.title)}</h1><p class="lede">${esc(c.oneLine)}</p>${['PROVEN','OFFICIAL'].includes(c.tier) ? evidenceSummary(c, refs) : `<p class="status"><b>Where it stands</b> · ${esc(c.status)}</p>`}${c.movie && window.FDMOVIE ? `<button type="button" class="playmovie" id="playmovie" title="A narrated film of this case file: the story, who is in it, the numbered points, the timeline, what is and is not established, and what would settle it"><span class="tri" aria-hidden="true"></span><span>Play the film of this case<small> · ${Math.floor(c.movie.s / 60)} min ${String(Math.round(c.movie.s % 60)).padStart(2, '0')} s · ${esc(window.FDMOVIE.narrationCredit(c.movie) || 'with sound')}</small></span></button>` : ''}</header>
+    <header class="case-head bar-${esc(c.tier)}"><div class="row">${tier(c.tier, true, findingLabel(c))}${phase(c, true)}<span class="tag">${esc(c.category)}</span></div><h1>${esc(c.title)}</h1><p class="lede">${esc(c.oneLine)}</p>${evidenceSummary(c, refs) || `<p class="status"><b>Where it stands</b> · ${esc(c.status)}</p>`}${c.movie && window.FDMOVIE ? `<button type="button" class="playmovie" id="playmovie" title="A narrated film of this case file: the story, who is in it, the numbered points, the timeline, what is and is not established, and what would settle it"><span class="tri" aria-hidden="true"></span><span>Play the film of this case<small> · ${Math.floor(Math.round(c.movie.s) / 60)} min ${String(Math.round(c.movie.s) % 60).padStart(2, '0')} s · ${esc(window.FDMOVIE.narrationCredit(c.movie) || 'with sound')}</small></span></button>` : ''}</header>
     <div class="glance">
       <div class="card pad bar-${esc(c.tier)}" style="border-left:5px solid var(--t)"><h3>Strength of evidence</h3>${tier(c.tier, true)}<p class="small" style="margin:8px 0 0">${esc(TIER[c.tier].help)}</p></div>
       ${amount(c) ? `<div class="card pad"><h3>The number</h3><div class="big">${esc(amount(c))}</div><p class="small" style="margin:6px 0 0">${esc(c.amount.label)}</p></div>` : ''}

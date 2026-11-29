@@ -36,8 +36,10 @@
   "passages": 16
  },
  "amherst-construction-payroll-and-permit-records": {
-  "seconds": 52.0,
-  "passages": 13
+  "seconds": 53.3,
+  "passages": 13,
+  "audioStatus": "mixed-narration",
+  "narrator": "Roxy and temporary local narration"
  },
  "anchor-qea-local-subconsultant-participation": {
   "seconds": 68.1,
@@ -400,8 +402,10 @@
   "passages": 12
  },
  "community-challenge-grants": {
-  "seconds": 130.9,
-  "passages": 34
+  "seconds": 132.4,
+  "passages": 34,
+  "audioStatus": "mixed-narration",
+  "narrator": "Jerry B. and temporary local narration"
  },
  "conard-house-late-audit-filings": {
   "seconds": 60.7,

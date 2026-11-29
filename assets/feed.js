@@ -57,7 +57,7 @@
           <div class="reel-tags"><span class="rt-tier t-${esc(c.tier)}">${esc(TIER[c.tier] || c.tier)}</span><span class="rt-def">${esc(window.FDFindings?.label(c) || DEF[c.tier] || '')}</span><span class="rt-defs">${esc(window.FDFindings?.label(c) || DEFS[c.tier] || '')}</span></div><div class="reel-sub">${c.phase === 'outcome-unknown' ? `<span>${esc(PHASE[c.phase])}</span>` : ''}<span>${esc(c.category || '')}</span><span class="rt-sep">${mmss(r.s)} film</span>${credit ? `<span>${esc(credit)}</span>` : ''}</div>
           <h2><a href="#case/${esc(c.id)}">${esc(c.title)}</a></h2>
           <p class="reel-line">${esc(c.proof?.finding || c.oneLine || '')}</p>
-          <a class="reel-open" href="#case/${esc(c.id)}">${c.tier === 'PROVEN' || c.tier === 'OFFICIAL' ? 'See finding and status' : 'Open the full case'} →</a><button type="button" class="reel-share" data-act="share" data-tip="Copy a link to this film">${ICON.share}<span>Copy link</span></button>${nx ? `<div class="reel-downrow"><button type="button" class="reel-down" data-act="next" aria-label="Next film">${ICON.down}</button></div>` : ''}
+          <a class="reel-open" href="#case/${esc(c.id)}">${c.tier === 'PROVEN' || c.tier === 'OFFICIAL' ? 'See finding and status' : c.tier === 'CHARGED' ? 'See charges and status' : 'Open the full case'} →</a><button type="button" class="reel-share" data-act="share" data-tip="Copy a link to this film">${ICON.share}<span>Copy link</span></button>${nx ? `<div class="reel-downrow"><button type="button" class="reel-down" data-act="next" aria-label="Next film">${ICON.down}</button></div>` : ''}
         </div>
       </div>`;
   }

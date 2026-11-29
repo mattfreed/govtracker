@@ -393,7 +393,27 @@
       if (outcome.text) evidenceDetails.push('## Latest documented outcome', '', outcome.text + ' ' + ref(outcome.sourceIds), '');
       if (outcome.dated) evidenceDetails.push('Latest dated record · ' + outcome.dated.date, '', outcome.dated.text + ' ' + ref(outcome.dated.sourceIds), '');
     }
-    const L = [`# ${c.title}`, '', `**Strength of evidence:** ${[T[c.tier] || c.tier, window.FDFindings?.label(c)].filter(Boolean).join(' · ')}  `, `**Status:** ${c.status}  `, `**As of:** ${c.asOf}${c.amount && typeof c.amount.value === 'number' ? `  \n**Key figure:** ${c.amount.kind === 'none' ? c.amount.value.toLocaleString('en-US') : full(c.amount.value)} — ${c.amount.label}` : ''}`, '', ...evidenceDetails, ...(hasFinding ? ['## Investigation status', '', window.FDFindings.investigationText(c, outcome || {}) + (c.investigationStatus ? ' ' + ref(c.investigationStatus.sourceIds) : ''), ''] : []), '## In one sentence', '', c.oneLine, '', '## What happened', '', ...c.story.flatMap(p => [p, '']),
+    if (c.tier === 'CHARGED' && c.investigationStatus) {
+      evidenceDetails.push('## Latest verified proceeding status', '', c.investigationStatus.text + ' ' + ref(c.investigationStatus.sourceIds), '');
+    }
+    const partyDetails = [];
+    if (c.outcome?.parties?.length) {
+      partyDetails.push('## Proceedings by party', '');
+      for (const party of c.outcome.parties) {
+        partyDetails.push('### ' + [party.name, party.forum].filter(Boolean).join(' · '), '');
+        if (party.charges?.length) partyDetails.push('Charges or claims · ' + party.charges.join(', '), '');
+        partyDetails.push([party.disposition, party.date].filter(Boolean).join(' · '), '');
+        const terms = Object.values(party.sentence || {}).filter(Boolean);
+        if (terms.length) partyDetails.push(terms.join(' · '), '');
+        if (party.status) partyDetails.push(party.status, '');
+        for (const source of party.sources || []) {
+          if (/^https:\/\//.test(source.u)) partyDetails.push('- ' + (source.t || 'Source') + ' · ' + source.u);
+        }
+        partyDetails.push('');
+      }
+      if (c.outcome.note) partyDetails.push(c.outcome.note, '');
+    }
+    const L = [`# ${c.title}`, '', `**Strength of evidence:** ${[T[c.tier] || c.tier, window.FDFindings?.label(c)].filter(Boolean).join(' · ')}  `, `**Status:** ${c.status}  `, `**As of:** ${c.asOf}${c.amount && typeof c.amount.value === 'number' ? `  \n**Key figure:** ${c.amount.kind === 'none' ? c.amount.value.toLocaleString('en-US') : full(c.amount.value)} — ${c.amount.label}` : ''}`, '', ...evidenceDetails, ...(hasFinding ? ['## Investigation status', '', window.FDFindings.investigationText(c, outcome || {}) + (c.investigationStatus ? ' ' + ref(c.investigationStatus.sourceIds) : ''), ''] : []), ...partyDetails, '## In one sentence', '', c.oneLine, '', '## What happened', '', ...c.story.flatMap(p => [p, '']),
       '## The suspicious part', '', ...c.suspicious.flatMap(p => [`### ${p.n}. ${p.title}`, '', `- **What:** ${p.what} ${ref(p.sourceIds)}`, `- **Why it matters:** ${p.why}`, `- **Where to look:** ${p.where}`, '']),
       '## Who is involved', '', ...c.actors.map(a => `- **${a.name}** — ${a.role}`), '', '## How the money and decisions connect', '', ...c.links.map(l => { const n = id => c.actors.find(a => a.id === id).name; return `- ${n(l.from)} → ${n(l.to)}: ${l.label}. ${l.detail} ${ref(l.sourceIds)}${l.flag != null ? ` *(point ${l.flag})*` : ''}`; }), '',
       '## Timeline', '', ...c.timeline.map(t => `- **${fmtDate(t.date)}** — ${t.text} ${ref(t.sourceIds)}`), '', '## What is established', '', ...c.established.map(e => `- ${e.text} ${ref(e.sourceIds)}`), '', '## What is NOT established', '', ...c.notEstablished.map(e => `- ${e}`), '',
