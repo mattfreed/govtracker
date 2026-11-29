@@ -400,7 +400,7 @@
   "passages": 30
  },
  "contract-window-donations": {
-  "seconds": 121.8,
+  "seconds": 124.3,
   "passages": 33,
   "audioStatus": "mixed-narration",
   "narrator": "Maven and temporary local narration"
@@ -806,7 +806,7 @@
   "passages": 35
  },
  "money-in-expected-result-out": {
-  "seconds": 157.4,
+  "seconds": 159.7,
   "passages": 40,
   "audioStatus": "mixed-narration",
   "narrator": "Michael and temporary local narration"
@@ -1030,7 +1030,7 @@
   "passages": 12
  },
  "purchase-limit-beyond-hrc": {
-  "seconds": 141.5,
+  "seconds": 142.7,
   "passages": 38,
   "audioStatus": "mixed-narration",
   "narrator": "Roxy and temporary local narration"
@@ -1348,8 +1348,10 @@
   "passages": 28
  },
  "stale-board-lists-on-contract-notices": {
-  "seconds": 125.5,
-  "passages": 32
+  "seconds": 128.6,
+  "passages": 32,
+  "audioStatus": "mixed-narration",
+  "narrator": "Jerry B. and temporary local narration"
  },
  "stanford-hotel-program-monitoring": {
   "seconds": 40.7,
@@ -1364,8 +1366,10 @@
   "passages": 14
  },
  "successor-contracts-restart-under-the-line": {
-  "seconds": 142.2,
-  "passages": 41
+  "seconds": 143.6,
+  "passages": 41,
+  "audioStatus": "mixed-narration",
+  "narrator": "Maven and temporary local narration"
  },
  "sunol-electricity-tax-remitted-to-wrong-county": {
   "seconds": 50.7,
@@ -1432,8 +1436,10 @@
   "passages": 12
  },
  "two-sets-of-books": {
-  "seconds": 130.3,
-  "passages": 39
+  "seconds": 130.8,
+  "passages": 39,
+  "audioStatus": "mixed-narration",
+  "narrator": "Maven and temporary local narration"
  },
  "under-ten-million-then-amended": {
   "seconds": 154.3,
@@ -1497,7 +1503,9 @@
  },
  "wehope-insider-building": {
   "seconds": 130.1,
-  "passages": 31
+  "passages": 31,
+  "audioStatus": "mixed-narration",
+  "narrator": "Jerry B. and temporary local narration"
  },
  "westside-pump-station-bid-outreach": {
   "seconds": 44.6,
@@ -3257,6 +3265,11 @@
  "sfusd-cleveland-classroom-construction": {
   "seconds": 51.5,
   "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "police-association-consultant-lobbying-registration": {
+  "seconds": 49.0,
+  "passages": 11,
   "audioStatus": "temporary-local"
  }
 }
