@@ -1,0 +1,8 @@
+calendar_year,paid_positions,regular_pay_usd,overtime_pay_usd,overtime_pct_regular_pay,positions_overtime_at_least_regular_with_regular_at_least_40000,state_zip_sha256,source_download
+2019,4470,374594452,72523966,19.3607,75,47bbef59a342784448f482e664337f7ca2b6c921a5270446e024a6e91b2442c8,https://gcc.sco.ca.gov/RawExport/2019_SpecialDistrict.zip
+2020,4419,425231311,52751768,12.4054,30,39b75d0b2b2725512b4d072e2e5c027500be50475754c4c0647ba90f1cc48fd8,https://gcc.sco.ca.gov/RawExport/2020_SpecialDistrict.zip
+2021,4430,392831470,58257314,14.8301,55,7d44c862e4707ec2a6efe130244284fdc1db6e364a590842735ca843fd57aa7b,https://gcc.sco.ca.gov/RawExport/2021_SpecialDistrict.zip
+2022,4401,401013627,82182216,20.4936,111,70bc834c9e427fda9c5cf432d34ff9e2328314720567be48c174df8d1159ae46,https://gcc.sco.ca.gov/RawExport/2022_SpecialDistrict.zip
+2023,4588,436276127,75643498,17.3384,50,712614fa9aceb1929ac5b47c046f8f1270b8cde8ce1eb5bc6d792db3b9330078,https://gcc.sco.ca.gov/RawExport/2023_SpecialDistrict.zip
+2024,4675,467763428,75555772,16.1526,48,00298d71ef67cfc91c0e0134109961ae0ff207f977e8e43c5ee50f07d4bf4c00,https://gcc.sco.ca.gov/RawExport/2024_SpecialDistrict.zip
+2025,4573,483374506,85315063,17.6499,71,992c14fe43f84e48bee60418265f6e5b7c2e965b71f8159e6f69953d9c30ff28,https://gcc.sco.ca.gov/RawExport/2025_SpecialDistrict.zip

@@ -31,13 +31,20 @@
         <td>${esc(x.disposition || 'Outcome unverified')}${x.date ? `<small>${esc(fmtDate(x.date))}</small>` : ''}</td><td>${esc(sent(x.sentence || {}) || 'Not on file')}</td>
         <td>${esc(x.status || 'Not on file')}${(x.sources || []).filter(q => /^https:/.test(q.u || '')).slice(0, 2).map(q => `<small><a href="${esc(q.u)}" target="_blank" rel="noopener">${esc(q.t || 'Source')} ↗</a></small>`).join('')}</td></tr>`).join('')}
       </tbody></table></div>${o.note ? `<p class="small muted">${esc(o.note)}</p>` : ''}</section>`; };
+  function newsSource(source) {
+    return /KQED|Chronicle|Examiner|San Francisco Standard|Mission Local|Bay City News|The Potrero View|48 hills/i.test(source.publisher || '');
+  }
+  function findingSources(c, row) {
+    const records = (row?.sourceIds || []).map(id => c.sources.find(s => s.id === id)).filter(Boolean);
+    return [...records.filter(s => !newsSource(s)), ...records.filter(newsSource)];
+  }
   function officialEvidence(c) {
     if (c.proof?.finding && c.proof?.sourceIds?.length) return {text: c.proof.finding, sourceIds: c.proof.sourceIds};
     const records = (c.established || []).filter(row => row.sourceIds?.length);
     const sources = new Map(c.sources.map(s => [s.id, s]));
     const primary = row => row.sourceIds.some(id => {
       const s = sources.get(id);
-      return s && !/KQED|Chronicle|Examiner|San Francisco Standard|Mission Local|Bay City News/i.test(s.publisher || '');
+      return s && !newsSource(s);
     });
     const findings = records.filter(row => row.tier === 'OFFICIAL' && primary(row));
     const documented = findings.filter(row => !/^(?:the )?(?:prosecutors?|plaintiffs?|complainants?|the complaint) (?:allege[ds]?|claim(?:ed|s)?|contend(?:ed|s)?)/i.test(row.text));
@@ -49,7 +56,7 @@
     if (c.proof) return c.proof.label;
     if (c.tier !== 'OFFICIAL') return '';
     const row = officialEvidence(c);
-    const source = row && c.sources.find(s => s.id === row.sourceIds[0]);
+    const source = findingSources(c, row)[0];
     const title = source?.title || '';
     const by = (source?.publisher || '').replace(/[-_]/g, ' ');
     if (/inspector general/i.test(by + ' ' + title)) return 'Inspector general report';
@@ -66,14 +73,18 @@
     if (/DataSF|open data/i.test(by) || /\bCSV\b|dataset|data export/i.test(title)) return 'Published data';
     if (/financial report|financial statements|certified.{0,12}budget/i.test(title)) return 'Financial report';
     if (/monitoring|compliance review/i.test(title)) return 'Monitoring report';
-    if (/minutes|board packet|commission presentation/i.test(title)) return 'Meeting record';
+    if (/minutes|minute item|board packet|commission presentation|board motion [A-Z0-9]|general manager’s .{0,18}board report/i.test(title)) return 'Meeting record';
     if (/press release|agency.issued.{0,35}announcement/i.test(title)) return 'Agency announcement';
-    if (/violation notice|notice of violation|citation archive/i.test(title)) return 'Enforcement notice';
-    if (/decision summary|signed administrative settlement/i.test(title)) return 'Administrative disposition';
+    if (/violation notice|notice of violation|citation archive|long-term-care citation narrative/i.test(title)) return 'Enforcement notice';
+    if (/decision summary|signed administrative settlement|hearing officer’s final findings|state enforcement decisions|amended order .{3,16}PWH/i.test(title) || /hearing officer|hearings and appeals/i.test(by)) return 'Administrative disposition';
+    if (/dismissal after diversion/i.test(title)) return 'Prosecutor’s disposition report';
     if (/staff report|staff memorandum/i.test(title)) return 'Staff report';
     if (/settlement agreement|signed settlement|executed settlement|consent decree/i.test(title)) return 'Settlement record';
     if (/disclosure|campaign filing|form 700|form 460/i.test(title)) return 'Disclosure filing';
-    if (/executed lease|signed.{0,18}agreement|original.{0,55}agreement|request for qualifications|\bRFQ \d/i.test(title)) return 'Contract or procurement record';
+    if (/executed lease|executed modification|executed .{0,50}agreement|signed.{0,18}agreement|original.{0,55}agreement|request for qualifications|request for information|original notice to contractors|\bRFQ \d/i.test(title)) return 'Contract or procurement record';
+    if (/conditional award|award fact sheet|original FEMA award letter|preliminary offer .{0,50}reimbursement/i.test(title)) return 'Grant award or offer';
+    if (/appeals database/i.test(title)) return 'Appeal decisions';
+    if (/provider data catalog|published data export/i.test(title)) return 'Published data';
     if (/capital (?:quarterly )?(?:report|plan)|quarterly capital|cost contingency|financing schedule|fiscal status letter|bond program report/i.test(title)) return 'Financial or project report';
     if (/investigation report|investigative report|final.{0,25}investigation|findings of the.{0,12}investigation/i.test(title)) return 'Investigation report';
     return 'Published source record';
@@ -96,6 +107,22 @@
         return 'The agency issued the announcement. The linked records show the scope of its claim and any later disposition.';
       case 'Plea record':
         return 'The signed federal or state court record identifies the party, conduct and terms covered by the plea. Other parties may have different outcomes.';
+      case 'Grant award or offer':
+        return 'The funding agency recorded the offer or award and its conditions. The follow-up identifies any disbursement or change the case could verify.';
+      case 'Meeting record':
+      case 'Legislative record':
+      case 'Board authorization':
+        return 'The cited meeting or legislative record documents the action taken or proposed. The finding below the label describes the stage the record supports.';
+      case 'Administrative disposition':
+      case 'Administrative order':
+      case 'Appeal decisions':
+        return 'The cited decision gives the authority’s ruling. The outcome below identifies any later appeal, payment or change the case could verify.';
+      case 'Enforcement notice':
+        return 'The authority issued the cited notice. The outcome below identifies any later decision about the alleged violation or penalty.';
+      case 'Prosecutor’s disposition report':
+        return 'The prosecutor reported the court outcome. The case identifies the disposition for each named party where a record was available.';
+      case 'Legislative analyst report':
+        return 'Legislative analysts examined the issue for the elected body and reported their findings. The case cites any subsequent vote or corrective action it could verify.';
       case 'Audit record':
       case 'Performance audit':
       case 'Inspector general report':
@@ -112,20 +139,19 @@
     const dated = timeline.filter(row => row.date && row.date <= c.asOf && row.sourceIds?.length).sort((a,b) => b.date.localeCompare(a.date))[0];
     return {text: c.status, dated};
   }
-  window.FDFindings = {label: findingLabel, evidence: officialEvidence, attribution: findingAttribution, outcome: findingOutcome};
+  window.FDFindings = {label: findingLabel, evidence: officialEvidence, sources: findingSources, attribution: findingAttribution, outcome: findingOutcome};
 
   function evidenceSummary(c, refs) {
     const proven = c.tier === 'PROVEN';
     if (!proven && c.tier !== 'OFFICIAL') return '';
     const row = officialEvidence(c);
     if (!row) return '';
-    const records = c.sources.filter(s => row.sourceIds.includes(s.id));
-    const publishers = [...new Set(records.map(s => s.publisher).filter(Boolean))];
+    const records = findingSources(c, row);
     const outcome = findingOutcome(c);
     const followup = c.investigationStatus;
     return `<section class="case-finding" aria-label="Finding and follow-up"><h2>${proven ? 'What was proven?' : 'What do the official records establish?'}</h2>
       <p>${esc(row.text)} ${refs(row.sourceIds)}</p>
-      ${publishers.length ? `<p class="small muted"><b>Source of this record</b> · ${esc(publishers.join(' · '))}</p>` : ''}
+      ${records[0]?.publisher ? `<p class="small muted"><b>Source of this record</b> · ${esc(records[0].publisher)} ${refs([records[0].id])}</p>` : ''}
       ${proven ? '' : '<p class="small">' + esc(findingAttribution(c)) + '</p>'}
       <h3>Latest documented outcome</h3><p>${esc(outcome.text)} ${refs(outcome.sourceIds)}</p>
       ${outcome.dated ? `<p class="small"><b>Latest dated record · ${esc(fmtDate(outcome.dated.date))}</b><br>${esc(outcome.dated.text)} ${refs(outcome.dated.sourceIds)}</p>` : ''}
@@ -582,6 +608,9 @@
         <section class="section"><h2>BART payroll and investigation procedures</h2><p><a href="assets/data/comparison-downloads/bart-timekeeping-recommendation-outcomes.csv" download>Compare the four recommendation records (CSV)</a>. Three recommendations are recorded as implemented. The recommendation register gives the fourth a different disposition.</p></section>
         <section class="section"><h2>BART intern hiring and invoice approval</h2><p><a href="assets/data/comparison-downloads/bart-intern-hiring-investigation-recommendations.csv" download>Compare seven Inspector General register rows (CSV)</a>. Six rows record recommendations. A separate row records an outcome without a recommendation.</p></section>
         <section class="section"><h2>BART West Bay traction-power change order</h2><p><a href="assets/data/comparison-downloads/west-bay-change-order-reconciliation.csv" download>Compare the six components with the contract and vote (CSV)</a>. The 13 entries distinguish change-order components from cumulative contract amounts and recorded authorizations.</p></section>
+        <section class="section"><h2>BART emergency medical staffing contracts</h2><p><a href="assets/data/comparison-downloads/bart-ems-awards-recovery-and-successor.csv" download>Compare the awards, billing recovery and successor contract (CSV)</a>. The 15 entries distinguish the original award, the reported recovery, the withdrawn proposal and the successor award.</p></section>
+        <section class="section"><h2>Compare seven years of reported BART pay</h2><p><a href="assets/data/comparison-downloads/bart-overtime-calendar-years.csv" download>Compare seven years of reported BART pay (CSV)</a>. The seven annual rows identify the BART payroll population and pay measure.</p></section>
+        <section class="section"><h2>Compare 20 agencies in the 2024 payroll records</h2><p><a href="assets/data/comparison-downloads/bart-2024-payroll-peer-comparison.csv" download>Compare 20 agencies in the 2024 payroll records (CSV)</a>. The expanded agency comparison includes reported dollar totals and links to state records.</p></section>
         <section class="section"><h2>Historical campaign audits</h2><p>The <a href="assets/data/comparison-downloads/historical-election-audit-source-register.csv" download>historical election audit source register (CSV)</a> links 354 Ethics Commission publications across 23 election categories and 93 directly linked PDFs. Each of the 447 source rows includes a content hash.</p></section>
         <section class="section"><h2>2018 campaign audits</h2><p>The <a href="assets/data/comparison-downloads/ethics-2018-campaign-audit-register.csv" download>25-committee audit register (CSV)</a> links each committee to the Ethics Commission’s report or closure notice. The review matched 34,683 unique campaign transaction records to the archived filings.</p></section>
         <section class="section"><h2>Campaign donor late-fee checks</h2><p>For each of three donors, the <a href="assets/data/comparison-downloads/building-owner-donor-fee-payments.csv" download>campaign fee register (CSV)</a> pairs the reported contribution with the separate check the committee issued for that donor’s late fee.</p></section>

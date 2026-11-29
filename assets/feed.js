@@ -274,19 +274,22 @@
     }, {root:strip, rootMargin:'150px'});
     strip.querySelectorAll('[data-poster]').forEach(image => s.posters.observe(image));
     const filterBar = root.querySelector('.feed-bar');
-    let filterPress;
-    filterBar.addEventListener(window.PointerEvent ? 'pointerdown' : 'mousedown', e => {
-      filterPress = { x: e.clientX, y: e.clientY, left: filterBar.scrollLeft };
-    }, { passive: true });
+    // A few touch browsers synthesize a click even after the finger scrolled a row.
+    let rowPress;
+    for (const row of [filterBar, strip]) {
+      row.addEventListener(window.PointerEvent ? 'pointerdown' : 'mousedown', e => {
+        rowPress = { row, x: e.clientX, y: e.clientY, left: row.scrollLeft, top: row.scrollTop };
+      }, { passive: true });
+    }
     root.addEventListener('click', e => {
+      const start = rowPress;
+      rowPress = null;
+      if (e.detail && start && start.row.contains(e.target) &&
+        Math.max(Math.abs(e.clientX - start.x), Math.abs(e.clientY - start.y),
+          Math.abs(start.row.scrollLeft - start.left), Math.abs(start.row.scrollTop - start.top)) > 8) return;
       const g = e.target.closest('[data-go]'); if (g) { go(+g.dataset.go); return; }
       const b = e.target.closest('[data-act], .feed-chip'); if (!b || !root.contains(b)) return;
       if (b.classList.contains('feed-chip')) {
-        const start = filterPress;
-        filterPress = null;
-        // Some touch browsers synthesize a click on the button under a released finger.
-        if (e.detail && start && Math.max(Math.abs(e.clientX - start.x), Math.abs(e.clientY - start.y),
-          Math.abs(filterBar.scrollLeft - start.left)) > 8) return;
         location.hash = b.dataset.tier ? '#watch?tier=' + b.dataset.tier : '#watch';
         return;
       }
