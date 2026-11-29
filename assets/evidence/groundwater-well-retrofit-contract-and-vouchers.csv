@@ -1,0 +1,15 @@
+period,scope,measure,value,unit,source
+2021,WD-2878A,Estimate lower bound,4100000,USD,https://webapps.sfpuc.org/bids/bidDetail.aspx?bidid=4332
+2021,WD-2878A,Estimate upper bound,5000000,USD,https://webapps.sfpuc.org/bids/bidDetail.aspx?bidid=4332
+2022-02-22,WD-2878A,Original award,6850000,USD,https://www.sfpuc.gov/sites/default/files/February%2022%20Approved%20Minutes.pdf#page=7
+2022-02-22,WD-2878A,Original term,608,calendar days,https://www.sfpuc.gov/sites/default/files/February%2022%20Approved%20Minutes.pdf#page=7
+2024,Named wells,Pumps approved for storage,3,pumps,https://www.sfpuc.gov/sites/default/files/documents/8.30.24%20FY2023-24%20WSIP%20Annual%20Report.pdf#page=59
+2025-01-28,WD-2878A,Additional authorized time contingency,300,calendar days,https://www.sfpuc.gov/sites/default/files/about-us/commission/1.28.2025_M.pdf#page=4
+2025-01-28,WD-2878A,Resulting time limit,1258,calendar days,https://www.sfpuc.gov/sites/default/files/about-us/commission/1.28.2025_M.pdf#page=4
+2025-06-30,WD-2878A,Forecast completion,2025-12-01,date,https://www.sfpuc.gov/sites/default/files/documents/WSIP_Regional_Qtly_Report_June%202025.pdf#page=11
+FY2025–26,WD-2878A,Final completion recorded,100,percent construction,https://www.sfpuc.gov/sites/default/files/documents/WSIP-Annual-Report-FY2025-26.pdf#page=37
+FY ending 2023,1000025476,Paid on 8 vouchers,2130605.09,USD,https://data.sfgov.org/resource/n9pm-xkyq.csv?%24where=contract_number%3D%271000025476%27&%24limit=50000&%24order=fiscal_year%2Cvoucher%2Cvendor%2Cpurchase_order
+FY ending 2024,1000025476,Paid on 12 vouchers,3628945.71,USD,https://data.sfgov.org/resource/n9pm-xkyq.csv?%24where=contract_number%3D%271000025476%27&%24limit=50000&%24order=fiscal_year%2Cvoucher%2Cvendor%2Cpurchase_order
+FY ending 2025,1000025476,Paid on 10 vouchers,1254942.91,USD,https://data.sfgov.org/resource/n9pm-xkyq.csv?%24where=contract_number%3D%271000025476%27&%24limit=50000&%24order=fiscal_year%2Cvoucher%2Cvendor%2Cpurchase_order
+FY ending 2026,1000025476,Paid on 2 vouchers,224027.26,USD,https://data.sfgov.org/resource/n9pm-xkyq.csv?%24where=contract_number%3D%271000025476%27&%24limit=50000&%24order=fiscal_year%2Cvoucher%2Cvendor%2Cpurchase_order
+FY ending 2027,1000025476,Paid on 1 vouchers,77308.38,USD,https://data.sfgov.org/resource/n9pm-xkyq.csv?%24where=contract_number%3D%271000025476%27&%24limit=50000&%24order=fiscal_year%2Cvoucher%2Cvendor%2Cpurchase_order

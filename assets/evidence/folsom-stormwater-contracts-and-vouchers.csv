@@ -1,0 +1,18 @@
+period,scope,measure,value,unit,source
+2023-05-09,WW-719A,Original award,7522041,USD,https://www.sfpuc.gov/sites/default/files/about-us/commission/May%209%20Approved%20Minutes.pdf#page=5
+2023-05-09,WW-719A,Original term,365,calendar days,https://www.sfpuc.gov/sites/default/files/about-us/commission/May%209%20Approved%20Minutes.pdf#page=5
+2025-01-28,WW-719A,Cost contingency added,350000,USD,https://www.sfpuc.gov/sites/default/files/about-us/commission/1.28.2025_M.pdf#page=5
+2025-01-28,WW-719A,Time contingency added,140,calendar days,https://www.sfpuc.gov/sites/default/files/about-us/commission/1.28.2025_M.pdf#page=5
+2025-01-28,WW-719A,Approved cost limit,8624245,USD,https://www.sfpuc.gov/sites/default/files/about-us/commission/1.28.2025_M.pdf#page=5
+2025-01-28,WW-719A,Approved duration limit,697,calendar days,https://www.sfpuc.gov/sites/default/files/about-us/commission/1.28.2025_M.pdf#page=5
+2025-09-30,WW-719A,Approved versus forecast completion gap,146,calendar days,https://www.sfpuc.gov/sites/default/files/documents/WWE-CIP_QuarterlyReport-FY25-26_Q1.pdf#page=92
+2026-03-19,WW-719CR,Prequalified bidders listed,3,firms or joint ventures,https://webapps.sfpuc.org/bids/bidDetail.aspx?bidid=4560
+2026-03-19,WW-719CR,Advertised estimate,160000000,USD,https://webapps.sfpuc.org/bids/bidDetail.aspx?bidid=4560
+2026-06-30,WW-719C,Bids received,1,bid,https://www.sfpuc.gov/sites/default/files/documents/WWE-CIP-Q4-FY25-26.pdf#page=39
+2026-06-30,10038471 all four construction packages,Forecast completion gap,658,calendar days,https://www.sfpuc.gov/sites/default/files/documents/WWE-CIP-Q4-FY25-26.pdf#page=40
+2026-06-30,10038471 all four construction packages,Approved budget,391200000,USD rounded,https://www.sfpuc.gov/sites/default/files/documents/WWE-CIP-Q4-FY25-26.pdf#page=40
+2026-06-30,10038471 all four construction packages,Forecast cost,402500000,USD rounded,https://www.sfpuc.gov/sites/default/files/documents/WWE-CIP-Q4-FY25-26.pdf#page=40
+2026-06-30,10038471 all four construction packages,Reported expenditures,13700000,USD rounded,https://www.sfpuc.gov/sites/default/files/documents/WWE-CIP-Q4-FY25-26.pdf#page=40
+FY ending 2024,1000029566,Paid on 7 vouchers,3097955.38,USD,https://data.sfgov.org/resource/n9pm-xkyq.csv?%24where=contract_number%3D%271000029566%27&%24limit=50000&%24order=fiscal_year%2Cvoucher%2Cvendor%2Cpurchase_order
+FY ending 2025,1000029566,Paid on 12 vouchers,4008747.01,USD,https://data.sfgov.org/resource/n9pm-xkyq.csv?%24where=contract_number%3D%271000029566%27&%24limit=50000&%24order=fiscal_year%2Cvoucher%2Cvendor%2Cpurchase_order
+FY ending 2026,1000029566,Paid on 5 vouchers,583181.60,USD,https://data.sfgov.org/resource/n9pm-xkyq.csv?%24where=contract_number%3D%271000029566%27&%24limit=50000&%24order=fiscal_year%2Cvoucher%2Cvendor%2Cpurchase_order

@@ -1179,6 +1179,10 @@
   "seconds": 65.2,
   "poster": "folsom-stormwater-construction-rebid.jpg"
  },
+ "folsom-stormwater-wire-damage-and-sewer-rebid": {
+  "seconds": 60.2,
+  "poster": "folsom-stormwater-wire-damage-and-sewer-rebid.jpg"
+ },
  "formula-retail-bargaining-waiver-and-lobbying": {
   "seconds": 49.5,
   "poster": "formula-retail-bargaining-waiver-and-lobbying.jpg"
@@ -1286,6 +1290,10 @@
  "grotto-worker-health-order-mismatch": {
   "seconds": 46.1,
   "poster": "grotto-worker-health-order-mismatch.jpg"
+ },
+ "groundwater-well-retrofit-pumps-and-installation": {
+  "seconds": 45.9,
+  "poster": "groundwater-well-retrofit-pumps-and-installation.jpg"
  },
  "guadalupe-school-boiler-rebid-timeline": {
   "seconds": 52.0,
@@ -3087,6 +3095,10 @@
   "seconds": 51.5,
   "poster": "uber-airport-toll-refunds.jpg"
  },
+ "uchs-ymca-payroll-and-fiscal-sponsor-follow-up": {
+  "seconds": 48.8,
+  "poster": "uchs-ymca-payroll-and-fiscal-sponsor-follow-up.jpg"
+ },
  "ucsf-science-grant-cost-disposition": {
   "seconds": 55.9,
   "poster": "ucsf-science-grant-cost-disposition.jpg"
@@ -3112,7 +3124,7 @@
   "poster": "union-square-foundation-passthrough.jpg"
  },
  "united-council-westbrook": {
-  "seconds": 166.9,
+  "seconds": 163.0,
   "poster": "united-council-westbrook.jpg"
  },
  "united-playaz-federal-procurement-policy": {

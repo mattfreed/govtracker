@@ -1580,8 +1580,10 @@
   "narrator": "Phil and temporary local narration"
  },
  "united-council-westbrook": {
-  "seconds": 166.9,
-  "passages": 44
+  "seconds": 163.0,
+  "passages": 44,
+  "audioStatus": "mixed-narration",
+  "narrator": "Michael and temporary local narration"
  },
  "united-playaz-soma-fund": {
   "seconds": 130.4,
@@ -3538,6 +3540,21 @@
  },
  "street-cleanliness-survey-coverage-and-results": {
   "seconds": 49.8,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "folsom-stormwater-wire-damage-and-sewer-rebid": {
+  "seconds": 60.2,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "groundwater-well-retrofit-pumps-and-installation": {
+  "seconds": 45.9,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "uchs-ymca-payroll-and-fiscal-sponsor-follow-up": {
+  "seconds": 48.8,
   "passages": 12,
   "audioStatus": "temporary-local"
  }
