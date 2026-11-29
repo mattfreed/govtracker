@@ -7,7 +7,10 @@
   const TIER = { PROVEN: 'Proven', CHARGED: 'Charged', OFFICIAL: 'Official finding', REDFLAG: 'Lead' };
   const CHIPS = [['', 'All'], ['REDFLAG', 'Leads'], ['OFFICIAL', 'Official findings'], ['CHARGED', 'Charged'], ['PROVEN', 'Proven']];
   const PHASE = { convicted: 'Convicted or admitted', 'in-court': 'In court', 'outcome-unknown': 'Outcome unverified', active: 'Active', past: 'Past' };
-  const mmss = s => `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, '0')}`;
+  const mmss = seconds => {
+    const rounded = Math.round(seconds);
+    return `${Math.floor(rounded / 60)}:${String(rounded % 60).padStart(2, '0')}`;
+  };
   const store = { get: k => { try { return localStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch (e) { /* private window */ } } };
   const ICON = {
     sound: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>',
