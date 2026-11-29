@@ -384,16 +384,16 @@
     const hasFinding = ['PROVEN', 'OFFICIAL'].includes(c.tier);
     const finding = hasFinding && window.FDFindings?.evidence(c);
     const evidenceDetails = [];
+    const outcome = finding && window.FDFindings.outcome(c);
     if (finding) {
       evidenceDetails.push(c.tier === 'PROVEN' ? '## What was proven?' : '## What the official records establish', '', finding.text + ' ' + ref(finding.sourceIds), '');
       const issuer = window.FDFindings.sources(c, finding)[0];
       if (issuer?.publisher) evidenceDetails.push('Source of this record · ' + window.FDFindings.publisher(issuer) + ' ' + ref([issuer.id]), '');
       if (c.tier === 'OFFICIAL') evidenceDetails.push(window.FDFindings.attribution(c), '');
-      const outcome = window.FDFindings.outcome(c);
       if (outcome.text) evidenceDetails.push('## Latest documented outcome', '', outcome.text + ' ' + ref(outcome.sourceIds), '');
       if (outcome.dated) evidenceDetails.push('Latest dated record · ' + outcome.dated.date, '', outcome.dated.text + ' ' + ref(outcome.dated.sourceIds), '');
     }
-    const L = [`# ${c.title}`, '', `**Strength of evidence:** ${[T[c.tier] || c.tier, window.FDFindings?.label(c)].filter(Boolean).join(' · ')}  `, `**Status:** ${c.status}  `, `**As of:** ${c.asOf}${c.amount && typeof c.amount.value === 'number' ? `  \n**Key figure:** ${c.amount.kind === 'none' ? c.amount.value.toLocaleString('en-US') : full(c.amount.value)} — ${c.amount.label}` : ''}`, '', ...evidenceDetails, ...(hasFinding ? ['## Investigation status', '', c.investigationStatus ? c.investigationStatus.text + ' ' + ref(c.investigationStatus.sourceIds) : 'SF Money Trail has not verified a currently open investigation into this specific finding.', ''] : []), '## In one sentence', '', c.oneLine, '', '## What happened', '', ...c.story.flatMap(p => [p, '']),
+    const L = [`# ${c.title}`, '', `**Strength of evidence:** ${[T[c.tier] || c.tier, window.FDFindings?.label(c)].filter(Boolean).join(' · ')}  `, `**Status:** ${c.status}  `, `**As of:** ${c.asOf}${c.amount && typeof c.amount.value === 'number' ? `  \n**Key figure:** ${c.amount.kind === 'none' ? c.amount.value.toLocaleString('en-US') : full(c.amount.value)} — ${c.amount.label}` : ''}`, '', ...evidenceDetails, ...(hasFinding ? ['## Investigation status', '', window.FDFindings.investigationText(c, outcome || {}) + (c.investigationStatus ? ' ' + ref(c.investigationStatus.sourceIds) : ''), ''] : []), '## In one sentence', '', c.oneLine, '', '## What happened', '', ...c.story.flatMap(p => [p, '']),
       '## The suspicious part', '', ...c.suspicious.flatMap(p => [`### ${p.n}. ${p.title}`, '', `- **What:** ${p.what} ${ref(p.sourceIds)}`, `- **Why it matters:** ${p.why}`, `- **Where to look:** ${p.where}`, '']),
       '## Who is involved', '', ...c.actors.map(a => `- **${a.name}** — ${a.role}`), '', '## How the money and decisions connect', '', ...c.links.map(l => { const n = id => c.actors.find(a => a.id === id).name; return `- ${n(l.from)} → ${n(l.to)}: ${l.label}. ${l.detail} ${ref(l.sourceIds)}${l.flag != null ? ` *(point ${l.flag})*` : ''}`; }), '',
       '## Timeline', '', ...c.timeline.map(t => `- **${fmtDate(t.date)}** — ${t.text} ${ref(t.sourceIds)}`), '', '## What is established', '', ...c.established.map(e => `- ${e.text} ${ref(e.sourceIds)}`), '', '## What is NOT established', '', ...c.notEstablished.map(e => `- ${e}`), '',

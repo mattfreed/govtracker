@@ -44,8 +44,10 @@
   "passages": 16
  },
  "approved-after-the-fact": {
-  "seconds": 141.4,
-  "passages": 44
+  "seconds": 141.9,
+  "passages": 44,
+  "audioStatus": "mixed-narration",
+  "narrator": "Phil and temporary local narration"
  },
  "aquarium-photography-receipts-port-rent": {
   "seconds": 55.5,
@@ -238,8 +240,10 @@
   "passages": 12
  },
  "buildings-bought-for-housing": {
-  "seconds": 130.1,
-  "passages": 38
+  "seconds": 130.2,
+  "passages": 38,
+  "audioStatus": "mixed-narration",
+  "narrator": "Jerry B. and temporary local narration"
  },
  "bvhpf-tier3-still-funded": {
   "seconds": 130.4,
@@ -295,7 +299,9 @@
  },
  "child-care-money-with-no-names": {
   "seconds": 130.2,
-  "passages": 36
+  "passages": 36,
+  "audioStatus": "mixed-narration",
+  "narrator": "Jerry B. and temporary local narration"
  },
  "chinatown-senior-housing-final-subsidy-year": {
   "seconds": 48.6,
@@ -418,8 +424,10 @@
   "narrator": "Maven and temporary local narration"
  },
  "contracting-out-city-could-staff": {
-  "seconds": 135.4,
-  "passages": 32
+  "seconds": 136.0,
+  "passages": 32,
+  "audioStatus": "mixed-narration",
+  "narrator": "Jerry B. and temporary local narration"
  },
  "contractor-gifts-off-the-list": {
   "seconds": 121.5,
@@ -459,7 +467,9 @@
  },
  "dream-keeper-grant-presidents-firm": {
   "seconds": 167.3,
-  "passages": 36
+  "passages": 36,
+  "audioStatus": "mixed-narration",
+  "narrator": "Michael and temporary local narration"
  },
  "dwayne-jones-connector": {
   "seconds": 130.1,
@@ -482,8 +492,10 @@
   "passages": 36
  },
  "empty-supportive-housing": {
-  "seconds": 122.2,
-  "passages": 34
+  "seconds": 119.9,
+  "passages": 34,
+  "audioStatus": "mixed-narration",
+  "narrator": "Maven and temporary local narration"
  },
  "environmental-health-inspection-fees": {
   "seconds": 68.0,
@@ -510,8 +522,10 @@
   "passages": 14
  },
  "family-shelter-beds-left-empty": {
-  "seconds": 142.6,
-  "passages": 33
+  "seconds": 143.3,
+  "passages": 33,
+  "audioStatus": "mixed-narration",
+  "narrator": "Michael and temporary local narration"
  },
  "farrell-2010-forfeiture-settlement": {
   "seconds": 49.4,
@@ -636,8 +650,10 @@
   "passages": 30
  },
  "housing-service-records-counted-twice": {
-  "seconds": 125.9,
-  "passages": 27
+  "seconds": 125.7,
+  "passages": 27,
+  "audioStatus": "mixed-narration",
+  "narrator": "Roxy and temporary local narration"
  },
  "housing-subsidy-placement-delays": {
   "seconds": 59.3,
@@ -668,8 +684,10 @@
   "passages": 30
  },
  "in-the-job-before-the-exam": {
-  "seconds": 173.8,
-  "passages": 45
+  "seconds": 172.4,
+  "passages": 45,
+  "audioStatus": "mixed-narration",
+  "narrator": "Michael and temporary local narration"
  },
  "integrated-pain-care-duplicate-lien-agreement": {
   "seconds": 58.4,
@@ -736,8 +754,10 @@
   "passages": 10
  },
  "lobby-money-to-the-measure": {
-  "seconds": 136.9,
-  "passages": 35
+  "seconds": 137.7,
+  "passages": 35,
+  "audioStatus": "mixed-narration",
+  "narrator": "Roxy and temporary local narration"
  },
  "lobbyist-late-fee-collection-deadline": {
   "seconds": 43.0,
@@ -760,8 +780,10 @@
   "passages": 11
  },
  "lotteries-waiting-lists-and-pools": {
-  "seconds": 140.1,
-  "passages": 39
+  "seconds": 140.2,
+  "passages": 39,
+  "audioStatus": "mixed-narration",
+  "narrator": "Michael and temporary local narration"
  },
  "lower-alemany-engineering-bid-protest": {
   "seconds": 44.6,
@@ -882,8 +904,10 @@
   "passages": 34
  },
  "oakes-closed-debts-to-the-city-address": {
-  "seconds": 135.1,
-  "passages": 34
+  "seconds": 136.1,
+  "passages": 34,
+  "audioStatus": "mixed-narration",
+  "narrator": "Roxy and temporary local narration"
  },
  "octavia-court-personal-credit-card-charges": {
   "seconds": 50.0,
@@ -922,8 +946,10 @@
   "passages": 14
  },
  "overtime-beyond-the-clock": {
-  "seconds": 146.6,
-  "passages": 37
+  "seconds": 145.8,
+  "passages": 37,
+  "audioStatus": "mixed-narration",
+  "narrator": "Jerry B. and temporary local narration"
  },
  "pandemic-relief-with-no-names": {
   "seconds": 156.8,
@@ -978,8 +1004,10 @@
   "passages": 36
  },
  "police-retirees-rehired-960": {
-  "seconds": 134.2,
-  "passages": 31
+  "seconds": 134.7,
+  "passages": 31,
+  "audioStatus": "mixed-narration",
+  "narrator": "Phil and temporary local narration"
  },
  "port-embarcadero-percentage-rent-overcharge": {
   "seconds": 43.3,
@@ -1074,12 +1102,16 @@
   "passages": 35
  },
  "recovery-survival-network-board-of-one": {
-  "seconds": 130.4,
-  "passages": 29
+  "seconds": 130.3,
+  "passages": 29,
+  "audioStatus": "mixed-narration",
+  "narrator": "Phil and temporary local narration"
  },
  "registered-after-the-city-paid": {
-  "seconds": 115.0,
-  "passages": 27
+  "seconds": 116.5,
+  "passages": 27,
+  "audioStatus": "mixed-narration",
+  "narrator": "Jerry B. and temporary local narration"
  },
  "restricted-housing-project-debt-payments": {
   "seconds": 66.3,
@@ -1175,7 +1207,9 @@
  },
  "sf-nursing-homes-losses-related-pay": {
   "seconds": 130.4,
-  "passages": 36
+  "passages": 36,
+  "audioStatus": "mixed-narration",
+  "narrator": "Roxy and temporary local narration"
  },
  "sf-plumbing-permit-after-state-license-revocation": {
   "seconds": 121.6,
@@ -1340,8 +1374,10 @@
   "narrator": "Phil and temporary local narration"
  },
  "side-doors-of-influence": {
-  "seconds": 156.6,
-  "passages": 42
+  "seconds": 156.9,
+  "passages": 42,
+  "audioStatus": "mixed-narration",
+  "narrator": "Jerry B. and temporary local narration"
  },
  "silicon-valley-bart-extension-cost-and-oversight": {
   "seconds": 56.2,
@@ -1372,8 +1408,10 @@
   "passages": 19
  },
  "st-james-infirmary-books-stop-adding-up": {
-  "seconds": 145.8,
-  "passages": 42
+  "seconds": 146.5,
+  "passages": 42,
+  "audioStatus": "mixed-narration",
+  "narrator": "Jerry B. and temporary local narration"
  },
  "staff-on-grantee-boards": {
   "seconds": 112.0,

@@ -158,7 +158,12 @@
     const names = {'sf-controller': 'San Francisco Controller’s Office', 'sf-inspector-general': 'San Francisco Office of the Inspector General', 'sf-civil-grand-jury': 'San Francisco Civil Grand Jury'};
     return names[source?.publisher] || source?.publisher || '';
   }
-  window.FDFindings = {label: findingLabel, evidence: officialEvidence, sources: findingSources, publisher: findingPublisher, attribution: findingAttribution, outcome: findingOutcome};
+  function investigationText(c, outcome) {
+    if (!c.investigationStatus) return 'SF Money Trail has not verified a currently open investigation into this specific finding.';
+    if (c.investigationStatus.text === outcome.text) return 'The latest documented outcome above gives the verified status of this proceeding.';
+    return c.investigationStatus.text;
+  }
+  window.FDFindings = {label: findingLabel, evidence: officialEvidence, sources: findingSources, publisher: findingPublisher, attribution: findingAttribution, outcome: findingOutcome, investigationText};
 
   function evidenceSummary(c, refs) {
     const proven = c.tier === 'PROVEN';
@@ -174,7 +179,7 @@
       ${proven ? '' : '<p class="small">' + esc(findingAttribution(c)) + '</p>'}
       <h3>Latest documented outcome</h3><p>${esc(outcome.text)} ${refs(outcome.sourceIds)}</p>
       ${outcome.dated ? `<p class="small"><b>Latest dated record · ${esc(fmtDate(outcome.dated.date))}</b><br>${esc(outcome.dated.text)} ${refs(outcome.dated.sourceIds)}</p>` : ''}
-      <h3>Investigation status</h3><p>${followup ? esc(followup.text) + ' ' + refs(followup.sourceIds) : 'SF Money Trail has not verified a currently open investigation into this specific finding.'}</p>
+      <h3>Investigation status</h3><p>${esc(investigationText(c, outcome)) + (followup ? ' ' + refs(followup.sourceIds) : '')}</p>
       <p class="small muted">Case reviewed through ${esc(fmtDate(c.asOf))}.</p></section>`;
   }
   const KIND = { money: 'Money', gift: 'Gift or benefit', decision: 'Official decision', control: 'Controls', family: 'Family tie', employment: 'Employs / paid by', ownership: 'Owns', information: 'Information passed' };
