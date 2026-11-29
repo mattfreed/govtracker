@@ -1,0 +1,8 @@
+item,amount_or_count,unit,scope,record_url
+reported,3921,landings,basis of fees billed,https://sfcontroller.org/sites/default/files/FileCenter/Documents/1131-AIR_JetBlue.pdf#page=7
+fees paid,1549690,USD,fees paid on reported landings,https://sfcontroller.org/sites/default/files/FileCenter/Documents/1131-AIR_JetBlue.pdf#page=7
+station schedules,3946,scheduled arrivals,25 above reported; not actual verified landings,https://sfcontroller.org/sites/default/files/FileCenter/Documents/1131-AIR_JetBlue.pdf#page=8
+independent radar,3910,landings,11 fewer than reported; not a classification of revenue landings,https://sfcontroller.org/sites/default/files/FileCenter/Documents/1131-AIR_JetBlue.pdf#page=8
+headquarters spreadsheet,3920,landings,1 below reported; compilation could not be validated,https://sfcontroller.org/sites/default/files/FileCenter/Documents/1131-AIR_JetBlue.pdf#page=8
+online record retention,6,months,at time of audit,https://sfcontroller.org/sites/default/files/FileCenter/Documents/1131-AIR_JetBlue.pdf#page=8
+recommendations,3,recommendations,airline and Airport written responses,https://sfcontroller.org/sites/default/files/FileCenter/Documents/1131-AIR_JetBlue.pdf#page=12

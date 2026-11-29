@@ -1,0 +1,11 @@
+item,amount_or_count,unit,scope,record_url
+FY2007-08,3.01,"USD/1,000lb",historical rate,https://www.flysfo.com/sites/default/files/assets/investor/Series2008AOS.pdf#page=55
+FY2008-09,3.0,"USD/1,000lb",historical rate,https://www.flysfo.com/sites/default/files/assets/investor/Series2008AOS.pdf#page=55
+reported landings,545,landings,July 2007–June 2009,https://sfcontroller.org/sites/default/files/FileCenter/Documents/938-QantasAirways.pdf#page=7
+paid,1047254,USD,amount reported paid,https://sfcontroller.org/sites/default/files/FileCenter/Documents/938-QantasAirways.pdf#page=7
+November 2008 B747-400 ER,1911,USD,underpaid,https://sfcontroller.org/sites/default/files/FileCenter/Documents/938-QantasAirways.pdf#page=8
+November 2007 B747-400 GE,-1896,USD,overpaid; signed reduction,https://sfcontroller.org/sites/default/files/FileCenter/Documents/938-QantasAirways.pdf#page=8
+November 2007 B747-400 ER,1917,USD,underpaid,https://sfcontroller.org/sites/default/files/FileCenter/Documents/938-QantasAirways.pdf#page=8
+net principal,1932,USD,underpaid,https://sfcontroller.org/sites/default/files/FileCenter/Documents/938-QantasAirways.pdf#page=8
+interest,468,USD,through April 2010,https://sfcontroller.org/sites/default/files/FileCenter/Documents/938-QantasAirways.pdf#page=8
+combined amount then due,2400,USD,before later accruing interest,https://sfcontroller.org/sites/default/files/FileCenter/Documents/938-QantasAirways.pdf#page=8

@@ -1334,8 +1334,10 @@
   "passages": 12
  },
  "sfo-rent-late-fee-policy": {
-  "seconds": 60.8,
-  "passages": 13
+  "seconds": 69.1,
+  "passages": 15,
+  "audioStatus": "mixed-narration",
+  "narrator": "Roxy and temporary local narration"
  },
  "sfo-runway-grant-reimbursement": {
   "seconds": 68.3,
@@ -3456,6 +3458,36 @@
  },
  "sfo-security-office-cash-accountability": {
   "seconds": 41.2,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "fire-department-retirement-accrual-and-payroll-delays": {
+  "seconds": 66.4,
+  "passages": 15,
+  "audioStatus": "temporary-local"
+ },
+ "sfo-host-annual-financial-report-delay": {
+  "seconds": 45.2,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "sfo-jetblue-landing-record-discrepancies": {
+  "seconds": 42.6,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "sfo-paradies-pga-shop-rent-credit": {
+  "seconds": 49.3,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "sfo-qantas-landing-fee-reconciliation": {
+  "seconds": 45.5,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "sfo-white-ivie-veterinary-invoice-controls": {
+  "seconds": 45.8,
   "passages": 12,
   "audioStatus": "temporary-local"
  }

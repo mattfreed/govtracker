@@ -1151,6 +1151,10 @@
   "seconds": 49.1,
   "poster": "fine-arts-museums-director-disclosures.jpg"
  },
+ "fire-department-retirement-accrual-and-payroll-delays": {
+  "seconds": 66.4,
+  "poster": "fire-department-retirement-accrual-and-payroll-delays.jpg"
+ },
  "fireboat-station-budget-and-completion": {
   "seconds": 52.3,
   "poster": "fireboat-station-budget-and-completion.jpg"
@@ -2547,6 +2551,14 @@
   "seconds": 64.4,
   "poster": "sfo-honduras-venture-loss.jpg"
  },
+ "sfo-host-annual-financial-report-delay": {
+  "seconds": 45.2,
+  "poster": "sfo-host-annual-financial-report-delay.jpg"
+ },
+ "sfo-jetblue-landing-record-discrepancies": {
+  "seconds": 42.6,
+  "poster": "sfo-jetblue-landing-record-discrepancies.jpg"
+ },
  "sfo-kone-escalator-billing-credit": {
   "seconds": 41.5,
   "poster": "sfo-kone-escalator-billing-credit.jpg"
@@ -2559,8 +2571,16 @@
   "seconds": 44.6,
   "poster": "sfo-luggage-cart-rent-reconciliation.jpg"
  },
+ "sfo-paradies-pga-shop-rent-credit": {
+  "seconds": 49.3,
+  "poster": "sfo-paradies-pga-shop-rent-credit.jpg"
+ },
+ "sfo-qantas-landing-fee-reconciliation": {
+  "seconds": 45.5,
+  "poster": "sfo-qantas-landing-fee-reconciliation.jpg"
+ },
  "sfo-rent-late-fee-policy": {
-  "seconds": 60.8,
+  "seconds": 69.1,
   "poster": "sfo-rent-late-fee-policy.jpg"
  },
  "sfo-runway-grant-reimbursement": {
@@ -2586,6 +2606,10 @@
  "sfo-tutor-saliba-settlement": {
   "seconds": 51.3,
   "poster": "sfo-tutor-saliba-settlement.jpg"
+ },
+ "sfo-white-ivie-veterinary-invoice-controls": {
+  "seconds": 45.8,
+  "poster": "sfo-white-ivie-veterinary-invoice-controls.jpg"
  },
  "sfpd-seized-property-missing-from-evidence": {
   "seconds": 49.5,
