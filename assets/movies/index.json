@@ -1722,8 +1722,10 @@
   "passages": 15
  },
  "access-line-tax-settlement": {
-  "seconds": 63.6,
-  "passages": 15
+  "seconds": 67.6,
+  "passages": 16,
+  "audioStatus": "mixed-narration",
+  "narrator": "Phil and temporary local narration"
  },
  "regents-water-overbilling-credit": {
   "seconds": 42.0,
@@ -3165,13 +3167,23 @@
   "passages": 12
  },
  "fourth-street-bridge-delay-and-reimbursement": {
-  "seconds": 40.2,
-  "passages": 9,
+  "seconds": 45.5,
+  "passages": 10,
   "audioStatus": "temporary-local"
  },
  "mitchell-puc-contractor-bid-exclusion": {
-  "seconds": 40.8,
-  "passages": 10,
+  "seconds": 56.5,
+  "passages": 13,
+  "audioStatus": "temporary-local"
+ },
+ "building-repair-job-orders-without-budgets": {
+  "seconds": 40.5,
+  "passages": 9,
+  "audioStatus": "temporary-local"
+ },
+ "street-improvement-inspection-fee-basis": {
+  "seconds": 45.1,
+  "passages": 11,
   "audioStatus": "temporary-local"
  }
 }

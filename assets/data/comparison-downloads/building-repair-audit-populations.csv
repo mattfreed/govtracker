@@ -1,0 +1,9 @@
+as_of,population,number_of_orders,usd_as_reported,measurement,overlap_and_scope,original_record
+2006-04-12,Job orders overallocated,66,2400000,work authorization above budget,whole bureau,https://sfpublicworks.org/sites/default/files/DPWAuditReport.pdf#page=185
+2006-04-12,Job orders over budget,45,1600000,spending above budget,overlaps preceding group,https://sfpublicworks.org/sites/default/files/DPWAuditReport.pdf#page=185
+2006-04-12,No recorded budget,6,315041,spending,included in 45,https://sfpublicworks.org/sites/default/files/DPWAuditReport.pdf#page=185
+FY2004–05 to FY2005–06,All projects carried forward,88,1783101,net unencumbered balance,all carry forwards,https://sfpublicworks.org/sites/default/files/DPWAuditReport.pdf#page=185
+FY2004–05 to FY2005–06,Annual projects carried forward,58,1164709,net balance,included in 88,https://sfpublicworks.org/sites/default/files/DPWAuditReport.pdf#page=185
+FY2004–05 to FY2005–06,Annual projects with negative balances,10,-283609,negative carry forward,included in 58,https://sfpublicworks.org/sites/default/files/DPWAuditReport.pdf#page=185
+2006-10-23,Police 1083R,1,5990,unspent,older job order,https://sfpublicworks.org/sites/default/files/DPWAuditReport.pdf#page=186
+2006-10-23,Police 1418R,1,126960,spending above budget,successor job order,https://sfpublicworks.org/sites/default/files/DPWAuditReport.pdf#page=186

@@ -24,7 +24,7 @@
   "poster": "access-for-all-grant-closeout.jpg"
  },
  "access-line-tax-settlement": {
-  "seconds": 63.6,
+  "seconds": 67.6,
   "poster": "access-line-tax-settlement.jpg"
  },
  "accessible-van-trip-reporting": {
@@ -454,6 +454,10 @@
  "building-permits-still-listed-open": {
   "seconds": 57.0,
   "poster": "building-permits-still-listed-open.jpg"
+ },
+ "building-repair-job-orders-without-budgets": {
+  "seconds": 40.5,
+  "poster": "building-repair-job-orders-without-budgets.jpg"
  },
  "buildings-bought-for-housing": {
   "seconds": 130.1,
@@ -1144,7 +1148,7 @@
   "poster": "foster-care-grant-monitoring-and-overhead.jpg"
  },
  "fourth-street-bridge-delay-and-reimbursement": {
-  "seconds": 40.2,
+  "seconds": 45.5,
   "poster": "fourth-street-bridge-delay-and-reimbursement.jpg"
  },
  "free-city-college-indirect-cost-base": {
@@ -1776,7 +1780,7 @@
   "poster": "mission-valley-rock-quarry-royalties.jpg"
  },
  "mitchell-puc-contractor-bid-exclusion": {
-  "seconds": 40.8,
+  "seconds": 56.5,
   "poster": "mitchell-puc-contractor-bid-exclusion.jpg"
  },
  "money-files-nobody-votes-against": {
@@ -2738,6 +2742,10 @@
  "street-artist-certificate-fees": {
   "seconds": 40.1,
   "poster": "street-artist-certificate-fees.jpg"
+ },
+ "street-improvement-inspection-fee-basis": {
+  "seconds": 45.1,
+  "poster": "street-improvement-inspection-fee-basis.jpg"
  },
  "street-improvement-permit-review-clocks": {
   "seconds": 49.6,
