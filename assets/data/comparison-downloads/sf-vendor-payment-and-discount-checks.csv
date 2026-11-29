@@ -1,0 +1,21 @@
+period,population,measure,value,unit,denominator_if_known,source
+CY2008,City purchasing vouchers,Paid >60 days from invoice date,8531,vouchers,190812,https://sfbos.org/sites/default/files/FileCenter/Documents/35147-Commodity_Purchasing_Process_Audit_120709.pdf#page=162
+CY2008,Eligible city transactions,Missed early discount,4376,transactions,11384,https://sfbos.org/sites/default/files/FileCenter/Documents/35147-Commodity_Purchasing_Process_Audit_120709.pdf#page=163
+CY2008,Eligible city transactions,Missed early discount,93619,USD,,https://sfbos.org/sites/default/files/FileCenter/Documents/35147-Commodity_Purchasing_Process_Audit_120709.pdf#page=163
+FY2013-14,Citywide,Available discounts,236584,USD,,https://sfcontroller.org/sites/default/files/CIT%20Contract%20Compliance%20Audit%20Report%20-%20FINAL%28050916%29.pdf#page=33
+FY2013-14,Citywide,Captured discounts,192441,USD,,https://sfcontroller.org/sites/default/files/CIT%20Contract%20Compliance%20Audit%20Report%20-%20FINAL%28050916%29.pdf#page=33
+FY2013-14,Citywide,Missed discounts (estimated),44143,USD,,https://sfcontroller.org/sites/default/files/CIT%20Contract%20Compliance%20Audit%20Report%20-%20FINAL%28050916%29.pdf#page=33
+FY2013-14,Citywide,Processing errors (component),35115,USD,,https://sfcontroller.org/sites/default/files/CIT%20Contract%20Compliance%20Audit%20Report%20-%20FINAL%28050916%29.pdf#page=33
+FY2013-14,Citywide,Late payments (component),9027,USD,,https://sfcontroller.org/sites/default/files/CIT%20Contract%20Compliance%20Audit%20Report%20-%20FINAL%28050916%29.pdf#page=33
+CY2019,SFPUC audit sample,Missed discount on late payment,6,invoices,,https://www.sfpuc.gov/sites/default/files/about-us/policies-reports/PostAudit_CMProgram-CY2019.pdf#page=6
+CY2019,SFPUC audit sample,Missed discount on payment within 30 days,1,invoices,,https://www.sfpuc.gov/sites/default/files/about-us/policies-reports/PostAudit_CMProgram-CY2019.pdf#page=6
+CY2020,SFPUC audit sample,Missed discount on late payment,5,invoices,,https://www.sfpuc.gov/sites/default/files/about-us/policies-reports/PostAudit_CMProgram-CY2020.pdf#page=5
+CY2020,SFPUC audit sample,Missed discount on payment within 30 days,1,invoices,,https://www.sfpuc.gov/sites/default/files/about-us/policies-reports/PostAudit_CMProgram-CY2020.pdf#page=5
+CY2021,SFPUC audit sample,Missed discount on late payment,2,invoices,,https://www.sfpuc.gov/sites/default/files/documents/PostAudit_CMP-CY2021.pdf#page=5
+CY2021,SFPUC audit sample,Missed discount on payment within 30 days,1,invoices,,https://www.sfpuc.gov/sites/default/files/documents/PostAudit_CMP-CY2021.pdf#page=5
+CY2022,SFPUC audit sample,Missed discount on late payment,10,invoices,,https://www.sfpuc.gov/sites/default/files/about-us/policies-reports/QAPR_FY23-24_Q1.pdf#page=11
+CY2022,SFPUC audit sample,Missed discount on payment within 30 days,2,invoices,,https://www.sfpuc.gov/sites/default/files/about-us/policies-reports/QAPR_FY23-24_Q1.pdf#page=11
+CY2023,SFPUC purchasing sample,Paid >30 days from receipt,3,invoices,,https://www.sfpuc.gov/sites/default/files/documents/PostAudit_CY2023.pdf#page=2
+CY2023,Youth Leadership Institute,Receipt 2023-03-01 to payment 2023-04-19,49,calendar days,,https://www.sfpuc.gov/sites/default/files/documents/PostAudit_CY2023.pdf#page=9
+CY2023,Youth Leadership Institute,Receipt 2023-04-28 to payment 2023-06-07,40,calendar days,,https://www.sfpuc.gov/sites/default/files/documents/PostAudit_CY2023.pdf#page=9
+CY2023,Earth Island Institute (matched contract and PO),Receipt 2023-05-05 to payment 2023-06-05,31,calendar days,,https://www.sfpuc.gov/sites/default/files/documents/PostAudit_CY2023.pdf#page=9

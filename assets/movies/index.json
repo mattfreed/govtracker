@@ -1030,8 +1030,10 @@
   "passages": 12
  },
  "purchase-limit-beyond-hrc": {
-  "seconds": 131.8,
-  "passages": 36
+  "seconds": 141.5,
+  "passages": 38,
+  "audioStatus": "mixed-narration",
+  "narrator": "Roxy and temporary local narration"
  },
  "recology-landfill-non-city-waste": {
   "seconds": 63.4,
@@ -3247,6 +3249,31 @@
  },
  "mayoral-campaign-ballot-video": {
   "seconds": 45.2,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "city-invoice-overpayments-and-credits": {
+  "seconds": 48.2,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "commodity-bid-specifications-and-awards": {
+  "seconds": 49.4,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "vendor-payment-delays-and-missed-discounts": {
+  "seconds": 51.9,
+  "passages": 12,
+  "audioStatus": "temporary-local"
+ },
+ "police-union-protest-resolution-lobbying": {
+  "seconds": 43.7,
+  "passages": 11,
+  "audioStatus": "temporary-local"
+ },
+ "technology-store-vendor-markups-and-admin-fees": {
+  "seconds": 45.1,
   "passages": 11,
   "audioStatus": "temporary-local"
  }
