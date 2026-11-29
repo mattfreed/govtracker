@@ -2027,6 +2027,10 @@
   "seconds": 57.9,
   "poster": "permitsf-issuance-counts-and-processing-times.jpg"
  },
+ "pge-sewer-crossing-inspections-and-rate-forecast": {
+  "seconds": 48.2,
+  "poster": "pge-sewer-crossing-inspections-and-rate-forecast.jpg"
+ },
  "physician-workers-compensation-restitution": {
   "seconds": 44.8,
   "poster": "physician-workers-compensation-restitution.jpg"
@@ -2928,7 +2932,7 @@
   "poster": "street-artist-certificate-fees.jpg"
  },
  "street-cleaning-response-times": {
-  "seconds": 51.9,
+  "seconds": 68.1,
   "poster": "street-cleaning-response-times.jpg"
  },
  "street-cleanliness-survey-coverage-and-results": {

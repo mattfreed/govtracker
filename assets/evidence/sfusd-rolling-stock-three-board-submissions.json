@@ -1,0 +1,39 @@
+{
+ "publisher": "San Francisco Unified School District, Board of Education",
+ "scope": "Three agenda submissions in the district archive. A proposed amount is a contract ceiling. Actual payment and final approval require their own records. The October 25 work-based learning memorandum is separate from the vehicle repair agreements.",
+ "items": [
+  {
+   "meetingDate": "2021-09-14",
+   "type": "Proposed retroactive vehicle services agreement",
+   "requestedMaximumDollars": 30000,
+   "boardItem": "C6QQ3A64B08F",
+   "attachment": "C6QQ3X64DF1C_fy2022_rolling_stock_inc_2021-0625_FINAL.pdf",
+   "attachmentSHA256": "20f786b9b90f165e250f40751ec3fe9221b2d55d7d02cd0bea3f1629d31248ef",
+   "agendaItemSHA256": "6ff38a97f5a281c8b81a017c2e800661e4678c707cad03cda1237f99ef71f7c7",
+   "districtAgendaArchive": "https://www.sfusd.edu/about-sfusd/board-education/board-meeting-calendar-and-agendas/2021-board-education-meeting-documents-archive",
+   "originalAgendaItem": "https://go.boarddocs.com/ca/sfusd/Board.nsf/goto?open&id=C6QQ3A64B08F"
+  },
+  {
+   "meetingDate": "2022-10-11",
+   "type": "Proposed retroactive vehicle services agreement",
+   "requestedMaximumDollars": 99000,
+   "boardItem": "CJMUWD7B60E5",
+   "attachment": "CJVT9T76534B_Contract_Rolling_Stock_2022_2023.pdf",
+   "attachmentSHA256": "5f511f9697ed8a7087b35b064815cd72cd8117112abea3d802f28623adce73b7",
+   "agendaItemSHA256": "9bd7ffcc7e4986324e7a37963bb8752648ed5141fa3e62dc8cbbe091f9b96604",
+   "districtAgendaArchive": "https://www.sfusd.edu/about-sfusd/board-education/board-meeting-calendar-and-agendas/2022-board-education-meeting-documents-archive",
+   "originalAgendaItem": "https://go.boarddocs.com/ca/sfusd/Board.nsf/goto?open&id=CJMUWD7B60E5"
+  },
+  {
+   "meetingDate": "2022-10-25",
+   "type": "Proposed work-based learning memorandum",
+   "requestedMaximumDollars": null,
+   "boardItem": "CJMQAP68601A",
+   "attachment": "CKAL4G548A12_MOU-Rolling_Stock.pdf",
+   "attachmentSHA256": "8852a4bcc2b97340ddb9554d26bcfd0bc244ff39e0b50ded3d0ae2b1276552a9",
+   "agendaItemSHA256": "5c8ac4d288d7b0cc6309575687db74cf5b25744579f31babd03b5964ce41e1e2",
+   "districtAgendaArchive": "https://www.sfusd.edu/about-sfusd/board-education/board-meeting-calendar-and-agendas/2022-board-education-meeting-documents-archive",
+   "originalAgendaItem": "https://go.boarddocs.com/ca/sfusd/Board.nsf/goto?open&id=CJMQAP68601A"
+  }
+ ]
+}

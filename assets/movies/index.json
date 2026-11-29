@@ -3586,8 +3586,13 @@
   "audioStatus": "temporary-local"
  },
  "street-cleaning-response-times": {
-  "seconds": 51.9,
-  "passages": 13,
+  "seconds": 68.1,
+  "passages": 17,
+  "audioStatus": "temporary-local"
+ },
+ "pge-sewer-crossing-inspections-and-rate-forecast": {
+  "seconds": 48.2,
+  "passages": 12,
   "audioStatus": "temporary-local"
  }
 }
